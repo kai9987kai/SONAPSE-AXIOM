@@ -1,0 +1,1 @@
+{"seeds":[11,23,37,53,79,101,127,151,173,199],"train":4096,"eval":512,"support":64,"epochs":32,"grid_episodes":48}

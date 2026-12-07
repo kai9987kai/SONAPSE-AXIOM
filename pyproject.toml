@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sonapse-axiom"
+version = "0.1.0"
+description = "CPU-first research pilot for constructed and learned neural computation"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+train = ["torch>=2.0"]
+test = ["pytest>=7", "playwright>=1.40"]
+
+[project.scripts]
+axiom = "axiom.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["axiom*", "datasets*", "environments*", "benchmarks*", "experiments*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
