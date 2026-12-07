@@ -44,6 +44,8 @@ python scripts/reproduce_ascent.py --cc C:/msys64/ucrt64/bin/gcc.exe --output re
 
 Compare frozen dataset digests, predictions aggregated per split, package digests and parity counts. Runtime timings, RSS, page faults, hardware fields and some serialized training checkpoint digests are host-specific. Mathematical and deployment checks are run against the bundled seed-11 artifact in addition to replaying the source. An outside reproduction remains open.
 
+The bundled pilot and full campaigns launched at core revision `869c834b72e01dd239214800cdaeed5f9a73f243`. The original recorder captured the workspace revision at the end. The full receipt therefore reports `a02548e`, the later workbench and packaging commit. New runs capture source hashes and revision before training. The evidence files preserve the original receipts and checkpoint digests.
+
 The archive includes a standalone ARM64 C99 decoder. It takes a packed model path and reads a whitespace-separated stream of 16 floats per observation, writing four logits per observation. Rebuild and check it on Windows ARM64 with Zig installed in the Python environment.
 
 ```powershell

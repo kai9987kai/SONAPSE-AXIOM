@@ -23,13 +23,13 @@ Open [the local workbench](http://127.0.0.1:8788). It shows exact decisions and 
 python -m axiom benchmark --profile pilot --output reports/new-pilot --cc C:/msys64/ucrt64/bin/gcc.exe
 ```
 
-Use any installed compatible compiler or omit that flag for Python-only evaluation. The documented CPU campaign includes smoke, pilot and full profiles. The [pilot receipt](reports/pilot/receipt.json) contains individual runs, uncertainty, ablations, dataset hashes, operation proxies, latency, failures and package integrity. [Checkpoint index](checkpoints/README.md)
+Use any installed compatible compiler or omit that flag for Python-only evaluation. The documented CPU campaign includes smoke, pilot and full profiles. The [ten-seed receipt](reports/full/receipt.json) and [five-seed pilot](reports/pilot/receipt.json) contain individual runs, uncertainty, ablations, dataset hashes, operation proxies, latency, failures and package integrity. [Checkpoint index](checkpoints/README.md)
 
 ## Research finding
 
-Over five seeds and frozen two-step compositions, the learned decoder and compiled graph reached **99.875%** while conventional end-to-end MLP, GRU and Transformer variants at a common 1,800-parameter ceiling achieved 24.25%, 29.50% and 32.875%. A software interpreter fed the same decoder also reached **99.875%** and was faster. A matched filter with explicit access to the sensor codebook and software execution achieved 100%.
+Across ten seeds, the learned decoder and compiled graph reached **99.82%** on unseen two-step compositions. End-to-end MLP, GRU and Transformer variants at a 1,800-parameter ceiling achieved 25.33%, 43.96% and 36.56%. An ordinary software interpreter fed the same decoder tied **99.82%** and ran about **7.7× faster** at the median single-task latency. The conventional matched filter given the synthetic codebook achieved 100%.
 
-Calibration and associative retrieval improved accuracy under a shifted sensor distribution. The additional prototype fallback hurt accuracy in that condition. The grid controller's memory for local obstacles helped; automatic planning and procedural layout familiarity remain important controls.
+Calibration and associative retrieval helped during sensor shift. The ten-seed adaptive software control still led the complete hybrid, **70.74% to 68.54%**. The additional prototype fallback hurt the hybrid on both campaigns. The grid controller's memory for local obstacles helped, and the conventional controller with the same map matched completion.
 
 ## Release artifacts
 

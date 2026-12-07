@@ -163,6 +163,16 @@ def run(profile, output, compiler=None):
     torch.set_num_threads(1)
     torch.use_deterministic_algorithms(True)
     config = json.loads((ROOT / "configs" / (profile + ".json")).read_text())
+    try:
+        version = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True)
+        revision = version.stdout.strip() if version.returncode == 0 else None
+    except OSError:
+        revision = None
+    source = {}
+    for tree in ("axiom", "benchmarks", "experiments", "datasets", "environments", "configs", "native"):
+        for file in (ROOT / tree).rglob("*"):
+            if file.suffix in (".py", ".json", ".c") and "__pycache__" not in file.parts:
+                source[file.relative_to(ROOT).as_posix()] = hash_file(file)
     output = Path(output)
     if output.exists() and any(output.iterdir()):
         raise FileExistsError("experiment directory already contains evidence; use a distinct --output")
@@ -283,15 +293,9 @@ def run(profile, output, compiler=None):
                        ("A8", "A7", "shift", "parameter"), ("A9", "A8", "shift", "parameter"),
                        ("A10", "A9", "shift", "parameter"), ("A11", "A10", "composition", "parameter"),
                        ("A10", "A3-M", "shift", "parameter")]]
-    version_code = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True)
-    source = {}
-    for tree in ("axiom", "benchmarks", "experiments", "datasets", "environments", "configs", "native"):
-        for file in (ROOT / tree).rglob("*"):
-            if file.suffix in (".py", ".json", ".c") and "__pycache__" not in file.parts:
-                source[file.relative_to(ROOT).as_posix()] = hash_file(file)
     result = {
         "protocol": "axiom-bounded-hybrid-v1", "profile": profile, "config": config,
-        "git_commit": version_code.stdout.strip() if version_code.returncode == 0 else None,
+        "git_commit": revision,
         "source_sha256": source, "hardware": {"platform": platform.platform(), "cpu": platform.processor(),
         "logical_cpus": os.cpu_count(), "threads": torch.get_num_threads(), "torch": torch.__version__,
         "python": platform.python_version(), "numpy": np.__version__},
