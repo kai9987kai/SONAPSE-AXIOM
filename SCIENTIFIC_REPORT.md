@@ -1,0 +1,47 @@
+# SONAPSE-AXIOM scientific report
+
+## Question and result
+
+Can explicitly constructed computations combine with learned perception and adaptive routing to outperform conventional neural networks at comparable budgets? This release tests a bounded synthetic task with independent software and learned controls.
+
+Across five seeded trainings, A6 with learned perception and compiled INT8 Boolean-threshold execution reached **99.875%** on frozen, unseen two-operator compositions. At a 1,800-parameter ceiling, the end-to-end MLP, GRU and small Transformer averaged **24.25%**, **29.50%** and **32.875%**. The comparison uses different label granularity. A5 received the shared decoder representation and used a learned executor. It achieved **29.50%**. A3-L used the same A6 decoder and an ordinary software interpreter. Its answers matched A6 on the evaluated tasks and its median composition latency was **0.066 ms** versus **0.506 ms** for A6. A3 used the known synthetic codebook and reached **100%** at **0.038 ms**.
+
+These results show the value of explicit operator structure in the constructed setting. They give no measured advantage for implementing the operators as threshold neurons. Both controls are retained.
+
+## Protocol
+
+Each training seed uses a distinct synthetic stream with fixed train/support separation. Evaluation observations are held fixed across model seeds. The in-domain split has disjoint hashed operand/program keys, composition uses mixed pairs, long uses four steps, and shift mixes and permutes sensor channels. Only the shift assay runs labeled support calibration before evaluation. The synthetic world control uses the same layouts and sensor streams across policies within each seed. Raw receipts expose the full per-seed breakdown, confidence intervals and failure examples.
+
+- [Five-seed pilot receipt](reports/pilot/receipt.json) has A0–A11, two conventional controls, shared and near-parameter budgets, measured model files, precision, native checks, memory-map trials, paired world trajectories and hardware.
+- [Matched training operation proxy](reports/matched-compute.json) charges teacher training and the teacher forward pass and makes the learned comparators spend nearly the same estimated multiply-accumulate budget. These counts are analytical work proxies with different kernels and auxiliary supervision.
+- [Curriculum and learned extraction](reports/adaptation/results.json) uses training-only feedback scheduling, fixed query amounts and independently frozen evaluation.
+- [Mechanism report](reports/mechanisms.json) records five support streams for a single released decoder, graft restoration and reverse decoder approximation.
+- [External asset reproduction](reports/upstream-reproduction-final.json) independently replays PICO-1 clean and noisy outcomes and audits licensed SUPERMIX lexical controls.
+- [Learned lexical control](reports/lexical-learning.json) trains a compact spelling model on the pinned SUPERMIX training split. On the equally spelling-matched test choices, it reached 27.40% for synonyms and 32.79% for broader categories. Residual spelling cues remain learnable even though simple n-gram scores tie.
+- [Biological topology proxy](reports/topology.json) compares a four-group projection of verified C. elegans counts with strength-permuted, random, modular and validation-selected networks. The projected topology tied the degree-matched and random graphs under shift. All five topologies averaged 99.90% on composition.
+
+The 95% intervals use paired differences across model seeds and Student t intervals. They are descriptive across initialisations and training samples using one frozen evaluation set. They do not estimate variation across new task generators. A zero-width interval can reflect identical observed outcomes across the few seeds. The contrasts are exploratory and unadjusted for multiplicity.
+
+Under the matched training proxy, each comparator spent within 0.07% of the hybrid's estimated budget. A6 led the MLP, GRU and Transformer by **78.25**, **82.13** and **82.25** percentage points on composition. The analytic work proxy does not represent measured training FLOPs.
+
+## Adaptation and environment
+
+A7 recurrent routing changed no composition accuracy relative to A6. Under sensor shift, accuracy grew from **37.375%** (A7) to **62.375%** (A8, eligibility calibration) and **81.125%** (A9, associative retrieval). Adding the A10 confidence-triggered vote reduced shift accuracy to **79.375%**. The conventional prototype adapted with the same support allowance reached **71.125%**. The paired A10 benefit over this control was **8.25 percentage points**, 95% interval **4.64 to 11.86**.
+
+At both world sizes, all tested policies using the maintained wall map completed all 80 pilot episodes. The A10 intervention removing the wall map fell to **46.25%** on 7×7 and **36.25%** on 11×11. World completion saturates under the maintained map here. This assay gives no evidence of an AXIOM navigation advantage over the conventional planning policy.
+
+The error-directed curriculum reached **60.36%** shifted accuracy versus **58.30%** fixed and **58.48%** random after 32 queries per seed. The paired improvement over random was 1.88 percentage points with a 95% interval from −4.46 to +8.21. Familiar accuracy remained near saturation under this short sequence. Negative and null mechanisms are detailed in [Negative results](NEGATIVE_RESULTS.md).
+
+## Verification
+
+The certificate checked **8,448** input/program cases at width 3 and up to two ops, in each of four representations. C99 and NumPy argmax matched on 320 sensor observations for each precision and scale combination in the pilot, with maximum logit discrepancy below **2×10⁻⁶**. It also passed 256 exact native operator cases and 160 paired end-to-end actions when substituting the native decoder into the Python runtime.
+
+The [separate native graph assay](reports/native-graph/receipt.json) checked all 8,448 exact one/two-step cases, 8,192 sampled four-step cases, and 512 grid masks. At two steps, the batched threshold graph took approximately 0.36 µs per case, versus 0.021 µs for the ordinary C99 interpreter. The threshold graph still costs more under native execution.
+
+PICO-1 reproduced **807/1,000** clean and **46/500** noisy successes using untouched PICO v1 weight bytes and the locked original environments. Reusing clean seeds in the noisy condition yielded **49/500**, showing why the protocol's (+100,000) seed offset matters. The AXIOM and PICO task contracts differ, so this replay is a reproduction result, independent of the AXIOM performance comparison.
+
+The [PICO-ASCENT replay](reports/ascent-reproduction.json) also matched the published Core28 **2,287/2,287** clean actions in both packed and expanded C99 modes. On paired noisy seeds, the original ego-consensus and c548 filters each achieved **31/50** successful episodes, versus **7/50** without a filter. The 4,888-byte Core28 weights plus its manifest total 6,014 bytes. This directly tests the upstream f16 bias runtime and filter behavior without changing the PICO container.
+
+## Scope
+
+The specialist uses a synthetic sensor vocabulary, finite integer tasks, partial-observation grid planning, support-driven plasticity and bounded memory. General language capability, a biological digital twin, cross-modal intelligence, large release tiers and a complete stand-alone native agent require additional research. The model card specifies the released artifact and its host runtime. The workbench is a real local execution interface over the tested components.

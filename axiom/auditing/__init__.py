@@ -26,7 +26,8 @@ def write_manifest(folder):
                                   "bytes": (folder / name).stat().st_size}
                            for name in sorted(FILES)}}
     path = folder / "manifest.json"
-    path.write_text(json.dumps(manifest, separators=(",", ":"), sort_keys=True) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(manifest, separators=(",", ":"), sort_keys=True) + "\n",
+                    encoding="utf-8", newline="\r\n")
     return sum((folder / name).stat().st_size for name in FILES | {"manifest.json"})
 
 

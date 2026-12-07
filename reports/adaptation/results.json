@@ -1,0 +1,707 @@
+{
+  "evaluation_hashes": {
+    "shift": "ad709ae7c7df0763336f3602b6f3a5d840516189f770ebbc4e15de90d6609668",
+    "familiar": "31f696afda2d1b4ed131819f59b8c44fc5281973f7b24c41b74c3e8332a3945e"
+  },
+  "curriculum": [
+    {
+      "seed": 11,
+      "policy": "fixed",
+      "queries": 32,
+      "allocation": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "shift_accuracy": 0.5446428571428571,
+      "familiar_before": 0.9955357142857143,
+      "familiar_after": 1.0
+    },
+    {
+      "seed": 11,
+      "policy": "random",
+      "queries": 32,
+      "allocation": [
+        6,
+        10,
+        10,
+        6
+      ],
+      "shift_accuracy": 0.5714285714285714,
+      "familiar_before": 0.9955357142857143,
+      "familiar_after": 1.0
+    },
+    {
+      "seed": 11,
+      "policy": "error",
+      "queries": 32,
+      "allocation": [
+        4,
+        5,
+        16,
+        7
+      ],
+      "shift_accuracy": 0.6116071428571429,
+      "familiar_before": 0.9955357142857143,
+      "familiar_after": 1.0
+    },
+    {
+      "seed": 23,
+      "policy": "fixed",
+      "queries": 32,
+      "allocation": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "shift_accuracy": 0.625,
+      "familiar_before": 1.0,
+      "familiar_after": 1.0
+    },
+    {
+      "seed": 23,
+      "policy": "random",
+      "queries": 32,
+      "allocation": [
+        8,
+        9,
+        12,
+        3
+      ],
+      "shift_accuracy": 0.59375,
+      "familiar_before": 1.0,
+      "familiar_after": 1.0
+    },
+    {
+      "seed": 23,
+      "policy": "error",
+      "queries": 32,
+      "allocation": [
+        7,
+        9,
+        12,
+        4
+      ],
+      "shift_accuracy": 0.5758928571428571,
+      "familiar_before": 1.0,
+      "familiar_after": 1.0
+    },
+    {
+      "seed": 37,
+      "policy": "fixed",
+      "queries": 32,
+      "allocation": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "shift_accuracy": 0.6383928571428571,
+      "familiar_before": 1.0,
+      "familiar_after": 1.0
+    },
+    {
+      "seed": 37,
+      "policy": "random",
+      "queries": 32,
+      "allocation": [
+        12,
+        8,
+        7,
+        5
+      ],
+      "shift_accuracy": 0.6071428571428571,
+      "familiar_before": 1.0,
+      "familiar_after": 1.0
+    },
+    {
+      "seed": 37,
+      "policy": "error",
+      "queries": 32,
+      "allocation": [
+        9,
+        4,
+        10,
+        9
+      ],
+      "shift_accuracy": 0.7008928571428571,
+      "familiar_before": 1.0,
+      "familiar_after": 1.0
+    },
+    {
+      "seed": 53,
+      "policy": "fixed",
+      "queries": 32,
+      "allocation": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "shift_accuracy": 0.5625,
+      "familiar_before": 0.9955357142857143,
+      "familiar_after": 0.9955357142857143
+    },
+    {
+      "seed": 53,
+      "policy": "random",
+      "queries": 32,
+      "allocation": [
+        8,
+        6,
+        7,
+        11
+      ],
+      "shift_accuracy": 0.5803571428571429,
+      "familiar_before": 0.9955357142857143,
+      "familiar_after": 0.9955357142857143
+    },
+    {
+      "seed": 53,
+      "policy": "error",
+      "queries": 32,
+      "allocation": [
+        12,
+        4,
+        8,
+        8
+      ],
+      "shift_accuracy": 0.5446428571428571,
+      "familiar_before": 0.9955357142857143,
+      "familiar_after": 0.9955357142857143
+    },
+    {
+      "seed": 79,
+      "policy": "fixed",
+      "queries": 32,
+      "allocation": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "shift_accuracy": 0.5446428571428571,
+      "familiar_before": 0.9955357142857143,
+      "familiar_after": 1.0
+    },
+    {
+      "seed": 79,
+      "policy": "random",
+      "queries": 32,
+      "allocation": [
+        10,
+        6,
+        8,
+        8
+      ],
+      "shift_accuracy": 0.5714285714285714,
+      "familiar_before": 0.9955357142857143,
+      "familiar_after": 1.0
+    },
+    {
+      "seed": 79,
+      "policy": "error",
+      "queries": 32,
+      "allocation": [
+        10,
+        4,
+        6,
+        12
+      ],
+      "shift_accuracy": 0.5848214285714286,
+      "familiar_before": 0.9955357142857143,
+      "familiar_after": 1.0
+    }
+  ],
+  "curriculum_means": {
+    "fixed": {
+      "shift_accuracy": 0.5830357142857142,
+      "familiar_before": 0.9973214285714286,
+      "familiar_after": 0.9991071428571429
+    },
+    "random": {
+      "shift_accuracy": 0.5848214285714286,
+      "familiar_before": 0.9973214285714286,
+      "familiar_after": 0.9991071428571429
+    },
+    "error": {
+      "shift_accuracy": 0.6035714285714285,
+      "familiar_before": 0.9973214285714286,
+      "familiar_after": 0.9991071428571429
+    }
+  },
+  "learned_crystallisation": [
+    {
+      "seed": 11,
+      "checkpoint": "xor-bit-policy-seed-11.pt",
+      "sha256": "3fbd707f23144e79cfad3c182731c12f1b9d08dcc14097a4edffa3530cafc50d",
+      "samples": 1440,
+      "training_seconds": 0.6928815999999642,
+      "parameter_bytes": 168,
+      "trajectory_successes": 16,
+      "candidates": [
+        "xor"
+      ],
+      "registered_graft": {
+        "nodes": [
+          "add",
+          "xor",
+          "min",
+          "max",
+          "verified-xor"
+        ],
+        "edges": [
+          {
+            "source": 0,
+            "target": 0,
+            "weight": 0.25
+          },
+          {
+            "source": 1,
+            "target": 1,
+            "weight": 0.25
+          },
+          {
+            "source": 2,
+            "target": 2,
+            "weight": 0.25
+          },
+          {
+            "source": 3,
+            "target": 3,
+            "weight": 0.25
+          },
+          {
+            "source": 1,
+            "target": 0,
+            "weight": -0.1
+          },
+          {
+            "source": 0,
+            "target": 1,
+            "weight": -0.1
+          },
+          {
+            "source": 3,
+            "target": 2,
+            "weight": -0.1
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "weight": -0.1
+          },
+          {
+            "source": 1,
+            "target": 0,
+            "weight": 0.055
+          },
+          {
+            "source": 2,
+            "target": 1,
+            "weight": 0.055
+          },
+          {
+            "source": 3,
+            "target": 2,
+            "weight": 0.055
+          },
+          {
+            "source": 0,
+            "target": 3,
+            "weight": 0.055
+          },
+          {
+            "source": 1,
+            "target": 4,
+            "weight": 0.15
+          }
+        ],
+        "bound": "incoming absolute weight <= 0.75, at most 8 nodes and 32 edges"
+      },
+      "verified": true,
+      "domain_cases": 64,
+      "graph_gates": 14,
+      "learned_policy_accuracy": 1.0,
+      "fallback_retained": true
+    },
+    {
+      "seed": 23,
+      "checkpoint": "xor-bit-policy-seed-23.pt",
+      "sha256": "8f33304dd51edfc3363034ead248832b585aca35670c311315559bdc4864615e",
+      "samples": 1440,
+      "training_seconds": 0.690672299999278,
+      "parameter_bytes": 168,
+      "trajectory_successes": 5,
+      "candidates": [
+        "xor"
+      ],
+      "registered_graft": {
+        "nodes": [
+          "add",
+          "xor",
+          "min",
+          "max",
+          "verified-xor"
+        ],
+        "edges": [
+          {
+            "source": 0,
+            "target": 0,
+            "weight": 0.25
+          },
+          {
+            "source": 1,
+            "target": 1,
+            "weight": 0.25
+          },
+          {
+            "source": 2,
+            "target": 2,
+            "weight": 0.25
+          },
+          {
+            "source": 3,
+            "target": 3,
+            "weight": 0.25
+          },
+          {
+            "source": 1,
+            "target": 0,
+            "weight": -0.1
+          },
+          {
+            "source": 0,
+            "target": 1,
+            "weight": -0.1
+          },
+          {
+            "source": 3,
+            "target": 2,
+            "weight": -0.1
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "weight": -0.1
+          },
+          {
+            "source": 1,
+            "target": 0,
+            "weight": 0.055
+          },
+          {
+            "source": 2,
+            "target": 1,
+            "weight": 0.055
+          },
+          {
+            "source": 3,
+            "target": 2,
+            "weight": 0.055
+          },
+          {
+            "source": 0,
+            "target": 3,
+            "weight": 0.055
+          },
+          {
+            "source": 1,
+            "target": 4,
+            "weight": 0.15
+          }
+        ],
+        "bound": "incoming absolute weight <= 0.75, at most 8 nodes and 32 edges"
+      },
+      "verified": true,
+      "domain_cases": 64,
+      "graph_gates": 14,
+      "learned_policy_accuracy": 0.421875,
+      "fallback_retained": true
+    },
+    {
+      "seed": 37,
+      "checkpoint": "xor-bit-policy-seed-37.pt",
+      "sha256": "6ec4c7fc307f3d2c261c5c05ad62e81208e0ac81b8cf99e95539e96df14eb1a4",
+      "samples": 1440,
+      "training_seconds": 0.7206334999973478,
+      "parameter_bytes": 168,
+      "trajectory_successes": 16,
+      "candidates": [
+        "xor"
+      ],
+      "registered_graft": {
+        "nodes": [
+          "add",
+          "xor",
+          "min",
+          "max",
+          "verified-xor"
+        ],
+        "edges": [
+          {
+            "source": 0,
+            "target": 0,
+            "weight": 0.25
+          },
+          {
+            "source": 1,
+            "target": 1,
+            "weight": 0.25
+          },
+          {
+            "source": 2,
+            "target": 2,
+            "weight": 0.25
+          },
+          {
+            "source": 3,
+            "target": 3,
+            "weight": 0.25
+          },
+          {
+            "source": 1,
+            "target": 0,
+            "weight": -0.1
+          },
+          {
+            "source": 0,
+            "target": 1,
+            "weight": -0.1
+          },
+          {
+            "source": 3,
+            "target": 2,
+            "weight": -0.1
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "weight": -0.1
+          },
+          {
+            "source": 1,
+            "target": 0,
+            "weight": 0.055
+          },
+          {
+            "source": 2,
+            "target": 1,
+            "weight": 0.055
+          },
+          {
+            "source": 3,
+            "target": 2,
+            "weight": 0.055
+          },
+          {
+            "source": 0,
+            "target": 3,
+            "weight": 0.055
+          },
+          {
+            "source": 1,
+            "target": 4,
+            "weight": 0.15
+          }
+        ],
+        "bound": "incoming absolute weight <= 0.75, at most 8 nodes and 32 edges"
+      },
+      "verified": true,
+      "domain_cases": 64,
+      "graph_gates": 14,
+      "learned_policy_accuracy": 1.0,
+      "fallback_retained": true
+    },
+    {
+      "seed": 53,
+      "checkpoint": "xor-bit-policy-seed-53.pt",
+      "sha256": "daa60c3861a5fbd162f036e62137538d2790d3e2ebe75491d41703ba2a3f2f94",
+      "samples": 1440,
+      "training_seconds": 0.7087800000008428,
+      "parameter_bytes": 168,
+      "trajectory_successes": 16,
+      "candidates": [
+        "xor"
+      ],
+      "registered_graft": {
+        "nodes": [
+          "add",
+          "xor",
+          "min",
+          "max",
+          "verified-xor"
+        ],
+        "edges": [
+          {
+            "source": 0,
+            "target": 0,
+            "weight": 0.25
+          },
+          {
+            "source": 1,
+            "target": 1,
+            "weight": 0.25
+          },
+          {
+            "source": 2,
+            "target": 2,
+            "weight": 0.25
+          },
+          {
+            "source": 3,
+            "target": 3,
+            "weight": 0.25
+          },
+          {
+            "source": 1,
+            "target": 0,
+            "weight": -0.1
+          },
+          {
+            "source": 0,
+            "target": 1,
+            "weight": -0.1
+          },
+          {
+            "source": 3,
+            "target": 2,
+            "weight": -0.1
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "weight": -0.1
+          },
+          {
+            "source": 1,
+            "target": 0,
+            "weight": 0.055
+          },
+          {
+            "source": 2,
+            "target": 1,
+            "weight": 0.055
+          },
+          {
+            "source": 3,
+            "target": 2,
+            "weight": 0.055
+          },
+          {
+            "source": 0,
+            "target": 3,
+            "weight": 0.055
+          },
+          {
+            "source": 1,
+            "target": 4,
+            "weight": 0.15
+          }
+        ],
+        "bound": "incoming absolute weight <= 0.75, at most 8 nodes and 32 edges"
+      },
+      "verified": true,
+      "domain_cases": 64,
+      "graph_gates": 14,
+      "learned_policy_accuracy": 1.0,
+      "fallback_retained": true
+    },
+    {
+      "seed": 79,
+      "checkpoint": "xor-bit-policy-seed-79.pt",
+      "sha256": "041462e8fb7b0134df1b585b9d0ba962e4a4379159182d3313824f32ba8a107d",
+      "samples": 1440,
+      "training_seconds": 0.6847009000011894,
+      "parameter_bytes": 168,
+      "trajectory_successes": 16,
+      "candidates": [
+        "xor"
+      ],
+      "registered_graft": {
+        "nodes": [
+          "add",
+          "xor",
+          "min",
+          "max",
+          "verified-xor"
+        ],
+        "edges": [
+          {
+            "source": 0,
+            "target": 0,
+            "weight": 0.25
+          },
+          {
+            "source": 1,
+            "target": 1,
+            "weight": 0.25
+          },
+          {
+            "source": 2,
+            "target": 2,
+            "weight": 0.25
+          },
+          {
+            "source": 3,
+            "target": 3,
+            "weight": 0.25
+          },
+          {
+            "source": 1,
+            "target": 0,
+            "weight": -0.1
+          },
+          {
+            "source": 0,
+            "target": 1,
+            "weight": -0.1
+          },
+          {
+            "source": 3,
+            "target": 2,
+            "weight": -0.1
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "weight": -0.1
+          },
+          {
+            "source": 1,
+            "target": 0,
+            "weight": 0.055
+          },
+          {
+            "source": 2,
+            "target": 1,
+            "weight": 0.055
+          },
+          {
+            "source": 3,
+            "target": 2,
+            "weight": 0.055
+          },
+          {
+            "source": 0,
+            "target": 3,
+            "weight": 0.055
+          },
+          {
+            "source": 1,
+            "target": 4,
+            "weight": 0.15
+          }
+        ],
+        "bound": "incoming absolute weight <= 0.75, at most 8 nodes and 32 edges"
+      },
+      "verified": true,
+      "domain_cases": 64,
+      "graph_gates": 14,
+      "learned_policy_accuracy": 1.0,
+      "fallback_retained": true
+    }
+  ]
+}

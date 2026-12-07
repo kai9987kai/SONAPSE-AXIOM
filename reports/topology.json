@@ -1,0 +1,323 @@
+{
+  "source": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-ONEIRIS/941675510fc2b5bec17d763f97f879a3acdd1736/datasets/celegans/",
+  "source_checksums": {
+    "celegans_connectome_multiplex.edges": "04ca397e2d46a23def3c5ffb39c4a7ac61e04e9b647bfa15b64e62c6d4839807",
+    "celegans_connectome_nodes.txt": "36ad8ddf92d1b340d275ddda602f7af96b506ff19c7df8b34200de4d547d78c8",
+    "LICENSE_dbcl-10.txt": "4ba29303b8f63348bd6488219ebf3c7684f5ce16cd2616f3935c94e3c5853380",
+    "LICENSE_odbl-10.txt": "d9685b90fa7d223f5cb0e7f57d00d5b63de69638c9de0340be2e7cf4dc6ecab3"
+  },
+  "source_nodes": 279,
+  "source_edges_across_layers": 5863,
+  "licenses": [
+    "ODbL-1.0",
+    "DbCL-1.0"
+  ],
+  "scope": "monosynaptic counts aggregate into four groups by node-ID rank; groups do not represent biological cell types",
+  "evaluation_hashes": {
+    "composition": "188f2b55c81fff81c6747ca753ce6c63386389d0644f88ae4ff26dbeac411d2f",
+    "shift": "37a468c1cd5335438c9c2d3a018c5f17f9623fd009950ffd3647cd4a86c284f4"
+  },
+  "model_selection_split_hash": "a2858174e22d50f6a61774e195e6597a25ea43cead7a274c87d80a783d310d70",
+  "observations": [
+    {
+      "seed": 11,
+      "topology": "biological_grouped",
+      "split": "composition",
+      "accuracy": 1.0
+    },
+    {
+      "seed": 11,
+      "topology": "biological_grouped",
+      "split": "shift",
+      "accuracy": 0.34375
+    },
+    {
+      "seed": 11,
+      "topology": "strength_permuted_degree_matched",
+      "split": "composition",
+      "accuracy": 1.0
+    },
+    {
+      "seed": 11,
+      "topology": "strength_permuted_degree_matched",
+      "split": "shift",
+      "accuracy": 0.34375
+    },
+    {
+      "seed": 11,
+      "topology": "random_dense",
+      "split": "composition",
+      "accuracy": 1.0
+    },
+    {
+      "seed": 11,
+      "topology": "random_dense",
+      "split": "shift",
+      "accuracy": 0.34375
+    },
+    {
+      "seed": 11,
+      "topology": "validation_selected",
+      "split": "composition",
+      "accuracy": 1.0
+    },
+    {
+      "seed": 11,
+      "topology": "validation_selected",
+      "split": "shift",
+      "accuracy": 0.34375
+    },
+    {
+      "seed": 11,
+      "topology": "modular",
+      "split": "composition",
+      "accuracy": 1.0
+    },
+    {
+      "seed": 11,
+      "topology": "modular",
+      "split": "shift",
+      "accuracy": 0.34375
+    },
+    {
+      "seed": 23,
+      "topology": "biological_grouped",
+      "split": "composition",
+      "accuracy": 1.0
+    },
+    {
+      "seed": 23,
+      "topology": "biological_grouped",
+      "split": "shift",
+      "accuracy": 0.375
+    },
+    {
+      "seed": 23,
+      "topology": "strength_permuted_degree_matched",
+      "split": "composition",
+      "accuracy": 1.0
+    },
+    {
+      "seed": 23,
+      "topology": "strength_permuted_degree_matched",
+      "split": "shift",
+      "accuracy": 0.375
+    },
+    {
+      "seed": 23,
+      "topology": "random_dense",
+      "split": "composition",
+      "accuracy": 1.0
+    },
+    {
+      "seed": 23,
+      "topology": "random_dense",
+      "split": "shift",
+      "accuracy": 0.375
+    },
+    {
+      "seed": 23,
+      "topology": "validation_selected",
+      "split": "composition",
+      "accuracy": 1.0
+    },
+    {
+      "seed": 23,
+      "topology": "validation_selected",
+      "split": "shift",
+      "accuracy": 0.3697916666666667
+    },
+    {
+      "seed": 23,
+      "topology": "modular",
+      "split": "composition",
+      "accuracy": 1.0
+    },
+    {
+      "seed": 23,
+      "topology": "modular",
+      "split": "shift",
+      "accuracy": 0.3697916666666667
+    },
+    {
+      "seed": 37,
+      "topology": "biological_grouped",
+      "split": "composition",
+      "accuracy": 1.0
+    },
+    {
+      "seed": 37,
+      "topology": "biological_grouped",
+      "split": "shift",
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "seed": 37,
+      "topology": "strength_permuted_degree_matched",
+      "split": "composition",
+      "accuracy": 1.0
+    },
+    {
+      "seed": 37,
+      "topology": "strength_permuted_degree_matched",
+      "split": "shift",
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "seed": 37,
+      "topology": "random_dense",
+      "split": "composition",
+      "accuracy": 1.0
+    },
+    {
+      "seed": 37,
+      "topology": "random_dense",
+      "split": "shift",
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "seed": 37,
+      "topology": "validation_selected",
+      "split": "composition",
+      "accuracy": 1.0
+    },
+    {
+      "seed": 37,
+      "topology": "validation_selected",
+      "split": "shift",
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "seed": 37,
+      "topology": "modular",
+      "split": "composition",
+      "accuracy": 1.0
+    },
+    {
+      "seed": 37,
+      "topology": "modular",
+      "split": "shift",
+      "accuracy": 0.4114583333333333
+    },
+    {
+      "seed": 53,
+      "topology": "biological_grouped",
+      "split": "composition",
+      "accuracy": 0.9947916666666666
+    },
+    {
+      "seed": 53,
+      "topology": "biological_grouped",
+      "split": "shift",
+      "accuracy": 0.3645833333333333
+    },
+    {
+      "seed": 53,
+      "topology": "strength_permuted_degree_matched",
+      "split": "composition",
+      "accuracy": 0.9947916666666666
+    },
+    {
+      "seed": 53,
+      "topology": "strength_permuted_degree_matched",
+      "split": "shift",
+      "accuracy": 0.3645833333333333
+    },
+    {
+      "seed": 53,
+      "topology": "random_dense",
+      "split": "composition",
+      "accuracy": 0.9947916666666666
+    },
+    {
+      "seed": 53,
+      "topology": "random_dense",
+      "split": "shift",
+      "accuracy": 0.3645833333333333
+    },
+    {
+      "seed": 53,
+      "topology": "validation_selected",
+      "split": "composition",
+      "accuracy": 0.9947916666666666
+    },
+    {
+      "seed": 53,
+      "topology": "validation_selected",
+      "split": "shift",
+      "accuracy": 0.3645833333333333
+    },
+    {
+      "seed": 53,
+      "topology": "modular",
+      "split": "composition",
+      "accuracy": 0.9947916666666666
+    },
+    {
+      "seed": 53,
+      "topology": "modular",
+      "split": "shift",
+      "accuracy": 0.3645833333333333
+    },
+    {
+      "seed": 79,
+      "topology": "biological_grouped",
+      "split": "composition",
+      "accuracy": 1.0
+    },
+    {
+      "seed": 79,
+      "topology": "biological_grouped",
+      "split": "shift",
+      "accuracy": 0.3854166666666667
+    },
+    {
+      "seed": 79,
+      "topology": "strength_permuted_degree_matched",
+      "split": "composition",
+      "accuracy": 1.0
+    },
+    {
+      "seed": 79,
+      "topology": "strength_permuted_degree_matched",
+      "split": "shift",
+      "accuracy": 0.3854166666666667
+    },
+    {
+      "seed": 79,
+      "topology": "random_dense",
+      "split": "composition",
+      "accuracy": 1.0
+    },
+    {
+      "seed": 79,
+      "topology": "random_dense",
+      "split": "shift",
+      "accuracy": 0.3854166666666667
+    },
+    {
+      "seed": 79,
+      "topology": "validation_selected",
+      "split": "composition",
+      "accuracy": 1.0
+    },
+    {
+      "seed": 79,
+      "topology": "validation_selected",
+      "split": "shift",
+      "accuracy": 0.3854166666666667
+    },
+    {
+      "seed": 79,
+      "topology": "modular",
+      "split": "composition",
+      "accuracy": 1.0
+    },
+    {
+      "seed": 79,
+      "topology": "modular",
+      "split": "shift",
+      "accuracy": 0.3854166666666667
+    }
+  ]
+}

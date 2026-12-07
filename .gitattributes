@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.axm binary
+*.axb binary
+*.dll binary
+*.exe binary
+*.npz binary
+*.pt binary
+*.png binary
+*.zip binary
+exports/** -text whitespace=blank-at-eol,space-before-tab,blank-at-eof,cr-at-eol
+reports/** -text whitespace=blank-at-eol,space-before-tab,blank-at-eof,cr-at-eol
+research/upstream.json -text whitespace=blank-at-eol,space-before-tab,blank-at-eof,cr-at-eol

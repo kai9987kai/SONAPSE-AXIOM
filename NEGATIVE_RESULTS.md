@@ -1,0 +1,11 @@
+# Negative and inconclusive results
+
+- **Threshold circuits cost more on this CPU loop.** Using the same learned decoder, the Python threshold graph and software interpreter had equivalent accuracy. The interpreter was approximately 7.7 times faster at the median single composition task. Accuracy on the independent known-codebook software control was already saturated.
+- **The recurrent route correction contributed no measured composition accuracy.** A7 tied A6 in the pilot. An error-driven graft also tied its restored control. Current evidence does not justify a performance claim for growing that topology.
+- **The confidence fallback hurt shift accuracy.** A10 underperformed A9 by 1.75 points on the five-seed shifted assay. The fallback remains a configurable research variant in the workbench.
+- **Teacher transfer showed no validation gain in this pilot.** Students trained without distillation reached 99.73% mean symbol validation, compared to 99.65% with distillation. This task makes the comparison sensitive to a small number of observations.
+- **Aggressive quantisation cost correctness.** Matrix INT2 reached 98.00% and row INT2 reached 98.63% on composition. FP32 and studied INT4/INT8 settings averaged 99.875%.
+- **Navigation completion saturated with a maintained map.** The software baseline and hybrid both completed all 80 pilot episodes at each tested grid size. Map memory was useful under partial observability. A larger controlled benchmark is required for a planning advantage claim.
+- **The smallest mmap case is already small.** A single packed decoder gives little scope for reducing resident memory. Sparse access to a 16 MiB bank reduced resident memory in the tested configuration and increased query time.
+- **The PICO replay was sensitive to seed selection.** Before the published noisy seed offset was applied, the probe obtained 49/500 rather than the published 46/500. The corrected pinned replay matched both clean and noisy conditions. Both measurements remain visible.
+- **The broader proposal remains unvalidated.** Language representation transfer, full native hybrid execution, direct comparator FLOP measurements, multiple long-horizon forgetting campaigns, complete PICO operator compatibility, larger model tiers and independent lab validation are outside this release's evidence.

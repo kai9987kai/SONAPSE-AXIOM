@@ -1,0 +1,6010 @@
+{
+  "protocol": "axiom-bounded-hybrid-v1",
+  "profile": "smoke",
+  "config": {
+    "seeds": [
+      11
+    ],
+    "train": 384,
+    "eval": 48,
+    "support": 16,
+    "epochs": 5,
+    "grid_episodes": 4
+  },
+  "git_commit": "869c834b72e01dd239214800cdaeed5f9a73f243",
+  "source_sha256": {
+    "axiom/server.py": "6c203d711dced7e98d16d15f9aef95a6c2a12848638238257ef404eaf28044d8",
+    "axiom/__init__.py": "c6369d73236c33f73b587e07c7d84255079d86f58770634c2090047c3f12d9b9",
+    "axiom/__main__.py": "0037efd6664cd38a5c83dc0afae5dfe855c4a1ac79caed74364b12f75d76a1f4",
+    "axiom/auditing/__init__.py": "f9dbe0b1b951d8094b5812bcba98be4d6d9dfc6a1a7f6c793be26f97ee957e67",
+    "axiom/compiler/constraints.py": "c0d00d20afa35e4ce6ecee0b3c9141b03f3779f107c390407b5ceb3a84a602a7",
+    "axiom/compiler/__init__.py": "792e5cefac9d8322373809e6d54d47ea0f5c14f807d8fc3ad4dcdfb00bd3f063",
+    "axiom/connectome/__init__.py": "19f34246aba43968a31a272b9d096d4c21d951f1e6f684bb1edec00a88fb511b",
+    "axiom/distillation/__init__.py": "a7a13ac5c68a878c730838b8b7aed94495bef1e5606db9e98e1ca40fbe95f7e0",
+    "axiom/learning/train.py": "49c149fe5ef174f4543046a84e9c48a0042bb73fdf893a7c91d73b2056ec4766",
+    "axiom/learning/__init__.py": "79e084a649a4570d6ce633a9eef0f145cf2c6f4722ef6ba6c09e6b7d74b8d700",
+    "axiom/memory/__init__.py": "03b6862bd492cd87a2a4e16850b068216917dfbb21805636a49bbf243e6b5d26",
+    "axiom/plasticity/__init__.py": "76a13b2e6c167571510b3505d80a0cc3414111d456dd19dce70c4a53b46f9873",
+    "axiom/quantisation/__init__.py": "b04500e68d503732132e57f054b57be81aa816b210279a4fcff092cf853b1902",
+    "axiom/router/__init__.py": "72f6f6c6139d914110c43667ae20ece7371e0d6b9b79db51e01f96f01e778413",
+    "axiom/runtime/graph.py": "dfcb2c366be6040ec9fa2b00ba5effb1a2c0e98f87fd8c668add321832b90247",
+    "axiom/runtime/__init__.py": "8ee9c19befc4a5de157b7f4e43ac008f623ef50736a3669160775b4c9646f84b",
+    "benchmarks/run.py": "577871363b69e2a3d262fe8e40c1dca99330aa621cddb74c41015071ddc809bd",
+    "benchmarks/__init__.py": "976715d377d710412661a8b81a44a41726b4fffae23abf4a260cb030165eab74",
+    "experiments/adaptation.py": "139db068ff183cf2e80ddda34f80c6e6e5256c6323cb90e9c70413ffc719cf66",
+    "experiments/lexical.py": "55b1c81e167e556a82868816fdf1cc631d1bc414a389a6833a87e1563d3bc805",
+    "experiments/matched_compute.py": "be3208adaa87264122aeac4d6f29bc9aa25847bf2d32dc121ab0dd673cb49151",
+    "experiments/mechanisms.py": "3e40341d2f86efc3bc62a751cdf9de81d67392d9807e64f4c2c3fcf21f8ed546",
+    "experiments/native_graph.py": "cb6278ea8decc81e61a23fa68718eae1e99453c75e7b674f5240f1a67dd6b079",
+    "experiments/topology.py": "ec4b9c1ab89372752d672043b5daa416c2059ea515383eaa42f879a282c6571b",
+    "experiments/__init__.py": "7415b458f6be3090427324da6d3251d06f5653db9374c8708a88e89ecf496b21",
+    "datasets/__init__.py": "a2c8a37ede13e457f6c9ec02c01f7b6738729e4f89547117bb8b1efd30cd1f3d",
+    "environments/__init__.py": "afe9df9a532985863e5a3df922a6679cbdd87a01825daefc1691e37bd69114f7",
+    "configs/full.json": "9b74c1da6b04c4f07a4a0d0e70783f01715cf0ecee466eb7564e6ce266f79b70",
+    "configs/pilot.json": "be53c434cbdcb3af32bdb346902227ddff93580b787d18a1998491e6abf2c6c9",
+    "configs/smoke.json": "e8d48ff9d50914c915a5c67ffadc19e6aa5e344b1ddfe11e2057588d1e2ac6df",
+    "native/c99/axiom.c": "c5a8429e76dba80620df49000c122f2ce698021937329fde3ad89c4c7c05b72f",
+    "native/c99/decoder_cli.c": "c63eeba28e3e6bcdd959228be849254668f551c802a5d60b69d89c8d76d74910",
+    "native/c99/graph.c": "80aa05f44820936035ad3d127064974674c5cae791352d99af89662dd21f9d03"
+  },
+  "hardware": {
+    "platform": "Windows-11-10.0.28120-SP0",
+    "cpu": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "logical_cpus": 8,
+    "threads": 1,
+    "torch": "2.11.0+cpu",
+    "python": "3.12.10",
+    "numpy": "2.4.3"
+  },
+  "dataset": {
+    "version": "axiom-noisy-instructions-v1",
+    "evaluation_hashes": {
+      "in_domain": "41544f6dde8fcc645300b84f933493c45a97dfd80a3d7c7d0244e6d96d14e7cf",
+      "composition": "8334b2d7a1cd21242e67d1bb52898abb88f09567160cab070617bb68eced8bf8",
+      "long": "f5b0c85ccac38c5108a66a6205d63f1c243e630e564e6b694d661acb9ebcc0b1",
+      "shift": "375129a72fd4e141a3504beb5e53c15d6dd79881aecf71612424cc3c0c8b902d"
+    },
+    "validation_hash": "806b07b61a5c8951027c484f18e2f55911a20483d6c2c84e8171c456a30b3e2c"
+  },
+  "training": [
+    {
+      "seed": 11,
+      "teacher": {
+        "seconds": 0.10762780000004568,
+        "samples": 2935,
+        "updates": 50,
+        "train_loss": [
+          1.226482317841642,
+          0.7175556142041792,
+          0.3112496558507013,
+          0.10769663620391128,
+          0.04403843276608843
+        ],
+        "trainable_parameters": 676,
+        "estimated_training_mac_proxy": 5635200
+      },
+      "student": {
+        "seconds": 0.13378150000062305,
+        "samples": 2935,
+        "updates": 50,
+        "train_loss": [
+          1.9551669619152452,
+          1.6588180268237294,
+          1.310169839777776,
+          0.9012879795272671,
+          0.53350352900804
+        ],
+        "trainable_parameters": 256,
+        "estimated_training_mac_proxy": 2113200,
+        "teacher_forward_mac_proxy": 375680
+      },
+      "direct": {
+        "seconds": 0.09599299999899813,
+        "samples": 2935,
+        "updates": 50,
+        "train_loss": [
+          1.3970298176120453,
+          1.1555688846253456,
+          0.8842084713445205,
+          0.5888765822886608,
+          0.35024640646967814
+        ],
+        "trainable_parameters": 256,
+        "estimated_training_mac_proxy": 2113200
+      },
+      "validation_symbol_accuracy": {
+        "teacher": 1.0,
+        "distilled": 0.9855072498321533,
+        "direct": 0.9855072498321533
+      },
+      "train_sha256": "7cc7bdf1a2dd3d23a29be88a75d23560a4c7f14b62eb777fea70ba3fe01b9689",
+      "support_sha256": "a3afc8ae6253279589e2ce4aab23f4a74b8025145d90ed5ff9b9f9977370adee",
+      "package_bytes": 1353,
+      "decoder_parameters": 256,
+      "checkpoint_hashes": {
+        "decoder.npz": "9ea85fed00cfb5fc524653996f387003fda5d3bbd46f64341e3b759fe9f76450",
+        "direct.pt": "e97d611c59dd5b5739065a3ecdee972bde49d2ee13c86799187a4e2feaddaa97",
+        "student.pt": "26d38136900c4e2f6807960404e9cfe6d7b7515c5a47b000b5c10b733cccf70d",
+        "teacher.pt": "54c76edec207c489ee11ac6e9cd6dd0f56a58b62ad1a857b0d4e049f74ad246b"
+      },
+      "package_hashes": {
+        "contract.json": "b28ca6cc0b245c5d815ce4ae8f51f0373a144ecb8be41c10c82b5c110cd2728e",
+        "decoder.axm": "98f93f230d2a30aabf13f21b0367c04778625850faab71079ac7ad9284cd1035",
+        "manifest.json": "af16b334cc2d04df9f3821d77f50cc793d724e9355409be55ace544c116ae8b7"
+      },
+      "baselines": {
+        "parameter-A0": {
+          "seconds": 0.061061999997036764,
+          "samples": 1920,
+          "updates": 30,
+          "train_loss": [
+            2.085241119066874,
+            2.0122806429862976,
+            1.973243256409963,
+            1.9364056587219238,
+            1.9040311376253765
+          ],
+          "trainable_parameters": 1752,
+          "estimated_training_mac_proxy": 9953280,
+          "checkpoint_sha256": "40c29c47c1ac0c0b4dd2d5f81fe0b791892f9acb362548682983c38ca8df3ec6",
+          "inference_asset_bytes": 7015,
+          "deployment_sha256": "6deae63f5cdd21d1d3d7c96fe0774448e42bbed5b4be24f6594bc35635426ee0",
+          "budget_cap": 1800,
+          "total_parameters": 1752
+        },
+        "parameter-A1": {
+          "seconds": 0.18809939999846392,
+          "samples": 1920,
+          "updates": 30,
+          "train_loss": [
+            2.0911720593770347,
+            2.029309868812561,
+            1.9825070699055989,
+            1.9383815725644429,
+            1.9059599836667378
+          ],
+          "trainable_parameters": 1793,
+          "estimated_training_mac_proxy": 46051200,
+          "checkpoint_sha256": "096e9272e9a1d1cdda7a2b08fc37467eba0625412a3a19e42374df53548d8060",
+          "inference_asset_bytes": 7179,
+          "deployment_sha256": "712735fecb2acf4b7011496a88805d28b04b8d0395729634d462294ca20c65ae",
+          "budget_cap": 1800,
+          "total_parameters": 1793
+        },
+        "parameter-A2": {
+          "seconds": 0.24433870000211755,
+          "samples": 1920,
+          "updates": 30,
+          "train_loss": [
+            2.1669331391652427,
+            2.0124172965685525,
+            1.9689476092656453,
+            1.9382133881251018,
+            1.9109264612197876
+          ],
+          "trainable_parameters": 1700,
+          "estimated_training_mac_proxy": 44098560,
+          "checkpoint_sha256": "67ecf5de4eaa1239473f26c88d732fba4c384b4a8064f4d3e4b5ce9ca3f5ecf1",
+          "inference_asset_bytes": 6807,
+          "deployment_sha256": "003f9ea2ee8ccf6642849911cd9c37974cb2534b119e49adb52d2fd0d228b6ce",
+          "budget_cap": 1800,
+          "total_parameters": 1700
+        },
+        "parameter-A5": {
+          "seconds": 0.07630340000105207,
+          "samples": 1920,
+          "updates": 30,
+          "train_loss": [
+            2.0739594300587973,
+            2.037675658861796,
+            2.0124739011128745,
+            1.9874232411384583,
+            1.960907240708669
+          ],
+          "trainable_parameters": 1527,
+          "estimated_training_mac_proxy": 15482880,
+          "checkpoint_sha256": "286d53ac1d9fb968946454361001d81e205db9c0fd61840da2e57fc23c6c429b",
+          "inference_asset_bytes": 7139,
+          "deployment_sha256": "f60e8d6e49d31a1e1428aaa4ae0c9794a495b3674e0631ab92c8b0a485024399",
+          "budget_cap": 1800,
+          "total_parameters": 1783
+        },
+        "near_hybrid-A0": {
+          "seconds": 0.05729749999954947,
+          "samples": 1920,
+          "updates": 30,
+          "train_loss": [
+            2.1696825424830117,
+            2.154569943745931,
+            2.1461352507273355,
+            2.1383108695348105,
+            2.128273924191793
+          ],
+          "trainable_parameters": 226,
+          "estimated_training_mac_proxy": 1244160,
+          "checkpoint_sha256": "e6099d50dce8763b1212240a5395c34cd1bca77cc9b6c2237771632c81ba501b",
+          "inference_asset_bytes": 911,
+          "deployment_sha256": "4cbd5eaaf3cac9082be77ed42f45d9b2841cceee7535904691d69e6fce28a0f3",
+          "budget_cap": 256,
+          "total_parameters": 226
+        },
+        "near_hybrid-A1": {
+          "seconds": 0.17371089999869582,
+          "samples": 1920,
+          "updates": 30,
+          "train_loss": [
+            2.1710771719614663,
+            2.1420756181081138,
+            2.1225018898646035,
+            2.1057955821355185,
+            2.092139999071757
+          ],
+          "trainable_parameters": 168,
+          "estimated_training_mac_proxy": 3893760,
+          "checkpoint_sha256": "f179a8903784475f0c37c14fea22a260b33b0a938f7d2d76d2d60dbb9a16724f",
+          "inference_asset_bytes": 679,
+          "deployment_sha256": "95c181e6c0cd9b7afff537700867c97230bb5a9c3ad6be7213f0ebf77c3a4c76",
+          "budget_cap": 256,
+          "total_parameters": 168
+        },
+        "near_hybrid-A2": {
+          "seconds": 0.23945710000043618,
+          "samples": 1920,
+          "updates": 30,
+          "train_loss": [
+            2.200100064277649,
+            2.1590552727381387,
+            2.1293249130249023,
+            2.1092304786046348,
+            2.0953325827916465
+          ],
+          "trainable_parameters": 215,
+          "estimated_training_mac_proxy": 4803840,
+          "checkpoint_sha256": "b541087491c7a447e7ea0229e4c81e89d05e4c533f56b5df6bb9701755def400",
+          "inference_asset_bytes": 867,
+          "deployment_sha256": "939e80147c0db73a8687446841a275e306121e19aca7eef58eb862b7a0596260",
+          "budget_cap": 256,
+          "total_parameters": 215
+        },
+        "storage-A0": {
+          "seconds": 0.0595525999997335,
+          "samples": 1920,
+          "updates": 30,
+          "train_loss": [
+            2.109360138575236,
+            2.0864173968633017,
+            2.0676316022872925,
+            2.0495087703069053,
+            2.030958672364553
+          ],
+          "trainable_parameters": 335,
+          "estimated_training_mac_proxy": 1866240,
+          "checkpoint_sha256": "64578a3044e9f2ad0f39d6637cde8a23f57ef9e17ad090abf55383869c421a68",
+          "inference_asset_bytes": 1347,
+          "deployment_sha256": "60adb88918c97d72ffc6bfafba7132776335db4992fa7a348bb79406f31e1075",
+          "budget_cap": 1353,
+          "total_parameters": 335
+        },
+        "storage-A1": {
+          "seconds": 0.17301769999903627,
+          "samples": 1920,
+          "updates": 30,
+          "train_loss": [
+            2.221284786860148,
+            2.194349765777588,
+            2.1721068223317466,
+            2.152249733606974,
+            2.1341148217519126
+          ],
+          "trainable_parameters": 257,
+          "estimated_training_mac_proxy": 6099840,
+          "checkpoint_sha256": "d788787278b27f8f0f8b9167dc27167e55402519aacf44e68f1fdd76b1b64a96",
+          "inference_asset_bytes": 1035,
+          "deployment_sha256": "32f1cc71f8a358c5807546aa7217121204a3a7c12367f12f2b46d9f32f11621d",
+          "budget_cap": 1353,
+          "total_parameters": 257
+        },
+        "storage-A2": {
+          "seconds": 0.21924199999921257,
+          "samples": 1920,
+          "updates": 30,
+          "train_loss": [
+            2.207022269566854,
+            2.102465351422628,
+            2.050404210885366,
+            2.013927638530731,
+            1.9849038521448772
+          ],
+          "trainable_parameters": 316,
+          "estimated_training_mac_proxy": 7326720,
+          "checkpoint_sha256": "234c2458116d53834159de518c7ac88fd358058ccc41e456ed30df60ad496b2c",
+          "inference_asset_bytes": 1271,
+          "deployment_sha256": "3e6940a0e975474d5335acce781f711c88e130024bae58aa25f22c6e41be422e",
+          "budget_cap": 1353,
+          "total_parameters": 316
+        },
+        "storage-A5": {
+          "seconds": 0.0713264000005438,
+          "samples": 1920,
+          "updates": 30,
+          "train_loss": [
+            2.1519456704457602,
+            2.1358195543289185,
+            2.1134732166926065,
+            2.0905649264653525,
+            2.080276846885681
+          ],
+          "trainable_parameters": 57,
+          "estimated_training_mac_proxy": 7188480,
+          "checkpoint_sha256": "da53d8e464253aee382a3ee14a03a968574bbd2591fdaa139e1ebbda4bea5858",
+          "inference_asset_bytes": 1259,
+          "deployment_sha256": "7433a23f086b8c074f101f9f9d08d2ec44851033e1f999efb1c845f680e10fa9",
+          "budget_cap": 1353,
+          "total_parameters": 313
+        }
+      }
+    }
+  ],
+  "rows": [
+    {
+      "seed": 11,
+      "variant": "A0",
+      "family": "parameter",
+      "split": "in_domain",
+      "accuracy": 0.25,
+      "correct": 12,
+      "n": 48,
+      "single_task_ms": 0.09877916666785798,
+      "work_proxy_per_task": 1728,
+      "first_failures": [
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            1
+          ],
+          "expected": 6,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            7
+          ],
+          "expected": 7,
+          "actual": 6
+        },
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            7
+          ],
+          "expected": 7,
+          "actual": 6
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A0",
+      "family": "parameter",
+      "split": "composition",
+      "accuracy": 0.16666666666666666,
+      "correct": 8,
+      "n": 48,
+      "single_task_ms": 0.0951437499831324,
+      "work_proxy_per_task": 1728,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            4,
+            3,
+            1
+          ],
+          "expected": 7,
+          "actual": 0
+        },
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            6,
+            2,
+            1
+          ],
+          "expected": 4,
+          "actual": 0
+        },
+        {
+          "target_ops": [
+            "max",
+            "add"
+          ],
+          "operands": [
+            0,
+            2,
+            3
+          ],
+          "expected": 5,
+          "actual": 6
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A0",
+      "family": "parameter",
+      "split": "long",
+      "accuracy": 0.125,
+      "correct": 6,
+      "n": 48,
+      "single_task_ms": 0.08605416663461558,
+      "work_proxy_per_task": 1728,
+      "first_failures": [
+        {
+          "target_ops": [
+            "min",
+            "add",
+            "add",
+            "max"
+          ],
+          "operands": [
+            7,
+            4,
+            3,
+            1,
+            5
+          ],
+          "expected": 5,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "xor",
+            "add",
+            "add",
+            "min"
+          ],
+          "operands": [
+            7,
+            2,
+            5,
+            6,
+            6
+          ],
+          "expected": 0,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "min",
+            "min",
+            "xor",
+            "min"
+          ],
+          "operands": [
+            3,
+            5,
+            7,
+            0,
+            4
+          ],
+          "expected": 3,
+          "actual": 1
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A0",
+      "family": "parameter",
+      "split": "shift",
+      "accuracy": 0.10416666666666667,
+      "correct": 5,
+      "n": 48,
+      "single_task_ms": 0.08829791666660942,
+      "work_proxy_per_task": 1728,
+      "first_failures": [
+        {
+          "target_ops": [
+            "add",
+            "max"
+          ],
+          "operands": [
+            7,
+            6,
+            0
+          ],
+          "expected": 5,
+          "actual": 0
+        },
+        {
+          "target_ops": [
+            "xor",
+            "add"
+          ],
+          "operands": [
+            2,
+            1,
+            3
+          ],
+          "expected": 6,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "max",
+            "xor"
+          ],
+          "operands": [
+            0,
+            6,
+            0
+          ],
+          "expected": 6,
+          "actual": 0
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A1",
+      "family": "parameter",
+      "split": "in_domain",
+      "accuracy": 0.1875,
+      "correct": 9,
+      "n": 48,
+      "single_task_ms": 0.6224750000001222,
+      "work_proxy_per_task": 7995,
+      "first_failures": [
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            1
+          ],
+          "expected": 6,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            7
+          ],
+          "expected": 7,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            1
+          ],
+          "expected": 6,
+          "actual": 5
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A1",
+      "family": "parameter",
+      "split": "composition",
+      "accuracy": 0.22916666666666666,
+      "correct": 11,
+      "n": 48,
+      "single_task_ms": 0.6371354166579598,
+      "work_proxy_per_task": 7995,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            4,
+            3,
+            1
+          ],
+          "expected": 7,
+          "actual": 6
+        },
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            6,
+            2,
+            1
+          ],
+          "expected": 4,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "min",
+            "max"
+          ],
+          "operands": [
+            3,
+            4,
+            1
+          ],
+          "expected": 3,
+          "actual": 1
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A1",
+      "family": "parameter",
+      "split": "long",
+      "accuracy": 0.2708333333333333,
+      "correct": 13,
+      "n": 48,
+      "single_task_ms": 0.6366479166596642,
+      "work_proxy_per_task": 7995,
+      "first_failures": [
+        {
+          "target_ops": [
+            "min",
+            "min",
+            "xor",
+            "min"
+          ],
+          "operands": [
+            3,
+            5,
+            7,
+            0,
+            4
+          ],
+          "expected": 3,
+          "actual": 0
+        },
+        {
+          "target_ops": [
+            "max",
+            "max",
+            "add",
+            "max"
+          ],
+          "operands": [
+            6,
+            4,
+            5,
+            4,
+            4
+          ],
+          "expected": 4,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "min",
+            "add",
+            "max",
+            "add"
+          ],
+          "operands": [
+            4,
+            3,
+            1,
+            7,
+            6
+          ],
+          "expected": 5,
+          "actual": 1
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A1",
+      "family": "parameter",
+      "split": "shift",
+      "accuracy": 0.22916666666666666,
+      "correct": 11,
+      "n": 48,
+      "single_task_ms": 0.6000875000609085,
+      "work_proxy_per_task": 7995,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "add"
+          ],
+          "operands": [
+            2,
+            1,
+            3
+          ],
+          "expected": 6,
+          "actual": 0
+        },
+        {
+          "target_ops": [
+            "max",
+            "xor"
+          ],
+          "operands": [
+            0,
+            6,
+            0
+          ],
+          "expected": 6,
+          "actual": 0
+        },
+        {
+          "target_ops": [
+            "min",
+            "xor"
+          ],
+          "operands": [
+            7,
+            3,
+            4
+          ],
+          "expected": 7,
+          "actual": 5
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A2",
+      "family": "parameter",
+      "split": "in_domain",
+      "accuracy": 0.2708333333333333,
+      "correct": 13,
+      "n": 48,
+      "single_task_ms": 0.7725645833337088,
+      "work_proxy_per_task": 7656,
+      "first_failures": [
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            7
+          ],
+          "expected": 7,
+          "actual": 6
+        },
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            7
+          ],
+          "expected": 7,
+          "actual": 6
+        },
+        {
+          "target_ops": [
+            "xor",
+            "xor"
+          ],
+          "operands": [
+            6,
+            3,
+            3
+          ],
+          "expected": 6,
+          "actual": 3
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A2",
+      "family": "parameter",
+      "split": "composition",
+      "accuracy": 0.20833333333333334,
+      "correct": 10,
+      "n": 48,
+      "single_task_ms": 0.7580270832932001,
+      "work_proxy_per_task": 7656,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            4,
+            3,
+            1
+          ],
+          "expected": 7,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            6,
+            2,
+            1
+          ],
+          "expected": 4,
+          "actual": 6
+        },
+        {
+          "target_ops": [
+            "max",
+            "add"
+          ],
+          "operands": [
+            0,
+            2,
+            3
+          ],
+          "expected": 5,
+          "actual": 7
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A2",
+      "family": "parameter",
+      "split": "long",
+      "accuracy": 0.14583333333333334,
+      "correct": 7,
+      "n": 48,
+      "single_task_ms": 0.7420833333071641,
+      "work_proxy_per_task": 7656,
+      "first_failures": [
+        {
+          "target_ops": [
+            "min",
+            "add",
+            "add",
+            "max"
+          ],
+          "operands": [
+            7,
+            4,
+            3,
+            1,
+            5
+          ],
+          "expected": 5,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "min",
+            "min",
+            "xor",
+            "min"
+          ],
+          "operands": [
+            3,
+            5,
+            7,
+            0,
+            4
+          ],
+          "expected": 3,
+          "actual": 0
+        },
+        {
+          "target_ops": [
+            "max",
+            "max",
+            "add",
+            "max"
+          ],
+          "operands": [
+            6,
+            4,
+            5,
+            4,
+            4
+          ],
+          "expected": 4,
+          "actual": 6
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A2",
+      "family": "parameter",
+      "split": "shift",
+      "accuracy": 0.10416666666666667,
+      "correct": 5,
+      "n": 48,
+      "single_task_ms": 0.7561958332947446,
+      "work_proxy_per_task": 7656,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "add"
+          ],
+          "operands": [
+            2,
+            1,
+            3
+          ],
+          "expected": 6,
+          "actual": 7
+        },
+        {
+          "target_ops": [
+            "max",
+            "xor"
+          ],
+          "operands": [
+            0,
+            6,
+            0
+          ],
+          "expected": 6,
+          "actual": 7
+        },
+        {
+          "target_ops": [
+            "min",
+            "xor"
+          ],
+          "operands": [
+            7,
+            3,
+            4
+          ],
+          "expected": 7,
+          "actual": 5
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A5",
+      "family": "parameter",
+      "split": "in_domain",
+      "accuracy": 0.22916666666666666,
+      "correct": 11,
+      "n": 48,
+      "single_task_ms": 0.32234166663632396,
+      "work_proxy_per_task": 2688,
+      "first_failures": [
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            1
+          ],
+          "expected": 6,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            7
+          ],
+          "expected": 7,
+          "actual": 6
+        },
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            1
+          ],
+          "expected": 6,
+          "actual": 5
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A5",
+      "family": "parameter",
+      "split": "composition",
+      "accuracy": 0.20833333333333334,
+      "correct": 10,
+      "n": 48,
+      "single_task_ms": 0.28272499995788775,
+      "work_proxy_per_task": 2688,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            4,
+            3,
+            1
+          ],
+          "expected": 7,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            6,
+            2,
+            1
+          ],
+          "expected": 4,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "max",
+            "add"
+          ],
+          "operands": [
+            0,
+            2,
+            3
+          ],
+          "expected": 5,
+          "actual": 1
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A5",
+      "family": "parameter",
+      "split": "long",
+      "accuracy": 0.1875,
+      "correct": 9,
+      "n": 48,
+      "single_task_ms": 0.27088958328628604,
+      "work_proxy_per_task": 2688,
+      "first_failures": [
+        {
+          "target_ops": [
+            "min",
+            "add",
+            "add",
+            "max"
+          ],
+          "operands": [
+            7,
+            4,
+            3,
+            1,
+            5
+          ],
+          "expected": 5,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "xor",
+            "add",
+            "add",
+            "min"
+          ],
+          "operands": [
+            7,
+            2,
+            5,
+            6,
+            6
+          ],
+          "expected": 0,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "min",
+            "min",
+            "xor",
+            "min"
+          ],
+          "operands": [
+            3,
+            5,
+            7,
+            0,
+            4
+          ],
+          "expected": 3,
+          "actual": 1
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A5",
+      "family": "parameter",
+      "split": "shift",
+      "accuracy": 0.1875,
+      "correct": 9,
+      "n": 48,
+      "single_task_ms": 0.280268749975221,
+      "work_proxy_per_task": 2688,
+      "first_failures": [
+        {
+          "target_ops": [
+            "add",
+            "max"
+          ],
+          "operands": [
+            7,
+            6,
+            0
+          ],
+          "expected": 5,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "xor",
+            "add"
+          ],
+          "operands": [
+            2,
+            1,
+            3
+          ],
+          "expected": 6,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "max",
+            "xor"
+          ],
+          "operands": [
+            0,
+            6,
+            0
+          ],
+          "expected": 6,
+          "actual": 0
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A0",
+      "family": "near_hybrid",
+      "split": "in_domain",
+      "accuracy": 0.10416666666666667,
+      "correct": 5,
+      "n": 48,
+      "single_task_ms": 0.09662499996920815,
+      "work_proxy_per_task": 216,
+      "first_failures": [
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            1
+          ],
+          "expected": 6,
+          "actual": 4
+        },
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            7
+          ],
+          "expected": 7,
+          "actual": 4
+        },
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            1
+          ],
+          "expected": 6,
+          "actual": 4
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A0",
+      "family": "near_hybrid",
+      "split": "composition",
+      "accuracy": 0.16666666666666666,
+      "correct": 8,
+      "n": 48,
+      "single_task_ms": 0.08933124998596516,
+      "work_proxy_per_task": 216,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            4,
+            3,
+            1
+          ],
+          "expected": 7,
+          "actual": 4
+        },
+        {
+          "target_ops": [
+            "max",
+            "add"
+          ],
+          "operands": [
+            0,
+            2,
+            3
+          ],
+          "expected": 5,
+          "actual": 4
+        },
+        {
+          "target_ops": [
+            "min",
+            "max"
+          ],
+          "operands": [
+            3,
+            4,
+            1
+          ],
+          "expected": 3,
+          "actual": 4
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A0",
+      "family": "near_hybrid",
+      "split": "long",
+      "accuracy": 0.10416666666666667,
+      "correct": 5,
+      "n": 48,
+      "single_task_ms": 0.09011041667387569,
+      "work_proxy_per_task": 216,
+      "first_failures": [
+        {
+          "target_ops": [
+            "min",
+            "add",
+            "add",
+            "max"
+          ],
+          "operands": [
+            7,
+            4,
+            3,
+            1,
+            5
+          ],
+          "expected": 5,
+          "actual": 4
+        },
+        {
+          "target_ops": [
+            "xor",
+            "add",
+            "add",
+            "min"
+          ],
+          "operands": [
+            7,
+            2,
+            5,
+            6,
+            6
+          ],
+          "expected": 0,
+          "actual": 4
+        },
+        {
+          "target_ops": [
+            "min",
+            "min",
+            "xor",
+            "min"
+          ],
+          "operands": [
+            3,
+            5,
+            7,
+            0,
+            4
+          ],
+          "expected": 3,
+          "actual": 4
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A0",
+      "family": "near_hybrid",
+      "split": "shift",
+      "accuracy": 0.0625,
+      "correct": 3,
+      "n": 48,
+      "single_task_ms": 0.10846041671660107,
+      "work_proxy_per_task": 216,
+      "first_failures": [
+        {
+          "target_ops": [
+            "add",
+            "max"
+          ],
+          "operands": [
+            7,
+            6,
+            0
+          ],
+          "expected": 5,
+          "actual": 4
+        },
+        {
+          "target_ops": [
+            "xor",
+            "add"
+          ],
+          "operands": [
+            2,
+            1,
+            3
+          ],
+          "expected": 6,
+          "actual": 4
+        },
+        {
+          "target_ops": [
+            "max",
+            "xor"
+          ],
+          "operands": [
+            0,
+            6,
+            0
+          ],
+          "expected": 6,
+          "actual": 4
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A1",
+      "family": "near_hybrid",
+      "split": "in_domain",
+      "accuracy": 0.125,
+      "correct": 6,
+      "n": 48,
+      "single_task_ms": 0.6195104166029827,
+      "work_proxy_per_task": 676,
+      "first_failures": [
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            1
+          ],
+          "expected": 6,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            7
+          ],
+          "expected": 7,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            1
+          ],
+          "expected": 6,
+          "actual": 1
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A1",
+      "family": "near_hybrid",
+      "split": "composition",
+      "accuracy": 0.14583333333333334,
+      "correct": 7,
+      "n": 48,
+      "single_task_ms": 0.6013541666713232,
+      "work_proxy_per_task": 676,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            6,
+            2,
+            1
+          ],
+          "expected": 4,
+          "actual": 7
+        },
+        {
+          "target_ops": [
+            "max",
+            "add"
+          ],
+          "operands": [
+            0,
+            2,
+            3
+          ],
+          "expected": 5,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "min",
+            "max"
+          ],
+          "operands": [
+            3,
+            4,
+            1
+          ],
+          "expected": 3,
+          "actual": 1
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A1",
+      "family": "near_hybrid",
+      "split": "long",
+      "accuracy": 0.125,
+      "correct": 6,
+      "n": 48,
+      "single_task_ms": 0.6256187499881586,
+      "work_proxy_per_task": 676,
+      "first_failures": [
+        {
+          "target_ops": [
+            "min",
+            "add",
+            "add",
+            "max"
+          ],
+          "operands": [
+            7,
+            4,
+            3,
+            1,
+            5
+          ],
+          "expected": 5,
+          "actual": 7
+        },
+        {
+          "target_ops": [
+            "xor",
+            "add",
+            "add",
+            "min"
+          ],
+          "operands": [
+            7,
+            2,
+            5,
+            6,
+            6
+          ],
+          "expected": 0,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "min",
+            "min",
+            "xor",
+            "min"
+          ],
+          "operands": [
+            3,
+            5,
+            7,
+            0,
+            4
+          ],
+          "expected": 3,
+          "actual": 6
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A1",
+      "family": "near_hybrid",
+      "split": "shift",
+      "accuracy": 0.041666666666666664,
+      "correct": 2,
+      "n": 48,
+      "single_task_ms": 0.570108333325455,
+      "work_proxy_per_task": 676,
+      "first_failures": [
+        {
+          "target_ops": [
+            "add",
+            "max"
+          ],
+          "operands": [
+            7,
+            6,
+            0
+          ],
+          "expected": 5,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "max",
+            "xor"
+          ],
+          "operands": [
+            0,
+            6,
+            0
+          ],
+          "expected": 6,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            4,
+            2,
+            2
+          ],
+          "expected": 6,
+          "actual": 7
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A2",
+      "family": "near_hybrid",
+      "split": "in_domain",
+      "accuracy": 0.08333333333333333,
+      "correct": 4,
+      "n": 48,
+      "single_task_ms": 0.734366666695981,
+      "work_proxy_per_task": 834,
+      "first_failures": [
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            1
+          ],
+          "expected": 6,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            7
+          ],
+          "expected": 7,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            1
+          ],
+          "expected": 6,
+          "actual": 5
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A2",
+      "family": "near_hybrid",
+      "split": "composition",
+      "accuracy": 0.10416666666666667,
+      "correct": 5,
+      "n": 48,
+      "single_task_ms": 0.7308437499583912,
+      "work_proxy_per_task": 834,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            4,
+            3,
+            1
+          ],
+          "expected": 7,
+          "actual": 0
+        },
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            6,
+            2,
+            1
+          ],
+          "expected": 4,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "min",
+            "max"
+          ],
+          "operands": [
+            3,
+            4,
+            1
+          ],
+          "expected": 3,
+          "actual": 5
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A2",
+      "family": "near_hybrid",
+      "split": "long",
+      "accuracy": 0.1875,
+      "correct": 9,
+      "n": 48,
+      "single_task_ms": 0.7902958333640223,
+      "work_proxy_per_task": 834,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "add",
+            "add",
+            "min"
+          ],
+          "operands": [
+            7,
+            2,
+            5,
+            6,
+            6
+          ],
+          "expected": 0,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "min",
+            "min",
+            "xor",
+            "min"
+          ],
+          "operands": [
+            3,
+            5,
+            7,
+            0,
+            4
+          ],
+          "expected": 3,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "max",
+            "max",
+            "add",
+            "max"
+          ],
+          "operands": [
+            6,
+            4,
+            5,
+            4,
+            4
+          ],
+          "expected": 4,
+          "actual": 5
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A2",
+      "family": "near_hybrid",
+      "split": "shift",
+      "accuracy": 0.125,
+      "correct": 6,
+      "n": 48,
+      "single_task_ms": 0.7388499999857837,
+      "work_proxy_per_task": 834,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "add"
+          ],
+          "operands": [
+            2,
+            1,
+            3
+          ],
+          "expected": 6,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "max",
+            "xor"
+          ],
+          "operands": [
+            0,
+            6,
+            0
+          ],
+          "expected": 6,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "min",
+            "xor"
+          ],
+          "operands": [
+            7,
+            3,
+            4
+          ],
+          "expected": 7,
+          "actual": 5
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A0",
+      "family": "storage",
+      "split": "in_domain",
+      "accuracy": 0.16666666666666666,
+      "correct": 8,
+      "n": 48,
+      "single_task_ms": 0.0763499999720807,
+      "work_proxy_per_task": 324,
+      "first_failures": [
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            1
+          ],
+          "expected": 6,
+          "actual": 4
+        },
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            7
+          ],
+          "expected": 7,
+          "actual": 4
+        },
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            1
+          ],
+          "expected": 6,
+          "actual": 1
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A0",
+      "family": "storage",
+      "split": "composition",
+      "accuracy": 0.22916666666666666,
+      "correct": 11,
+      "n": 48,
+      "single_task_ms": 0.08992916665799082,
+      "work_proxy_per_task": 324,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            4,
+            3,
+            1
+          ],
+          "expected": 7,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            6,
+            2,
+            1
+          ],
+          "expected": 4,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "max",
+            "add"
+          ],
+          "operands": [
+            0,
+            2,
+            3
+          ],
+          "expected": 5,
+          "actual": 1
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A0",
+      "family": "storage",
+      "split": "long",
+      "accuracy": 0.20833333333333334,
+      "correct": 10,
+      "n": 48,
+      "single_task_ms": 0.08518750003834914,
+      "work_proxy_per_task": 324,
+      "first_failures": [
+        {
+          "target_ops": [
+            "min",
+            "add",
+            "add",
+            "max"
+          ],
+          "operands": [
+            7,
+            4,
+            3,
+            1,
+            5
+          ],
+          "expected": 5,
+          "actual": 0
+        },
+        {
+          "target_ops": [
+            "xor",
+            "add",
+            "add",
+            "min"
+          ],
+          "operands": [
+            7,
+            2,
+            5,
+            6,
+            6
+          ],
+          "expected": 0,
+          "actual": 4
+        },
+        {
+          "target_ops": [
+            "min",
+            "min",
+            "xor",
+            "min"
+          ],
+          "operands": [
+            3,
+            5,
+            7,
+            0,
+            4
+          ],
+          "expected": 3,
+          "actual": 0
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A0",
+      "family": "storage",
+      "split": "shift",
+      "accuracy": 0.125,
+      "correct": 6,
+      "n": 48,
+      "single_task_ms": 0.08530625003307553,
+      "work_proxy_per_task": 324,
+      "first_failures": [
+        {
+          "target_ops": [
+            "add",
+            "max"
+          ],
+          "operands": [
+            7,
+            6,
+            0
+          ],
+          "expected": 5,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "xor",
+            "add"
+          ],
+          "operands": [
+            2,
+            1,
+            3
+          ],
+          "expected": 6,
+          "actual": 1
+        },
+        {
+          "target_ops": [
+            "max",
+            "xor"
+          ],
+          "operands": [
+            0,
+            6,
+            0
+          ],
+          "expected": 6,
+          "actual": 1
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A1",
+      "family": "storage",
+      "split": "in_domain",
+      "accuracy": 0.125,
+      "correct": 6,
+      "n": 48,
+      "single_task_ms": 0.6527916667285657,
+      "work_proxy_per_task": 1059,
+      "first_failures": [
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            1
+          ],
+          "expected": 6,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            7
+          ],
+          "expected": 7,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            1
+          ],
+          "expected": 6,
+          "actual": 5
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A1",
+      "family": "storage",
+      "split": "composition",
+      "accuracy": 0.10416666666666667,
+      "correct": 5,
+      "n": 48,
+      "single_task_ms": 0.6032604167103273,
+      "work_proxy_per_task": 1059,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            4,
+            3,
+            1
+          ],
+          "expected": 7,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            6,
+            2,
+            1
+          ],
+          "expected": 4,
+          "actual": 6
+        },
+        {
+          "target_ops": [
+            "max",
+            "add"
+          ],
+          "operands": [
+            0,
+            2,
+            3
+          ],
+          "expected": 5,
+          "actual": 4
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A1",
+      "family": "storage",
+      "split": "long",
+      "accuracy": 0.20833333333333334,
+      "correct": 10,
+      "n": 48,
+      "single_task_ms": 0.6623125000260188,
+      "work_proxy_per_task": 1059,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "add",
+            "add",
+            "min"
+          ],
+          "operands": [
+            7,
+            2,
+            5,
+            6,
+            6
+          ],
+          "expected": 0,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "min",
+            "min",
+            "xor",
+            "min"
+          ],
+          "operands": [
+            3,
+            5,
+            7,
+            0,
+            4
+          ],
+          "expected": 3,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "max",
+            "max",
+            "add",
+            "max"
+          ],
+          "operands": [
+            6,
+            4,
+            5,
+            4,
+            4
+          ],
+          "expected": 4,
+          "actual": 5
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A1",
+      "family": "storage",
+      "split": "shift",
+      "accuracy": 0.0625,
+      "correct": 3,
+      "n": 48,
+      "single_task_ms": 0.6222895833616349,
+      "work_proxy_per_task": 1059,
+      "first_failures": [
+        {
+          "target_ops": [
+            "add",
+            "max"
+          ],
+          "operands": [
+            7,
+            6,
+            0
+          ],
+          "expected": 5,
+          "actual": 3
+        },
+        {
+          "target_ops": [
+            "xor",
+            "add"
+          ],
+          "operands": [
+            2,
+            1,
+            3
+          ],
+          "expected": 6,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "max",
+            "xor"
+          ],
+          "operands": [
+            0,
+            6,
+            0
+          ],
+          "expected": 6,
+          "actual": 0
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A2",
+      "family": "storage",
+      "split": "in_domain",
+      "accuracy": 0.16666666666666666,
+      "correct": 8,
+      "n": 48,
+      "single_task_ms": 0.8387645833257314,
+      "work_proxy_per_task": 1272,
+      "first_failures": [
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            1
+          ],
+          "expected": 6,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            7
+          ],
+          "expected": 7,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            1
+          ],
+          "expected": 6,
+          "actual": 5
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A2",
+      "family": "storage",
+      "split": "composition",
+      "accuracy": 0.10416666666666667,
+      "correct": 5,
+      "n": 48,
+      "single_task_ms": 0.7492562500222751,
+      "work_proxy_per_task": 1272,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            4,
+            3,
+            1
+          ],
+          "expected": 7,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            6,
+            2,
+            1
+          ],
+          "expected": 4,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "max",
+            "add"
+          ],
+          "operands": [
+            0,
+            2,
+            3
+          ],
+          "expected": 5,
+          "actual": 4
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A2",
+      "family": "storage",
+      "split": "long",
+      "accuracy": 0.10416666666666667,
+      "correct": 5,
+      "n": 48,
+      "single_task_ms": 0.7792083333697519,
+      "work_proxy_per_task": 1272,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "add",
+            "add",
+            "min"
+          ],
+          "operands": [
+            7,
+            2,
+            5,
+            6,
+            6
+          ],
+          "expected": 0,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "min",
+            "min",
+            "xor",
+            "min"
+          ],
+          "operands": [
+            3,
+            5,
+            7,
+            0,
+            4
+          ],
+          "expected": 3,
+          "actual": 2
+        },
+        {
+          "target_ops": [
+            "max",
+            "max",
+            "add",
+            "max"
+          ],
+          "operands": [
+            6,
+            4,
+            5,
+            4,
+            4
+          ],
+          "expected": 4,
+          "actual": 5
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A2",
+      "family": "storage",
+      "split": "shift",
+      "accuracy": 0.14583333333333334,
+      "correct": 7,
+      "n": 48,
+      "single_task_ms": 0.7846333333721608,
+      "work_proxy_per_task": 1272,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "add"
+          ],
+          "operands": [
+            2,
+            1,
+            3
+          ],
+          "expected": 6,
+          "actual": 7
+        },
+        {
+          "target_ops": [
+            "max",
+            "xor"
+          ],
+          "operands": [
+            0,
+            6,
+            0
+          ],
+          "expected": 6,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            4,
+            2,
+            2
+          ],
+          "expected": 6,
+          "actual": 5
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A5",
+      "family": "storage",
+      "split": "in_domain",
+      "accuracy": 0.10416666666666667,
+      "correct": 5,
+      "n": 48,
+      "single_task_ms": 0.3336395833836529,
+      "work_proxy_per_task": 1248,
+      "first_failures": [
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            1
+          ],
+          "expected": 6,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            7
+          ],
+          "expected": 7,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "max"
+          ],
+          "operands": [
+            6,
+            1
+          ],
+          "expected": 6,
+          "actual": 5
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A5",
+      "family": "storage",
+      "split": "composition",
+      "accuracy": 0.14583333333333334,
+      "correct": 7,
+      "n": 48,
+      "single_task_ms": 0.283754166654641,
+      "work_proxy_per_task": 1248,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            4,
+            3,
+            1
+          ],
+          "expected": 7,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "xor",
+            "max"
+          ],
+          "operands": [
+            6,
+            2,
+            1
+          ],
+          "expected": 4,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "min",
+            "max"
+          ],
+          "operands": [
+            3,
+            4,
+            1
+          ],
+          "expected": 3,
+          "actual": 5
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A5",
+      "family": "storage",
+      "split": "long",
+      "accuracy": 0.125,
+      "correct": 6,
+      "n": 48,
+      "single_task_ms": 0.30243541664276563,
+      "work_proxy_per_task": 1248,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "add",
+            "add",
+            "min"
+          ],
+          "operands": [
+            7,
+            2,
+            5,
+            6,
+            6
+          ],
+          "expected": 0,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "min",
+            "min",
+            "xor",
+            "min"
+          ],
+          "operands": [
+            3,
+            5,
+            7,
+            0,
+            4
+          ],
+          "expected": 3,
+          "actual": 0
+        },
+        {
+          "target_ops": [
+            "max",
+            "max",
+            "add",
+            "max"
+          ],
+          "operands": [
+            6,
+            4,
+            5,
+            4,
+            4
+          ],
+          "expected": 4,
+          "actual": 5
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A5",
+      "family": "storage",
+      "split": "shift",
+      "accuracy": 0.08333333333333333,
+      "correct": 4,
+      "n": 48,
+      "single_task_ms": 0.2686999999544544,
+      "work_proxy_per_task": 1248,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "add"
+          ],
+          "operands": [
+            2,
+            1,
+            3
+          ],
+          "expected": 6,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "max",
+            "xor"
+          ],
+          "operands": [
+            0,
+            6,
+            0
+          ],
+          "expected": 6,
+          "actual": 5
+        },
+        {
+          "target_ops": [
+            "min",
+            "xor"
+          ],
+          "operands": [
+            7,
+            3,
+            4
+          ],
+          "expected": 7,
+          "actual": 5
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A3",
+      "family": "shared",
+      "split": "in_domain",
+      "accuracy": 1.0,
+      "correct": 48,
+      "n": 48,
+      "single_task_ms": 0.022579166701082915,
+      "work_proxy_per_task": 89.375,
+      "first_failures": [],
+      "symbol_accuracy": 1.0,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A3",
+      "family": "shared",
+      "split": "composition",
+      "accuracy": 1.0,
+      "correct": 48,
+      "n": 48,
+      "single_task_ms": 0.042404166682293486,
+      "work_proxy_per_task": 130.0,
+      "first_failures": [],
+      "symbol_accuracy": 1.0,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A3",
+      "family": "shared",
+      "split": "long",
+      "accuracy": 1.0,
+      "correct": 48,
+      "n": 48,
+      "single_task_ms": 0.05311666662540423,
+      "work_proxy_per_task": 260.0,
+      "first_failures": [],
+      "symbol_accuracy": 1.0,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A3",
+      "family": "shared",
+      "split": "shift",
+      "accuracy": 0.3958333333333333,
+      "correct": 19,
+      "n": 48,
+      "single_task_ms": 0.0222916667098616,
+      "work_proxy_per_task": 130.0,
+      "first_failures": [
+        {
+          "target_ops": [
+            "add",
+            "max"
+          ],
+          "operands": [
+            7,
+            6,
+            0
+          ],
+          "expected": 5,
+          "actual": 7
+        },
+        {
+          "target_ops": [
+            "max",
+            "xor"
+          ],
+          "operands": [
+            0,
+            6,
+            0
+          ],
+          "expected": 6,
+          "actual": 0
+        },
+        {
+          "target_ops": [
+            "min",
+            "xor"
+          ],
+          "operands": [
+            7,
+            3,
+            4
+          ],
+          "expected": 7,
+          "actual": 3
+        }
+      ],
+      "symbol_accuracy": 0.53125,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A4",
+      "family": "shared",
+      "split": "in_domain",
+      "accuracy": 1.0,
+      "correct": 48,
+      "n": 48,
+      "single_task_ms": 0.3029500000290379,
+      "work_proxy_per_task": 127.70833333333333,
+      "first_failures": [],
+      "symbol_accuracy": 1.0,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A4",
+      "family": "shared",
+      "split": "composition",
+      "accuracy": 1.0,
+      "correct": 48,
+      "n": 48,
+      "single_task_ms": 0.3712062499895789,
+      "work_proxy_per_task": 183.79166666666666,
+      "first_failures": [],
+      "symbol_accuracy": 1.0,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A4",
+      "family": "shared",
+      "split": "long",
+      "accuracy": 1.0,
+      "correct": 48,
+      "n": 48,
+      "single_task_ms": 0.8188541666337793,
+      "work_proxy_per_task": 364.7291666666667,
+      "first_failures": [],
+      "symbol_accuracy": 1.0,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A4",
+      "family": "shared",
+      "split": "shift",
+      "accuracy": 0.3958333333333333,
+      "correct": 19,
+      "n": 48,
+      "single_task_ms": 0.3089291666735032,
+      "work_proxy_per_task": 176.25,
+      "first_failures": [
+        {
+          "target_ops": [
+            "add",
+            "max"
+          ],
+          "operands": [
+            7,
+            6,
+            0
+          ],
+          "expected": 5,
+          "actual": 7
+        },
+        {
+          "target_ops": [
+            "max",
+            "xor"
+          ],
+          "operands": [
+            0,
+            6,
+            0
+          ],
+          "expected": 6,
+          "actual": 0
+        },
+        {
+          "target_ops": [
+            "min",
+            "xor"
+          ],
+          "operands": [
+            7,
+            3,
+            4
+          ],
+          "expected": 7,
+          "actual": 3
+        }
+      ],
+      "symbol_accuracy": 0.53125,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A6",
+      "family": "shared",
+      "split": "in_domain",
+      "accuracy": 0.9583333333333334,
+      "correct": 46,
+      "n": 48,
+      "single_task_ms": 0.42656666672276816,
+      "work_proxy_per_task": 370.4791666666667,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "xor"
+          ],
+          "operands": [
+            6,
+            3,
+            3
+          ],
+          "expected": 6,
+          "actual": 2
+        },
+        {
+          "target_ops": [
+            "xor"
+          ],
+          "operands": [
+            5,
+            5
+          ],
+          "expected": 0,
+          "actual": 5
+        }
+      ],
+      "symbol_accuracy": 0.9696969696969697,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A6",
+      "family": "shared",
+      "split": "composition",
+      "accuracy": 0.9791666666666666,
+      "correct": 47,
+      "n": 48,
+      "single_task_ms": 0.473289583320972,
+      "work_proxy_per_task": 536.1041666666666,
+      "first_failures": [
+        {
+          "target_ops": [
+            "min",
+            "max"
+          ],
+          "operands": [
+            3,
+            4,
+            1
+          ],
+          "expected": 3,
+          "actual": 1
+        }
+      ],
+      "symbol_accuracy": 0.9791666666666666,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A6",
+      "family": "shared",
+      "split": "long",
+      "accuracy": 0.9375,
+      "correct": 45,
+      "n": 48,
+      "single_task_ms": 0.7685979167035839,
+      "work_proxy_per_task": 1070.4166666666667,
+      "first_failures": [
+        {
+          "target_ops": [
+            "min",
+            "add",
+            "xor",
+            "xor"
+          ],
+          "operands": [
+            7,
+            2,
+            2,
+            6,
+            0
+          ],
+          "expected": 2,
+          "actual": 4
+        },
+        {
+          "target_ops": [
+            "min",
+            "max",
+            "xor",
+            "max"
+          ],
+          "operands": [
+            1,
+            5,
+            1,
+            7,
+            3
+          ],
+          "expected": 6,
+          "actual": 3
+        },
+        {
+          "target_ops": [
+            "min",
+            "max",
+            "xor",
+            "min"
+          ],
+          "operands": [
+            6,
+            0,
+            7,
+            6,
+            3
+          ],
+          "expected": 1,
+          "actual": 3
+        }
+      ],
+      "symbol_accuracy": 0.9791666666666666,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A6",
+      "family": "shared",
+      "split": "shift",
+      "accuracy": 0.2916666666666667,
+      "correct": 14,
+      "n": 48,
+      "single_task_ms": 0.3386104166717511,
+      "work_proxy_per_task": 533.3541666666666,
+      "first_failures": [
+        {
+          "target_ops": [
+            "add",
+            "max"
+          ],
+          "operands": [
+            7,
+            6,
+            0
+          ],
+          "expected": 5,
+          "actual": 7
+        },
+        {
+          "target_ops": [
+            "xor",
+            "add"
+          ],
+          "operands": [
+            2,
+            1,
+            3
+          ],
+          "expected": 6,
+          "actual": 2
+        },
+        {
+          "target_ops": [
+            "max",
+            "xor"
+          ],
+          "operands": [
+            0,
+            6,
+            0
+          ],
+          "expected": 6,
+          "actual": 0
+        }
+      ],
+      "symbol_accuracy": 0.3229166666666667,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A7",
+      "family": "shared",
+      "split": "in_domain",
+      "accuracy": 0.9583333333333334,
+      "correct": 46,
+      "n": 48,
+      "single_task_ms": 0.4398770833328551,
+      "work_proxy_per_task": 419.9791666666667,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "xor"
+          ],
+          "operands": [
+            6,
+            3,
+            3
+          ],
+          "expected": 6,
+          "actual": 2
+        },
+        {
+          "target_ops": [
+            "xor"
+          ],
+          "operands": [
+            5,
+            5
+          ],
+          "expected": 0,
+          "actual": 5
+        }
+      ],
+      "symbol_accuracy": 0.9696969696969697,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A7",
+      "family": "shared",
+      "split": "composition",
+      "accuracy": 0.9791666666666666,
+      "correct": 47,
+      "n": 48,
+      "single_task_ms": 0.7547104166860663,
+      "work_proxy_per_task": 608.1041666666666,
+      "first_failures": [
+        {
+          "target_ops": [
+            "min",
+            "max"
+          ],
+          "operands": [
+            3,
+            4,
+            1
+          ],
+          "expected": 3,
+          "actual": 1
+        }
+      ],
+      "symbol_accuracy": 0.9791666666666666,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A7",
+      "family": "shared",
+      "split": "long",
+      "accuracy": 0.9375,
+      "correct": 45,
+      "n": 48,
+      "single_task_ms": 1.0147479166183377,
+      "work_proxy_per_task": 1214.4166666666667,
+      "first_failures": [
+        {
+          "target_ops": [
+            "min",
+            "add",
+            "xor",
+            "xor"
+          ],
+          "operands": [
+            7,
+            2,
+            2,
+            6,
+            0
+          ],
+          "expected": 2,
+          "actual": 4
+        },
+        {
+          "target_ops": [
+            "min",
+            "max",
+            "xor",
+            "max"
+          ],
+          "operands": [
+            1,
+            5,
+            1,
+            7,
+            3
+          ],
+          "expected": 6,
+          "actual": 3
+        },
+        {
+          "target_ops": [
+            "min",
+            "max",
+            "xor",
+            "min"
+          ],
+          "operands": [
+            6,
+            0,
+            7,
+            6,
+            3
+          ],
+          "expected": 1,
+          "actual": 3
+        }
+      ],
+      "symbol_accuracy": 0.9791666666666666,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A7",
+      "family": "shared",
+      "split": "shift",
+      "accuracy": 0.2916666666666667,
+      "correct": 14,
+      "n": 48,
+      "single_task_ms": 0.5985749999884623,
+      "work_proxy_per_task": 605.3541666666666,
+      "first_failures": [
+        {
+          "target_ops": [
+            "add",
+            "max"
+          ],
+          "operands": [
+            7,
+            6,
+            0
+          ],
+          "expected": 5,
+          "actual": 7
+        },
+        {
+          "target_ops": [
+            "xor",
+            "add"
+          ],
+          "operands": [
+            2,
+            1,
+            3
+          ],
+          "expected": 6,
+          "actual": 2
+        },
+        {
+          "target_ops": [
+            "max",
+            "xor"
+          ],
+          "operands": [
+            0,
+            6,
+            0
+          ],
+          "expected": 6,
+          "actual": 0
+        }
+      ],
+      "symbol_accuracy": 0.3229166666666667,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A8",
+      "family": "shared",
+      "split": "in_domain",
+      "accuracy": 0.9583333333333334,
+      "correct": 46,
+      "n": 48,
+      "single_task_ms": 0.5395791666463386,
+      "work_proxy_per_task": 419.9791666666667,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "xor"
+          ],
+          "operands": [
+            6,
+            3,
+            3
+          ],
+          "expected": 6,
+          "actual": 2
+        },
+        {
+          "target_ops": [
+            "xor"
+          ],
+          "operands": [
+            5,
+            5
+          ],
+          "expected": 0,
+          "actual": 5
+        }
+      ],
+      "symbol_accuracy": 0.9696969696969697,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A8",
+      "family": "shared",
+      "split": "composition",
+      "accuracy": 0.9791666666666666,
+      "correct": 47,
+      "n": 48,
+      "single_task_ms": 0.7095916666912672,
+      "work_proxy_per_task": 608.1041666666666,
+      "first_failures": [
+        {
+          "target_ops": [
+            "min",
+            "max"
+          ],
+          "operands": [
+            3,
+            4,
+            1
+          ],
+          "expected": 3,
+          "actual": 1
+        }
+      ],
+      "symbol_accuracy": 0.9791666666666666,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A8",
+      "family": "shared",
+      "split": "long",
+      "accuracy": 0.9375,
+      "correct": 45,
+      "n": 48,
+      "single_task_ms": 1.2249979167033114,
+      "work_proxy_per_task": 1214.4166666666667,
+      "first_failures": [
+        {
+          "target_ops": [
+            "min",
+            "add",
+            "xor",
+            "xor"
+          ],
+          "operands": [
+            7,
+            2,
+            2,
+            6,
+            0
+          ],
+          "expected": 2,
+          "actual": 4
+        },
+        {
+          "target_ops": [
+            "min",
+            "max",
+            "xor",
+            "max"
+          ],
+          "operands": [
+            1,
+            5,
+            1,
+            7,
+            3
+          ],
+          "expected": 6,
+          "actual": 3
+        },
+        {
+          "target_ops": [
+            "min",
+            "max",
+            "xor",
+            "min"
+          ],
+          "operands": [
+            6,
+            0,
+            7,
+            6,
+            3
+          ],
+          "expected": 1,
+          "actual": 3
+        }
+      ],
+      "symbol_accuracy": 0.9791666666666666,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A8",
+      "family": "shared",
+      "split": "shift",
+      "accuracy": 0.6041666666666666,
+      "correct": 29,
+      "n": 48,
+      "single_task_ms": 0.7589416666178295,
+      "work_proxy_per_task": 734.4166666666666,
+      "first_failures": [
+        {
+          "target_ops": [
+            "add",
+            "max"
+          ],
+          "operands": [
+            7,
+            6,
+            0
+          ],
+          "expected": 5,
+          "actual": 7
+        },
+        {
+          "target_ops": [
+            "max",
+            "xor"
+          ],
+          "operands": [
+            0,
+            6,
+            0
+          ],
+          "expected": 6,
+          "actual": 0
+        },
+        {
+          "target_ops": [
+            "min",
+            "xor"
+          ],
+          "operands": [
+            7,
+            3,
+            4
+          ],
+          "expected": 7,
+          "actual": 3
+        }
+      ],
+      "symbol_accuracy": 0.65625,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A9",
+      "family": "shared",
+      "split": "in_domain",
+      "accuracy": 0.9583333333333334,
+      "correct": 46,
+      "n": 48,
+      "single_task_ms": 0.5074895833179957,
+      "work_proxy_per_task": 419.9791666666667,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "xor"
+          ],
+          "operands": [
+            6,
+            3,
+            3
+          ],
+          "expected": 6,
+          "actual": 2
+        },
+        {
+          "target_ops": [
+            "xor"
+          ],
+          "operands": [
+            5,
+            5
+          ],
+          "expected": 0,
+          "actual": 5
+        }
+      ],
+      "symbol_accuracy": 0.9696969696969697,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 8,
+        "procedural": 9,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A9",
+      "family": "shared",
+      "split": "composition",
+      "accuracy": 0.9791666666666666,
+      "correct": 47,
+      "n": 48,
+      "single_task_ms": 0.7076625000384714,
+      "work_proxy_per_task": 608.1041666666666,
+      "first_failures": [
+        {
+          "target_ops": [
+            "min",
+            "max"
+          ],
+          "operands": [
+            3,
+            4,
+            1
+          ],
+          "expected": 3,
+          "actual": 1
+        }
+      ],
+      "symbol_accuracy": 0.9791666666666666,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 8,
+        "procedural": 13,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A9",
+      "family": "shared",
+      "split": "long",
+      "accuracy": 0.9375,
+      "correct": 45,
+      "n": 48,
+      "single_task_ms": 1.171106250012599,
+      "work_proxy_per_task": 1214.4166666666667,
+      "first_failures": [
+        {
+          "target_ops": [
+            "min",
+            "add",
+            "xor",
+            "xor"
+          ],
+          "operands": [
+            7,
+            2,
+            2,
+            6,
+            0
+          ],
+          "expected": 2,
+          "actual": 4
+        },
+        {
+          "target_ops": [
+            "min",
+            "max",
+            "xor",
+            "max"
+          ],
+          "operands": [
+            1,
+            5,
+            1,
+            7,
+            3
+          ],
+          "expected": 6,
+          "actual": 3
+        },
+        {
+          "target_ops": [
+            "min",
+            "max",
+            "xor",
+            "min"
+          ],
+          "operands": [
+            6,
+            0,
+            7,
+            6,
+            3
+          ],
+          "expected": 1,
+          "actual": 3
+        }
+      ],
+      "symbol_accuracy": 0.9791666666666666,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 8,
+        "procedural": 32,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A9",
+      "family": "shared",
+      "split": "shift",
+      "accuracy": 0.9791666666666666,
+      "correct": 47,
+      "n": 48,
+      "single_task_ms": 0.7780979166606509,
+      "work_proxy_per_task": 862.5625,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "min"
+          ],
+          "operands": [
+            2,
+            1,
+            1
+          ],
+          "expected": 1,
+          "actual": 3
+        }
+      ],
+      "symbol_accuracy": 0.9791666666666666,
+      "memory": {
+        "episodic": 16,
+        "semantic": 4,
+        "working": 8,
+        "procedural": 12,
+        "environment": 0,
+        "array_payload_bytes": 1280,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A10",
+      "family": "shared",
+      "split": "in_domain",
+      "accuracy": 1.0,
+      "correct": 48,
+      "n": 48,
+      "single_task_ms": 0.513704166678508,
+      "work_proxy_per_task": 424.5416666666667,
+      "first_failures": [],
+      "symbol_accuracy": 1.0,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 8,
+        "procedural": 8,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A10",
+      "family": "shared",
+      "split": "composition",
+      "accuracy": 1.0,
+      "correct": 48,
+      "n": 48,
+      "single_task_ms": 0.6680729166722207,
+      "work_proxy_per_task": 616.1041666666666,
+      "first_failures": [],
+      "symbol_accuracy": 0.9895833333333334,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 8,
+        "procedural": 12,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A10",
+      "family": "shared",
+      "split": "long",
+      "accuracy": 1.0,
+      "correct": 48,
+      "n": 48,
+      "single_task_ms": 1.1850500000036845,
+      "work_proxy_per_task": 1223.8541666666667,
+      "first_failures": [],
+      "symbol_accuracy": 0.9947916666666666,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 8,
+        "procedural": 32,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A10",
+      "family": "shared",
+      "split": "shift",
+      "accuracy": 0.9791666666666666,
+      "correct": 47,
+      "n": 48,
+      "single_task_ms": 0.7674270833225213,
+      "work_proxy_per_task": 870.5625,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "min"
+          ],
+          "operands": [
+            2,
+            1,
+            1
+          ],
+          "expected": 1,
+          "actual": 3
+        }
+      ],
+      "symbol_accuracy": 0.9791666666666666,
+      "memory": {
+        "episodic": 16,
+        "semantic": 4,
+        "working": 8,
+        "procedural": 12,
+        "environment": 0,
+        "array_payload_bytes": 1280,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A11",
+      "family": "shared",
+      "split": "in_domain",
+      "accuracy": 1.0,
+      "correct": 48,
+      "n": 48,
+      "single_task_ms": 0.5069812499793139,
+      "work_proxy_per_task": 424.5416666666667,
+      "first_failures": [],
+      "symbol_accuracy": 1.0,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 8,
+        "procedural": 8,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A11",
+      "family": "shared",
+      "split": "composition",
+      "accuracy": 1.0,
+      "correct": 48,
+      "n": 48,
+      "single_task_ms": 0.6637999999838939,
+      "work_proxy_per_task": 617.4375,
+      "first_failures": [],
+      "symbol_accuracy": 0.9895833333333334,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 8,
+        "procedural": 12,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A11",
+      "family": "shared",
+      "split": "long",
+      "accuracy": 1.0,
+      "correct": 48,
+      "n": 48,
+      "single_task_ms": 1.267362499978238,
+      "work_proxy_per_task": 1223.8541666666667,
+      "first_failures": [],
+      "symbol_accuracy": 0.9947916666666666,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 8,
+        "procedural": 32,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A11",
+      "family": "shared",
+      "split": "shift",
+      "accuracy": 0.9791666666666666,
+      "correct": 47,
+      "n": 48,
+      "single_task_ms": 0.7738729166248959,
+      "work_proxy_per_task": 869.2291666666666,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "min"
+          ],
+          "operands": [
+            2,
+            1,
+            1
+          ],
+          "expected": 1,
+          "actual": 3
+        }
+      ],
+      "symbol_accuracy": 0.9791666666666666,
+      "memory": {
+        "episodic": 16,
+        "semantic": 4,
+        "working": 8,
+        "procedural": 12,
+        "environment": 0,
+        "array_payload_bytes": 1280,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A3-L",
+      "family": "shared",
+      "split": "in_domain",
+      "accuracy": 0.9583333333333334,
+      "correct": 46,
+      "n": 48,
+      "single_task_ms": 0.03541249998306739,
+      "work_proxy_per_task": 331.375,
+      "first_failures": [
+        {
+          "target_ops": [
+            "xor",
+            "xor"
+          ],
+          "operands": [
+            6,
+            3,
+            3
+          ],
+          "expected": 6,
+          "actual": 2
+        },
+        {
+          "target_ops": [
+            "xor"
+          ],
+          "operands": [
+            5,
+            5
+          ],
+          "expected": 0,
+          "actual": 5
+        }
+      ],
+      "symbol_accuracy": 0.9696969696969697,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A3-L",
+      "family": "shared",
+      "split": "composition",
+      "accuracy": 0.9791666666666666,
+      "correct": 47,
+      "n": 48,
+      "single_task_ms": 0.04563958335287074,
+      "work_proxy_per_task": 482.0,
+      "first_failures": [
+        {
+          "target_ops": [
+            "min",
+            "max"
+          ],
+          "operands": [
+            3,
+            4,
+            1
+          ],
+          "expected": 3,
+          "actual": 1
+        }
+      ],
+      "symbol_accuracy": 0.9791666666666666,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A3-L",
+      "family": "shared",
+      "split": "long",
+      "accuracy": 0.9375,
+      "correct": 45,
+      "n": 48,
+      "single_task_ms": 0.09578750003432408,
+      "work_proxy_per_task": 964.0,
+      "first_failures": [
+        {
+          "target_ops": [
+            "min",
+            "add",
+            "xor",
+            "xor"
+          ],
+          "operands": [
+            7,
+            2,
+            2,
+            6,
+            0
+          ],
+          "expected": 2,
+          "actual": 4
+        },
+        {
+          "target_ops": [
+            "min",
+            "max",
+            "xor",
+            "max"
+          ],
+          "operands": [
+            1,
+            5,
+            1,
+            7,
+            3
+          ],
+          "expected": 6,
+          "actual": 3
+        },
+        {
+          "target_ops": [
+            "min",
+            "max",
+            "xor",
+            "min"
+          ],
+          "operands": [
+            6,
+            0,
+            7,
+            6,
+            3
+          ],
+          "expected": 1,
+          "actual": 3
+        }
+      ],
+      "symbol_accuracy": 0.9791666666666666,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A3-L",
+      "family": "shared",
+      "split": "shift",
+      "accuracy": 0.2916666666666667,
+      "correct": 14,
+      "n": 48,
+      "single_task_ms": 0.07646458334420458,
+      "work_proxy_per_task": 482.0,
+      "first_failures": [
+        {
+          "target_ops": [
+            "add",
+            "max"
+          ],
+          "operands": [
+            7,
+            6,
+            0
+          ],
+          "expected": 5,
+          "actual": 7
+        },
+        {
+          "target_ops": [
+            "xor",
+            "add"
+          ],
+          "operands": [
+            2,
+            1,
+            3
+          ],
+          "expected": 6,
+          "actual": 2
+        },
+        {
+          "target_ops": [
+            "max",
+            "xor"
+          ],
+          "operands": [
+            0,
+            6,
+            0
+          ],
+          "expected": 6,
+          "actual": 0
+        }
+      ],
+      "symbol_accuracy": 0.3229166666666667,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 0,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A3-M",
+      "family": "shared",
+      "split": "in_domain",
+      "accuracy": 1.0,
+      "correct": 48,
+      "n": 48,
+      "single_task_ms": 0.036754166709821824,
+      "work_proxy_per_task": 89.375,
+      "first_failures": [],
+      "symbol_accuracy": 1.0,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 8,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A3-M",
+      "family": "shared",
+      "split": "composition",
+      "accuracy": 1.0,
+      "correct": 48,
+      "n": 48,
+      "single_task_ms": 0.03700833334126704,
+      "work_proxy_per_task": 130.0,
+      "first_failures": [],
+      "symbol_accuracy": 1.0,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 8,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A3-M",
+      "family": "shared",
+      "split": "long",
+      "accuracy": 1.0,
+      "correct": 48,
+      "n": 48,
+      "single_task_ms": 0.058512499966430674,
+      "work_proxy_per_task": 260.0,
+      "first_failures": [],
+      "symbol_accuracy": 1.0,
+      "memory": {
+        "episodic": 0,
+        "semantic": 0,
+        "working": 8,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 0,
+        "persistent_file_bytes": 0
+      }
+    },
+    {
+      "seed": 11,
+      "variant": "A3-M",
+      "family": "shared",
+      "split": "shift",
+      "accuracy": 0.75,
+      "correct": 36,
+      "n": 48,
+      "single_task_ms": 0.10928333328289834,
+      "work_proxy_per_task": 258.0,
+      "first_failures": [
+        {
+          "target_ops": [
+            "add",
+            "max"
+          ],
+          "operands": [
+            7,
+            6,
+            0
+          ],
+          "expected": 5,
+          "actual": 7
+        },
+        {
+          "target_ops": [
+            "min",
+            "xor"
+          ],
+          "operands": [
+            7,
+            3,
+            4
+          ],
+          "expected": 7,
+          "actual": 3
+        },
+        {
+          "target_ops": [
+            "min",
+            "xor"
+          ],
+          "operands": [
+            1,
+            1,
+            2
+          ],
+          "expected": 3,
+          "actual": 2
+        }
+      ],
+      "symbol_accuracy": 0.8125,
+      "memory": {
+        "episodic": 16,
+        "semantic": 4,
+        "working": 8,
+        "procedural": 0,
+        "environment": 0,
+        "array_payload_bytes": 1280,
+        "persistent_file_bytes": 0
+      }
+    }
+  ],
+  "grid": [
+    {
+      "seed": 11,
+      "variant": "A3",
+      "map_memory": true,
+      "size": 7,
+      "episode_seeds": [
+        81100,
+        81101,
+        81102,
+        81103
+      ],
+      "episodes": [
+        {
+          "success": true,
+          "steps": 14,
+          "travelled": 14,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 11,
+          "known_obstacles": 5
+        },
+        {
+          "success": true,
+          "steps": 12,
+          "travelled": 12,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 1,
+          "known_obstacles": 2
+        },
+        {
+          "success": true,
+          "steps": 25,
+          "travelled": 24,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 10,
+          "known_obstacles": 6
+        },
+        {
+          "success": true,
+          "steps": 22,
+          "travelled": 22,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 9,
+          "known_obstacles": 8
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A3",
+      "map_memory": true,
+      "size": 11,
+      "episode_seeds": [
+        81100,
+        81101,
+        81102,
+        81103
+      ],
+      "episodes": [
+        {
+          "success": true,
+          "steps": 22,
+          "travelled": 22,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 13,
+          "known_obstacles": 12
+        },
+        {
+          "success": true,
+          "steps": 24,
+          "travelled": 24,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 13,
+          "known_obstacles": 15
+        },
+        {
+          "success": true,
+          "steps": 34,
+          "travelled": 34,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 18,
+          "known_obstacles": 11
+        },
+        {
+          "success": true,
+          "steps": 22,
+          "travelled": 22,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 1,
+          "known_obstacles": 7
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A6",
+      "map_memory": true,
+      "size": 7,
+      "episode_seeds": [
+        81100,
+        81101,
+        81102,
+        81103
+      ],
+      "episodes": [
+        {
+          "success": true,
+          "steps": 14,
+          "travelled": 14,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 11,
+          "known_obstacles": 5
+        },
+        {
+          "success": true,
+          "steps": 12,
+          "travelled": 12,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 1,
+          "known_obstacles": 2
+        },
+        {
+          "success": true,
+          "steps": 25,
+          "travelled": 24,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 10,
+          "known_obstacles": 6
+        },
+        {
+          "success": true,
+          "steps": 22,
+          "travelled": 22,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 9,
+          "known_obstacles": 8
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A6",
+      "map_memory": true,
+      "size": 11,
+      "episode_seeds": [
+        81100,
+        81101,
+        81102,
+        81103
+      ],
+      "episodes": [
+        {
+          "success": true,
+          "steps": 22,
+          "travelled": 22,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 13,
+          "known_obstacles": 12
+        },
+        {
+          "success": true,
+          "steps": 24,
+          "travelled": 24,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 13,
+          "known_obstacles": 15
+        },
+        {
+          "success": true,
+          "steps": 34,
+          "travelled": 34,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 18,
+          "known_obstacles": 11
+        },
+        {
+          "success": true,
+          "steps": 22,
+          "travelled": 22,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 1,
+          "known_obstacles": 7
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A10",
+      "map_memory": true,
+      "size": 7,
+      "episode_seeds": [
+        81100,
+        81101,
+        81102,
+        81103
+      ],
+      "episodes": [
+        {
+          "success": true,
+          "steps": 14,
+          "travelled": 14,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 11,
+          "known_obstacles": 5
+        },
+        {
+          "success": true,
+          "steps": 12,
+          "travelled": 12,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 1,
+          "known_obstacles": 2
+        },
+        {
+          "success": true,
+          "steps": 25,
+          "travelled": 24,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 10,
+          "known_obstacles": 6
+        },
+        {
+          "success": true,
+          "steps": 22,
+          "travelled": 22,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 9,
+          "known_obstacles": 8
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A10",
+      "map_memory": true,
+      "size": 11,
+      "episode_seeds": [
+        81100,
+        81101,
+        81102,
+        81103
+      ],
+      "episodes": [
+        {
+          "success": true,
+          "steps": 22,
+          "travelled": 22,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 13,
+          "known_obstacles": 12
+        },
+        {
+          "success": true,
+          "steps": 24,
+          "travelled": 24,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 13,
+          "known_obstacles": 15
+        },
+        {
+          "success": true,
+          "steps": 34,
+          "travelled": 34,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 18,
+          "known_obstacles": 11
+        },
+        {
+          "success": true,
+          "steps": 22,
+          "travelled": 22,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 1,
+          "known_obstacles": 7
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A11",
+      "map_memory": true,
+      "size": 7,
+      "episode_seeds": [
+        81100,
+        81101,
+        81102,
+        81103
+      ],
+      "episodes": [
+        {
+          "success": true,
+          "steps": 14,
+          "travelled": 14,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 11,
+          "known_obstacles": 5
+        },
+        {
+          "success": true,
+          "steps": 12,
+          "travelled": 12,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 1,
+          "known_obstacles": 2
+        },
+        {
+          "success": true,
+          "steps": 25,
+          "travelled": 24,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 10,
+          "known_obstacles": 6
+        },
+        {
+          "success": true,
+          "steps": 22,
+          "travelled": 22,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 9,
+          "known_obstacles": 8
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A11",
+      "map_memory": true,
+      "size": 11,
+      "episode_seeds": [
+        81100,
+        81101,
+        81102,
+        81103
+      ],
+      "episodes": [
+        {
+          "success": true,
+          "steps": 22,
+          "travelled": 22,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 13,
+          "known_obstacles": 12
+        },
+        {
+          "success": true,
+          "steps": 24,
+          "travelled": 24,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 13,
+          "known_obstacles": 15
+        },
+        {
+          "success": true,
+          "steps": 34,
+          "travelled": 34,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 18,
+          "known_obstacles": 11
+        },
+        {
+          "success": true,
+          "steps": 22,
+          "travelled": 22,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 1,
+          "known_obstacles": 7
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A10",
+      "map_memory": false,
+      "size": 7,
+      "episode_seeds": [
+        81100,
+        81101,
+        81102,
+        81103
+      ],
+      "episodes": [
+        {
+          "success": true,
+          "steps": 14,
+          "travelled": 14,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 11,
+          "known_obstacles": 1
+        },
+        {
+          "success": true,
+          "steps": 12,
+          "travelled": 12,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 1,
+          "known_obstacles": 0
+        },
+        {
+          "success": false,
+          "steps": 49,
+          "travelled": 48,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 10,
+          "known_obstacles": 0
+        },
+        {
+          "success": true,
+          "steps": 22,
+          "travelled": 22,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 9,
+          "known_obstacles": 1
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "variant": "A10",
+      "map_memory": false,
+      "size": 11,
+      "episode_seeds": [
+        81100,
+        81101,
+        81102,
+        81103
+      ],
+      "episodes": [
+        {
+          "success": true,
+          "steps": 22,
+          "travelled": 22,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 13,
+          "known_obstacles": 0
+        },
+        {
+          "success": false,
+          "steps": 77,
+          "travelled": 77,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 13,
+          "known_obstacles": 2
+        },
+        {
+          "success": true,
+          "steps": 34,
+          "travelled": 34,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 18,
+          "known_obstacles": 1
+        },
+        {
+          "success": false,
+          "steps": 77,
+          "travelled": 77,
+          "collisions": 0,
+          "initial_oracle_pickup_distance": 1,
+          "known_obstacles": 0
+        }
+      ]
+    }
+  ],
+  "precision": [
+    {
+      "seed": 11,
+      "bits": 2,
+      "scale": "row",
+      "decoder_bytes": 196,
+      "composition": 0.9375
+    },
+    {
+      "seed": 11,
+      "bits": 2,
+      "scale": "matrix",
+      "decoder_bytes": 140,
+      "composition": 0.9166666666666666
+    },
+    {
+      "seed": 11,
+      "bits": 4,
+      "scale": "row",
+      "decoder_bytes": 256,
+      "composition": 0.9791666666666666
+    },
+    {
+      "seed": 11,
+      "bits": 4,
+      "scale": "matrix",
+      "decoder_bytes": 200,
+      "composition": 0.9791666666666666
+    },
+    {
+      "seed": 11,
+      "bits": 8,
+      "scale": "row",
+      "decoder_bytes": 376,
+      "composition": 0.9791666666666666
+    },
+    {
+      "seed": 11,
+      "bits": 8,
+      "scale": "matrix",
+      "decoder_bytes": 320,
+      "composition": 0.9791666666666666
+    },
+    {
+      "seed": 11,
+      "bits": 16,
+      "scale": "row",
+      "decoder_bytes": 512,
+      "composition": 0.9791666666666666
+    },
+    {
+      "seed": 11,
+      "bits": 32,
+      "scale": "row",
+      "decoder_bytes": 1024,
+      "composition": 0.9791666666666666
+    }
+  ],
+  "topology": [
+    {
+      "seed": 11,
+      "topology": "modular",
+      "accuracy": 0.9791666666666666
+    },
+    {
+      "seed": 11,
+      "topology": "random",
+      "accuracy": 0.9791666666666666
+    },
+    {
+      "seed": 11,
+      "topology": "degree_matched",
+      "accuracy": 0.9791666666666666
+    }
+  ],
+  "summaries": [
+    {
+      "family": "parameter",
+      "variant": "A0",
+      "split": "in_domain",
+      "mean": 0.25,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "parameter",
+      "variant": "A0",
+      "split": "composition",
+      "mean": 0.16666666666666666,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "parameter",
+      "variant": "A0",
+      "split": "long",
+      "mean": 0.125,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "parameter",
+      "variant": "A0",
+      "split": "shift",
+      "mean": 0.10416666666666667,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "parameter",
+      "variant": "A1",
+      "split": "in_domain",
+      "mean": 0.1875,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "parameter",
+      "variant": "A1",
+      "split": "composition",
+      "mean": 0.22916666666666666,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "parameter",
+      "variant": "A1",
+      "split": "long",
+      "mean": 0.2708333333333333,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "parameter",
+      "variant": "A1",
+      "split": "shift",
+      "mean": 0.22916666666666666,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "parameter",
+      "variant": "A2",
+      "split": "in_domain",
+      "mean": 0.2708333333333333,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "parameter",
+      "variant": "A2",
+      "split": "composition",
+      "mean": 0.20833333333333334,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "parameter",
+      "variant": "A2",
+      "split": "long",
+      "mean": 0.14583333333333334,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "parameter",
+      "variant": "A2",
+      "split": "shift",
+      "mean": 0.10416666666666667,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "parameter",
+      "variant": "A5",
+      "split": "in_domain",
+      "mean": 0.22916666666666666,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "parameter",
+      "variant": "A5",
+      "split": "composition",
+      "mean": 0.20833333333333334,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "parameter",
+      "variant": "A5",
+      "split": "long",
+      "mean": 0.1875,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "parameter",
+      "variant": "A5",
+      "split": "shift",
+      "mean": 0.1875,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "near_hybrid",
+      "variant": "A0",
+      "split": "in_domain",
+      "mean": 0.10416666666666667,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "near_hybrid",
+      "variant": "A0",
+      "split": "composition",
+      "mean": 0.16666666666666666,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "near_hybrid",
+      "variant": "A0",
+      "split": "long",
+      "mean": 0.10416666666666667,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "near_hybrid",
+      "variant": "A0",
+      "split": "shift",
+      "mean": 0.0625,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "near_hybrid",
+      "variant": "A1",
+      "split": "in_domain",
+      "mean": 0.125,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "near_hybrid",
+      "variant": "A1",
+      "split": "composition",
+      "mean": 0.14583333333333334,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "near_hybrid",
+      "variant": "A1",
+      "split": "long",
+      "mean": 0.125,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "near_hybrid",
+      "variant": "A1",
+      "split": "shift",
+      "mean": 0.041666666666666664,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "near_hybrid",
+      "variant": "A2",
+      "split": "in_domain",
+      "mean": 0.08333333333333333,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "near_hybrid",
+      "variant": "A2",
+      "split": "composition",
+      "mean": 0.10416666666666667,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "near_hybrid",
+      "variant": "A2",
+      "split": "long",
+      "mean": 0.1875,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "near_hybrid",
+      "variant": "A2",
+      "split": "shift",
+      "mean": 0.125,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "storage",
+      "variant": "A0",
+      "split": "in_domain",
+      "mean": 0.16666666666666666,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "storage",
+      "variant": "A0",
+      "split": "composition",
+      "mean": 0.22916666666666666,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "storage",
+      "variant": "A0",
+      "split": "long",
+      "mean": 0.20833333333333334,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "storage",
+      "variant": "A0",
+      "split": "shift",
+      "mean": 0.125,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "storage",
+      "variant": "A1",
+      "split": "in_domain",
+      "mean": 0.125,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "storage",
+      "variant": "A1",
+      "split": "composition",
+      "mean": 0.10416666666666667,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "storage",
+      "variant": "A1",
+      "split": "long",
+      "mean": 0.20833333333333334,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "storage",
+      "variant": "A1",
+      "split": "shift",
+      "mean": 0.0625,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "storage",
+      "variant": "A2",
+      "split": "in_domain",
+      "mean": 0.16666666666666666,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "storage",
+      "variant": "A2",
+      "split": "composition",
+      "mean": 0.10416666666666667,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "storage",
+      "variant": "A2",
+      "split": "long",
+      "mean": 0.10416666666666667,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "storage",
+      "variant": "A2",
+      "split": "shift",
+      "mean": 0.14583333333333334,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "storage",
+      "variant": "A5",
+      "split": "in_domain",
+      "mean": 0.10416666666666667,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "storage",
+      "variant": "A5",
+      "split": "composition",
+      "mean": 0.14583333333333334,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "storage",
+      "variant": "A5",
+      "split": "long",
+      "mean": 0.125,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "storage",
+      "variant": "A5",
+      "split": "shift",
+      "mean": 0.08333333333333333,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A3",
+      "split": "in_domain",
+      "mean": 1.0,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A3",
+      "split": "composition",
+      "mean": 1.0,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A3",
+      "split": "long",
+      "mean": 1.0,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A3",
+      "split": "shift",
+      "mean": 0.3958333333333333,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A4",
+      "split": "in_domain",
+      "mean": 1.0,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A4",
+      "split": "composition",
+      "mean": 1.0,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A4",
+      "split": "long",
+      "mean": 1.0,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A4",
+      "split": "shift",
+      "mean": 0.3958333333333333,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A6",
+      "split": "in_domain",
+      "mean": 0.9583333333333334,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A6",
+      "split": "composition",
+      "mean": 0.9791666666666666,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A6",
+      "split": "long",
+      "mean": 0.9375,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A6",
+      "split": "shift",
+      "mean": 0.2916666666666667,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A7",
+      "split": "in_domain",
+      "mean": 0.9583333333333334,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A7",
+      "split": "composition",
+      "mean": 0.9791666666666666,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A7",
+      "split": "long",
+      "mean": 0.9375,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A7",
+      "split": "shift",
+      "mean": 0.2916666666666667,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A8",
+      "split": "in_domain",
+      "mean": 0.9583333333333334,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A8",
+      "split": "composition",
+      "mean": 0.9791666666666666,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A8",
+      "split": "long",
+      "mean": 0.9375,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A8",
+      "split": "shift",
+      "mean": 0.6041666666666666,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A9",
+      "split": "in_domain",
+      "mean": 0.9583333333333334,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A9",
+      "split": "composition",
+      "mean": 0.9791666666666666,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A9",
+      "split": "long",
+      "mean": 0.9375,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A9",
+      "split": "shift",
+      "mean": 0.9791666666666666,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A10",
+      "split": "in_domain",
+      "mean": 1.0,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A10",
+      "split": "composition",
+      "mean": 1.0,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A10",
+      "split": "long",
+      "mean": 1.0,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A10",
+      "split": "shift",
+      "mean": 0.9791666666666666,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A11",
+      "split": "in_domain",
+      "mean": 1.0,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A11",
+      "split": "composition",
+      "mean": 1.0,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A11",
+      "split": "long",
+      "mean": 1.0,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A11",
+      "split": "shift",
+      "mean": 0.9791666666666666,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A3-L",
+      "split": "in_domain",
+      "mean": 0.9583333333333334,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A3-L",
+      "split": "composition",
+      "mean": 0.9791666666666666,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A3-L",
+      "split": "long",
+      "mean": 0.9375,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A3-L",
+      "split": "shift",
+      "mean": 0.2916666666666667,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A3-M",
+      "split": "in_domain",
+      "mean": 1.0,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A3-M",
+      "split": "composition",
+      "mean": 1.0,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A3-M",
+      "split": "long",
+      "mean": 1.0,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    },
+    {
+      "family": "shared",
+      "variant": "A3-M",
+      "split": "shift",
+      "mean": 0.75,
+      "sd": null,
+      "ci95": null,
+      "n": 1
+    }
+  ],
+  "paired_contrasts": [
+    {
+      "left": "A6",
+      "right": "A0",
+      "split": "composition",
+      "family": "parameter",
+      "difference": {
+        "mean": 0.8125,
+        "sd": null,
+        "ci95": null,
+        "n": 1
+      },
+      "paired_dz": null,
+      "seed_differences": [
+        0.8125
+      ]
+    },
+    {
+      "left": "A6",
+      "right": "A0",
+      "split": "composition",
+      "family": "storage",
+      "difference": {
+        "mean": 0.75,
+        "sd": null,
+        "ci95": null,
+        "n": 1
+      },
+      "paired_dz": null,
+      "seed_differences": [
+        0.75
+      ]
+    },
+    {
+      "left": "A6",
+      "right": "A0",
+      "split": "composition",
+      "family": "near_hybrid",
+      "difference": {
+        "mean": 0.8125,
+        "sd": null,
+        "ci95": null,
+        "n": 1
+      },
+      "paired_dz": null,
+      "seed_differences": [
+        0.8125
+      ]
+    },
+    {
+      "left": "A6",
+      "right": "A3-L",
+      "split": "composition",
+      "family": "parameter",
+      "difference": {
+        "mean": 0.0,
+        "sd": null,
+        "ci95": null,
+        "n": 1
+      },
+      "paired_dz": null,
+      "seed_differences": [
+        0.0
+      ]
+    },
+    {
+      "left": "A7",
+      "right": "A6",
+      "split": "composition",
+      "family": "parameter",
+      "difference": {
+        "mean": 0.0,
+        "sd": null,
+        "ci95": null,
+        "n": 1
+      },
+      "paired_dz": null,
+      "seed_differences": [
+        0.0
+      ]
+    },
+    {
+      "left": "A8",
+      "right": "A7",
+      "split": "shift",
+      "family": "parameter",
+      "difference": {
+        "mean": 0.31249999999999994,
+        "sd": null,
+        "ci95": null,
+        "n": 1
+      },
+      "paired_dz": null,
+      "seed_differences": [
+        0.31249999999999994
+      ]
+    },
+    {
+      "left": "A9",
+      "right": "A8",
+      "split": "shift",
+      "family": "parameter",
+      "difference": {
+        "mean": 0.375,
+        "sd": null,
+        "ci95": null,
+        "n": 1
+      },
+      "paired_dz": null,
+      "seed_differences": [
+        0.375
+      ]
+    },
+    {
+      "left": "A10",
+      "right": "A9",
+      "split": "shift",
+      "family": "parameter",
+      "difference": {
+        "mean": 0.0,
+        "sd": null,
+        "ci95": null,
+        "n": 1
+      },
+      "paired_dz": null,
+      "seed_differences": [
+        0.0
+      ]
+    },
+    {
+      "left": "A11",
+      "right": "A10",
+      "split": "composition",
+      "family": "parameter",
+      "difference": {
+        "mean": 0.0,
+        "sd": null,
+        "ci95": null,
+        "n": 1
+      },
+      "paired_dz": null,
+      "seed_differences": [
+        0.0
+      ]
+    },
+    {
+      "left": "A10",
+      "right": "A3-M",
+      "split": "shift",
+      "family": "parameter",
+      "difference": {
+        "mean": 0.22916666666666663,
+        "sd": null,
+        "ci95": null,
+        "n": 1
+      },
+      "paired_dz": null,
+      "seed_differences": [
+        0.22916666666666663
+      ]
+    }
+  ],
+  "compiler": {
+    "ok": true,
+    "scope": "exhaustive unsigned modular word programs",
+    "width": 3,
+    "max_steps": 2,
+    "programs": [
+      {
+        "operations": [
+          "add"
+        ],
+        "inputs": 64,
+        "gates": 29,
+        "depth": 10
+      },
+      {
+        "operations": [
+          "xor"
+        ],
+        "inputs": 64,
+        "gates": 14,
+        "depth": 3
+      },
+      {
+        "operations": [
+          "min"
+        ],
+        "inputs": 64,
+        "gates": 36,
+        "depth": 13
+      },
+      {
+        "operations": [
+          "max"
+        ],
+        "inputs": 64,
+        "gates": 36,
+        "depth": 13
+      },
+      {
+        "operations": [
+          "add",
+          "add"
+        ],
+        "inputs": 512,
+        "gates": 56,
+        "depth": 16
+      },
+      {
+        "operations": [
+          "add",
+          "xor"
+        ],
+        "inputs": 512,
+        "gates": 41,
+        "depth": 13
+      },
+      {
+        "operations": [
+          "add",
+          "min"
+        ],
+        "inputs": 512,
+        "gates": 63,
+        "depth": 19
+      },
+      {
+        "operations": [
+          "add",
+          "max"
+        ],
+        "inputs": 512,
+        "gates": 63,
+        "depth": 19
+      },
+      {
+        "operations": [
+          "xor",
+          "add"
+        ],
+        "inputs": 512,
+        "gates": 41,
+        "depth": 13
+      },
+      {
+        "operations": [
+          "xor",
+          "xor"
+        ],
+        "inputs": 512,
+        "gates": 26,
+        "depth": 6
+      },
+      {
+        "operations": [
+          "xor",
+          "min"
+        ],
+        "inputs": 512,
+        "gates": 48,
+        "depth": 16
+      },
+      {
+        "operations": [
+          "xor",
+          "max"
+        ],
+        "inputs": 512,
+        "gates": 48,
+        "depth": 16
+      },
+      {
+        "operations": [
+          "min",
+          "add"
+        ],
+        "inputs": 512,
+        "gates": 63,
+        "depth": 23
+      },
+      {
+        "operations": [
+          "min",
+          "xor"
+        ],
+        "inputs": 512,
+        "gates": 48,
+        "depth": 16
+      },
+      {
+        "operations": [
+          "min",
+          "min"
+        ],
+        "inputs": 512,
+        "gates": 70,
+        "depth": 26
+      },
+      {
+        "operations": [
+          "min",
+          "max"
+        ],
+        "inputs": 512,
+        "gates": 70,
+        "depth": 26
+      },
+      {
+        "operations": [
+          "max",
+          "add"
+        ],
+        "inputs": 512,
+        "gates": 63,
+        "depth": 23
+      },
+      {
+        "operations": [
+          "max",
+          "xor"
+        ],
+        "inputs": 512,
+        "gates": 48,
+        "depth": 16
+      },
+      {
+        "operations": [
+          "max",
+          "min"
+        ],
+        "inputs": 512,
+        "gates": 70,
+        "depth": 26
+      },
+      {
+        "operations": [
+          "max",
+          "max"
+        ],
+        "inputs": 512,
+        "gates": 70,
+        "depth": 26
+      }
+    ],
+    "operand_cases": 8448,
+    "failures": []
+  },
+  "native": null,
+  "runtime_bytes": null,
+  "runtime_sha256": null,
+  "disk": null
+}

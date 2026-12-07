@@ -1,0 +1,98 @@
+{
+  "pico1": {
+    "source": "https://huggingface.co/Kai9987kai/SONAPSE-PICO-1/resolve/6f08b336d74b6bbbe921de0713c2ad3f4f9f1727/",
+    "verified_hashes": {
+      "env.py": "61d7ec7699d296c5698bbb278b4d82c92117d21ca042e70db106995e05686e21",
+      "runtime.py": "1a1a703726d35be95c0a7c04c39d285bf4c703203df53a6b39a3affaf4f8918b",
+      "model.pico": "96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5"
+    },
+    "protocol": "pinned NumPy GRU with published grid environment",
+    "results": {
+      "test": {
+        "successes": 807,
+        "episodes": 1000,
+        "actual": 0.807,
+        "first_seed": 2000000,
+        "noise": 0.0,
+        "reported": 0.807,
+        "match": true
+      },
+      "test_noise05": {
+        "successes": 46,
+        "episodes": 500,
+        "actual": 0.092,
+        "first_seed": 2100000,
+        "noise": 0.05,
+        "reported": 0.092,
+        "match": true
+      },
+      "same_clean_seeds_noise05": {
+        "successes": 49,
+        "episodes": 500,
+        "actual": 0.098,
+        "first_seed": 2000000,
+        "noise": 0.05,
+        "reported": null,
+        "match": null
+      }
+    },
+    "weight_bytes": 129896,
+    "model_and_manifest_bytes": 131557,
+    "published_accounting_bytes": 131557
+  },
+  "wordnet_spelling_control": {
+    "source": "https://raw.githubusercontent.com/kai9987kai/supermix-dataproject/950ad8ee3dc1b824007f10dd25bfd606d364cbe1/data/lexical-hard/",
+    "sha256": {
+      "train": "f05bdd86a229d40bfa13df07d666c64ed9dc1c41119cb95c78639961ad6daa6f",
+      "validation": "b61ebc71ff24cdffcf63d16cd9dde57cd7425e400eb299dfc9f6cd0ced49e745",
+      "test": "f81c42dfa434ad1339aef1e0a96bf2712f310a9c4f588d8c68c3126ce0678655"
+    },
+    "licensed_bytes": 1625,
+    "license": "LicenseRef-Princeton-WordNet-3.0",
+    "group_overlap_counts": {
+      "train/test": 0,
+      "train/validation": 0,
+      "validation/test": 0
+    },
+    "results": {
+      "validation": {
+        "broader_category": {
+          "n": 581,
+          "spelling": 0.2564543889845094,
+          "character_overlap": 0.2515777395295467,
+          "train_frequency": 0.25,
+          "official_jaccard": 0.25,
+          "published_baselines_match": true
+        },
+        "synonym": {
+          "n": 1100,
+          "spelling": 0.26712121212121215,
+          "character_overlap": 0.2221969696969698,
+          "train_frequency": 0.25,
+          "official_jaccard": 0.25,
+          "published_baselines_match": true
+        }
+      },
+      "test": {
+        "synonym": {
+          "n": 1100,
+          "spelling": 0.2575757575757576,
+          "character_overlap": 0.23689393939393963,
+          "train_frequency": 0.25,
+          "official_jaccard": 0.25,
+          "published_baselines_match": true
+        },
+        "broader_category": {
+          "n": 560,
+          "spelling": 0.2680059523809524,
+          "character_overlap": 0.2525297619047618,
+          "train_frequency": 0.25,
+          "official_jaccard": 0.25,
+          "published_baselines_match": true
+        }
+      }
+    },
+    "scoring": "expected top-one accuracy with uniform ties",
+    "training_use": "only train answer frequencies; external lexical corpus is not used by AXIOM-NANO"
+  }
+}

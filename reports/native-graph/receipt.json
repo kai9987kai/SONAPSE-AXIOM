@@ -1,0 +1,41 @@
+{
+  "parity": [
+    {
+      "steps": 1,
+      "cases": 256,
+      "programs": 4,
+      "coverage": "exhaustive",
+      "microseconds_per_case_by_timing_boundary": {
+        "native_graph": 0.44825520906973304,
+        "native_software": 0.0965625000996321,
+        "numpy_graph": 5.809869791543557
+      }
+    },
+    {
+      "steps": 2,
+      "cases": 8192,
+      "programs": 16,
+      "coverage": "exhaustive",
+      "microseconds_per_case_by_timing_boundary": {
+        "native_graph": 0.3639127603112987,
+        "native_software": 0.020856119794151105,
+        "numpy_graph": 2.1780338541314377
+      }
+    },
+    {
+      "steps": 4,
+      "cases": 8192,
+      "programs": 16,
+      "coverage": "seeded sample",
+      "microseconds_per_case_by_timing_boundary": {
+        "native_graph": 0.8257454426304397,
+        "native_software": 0.026103515674928225,
+        "numpy_graph": 4.649244791702737
+      }
+    }
+  ],
+  "grid_masks": 512,
+  "timing_scope": "Python dispatch, input validation, buffers and native/library computation; excludes integer-to-bit encoding for graph inputs",
+  "runtime_bytes": 96373,
+  "runtime_sha256": "0f7b99d5555c92a1ccef95962707072b74591a8e02030c0b5a8a45483bc823a4"
+}

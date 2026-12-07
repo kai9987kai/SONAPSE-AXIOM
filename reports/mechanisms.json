@@ -1,0 +1,138 @@
+{
+  "online": [
+    {
+      "seed": 11,
+      "graft_installed": true,
+      "grown": 0.34375,
+      "restored": 0.34375,
+      "static_shift": 0.3645833333333333,
+      "adapted_shift": 0.7708333333333334,
+      "static_familiar": 0.9947916666666666,
+      "after_adaptation_familiar": 1.0
+    },
+    {
+      "seed": 23,
+      "graft_installed": true,
+      "grown": 0.34375,
+      "restored": 0.34375,
+      "static_shift": 0.3645833333333333,
+      "adapted_shift": 0.8020833333333334,
+      "static_familiar": 0.9947916666666666,
+      "after_adaptation_familiar": 1.0
+    },
+    {
+      "seed": 37,
+      "graft_installed": true,
+      "grown": 0.34375,
+      "restored": 0.34375,
+      "static_shift": 0.3645833333333333,
+      "adapted_shift": 0.7135416666666666,
+      "static_familiar": 0.9947916666666666,
+      "after_adaptation_familiar": 1.0
+    },
+    {
+      "seed": 53,
+      "graft_installed": true,
+      "grown": 0.34375,
+      "restored": 0.34375,
+      "static_shift": 0.3645833333333333,
+      "adapted_shift": 0.7552083333333334,
+      "static_familiar": 0.9947916666666666,
+      "after_adaptation_familiar": 1.0
+    },
+    {
+      "seed": 79,
+      "graft_installed": true,
+      "grown": 0.34375,
+      "restored": 0.34375,
+      "static_shift": 0.3645833333333333,
+      "adapted_shift": 0.7135416666666666,
+      "static_familiar": 0.9947916666666666,
+      "after_adaptation_familiar": 1.0
+    }
+  ],
+  "reverse_decoder": {
+    "train_tokens": 764,
+    "selected_successful_tokens": 762,
+    "fidelity": 0.9282511210762332,
+    "accuracy": 0.7040358744394619,
+    "teacher_accuracy": 0.6771300448430493,
+    "template_bytes": 256,
+    "teacher_bytes": 1024,
+    "evaluation_tokens": 669
+  },
+  "bounded_crystallisation": {
+    "support": [
+      [
+        6,
+        1
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "candidates": [
+      "xor"
+    ],
+    "verified": true,
+    "exhaustive_cases": 64,
+    "trajectory_source": "known algorithm fixture, no learned policy graft"
+  }
+}

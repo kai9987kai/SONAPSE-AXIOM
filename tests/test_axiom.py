@@ -4,6 +4,7 @@ import pytest
 
 from axiom.auditing import check_trace, exhaust, verify_package, write_manifest
 from axiom.compiler import bits_of, compile_primitive, execute, from_bits
+from axiom.compiler.constraints import compile_cnf, compile_horn, satisfying_assignment
 from axiom.connectome import Connectome
 from axiom.learning import Decoder
 from axiom.memory import Memory
@@ -54,6 +55,18 @@ def test_reachability():
     assert list(compile_primitive("reach", 4)(adjacency.ravel())) == [1, 0, 1, 1]
 
 
+def test_constraint_and_symbolic_lowering():
+    bits = np.asarray(list(product((0, 1), repeat=3)))
+    cnf = compile_cnf(3, [(1, -2), (-1, 3), (2, 3)])
+    expected = [((a or not b) and (not a or c) and (b or c)) for a,b,c in bits]
+    assert np.array_equal(cnf(bits)[:, 0], expected)
+    assert satisfying_assignment(cnf) == (0, 0, 1)
+    assert satisfying_assignment(compile_cnf(1, [(1,), (-1,)])) is None
+    horn = compile_horn(3, [((0,), 1), ((1,), 2)])
+    expected = [(a, a or b, a or b or c) for a,b,c in bits]
+    assert np.array_equal(horn(bits), expected)
+
+
 @pytest.mark.parametrize("bits,granularity", product((2, 4, 8), ("row", "matrix")))
 def test_quantised_format(decoder, bits, granularity):
     payload = encode(decoder, bits, granularity)
@@ -84,7 +97,9 @@ def test_auditor_deliberate_fixtures(tmp_path, decoder):
 def test_split_structure_is_disjoint():
     train, validation = load("train", 256, 9), load("validation", 96)
     comp, long = load("composition", 96), load("long", 96)
-    keys = lambda rows: {(t.symbols, t.values) for t in rows}
+    def keys(rows):
+        return {(t.symbols, t.values) for t in rows}
+
     assert not keys(train) & keys(validation)
     assert all(len(set(t.symbols)) == 1 for t in train)
     assert all(len(set(t.symbols)) == 2 for t in comp)

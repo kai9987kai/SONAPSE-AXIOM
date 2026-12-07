@@ -12,4 +12,4 @@ dist/
 *.sqlite-shm
 dashboard-state/
 reports/smoke/
-reports/full/
+.playwright-cli/

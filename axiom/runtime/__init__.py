@@ -17,7 +17,7 @@ def export(folder, decoder, bits=4, scale="row"):
     folder.mkdir(parents=True, exist_ok=True)
     (folder / "decoder.axm").write_bytes(encode(decoder, bits, scale))
     (folder / "contract.json").write_text(json.dumps(contract(), separators=(",", ":")) + "\n",
-                                         encoding="utf-8")
+                                         encoding="utf-8", newline="\r\n")
     return write_manifest(folder)
 
 

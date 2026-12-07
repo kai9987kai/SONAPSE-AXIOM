@@ -1,0 +1,22 @@
+# Ablation results
+
+Five seed pilot. Differences are absolute percentage points, computed within each seed on matching test observations. Intervals use Student t over the five paired differences.
+
+| Comparison | Split | Difference | 95% interval |
+|---|---|---:|---:|
+| A6 minus A0, 1,800-parameter ceiling | Composition | +75.62 | +73.23 to +78.02 |
+| A6 minus A0, measured storage ceiling | Composition | +82.87 | +78.40 to +87.35 |
+| A6 minus A0, near hybrid parameter ceiling | Composition | +84.87 | +80.44 to +89.31 |
+| A6 minus A3-L, same decoder with software | Composition | 0.00 | 0.00 to 0.00 |
+| A7 minus A6, recurrent correction | Composition | 0.00 | 0.00 to 0.00 |
+| A8 minus A7, local calibration | Sensor shift | +25.00 | +21.08 to +28.92 |
+| A9 minus A8, associative retrieval | Sensor shift | +18.75 | +16.06 to +21.44 |
+| A10 minus A9, confidence-based fallback | Sensor shift | −1.75 | −3.24 to −0.26 |
+| A11 minus A10, row INT4 | Composition | 0.00 | 0.00 to 0.00 |
+| A10 minus A3-M, software/calibrated prototype control | Sensor shift | +8.25 | +4.64 to +11.86 |
+
+See [individual runs](reports/pilot/receipt.json) for effect sizes, distribution checks, recorded examples and per-case work counters. The matched-compute assay is a separate receipt.
+
+The structural graft left accuracy unchanged in all five support-seed trials with the same decoder. Restoring the saved graph state restored the exact topology. A learned decoder reduced to four prototypes matched **92.83%** of its token choices on the sampled familiar and shifted tokens. The approximate prototypes used **256** raw bytes versus **1,024** FP32 parameter bytes. Their token labels were correct **70.40%** of the time on that mixed set, versus **67.71%** for the parent decoder. This is an empirical approximation and the result depends on the mix of shifted and familiar examples.
+
+The crystallisation assay trained a shared one-bit XOR classifier and selected an algorithm from four hypotheses using successful trajectories. All five seeds yielded a uniquely matched circuit verified on all 64 word pairs. One learned seed only reached **42.19%** across that domain, producing five successful extraction examples out of sixteen. The original learned checkpoints were retained. This test has a tiny declared hypothesis class and explicit task feedback.

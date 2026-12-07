@@ -93,7 +93,9 @@ class Router:
         prediction, records, activation, work = self.classify(sensor, detail)
         operations = tuple(SYMBOLS[i] for i in prediction)
         if "compiler" in self.enabled:
-            make = lambda: compile_program(operations)
+            def make():
+                return compile_program(operations)
+
             key = ("circuit", operations)
             reused = "memory" in self.enabled and key in self.memory.procedural
             graph = self.memory.recall(key, make) if "memory" in self.enabled else make()

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SONAPSE-AXIOM | Research workbench</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <a class="identity" href="/"><span class="mark" aria-hidden="true">✳</span><span>SONAPSE<span class="accent">·</span>AXIOM</span></a>
+  <span class="connection" id="connection" role="status">Connecting</span>
+</header>
+<main>
+  <section class="intro">
+    <div><p class="kicker">CPU RESEARCH WORKBENCH</p><h1>Hybrid intelligence<br><em>under inspection</em></h1></div>
+    <p>Run a frozen task, intervene on individual modules, and compare the decision with its paired control.</p>
+  </section>
+  <div class="workspace">
+    <aside class="panel controls" aria-label="Experiment settings">
+      <div class="panel-head"><h2>Experiment setup</h2><span class="label live">Live run</span></div>
+      <form id="trial">
+        <label>Checkpoint<select id="model"></select></label>
+        <div class="pair"><label>Variant<select id="variant"></select></label>
+        <label>Input split<select id="split"><option value="composition">Composition</option><option value="in_domain">In domain</option><option value="long">Long programs</option><option value="shift">Sensor shift</option></select></label></div>
+        <div class="pair"><label>Case index<input id="case" type="number" min="0" max="159" value="0" required></label>
+        <label>Topology<select id="topology"><option value="modular">Modular</option><option value="degree_matched">Degree matched</option><option value="random">Random</option></select></label></div>
+        <div class="pair"><label>Precision<select id="bits"><option value="2">INT2</option><option value="4" selected>INT4</option><option value="8">INT8</option></select></label>
+        <label>Scales<select id="scale"><option value="row">Per row</option><option value="matrix">Per matrix</option></select></label></div>
+        <label class="check"><input id="calibrate" type="checkbox"> Apply labeled support feedback</label>
+        <fieldset><legend>Module interventions</legend><div id="modules"></div></fieldset>
+        <div class="pair"><label>World seed<input id="world" type="number" min="0" max="1000000" value="42" required></label>
+        <label>Grid width<input id="grid" type="number" min="5" max="16" value="7" required></label></div>
+        <button type="submit" id="run">Run paired trial <span aria-hidden="true">→</span></button>
+      </form>
+    </aside>
+    <div class="results">
+      <section class="panel decision">
+        <div class="panel-head"><div><p class="kicker">TASK OUTPUT</p><h2>Paired decision</h2></div><span id="trace-status" class="label">Waiting</span></div>
+        <div class="stats"><div><span>Expected</span><strong id="expected">–</strong></div><div><span>Intervention</span><strong id="answer">–</strong></div><div><span>Unmodified</span><strong id="control">–</strong></div><div><span>Work proxy</span><strong id="work">–</strong></div></div>
+        <p id="task" class="mono detail">Choose a checkpoint and run a trial.</p>
+      </section>
+      <div class="visuals">
+        <section class="panel"><div class="panel-head"><h2>Module connectome</h2></div><canvas id="graph" width="360" height="240" role="img" aria-label="Recurrent routing topology"></canvas><p id="graph-caption" class="detail">Routing activation appears after execution.</p></section>
+        <section class="panel"><div class="panel-head"><h2>Grid rollout</h2><button id="play" class="secondary compact" type="button">Play</button></div><canvas id="world-view" width="300" height="240" role="img" aria-label="Agent, resources, walls and moving hazard"></canvas><label id="tick-label">Tick<input id="tick" type="range" min="0" max="0" value="0"></label></section>
+      </div>
+    </div>
+  </div>
+  <section class="workspace lower">
+    <article class="panel"><div class="panel-head"><h2>Auditing and assets</h2><button type="button" id="audit" class="secondary">Verify</button></div>
+      <p id="audit-summary" role="status">Inspect the manifest and the bounded circuit certificate.</p>
+      <div class="actions"><a id="download" href="/api/export">Export checkpoint</a><label class="import">Import checkpoint<input type="file" id="import" accept=".zip"></label></div>
+      <pre id="audit-raw" hidden></pre>
+    </article>
+    <article class="panel"><div class="panel-head"><h2>Execution inspection</h2><span class="label live">Live run</span></div>
+      <details open><summary>Routing trace</summary><ol id="routes" class="routes"></ol></details>
+      <details><summary>Compiled circuit</summary><canvas id="circuit" width="650" height="210" role="img" aria-label="Boolean circuit nodes by depth"></canvas><pre id="circuit-raw"></pre></details>
+      <details><summary>Activations and memory</summary><pre id="activations"></pre></details>
+    </article>
+  </section>
+  <section class="panel comparison">
+    <div class="panel-head"><div><p class="kicker">RECORDED BENCHMARKS</p><h2>Model comparisons</h2></div><span class="label historical">Historical</span></div>
+    <div class="record-controls"><label>Experiment<select id="record"></select></label><label>Budget<select id="budget"><option value="parameter">Parameter ceiling</option><option value="storage">Storage ceiling</option><option value="near_hybrid">Near hybrid</option></select></label><label>Split<select id="measure"><option value="composition">Composition</option><option value="in_domain">In domain</option><option value="long">Long programs</option><option value="shift">Sensor shift</option></select></label><button type="button" id="train" class="secondary">Train smoke run</button></div>
+    <p id="training-status" role="status" class="detail" hidden></p>
+    <p id="progress" class="detail" hidden></p>
+    <div id="bars"></div>
+    <details><summary>Training receipts and precision sweep</summary><pre id="record-details"></pre></details>
+  </section>
+  <footer>SONAPSE-AXIOM <span>Experimental architecture · Kai William Piper</span></footer>
+</main>
+</body>
+</html>

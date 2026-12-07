@@ -1,0 +1,3007 @@
+{
+  "scope": "estimated training MAC-like work; teacher training and teacher forward pass charged",
+  "architecture_parameter_ceiling": 1800,
+  "reference": "reports\\pilot",
+  "source_schedule_epochs": 16,
+  "rows": [
+    {
+      "seed": 11,
+      "architecture": "mlp",
+      "split": "composition",
+      "budget_proxy": 100510720,
+      "spent_proxy": 100481472,
+      "epochs": 13,
+      "unique_training_observations": 1491,
+      "training_sha256": "28fc091e435b742b74fc2bb542fd84808fe45929f175fa483cf4416ded322c19",
+      "training_seconds": 0.6631710000001476,
+      "baseline": {
+        "accuracy": 0.18125,
+        "correct": 29,
+        "n": 160,
+        "single_task_ms": 0.09150374999080668,
+        "work_proxy_per_task": 1728,
+        "first_failures": [
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              4,
+              3,
+              1
+            ],
+            "expected": 7,
+            "actual": 3
+          },
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              6,
+              2,
+              1
+            ],
+            "expected": 4,
+            "actual": 6
+          },
+          {
+            "target_ops": [
+              "max",
+              "add"
+            ],
+            "operands": [
+              0,
+              2,
+              3
+            ],
+            "expected": 5,
+            "actual": 3
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 11,
+      "architecture": "mlp",
+      "split": "long",
+      "budget_proxy": 100510720,
+      "spent_proxy": 100481472,
+      "epochs": 13,
+      "unique_training_observations": 1491,
+      "training_sha256": "28fc091e435b742b74fc2bb542fd84808fe45929f175fa483cf4416ded322c19",
+      "training_seconds": 0.6631710000001476,
+      "baseline": {
+        "accuracy": 0.14375,
+        "correct": 23,
+        "n": 160,
+        "single_task_ms": 0.08728562499982218,
+        "work_proxy_per_task": 1728,
+        "first_failures": [
+          {
+            "target_ops": [
+              "xor",
+              "add",
+              "add",
+              "min"
+            ],
+            "operands": [
+              7,
+              2,
+              5,
+              6,
+              6
+            ],
+            "expected": 0,
+            "actual": 1
+          },
+          {
+            "target_ops": [
+              "min",
+              "min",
+              "xor",
+              "min"
+            ],
+            "operands": [
+              3,
+              5,
+              7,
+              0,
+              4
+            ],
+            "expected": 3,
+            "actual": 1
+          },
+          {
+            "target_ops": [
+              "max",
+              "max",
+              "add",
+              "max"
+            ],
+            "operands": [
+              6,
+              4,
+              5,
+              4,
+              4
+            ],
+            "expected": 4,
+            "actual": 6
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 11,
+      "architecture": "mlp",
+      "split": "shift",
+      "budget_proxy": 100510720,
+      "spent_proxy": 100481472,
+      "epochs": 13,
+      "unique_training_observations": 1491,
+      "training_sha256": "28fc091e435b742b74fc2bb542fd84808fe45929f175fa483cf4416ded322c19",
+      "training_seconds": 0.6631710000001476,
+      "baseline": {
+        "accuracy": 0.175,
+        "correct": 28,
+        "n": 160,
+        "single_task_ms": 0.1008862499929819,
+        "work_proxy_per_task": 1728,
+        "first_failures": [
+          {
+            "target_ops": [
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              6,
+              0
+            ],
+            "expected": 5,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add"
+            ],
+            "operands": [
+              2,
+              1,
+              3
+            ],
+            "expected": 6,
+            "actual": 3
+          },
+          {
+            "target_ops": [
+              "max",
+              "xor"
+            ],
+            "operands": [
+              0,
+              6,
+              0
+            ],
+            "expected": 6,
+            "actual": 0
+          }
+        ]
+      },
+      "hybrid_accuracy": 0.35
+    },
+    {
+      "seed": 11,
+      "architecture": "gru",
+      "split": "composition",
+      "budget_proxy": 100510720,
+      "spent_proxy": 100449180,
+      "epochs": 3,
+      "unique_training_observations": 1396,
+      "training_sha256": "19b4645831eca2f6a1be2756fcf476b69d57c5fb9cecaa11863ba99b897ec923",
+      "training_seconds": 0.4227476999985811,
+      "baseline": {
+        "accuracy": 0.16875,
+        "correct": 27,
+        "n": 160,
+        "single_task_ms": 0.6378637499892648,
+        "work_proxy_per_task": 7995,
+        "first_failures": [
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              4,
+              3,
+              1
+            ],
+            "expected": 7,
+            "actual": 6
+          },
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              6,
+              2,
+              1
+            ],
+            "expected": 4,
+            "actual": 6
+          },
+          {
+            "target_ops": [
+              "max",
+              "add"
+            ],
+            "operands": [
+              0,
+              2,
+              3
+            ],
+            "expected": 5,
+            "actual": 7
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 11,
+      "architecture": "gru",
+      "split": "long",
+      "budget_proxy": 100510720,
+      "spent_proxy": 100449180,
+      "epochs": 3,
+      "unique_training_observations": 1396,
+      "training_sha256": "19b4645831eca2f6a1be2756fcf476b69d57c5fb9cecaa11863ba99b897ec923",
+      "training_seconds": 0.4227476999985811,
+      "baseline": {
+        "accuracy": 0.3,
+        "correct": 48,
+        "n": 160,
+        "single_task_ms": 0.6338393749956595,
+        "work_proxy_per_task": 7995,
+        "first_failures": [
+          {
+            "target_ops": [
+              "min",
+              "add",
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              4,
+              3,
+              1,
+              5
+            ],
+            "expected": 5,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "min",
+              "min",
+              "xor",
+              "min"
+            ],
+            "operands": [
+              3,
+              5,
+              7,
+              0,
+              4
+            ],
+            "expected": 3,
+            "actual": 0
+          },
+          {
+            "target_ops": [
+              "max",
+              "max",
+              "add",
+              "max"
+            ],
+            "operands": [
+              6,
+              4,
+              5,
+              4,
+              4
+            ],
+            "expected": 4,
+            "actual": 7
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 11,
+      "architecture": "gru",
+      "split": "shift",
+      "budget_proxy": 100510720,
+      "spent_proxy": 100449180,
+      "epochs": 3,
+      "unique_training_observations": 1396,
+      "training_sha256": "19b4645831eca2f6a1be2756fcf476b69d57c5fb9cecaa11863ba99b897ec923",
+      "training_seconds": 0.4227476999985811,
+      "baseline": {
+        "accuracy": 0.18125,
+        "correct": 29,
+        "n": 160,
+        "single_task_ms": 0.6402500000149303,
+        "work_proxy_per_task": 7995,
+        "first_failures": [
+          {
+            "target_ops": [
+              "xor",
+              "add"
+            ],
+            "operands": [
+              2,
+              1,
+              3
+            ],
+            "expected": 6,
+            "actual": 3
+          },
+          {
+            "target_ops": [
+              "max",
+              "xor"
+            ],
+            "operands": [
+              0,
+              6,
+              0
+            ],
+            "expected": 6,
+            "actual": 0
+          },
+          {
+            "target_ops": [
+              "min",
+              "xor"
+            ],
+            "operands": [
+              7,
+              3,
+              4
+            ],
+            "expected": 7,
+            "actual": 6
+          }
+        ]
+      },
+      "hybrid_accuracy": 0.35
+    },
+    {
+      "seed": 11,
+      "architecture": "transformer",
+      "split": "composition",
+      "budget_proxy": 100510720,
+      "spent_proxy": 100462032,
+      "epochs": 3,
+      "unique_training_observations": 1458,
+      "training_sha256": "9da787d0acf8a84886ae494a379d619769e7698562db25dc82f301683615cf01",
+      "training_seconds": 0.5872847999999067,
+      "baseline": {
+        "accuracy": 0.15625,
+        "correct": 25,
+        "n": 160,
+        "single_task_ms": 0.7781831249985771,
+        "work_proxy_per_task": 7656,
+        "first_failures": [
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              4,
+              3,
+              1
+            ],
+            "expected": 7,
+            "actual": 5
+          },
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              6,
+              2,
+              1
+            ],
+            "expected": 4,
+            "actual": 6
+          },
+          {
+            "target_ops": [
+              "max",
+              "add"
+            ],
+            "operands": [
+              0,
+              2,
+              3
+            ],
+            "expected": 5,
+            "actual": 7
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 11,
+      "architecture": "transformer",
+      "split": "long",
+      "budget_proxy": 100510720,
+      "spent_proxy": 100462032,
+      "epochs": 3,
+      "unique_training_observations": 1458,
+      "training_sha256": "9da787d0acf8a84886ae494a379d619769e7698562db25dc82f301683615cf01",
+      "training_seconds": 0.5872847999999067,
+      "baseline": {
+        "accuracy": 0.1375,
+        "correct": 22,
+        "n": 160,
+        "single_task_ms": 0.7613406250129628,
+        "work_proxy_per_task": 7656,
+        "first_failures": [
+          {
+            "target_ops": [
+              "xor",
+              "add",
+              "add",
+              "min"
+            ],
+            "operands": [
+              7,
+              2,
+              5,
+              6,
+              6
+            ],
+            "expected": 0,
+            "actual": 5
+          },
+          {
+            "target_ops": [
+              "min",
+              "min",
+              "xor",
+              "min"
+            ],
+            "operands": [
+              3,
+              5,
+              7,
+              0,
+              4
+            ],
+            "expected": 3,
+            "actual": 1
+          },
+          {
+            "target_ops": [
+              "max",
+              "max",
+              "add",
+              "max"
+            ],
+            "operands": [
+              6,
+              4,
+              5,
+              4,
+              4
+            ],
+            "expected": 4,
+            "actual": 6
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 11,
+      "architecture": "transformer",
+      "split": "shift",
+      "budget_proxy": 100510720,
+      "spent_proxy": 100462032,
+      "epochs": 3,
+      "unique_training_observations": 1458,
+      "training_sha256": "9da787d0acf8a84886ae494a379d619769e7698562db25dc82f301683615cf01",
+      "training_seconds": 0.5872847999999067,
+      "baseline": {
+        "accuracy": 0.10625,
+        "correct": 17,
+        "n": 160,
+        "single_task_ms": 0.776834999987841,
+        "work_proxy_per_task": 7656,
+        "first_failures": [
+          {
+            "target_ops": [
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              6,
+              0
+            ],
+            "expected": 5,
+            "actual": 6
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add"
+            ],
+            "operands": [
+              2,
+              1,
+              3
+            ],
+            "expected": 6,
+            "actual": 3
+          },
+          {
+            "target_ops": [
+              "max",
+              "xor"
+            ],
+            "operands": [
+              0,
+              6,
+              0
+            ],
+            "expected": 6,
+            "actual": 7
+          }
+        ]
+      },
+      "hybrid_accuracy": 0.35
+    },
+    {
+      "seed": 23,
+      "architecture": "mlp",
+      "split": "composition",
+      "budget_proxy": 101368320,
+      "spent_proxy": 101357568,
+      "epochs": 13,
+      "unique_training_observations": 1504,
+      "training_sha256": "f3b93b0660bee3c5e32ef237247272adaa48b489361787569ac4f4dab5f02300",
+      "training_seconds": 0.6471047000013641,
+      "baseline": {
+        "accuracy": 0.23125,
+        "correct": 37,
+        "n": 160,
+        "single_task_ms": 0.09664187500675325,
+        "work_proxy_per_task": 1728,
+        "first_failures": [
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              6,
+              2,
+              1
+            ],
+            "expected": 4,
+            "actual": 2
+          },
+          {
+            "target_ops": [
+              "max",
+              "add"
+            ],
+            "operands": [
+              0,
+              2,
+              3
+            ],
+            "expected": 5,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "min",
+              "max"
+            ],
+            "operands": [
+              3,
+              4,
+              1
+            ],
+            "expected": 3,
+            "actual": 1
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 23,
+      "architecture": "mlp",
+      "split": "long",
+      "budget_proxy": 101368320,
+      "spent_proxy": 101357568,
+      "epochs": 13,
+      "unique_training_observations": 1504,
+      "training_sha256": "f3b93b0660bee3c5e32ef237247272adaa48b489361787569ac4f4dab5f02300",
+      "training_seconds": 0.6471047000013641,
+      "baseline": {
+        "accuracy": 0.14375,
+        "correct": 23,
+        "n": 160,
+        "single_task_ms": 0.10189875001742621,
+        "work_proxy_per_task": 1728,
+        "first_failures": [
+          {
+            "target_ops": [
+              "min",
+              "add",
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              4,
+              3,
+              1,
+              5
+            ],
+            "expected": 5,
+            "actual": 4
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add",
+              "add",
+              "min"
+            ],
+            "operands": [
+              7,
+              2,
+              5,
+              6,
+              6
+            ],
+            "expected": 0,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "min",
+              "min",
+              "xor",
+              "min"
+            ],
+            "operands": [
+              3,
+              5,
+              7,
+              0,
+              4
+            ],
+            "expected": 3,
+            "actual": 1
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 23,
+      "architecture": "mlp",
+      "split": "shift",
+      "budget_proxy": 101368320,
+      "spent_proxy": 101357568,
+      "epochs": 13,
+      "unique_training_observations": 1504,
+      "training_sha256": "f3b93b0660bee3c5e32ef237247272adaa48b489361787569ac4f4dab5f02300",
+      "training_seconds": 0.6471047000013641,
+      "baseline": {
+        "accuracy": 0.24375,
+        "correct": 39,
+        "n": 160,
+        "single_task_ms": 0.09679312499883963,
+        "work_proxy_per_task": 1728,
+        "first_failures": [
+          {
+            "target_ops": [
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              6,
+              0
+            ],
+            "expected": 5,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add"
+            ],
+            "operands": [
+              2,
+              1,
+              3
+            ],
+            "expected": 6,
+            "actual": 3
+          },
+          {
+            "target_ops": [
+              "max",
+              "xor"
+            ],
+            "operands": [
+              0,
+              6,
+              0
+            ],
+            "expected": 6,
+            "actual": 4
+          }
+        ]
+      },
+      "hybrid_accuracy": 0.36875
+    },
+    {
+      "seed": 23,
+      "architecture": "gru",
+      "split": "composition",
+      "budget_proxy": 101368320,
+      "spent_proxy": 101312640,
+      "epochs": 3,
+      "unique_training_observations": 1408,
+      "training_sha256": "f4938e92a28db22e00287cb29df54f42ccc29c0a294699c0cf1bc9c7feffc236",
+      "training_seconds": 0.4228454000003694,
+      "baseline": {
+        "accuracy": 0.18125,
+        "correct": 29,
+        "n": 160,
+        "single_task_ms": 0.6578256249895276,
+        "work_proxy_per_task": 7995,
+        "first_failures": [
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              6,
+              2,
+              1
+            ],
+            "expected": 4,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "max",
+              "add"
+            ],
+            "operands": [
+              0,
+              2,
+              3
+            ],
+            "expected": 5,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "min",
+              "max"
+            ],
+            "operands": [
+              3,
+              4,
+              1
+            ],
+            "expected": 3,
+            "actual": 5
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 23,
+      "architecture": "gru",
+      "split": "long",
+      "budget_proxy": 101368320,
+      "spent_proxy": 101312640,
+      "epochs": 3,
+      "unique_training_observations": 1408,
+      "training_sha256": "f4938e92a28db22e00287cb29df54f42ccc29c0a294699c0cf1bc9c7feffc236",
+      "training_seconds": 0.4228454000003694,
+      "baseline": {
+        "accuracy": 0.24375,
+        "correct": 39,
+        "n": 160,
+        "single_task_ms": 0.6905525000092894,
+        "work_proxy_per_task": 7995,
+        "first_failures": [
+          {
+            "target_ops": [
+              "min",
+              "add",
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              4,
+              3,
+              1,
+              5
+            ],
+            "expected": 5,
+            "actual": 6
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add",
+              "add",
+              "min"
+            ],
+            "operands": [
+              7,
+              2,
+              5,
+              6,
+              6
+            ],
+            "expected": 0,
+            "actual": 1
+          },
+          {
+            "target_ops": [
+              "min",
+              "min",
+              "xor",
+              "min"
+            ],
+            "operands": [
+              3,
+              5,
+              7,
+              0,
+              4
+            ],
+            "expected": 3,
+            "actual": 0
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 23,
+      "architecture": "gru",
+      "split": "shift",
+      "budget_proxy": 101368320,
+      "spent_proxy": 101312640,
+      "epochs": 3,
+      "unique_training_observations": 1408,
+      "training_sha256": "f4938e92a28db22e00287cb29df54f42ccc29c0a294699c0cf1bc9c7feffc236",
+      "training_seconds": 0.4228454000003694,
+      "baseline": {
+        "accuracy": 0.1875,
+        "correct": 30,
+        "n": 160,
+        "single_task_ms": 0.6601887499982695,
+        "work_proxy_per_task": 7995,
+        "first_failures": [
+          {
+            "target_ops": [
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              6,
+              0
+            ],
+            "expected": 5,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add"
+            ],
+            "operands": [
+              2,
+              1,
+              3
+            ],
+            "expected": 6,
+            "actual": 2
+          },
+          {
+            "target_ops": [
+              "min",
+              "xor"
+            ],
+            "operands": [
+              7,
+              3,
+              4
+            ],
+            "expected": 7,
+            "actual": 6
+          }
+        ]
+      },
+      "hybrid_accuracy": 0.36875
+    },
+    {
+      "seed": 23,
+      "architecture": "transformer",
+      "split": "composition",
+      "budget_proxy": 101368320,
+      "spent_proxy": 101357784,
+      "epochs": 3,
+      "unique_training_observations": 1471,
+      "training_sha256": "c0206f1d5ef7aa5f1170f8e9b0a2cba53380b7b745cbbebf0e31f6c729686f68",
+      "training_seconds": 0.5830120000027819,
+      "baseline": {
+        "accuracy": 0.1625,
+        "correct": 26,
+        "n": 160,
+        "single_task_ms": 0.7938543750015015,
+        "work_proxy_per_task": 7656,
+        "first_failures": [
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              4,
+              3,
+              1
+            ],
+            "expected": 7,
+            "actual": 4
+          },
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              6,
+              2,
+              1
+            ],
+            "expected": 4,
+            "actual": 2
+          },
+          {
+            "target_ops": [
+              "max",
+              "add"
+            ],
+            "operands": [
+              0,
+              2,
+              3
+            ],
+            "expected": 5,
+            "actual": 6
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 23,
+      "architecture": "transformer",
+      "split": "long",
+      "budget_proxy": 101368320,
+      "spent_proxy": 101357784,
+      "epochs": 3,
+      "unique_training_observations": 1471,
+      "training_sha256": "c0206f1d5ef7aa5f1170f8e9b0a2cba53380b7b745cbbebf0e31f6c729686f68",
+      "training_seconds": 0.5830120000027819,
+      "baseline": {
+        "accuracy": 0.14375,
+        "correct": 23,
+        "n": 160,
+        "single_task_ms": 0.7771218750121989,
+        "work_proxy_per_task": 7656,
+        "first_failures": [
+          {
+            "target_ops": [
+              "min",
+              "add",
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              4,
+              3,
+              1,
+              5
+            ],
+            "expected": 5,
+            "actual": 3
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add",
+              "add",
+              "min"
+            ],
+            "operands": [
+              7,
+              2,
+              5,
+              6,
+              6
+            ],
+            "expected": 0,
+            "actual": 2
+          },
+          {
+            "target_ops": [
+              "min",
+              "min",
+              "xor",
+              "min"
+            ],
+            "operands": [
+              3,
+              5,
+              7,
+              0,
+              4
+            ],
+            "expected": 3,
+            "actual": 1
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 23,
+      "architecture": "transformer",
+      "split": "shift",
+      "budget_proxy": 101368320,
+      "spent_proxy": 101357784,
+      "epochs": 3,
+      "unique_training_observations": 1471,
+      "training_sha256": "c0206f1d5ef7aa5f1170f8e9b0a2cba53380b7b745cbbebf0e31f6c729686f68",
+      "training_seconds": 0.5830120000027819,
+      "baseline": {
+        "accuracy": 0.15625,
+        "correct": 25,
+        "n": 160,
+        "single_task_ms": 0.7762781249994077,
+        "work_proxy_per_task": 7656,
+        "first_failures": [
+          {
+            "target_ops": [
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              6,
+              0
+            ],
+            "expected": 5,
+            "actual": 1
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add"
+            ],
+            "operands": [
+              2,
+              1,
+              3
+            ],
+            "expected": 6,
+            "actual": 2
+          },
+          {
+            "target_ops": [
+              "max",
+              "xor"
+            ],
+            "operands": [
+              0,
+              6,
+              0
+            ],
+            "expected": 6,
+            "actual": 2
+          }
+        ]
+      },
+      "hybrid_accuracy": 0.36875
+    },
+    {
+      "seed": 37,
+      "architecture": "mlp",
+      "split": "composition",
+      "budget_proxy": 100896640,
+      "spent_proxy": 100885824,
+      "epochs": 13,
+      "unique_training_observations": 1497,
+      "training_sha256": "d9f51b11808a8e6244bcd70c34fc8a584479b25764d876f68364e4f905342083",
+      "training_seconds": 0.6436694999974861,
+      "baseline": {
+        "accuracy": 0.24375,
+        "correct": 39,
+        "n": 160,
+        "single_task_ms": 0.09694624998246582,
+        "work_proxy_per_task": 1728,
+        "first_failures": [
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              4,
+              3,
+              1
+            ],
+            "expected": 7,
+            "actual": 5
+          },
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              6,
+              2,
+              1
+            ],
+            "expected": 4,
+            "actual": 2
+          },
+          {
+            "target_ops": [
+              "max",
+              "add"
+            ],
+            "operands": [
+              0,
+              2,
+              3
+            ],
+            "expected": 5,
+            "actual": 0
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 37,
+      "architecture": "mlp",
+      "split": "long",
+      "budget_proxy": 100896640,
+      "spent_proxy": 100885824,
+      "epochs": 13,
+      "unique_training_observations": 1497,
+      "training_sha256": "d9f51b11808a8e6244bcd70c34fc8a584479b25764d876f68364e4f905342083",
+      "training_seconds": 0.6436694999974861,
+      "baseline": {
+        "accuracy": 0.15625,
+        "correct": 25,
+        "n": 160,
+        "single_task_ms": 0.10032874999978958,
+        "work_proxy_per_task": 1728,
+        "first_failures": [
+          {
+            "target_ops": [
+              "min",
+              "add",
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              4,
+              3,
+              1,
+              5
+            ],
+            "expected": 5,
+            "actual": 0
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add",
+              "add",
+              "min"
+            ],
+            "operands": [
+              7,
+              2,
+              5,
+              6,
+              6
+            ],
+            "expected": 0,
+            "actual": 5
+          },
+          {
+            "target_ops": [
+              "min",
+              "min",
+              "xor",
+              "min"
+            ],
+            "operands": [
+              3,
+              5,
+              7,
+              0,
+              4
+            ],
+            "expected": 3,
+            "actual": 5
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 37,
+      "architecture": "mlp",
+      "split": "shift",
+      "budget_proxy": 100896640,
+      "spent_proxy": 100885824,
+      "epochs": 13,
+      "unique_training_observations": 1497,
+      "training_sha256": "d9f51b11808a8e6244bcd70c34fc8a584479b25764d876f68364e4f905342083",
+      "training_seconds": 0.6436694999974861,
+      "baseline": {
+        "accuracy": 0.2,
+        "correct": 32,
+        "n": 160,
+        "single_task_ms": 0.09639187501306878,
+        "work_proxy_per_task": 1728,
+        "first_failures": [
+          {
+            "target_ops": [
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              6,
+              0
+            ],
+            "expected": 5,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add"
+            ],
+            "operands": [
+              2,
+              1,
+              3
+            ],
+            "expected": 6,
+            "actual": 3
+          },
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              4,
+              2,
+              2
+            ],
+            "expected": 6,
+            "actual": 4
+          }
+        ]
+      },
+      "hybrid_accuracy": 0.4125
+    },
+    {
+      "seed": 37,
+      "architecture": "gru",
+      "split": "composition",
+      "budget_proxy": 100896640,
+      "spent_proxy": 100880910,
+      "epochs": 3,
+      "unique_training_observations": 1402,
+      "training_sha256": "b0892186aed8f07f5c8c5fcd7f0cb873118c05a8062c056bd1ae735fbe39c590",
+      "training_seconds": 0.4306366999990132,
+      "baseline": {
+        "accuracy": 0.18125,
+        "correct": 29,
+        "n": 160,
+        "single_task_ms": 0.646814374999849,
+        "work_proxy_per_task": 7995,
+        "first_failures": [
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              6,
+              2,
+              1
+            ],
+            "expected": 4,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "min",
+              "max"
+            ],
+            "operands": [
+              2,
+              0,
+              0
+            ],
+            "expected": 0,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "add",
+              "min"
+            ],
+            "operands": [
+              6,
+              3,
+              5
+            ],
+            "expected": 1,
+            "actual": 0
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 37,
+      "architecture": "gru",
+      "split": "long",
+      "budget_proxy": 100896640,
+      "spent_proxy": 100880910,
+      "epochs": 3,
+      "unique_training_observations": 1402,
+      "training_sha256": "b0892186aed8f07f5c8c5fcd7f0cb873118c05a8062c056bd1ae735fbe39c590",
+      "training_seconds": 0.4306366999990132,
+      "baseline": {
+        "accuracy": 0.225,
+        "correct": 36,
+        "n": 160,
+        "single_task_ms": 0.6321568749854123,
+        "work_proxy_per_task": 7995,
+        "first_failures": [
+          {
+            "target_ops": [
+              "min",
+              "add",
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              4,
+              3,
+              1,
+              5
+            ],
+            "expected": 5,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "min",
+              "min",
+              "xor",
+              "min"
+            ],
+            "operands": [
+              3,
+              5,
+              7,
+              0,
+              4
+            ],
+            "expected": 3,
+            "actual": 1
+          },
+          {
+            "target_ops": [
+              "max",
+              "max",
+              "add",
+              "max"
+            ],
+            "operands": [
+              6,
+              4,
+              5,
+              4,
+              4
+            ],
+            "expected": 4,
+            "actual": 7
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 37,
+      "architecture": "gru",
+      "split": "shift",
+      "budget_proxy": 100896640,
+      "spent_proxy": 100880910,
+      "epochs": 3,
+      "unique_training_observations": 1402,
+      "training_sha256": "b0892186aed8f07f5c8c5fcd7f0cb873118c05a8062c056bd1ae735fbe39c590",
+      "training_seconds": 0.4306366999990132,
+      "baseline": {
+        "accuracy": 0.10625,
+        "correct": 17,
+        "n": 160,
+        "single_task_ms": 0.6309918750048382,
+        "work_proxy_per_task": 7995,
+        "first_failures": [
+          {
+            "target_ops": [
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              6,
+              0
+            ],
+            "expected": 5,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add"
+            ],
+            "operands": [
+              2,
+              1,
+              3
+            ],
+            "expected": 6,
+            "actual": 5
+          },
+          {
+            "target_ops": [
+              "max",
+              "xor"
+            ],
+            "operands": [
+              0,
+              6,
+              0
+            ],
+            "expected": 6,
+            "actual": 5
+          }
+        ]
+      },
+      "hybrid_accuracy": 0.4125
+    },
+    {
+      "seed": 37,
+      "architecture": "transformer",
+      "split": "composition",
+      "budget_proxy": 100896640,
+      "spent_proxy": 100875456,
+      "epochs": 3,
+      "unique_training_observations": 1464,
+      "training_sha256": "d280a4c93ae5236b81aaae3467569c80ec27098dcb9f6c79a04bee0e9271df69",
+      "training_seconds": 0.5899518000005628,
+      "baseline": {
+        "accuracy": 0.2,
+        "correct": 32,
+        "n": 160,
+        "single_task_ms": 0.7724037500111081,
+        "work_proxy_per_task": 7656,
+        "first_failures": [
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              4,
+              3,
+              1
+            ],
+            "expected": 7,
+            "actual": 4
+          },
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              6,
+              2,
+              1
+            ],
+            "expected": 4,
+            "actual": 6
+          },
+          {
+            "target_ops": [
+              "max",
+              "add"
+            ],
+            "operands": [
+              0,
+              2,
+              3
+            ],
+            "expected": 5,
+            "actual": 7
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 37,
+      "architecture": "transformer",
+      "split": "long",
+      "budget_proxy": 100896640,
+      "spent_proxy": 100875456,
+      "epochs": 3,
+      "unique_training_observations": 1464,
+      "training_sha256": "d280a4c93ae5236b81aaae3467569c80ec27098dcb9f6c79a04bee0e9271df69",
+      "training_seconds": 0.5899518000005628,
+      "baseline": {
+        "accuracy": 0.18125,
+        "correct": 29,
+        "n": 160,
+        "single_task_ms": 0.7658668750082143,
+        "work_proxy_per_task": 7656,
+        "first_failures": [
+          {
+            "target_ops": [
+              "min",
+              "add",
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              4,
+              3,
+              1,
+              5
+            ],
+            "expected": 5,
+            "actual": 3
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add",
+              "add",
+              "min"
+            ],
+            "operands": [
+              7,
+              2,
+              5,
+              6,
+              6
+            ],
+            "expected": 0,
+            "actual": 1
+          },
+          {
+            "target_ops": [
+              "min",
+              "min",
+              "xor",
+              "min"
+            ],
+            "operands": [
+              3,
+              5,
+              7,
+              0,
+              4
+            ],
+            "expected": 3,
+            "actual": 0
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 37,
+      "architecture": "transformer",
+      "split": "shift",
+      "budget_proxy": 100896640,
+      "spent_proxy": 100875456,
+      "epochs": 3,
+      "unique_training_observations": 1464,
+      "training_sha256": "d280a4c93ae5236b81aaae3467569c80ec27098dcb9f6c79a04bee0e9271df69",
+      "training_seconds": 0.5899518000005628,
+      "baseline": {
+        "accuracy": 0.2125,
+        "correct": 34,
+        "n": 160,
+        "single_task_ms": 0.7764350000115883,
+        "work_proxy_per_task": 7656,
+        "first_failures": [
+          {
+            "target_ops": [
+              "xor",
+              "add"
+            ],
+            "operands": [
+              2,
+              1,
+              3
+            ],
+            "expected": 6,
+            "actual": 3
+          },
+          {
+            "target_ops": [
+              "max",
+              "xor"
+            ],
+            "operands": [
+              0,
+              6,
+              0
+            ],
+            "expected": 6,
+            "actual": 0
+          },
+          {
+            "target_ops": [
+              "max",
+              "add"
+            ],
+            "operands": [
+              3,
+              4,
+              2
+            ],
+            "expected": 6,
+            "actual": 3
+          }
+        ]
+      },
+      "hybrid_accuracy": 0.4125
+    },
+    {
+      "seed": 53,
+      "architecture": "mlp",
+      "split": "composition",
+      "budget_proxy": 100639360,
+      "spent_proxy": 100616256,
+      "epochs": 13,
+      "unique_training_observations": 1493,
+      "training_sha256": "f55ebc189913a2cb842acb0df2747af3443a4210bfe7aa069d538c05a55f14f1",
+      "training_seconds": 0.6411996999995608,
+      "baseline": {
+        "accuracy": 0.2125,
+        "correct": 34,
+        "n": 160,
+        "single_task_ms": 0.09154812498763931,
+        "work_proxy_per_task": 1728,
+        "first_failures": [
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              4,
+              3,
+              1
+            ],
+            "expected": 7,
+            "actual": 5
+          },
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              6,
+              2,
+              1
+            ],
+            "expected": 4,
+            "actual": 0
+          },
+          {
+            "target_ops": [
+              "max",
+              "add"
+            ],
+            "operands": [
+              0,
+              2,
+              3
+            ],
+            "expected": 5,
+            "actual": 3
+          }
+        ]
+      },
+      "hybrid_accuracy": 0.99375
+    },
+    {
+      "seed": 53,
+      "architecture": "mlp",
+      "split": "long",
+      "budget_proxy": 100639360,
+      "spent_proxy": 100616256,
+      "epochs": 13,
+      "unique_training_observations": 1493,
+      "training_sha256": "f55ebc189913a2cb842acb0df2747af3443a4210bfe7aa069d538c05a55f14f1",
+      "training_seconds": 0.6411996999995608,
+      "baseline": {
+        "accuracy": 0.15625,
+        "correct": 25,
+        "n": 160,
+        "single_task_ms": 0.09482937500706612,
+        "work_proxy_per_task": 1728,
+        "first_failures": [
+          {
+            "target_ops": [
+              "min",
+              "add",
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              4,
+              3,
+              1,
+              5
+            ],
+            "expected": 5,
+            "actual": 4
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add",
+              "add",
+              "min"
+            ],
+            "operands": [
+              7,
+              2,
+              5,
+              6,
+              6
+            ],
+            "expected": 0,
+            "actual": 2
+          },
+          {
+            "target_ops": [
+              "min",
+              "min",
+              "xor",
+              "min"
+            ],
+            "operands": [
+              3,
+              5,
+              7,
+              0,
+              4
+            ],
+            "expected": 3,
+            "actual": 1
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 53,
+      "architecture": "mlp",
+      "split": "shift",
+      "budget_proxy": 100639360,
+      "spent_proxy": 100616256,
+      "epochs": 13,
+      "unique_training_observations": 1493,
+      "training_sha256": "f55ebc189913a2cb842acb0df2747af3443a4210bfe7aa069d538c05a55f14f1",
+      "training_seconds": 0.6411996999995608,
+      "baseline": {
+        "accuracy": 0.23125,
+        "correct": 37,
+        "n": 160,
+        "single_task_ms": 0.09708812499411579,
+        "work_proxy_per_task": 1728,
+        "first_failures": [
+          {
+            "target_ops": [
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              6,
+              0
+            ],
+            "expected": 5,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add"
+            ],
+            "operands": [
+              2,
+              1,
+              3
+            ],
+            "expected": 6,
+            "actual": 3
+          },
+          {
+            "target_ops": [
+              "max",
+              "xor"
+            ],
+            "operands": [
+              0,
+              6,
+              0
+            ],
+            "expected": 6,
+            "actual": 2
+          }
+        ]
+      },
+      "hybrid_accuracy": 0.35625
+    },
+    {
+      "seed": 53,
+      "architecture": "gru",
+      "split": "composition",
+      "budget_proxy": 100639360,
+      "spent_proxy": 100593090,
+      "epochs": 3,
+      "unique_training_observations": 1398,
+      "training_sha256": "d3fa17d773745caac162de5ae7e45c677339ede109052c5f52cb363af1173319",
+      "training_seconds": 0.40299339999910444,
+      "baseline": {
+        "accuracy": 0.19375,
+        "correct": 31,
+        "n": 160,
+        "single_task_ms": 0.6234918749896678,
+        "work_proxy_per_task": 7995,
+        "first_failures": [
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              6,
+              2,
+              1
+            ],
+            "expected": 4,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "max",
+              "add"
+            ],
+            "operands": [
+              0,
+              2,
+              3
+            ],
+            "expected": 5,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "min",
+              "max"
+            ],
+            "operands": [
+              3,
+              4,
+              1
+            ],
+            "expected": 3,
+            "actual": 0
+          }
+        ]
+      },
+      "hybrid_accuracy": 0.99375
+    },
+    {
+      "seed": 53,
+      "architecture": "gru",
+      "split": "long",
+      "budget_proxy": 100639360,
+      "spent_proxy": 100593090,
+      "epochs": 3,
+      "unique_training_observations": 1398,
+      "training_sha256": "d3fa17d773745caac162de5ae7e45c677339ede109052c5f52cb363af1173319",
+      "training_seconds": 0.40299339999910444,
+      "baseline": {
+        "accuracy": 0.2,
+        "correct": 32,
+        "n": 160,
+        "single_task_ms": 0.6454431249949266,
+        "work_proxy_per_task": 7995,
+        "first_failures": [
+          {
+            "target_ops": [
+              "min",
+              "add",
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              4,
+              3,
+              1,
+              5
+            ],
+            "expected": 5,
+            "actual": 6
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add",
+              "add",
+              "min"
+            ],
+            "operands": [
+              7,
+              2,
+              5,
+              6,
+              6
+            ],
+            "expected": 0,
+            "actual": 1
+          },
+          {
+            "target_ops": [
+              "min",
+              "min",
+              "xor",
+              "min"
+            ],
+            "operands": [
+              3,
+              5,
+              7,
+              0,
+              4
+            ],
+            "expected": 3,
+            "actual": 0
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 53,
+      "architecture": "gru",
+      "split": "shift",
+      "budget_proxy": 100639360,
+      "spent_proxy": 100593090,
+      "epochs": 3,
+      "unique_training_observations": 1398,
+      "training_sha256": "d3fa17d773745caac162de5ae7e45c677339ede109052c5f52cb363af1173319",
+      "training_seconds": 0.40299339999910444,
+      "baseline": {
+        "accuracy": 0.175,
+        "correct": 28,
+        "n": 160,
+        "single_task_ms": 0.6305606249952689,
+        "work_proxy_per_task": 7995,
+        "first_failures": [
+          {
+            "target_ops": [
+              "xor",
+              "add"
+            ],
+            "operands": [
+              2,
+              1,
+              3
+            ],
+            "expected": 6,
+            "actual": 1
+          },
+          {
+            "target_ops": [
+              "max",
+              "xor"
+            ],
+            "operands": [
+              0,
+              6,
+              0
+            ],
+            "expected": 6,
+            "actual": 2
+          },
+          {
+            "target_ops": [
+              "min",
+              "xor"
+            ],
+            "operands": [
+              7,
+              3,
+              4
+            ],
+            "expected": 7,
+            "actual": 5
+          }
+        ]
+      },
+      "hybrid_accuracy": 0.35625
+    },
+    {
+      "seed": 53,
+      "architecture": "transformer",
+      "split": "composition",
+      "budget_proxy": 100639360,
+      "spent_proxy": 100599840,
+      "epochs": 3,
+      "unique_training_observations": 1460,
+      "training_sha256": "8a40d0a6a6d61c83a1abaef68eec28dcc11952065b8b89691aa43c36760ba075",
+      "training_seconds": 0.5301817999970808,
+      "baseline": {
+        "accuracy": 0.18125,
+        "correct": 29,
+        "n": 160,
+        "single_task_ms": 0.7448693749893209,
+        "work_proxy_per_task": 7656,
+        "first_failures": [
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              4,
+              3,
+              1
+            ],
+            "expected": 7,
+            "actual": 4
+          },
+          {
+            "target_ops": [
+              "max",
+              "add"
+            ],
+            "operands": [
+              0,
+              2,
+              3
+            ],
+            "expected": 5,
+            "actual": 2
+          },
+          {
+            "target_ops": [
+              "min",
+              "max"
+            ],
+            "operands": [
+              2,
+              0,
+              0
+            ],
+            "expected": 0,
+            "actual": 2
+          }
+        ]
+      },
+      "hybrid_accuracy": 0.99375
+    },
+    {
+      "seed": 53,
+      "architecture": "transformer",
+      "split": "long",
+      "budget_proxy": 100639360,
+      "spent_proxy": 100599840,
+      "epochs": 3,
+      "unique_training_observations": 1460,
+      "training_sha256": "8a40d0a6a6d61c83a1abaef68eec28dcc11952065b8b89691aa43c36760ba075",
+      "training_seconds": 0.5301817999970808,
+      "baseline": {
+        "accuracy": 0.18125,
+        "correct": 29,
+        "n": 160,
+        "single_task_ms": 0.7305100000166931,
+        "work_proxy_per_task": 7656,
+        "first_failures": [
+          {
+            "target_ops": [
+              "min",
+              "add",
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              4,
+              3,
+              1,
+              5
+            ],
+            "expected": 5,
+            "actual": 4
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add",
+              "add",
+              "min"
+            ],
+            "operands": [
+              7,
+              2,
+              5,
+              6,
+              6
+            ],
+            "expected": 0,
+            "actual": 3
+          },
+          {
+            "target_ops": [
+              "min",
+              "min",
+              "xor",
+              "min"
+            ],
+            "operands": [
+              3,
+              5,
+              7,
+              0,
+              4
+            ],
+            "expected": 3,
+            "actual": 1
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 53,
+      "architecture": "transformer",
+      "split": "shift",
+      "budget_proxy": 100639360,
+      "spent_proxy": 100599840,
+      "epochs": 3,
+      "unique_training_observations": 1460,
+      "training_sha256": "8a40d0a6a6d61c83a1abaef68eec28dcc11952065b8b89691aa43c36760ba075",
+      "training_seconds": 0.5301817999970808,
+      "baseline": {
+        "accuracy": 0.1875,
+        "correct": 30,
+        "n": 160,
+        "single_task_ms": 0.695008125012464,
+        "work_proxy_per_task": 7656,
+        "first_failures": [
+          {
+            "target_ops": [
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              6,
+              0
+            ],
+            "expected": 5,
+            "actual": 3
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add"
+            ],
+            "operands": [
+              2,
+              1,
+              3
+            ],
+            "expected": 6,
+            "actual": 2
+          },
+          {
+            "target_ops": [
+              "max",
+              "xor"
+            ],
+            "operands": [
+              0,
+              6,
+              0
+            ],
+            "expected": 6,
+            "actual": 0
+          }
+        ]
+      },
+      "hybrid_accuracy": 0.35625
+    },
+    {
+      "seed": 79,
+      "architecture": "mlp",
+      "split": "composition",
+      "budget_proxy": 100210560,
+      "spent_proxy": 100144512,
+      "epochs": 13,
+      "unique_training_observations": 1486,
+      "training_sha256": "2336eca11af328c4dd4507bbc59c8f2b73c4019c412ce3172f599fbb6cc2b3c5",
+      "training_seconds": 0.621161300001404,
+      "baseline": {
+        "accuracy": 0.2125,
+        "correct": 34,
+        "n": 160,
+        "single_task_ms": 0.09218937498189916,
+        "work_proxy_per_task": 1728,
+        "first_failures": [
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              4,
+              3,
+              1
+            ],
+            "expected": 7,
+            "actual": 5
+          },
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              6,
+              2,
+              1
+            ],
+            "expected": 4,
+            "actual": 2
+          },
+          {
+            "target_ops": [
+              "max",
+              "add"
+            ],
+            "operands": [
+              0,
+              2,
+              3
+            ],
+            "expected": 5,
+            "actual": 2
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 79,
+      "architecture": "mlp",
+      "split": "long",
+      "budget_proxy": 100210560,
+      "spent_proxy": 100144512,
+      "epochs": 13,
+      "unique_training_observations": 1486,
+      "training_sha256": "2336eca11af328c4dd4507bbc59c8f2b73c4019c412ce3172f599fbb6cc2b3c5",
+      "training_seconds": 0.621161300001404,
+      "baseline": {
+        "accuracy": 0.10625,
+        "correct": 17,
+        "n": 160,
+        "single_task_ms": 0.11058562499783875,
+        "work_proxy_per_task": 1728,
+        "first_failures": [
+          {
+            "target_ops": [
+              "min",
+              "add",
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              4,
+              3,
+              1,
+              5
+            ],
+            "expected": 5,
+            "actual": 2
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add",
+              "add",
+              "min"
+            ],
+            "operands": [
+              7,
+              2,
+              5,
+              6,
+              6
+            ],
+            "expected": 0,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "max",
+              "max",
+              "add",
+              "max"
+            ],
+            "operands": [
+              6,
+              4,
+              5,
+              4,
+              4
+            ],
+            "expected": 4,
+            "actual": 6
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 79,
+      "architecture": "mlp",
+      "split": "shift",
+      "budget_proxy": 100210560,
+      "spent_proxy": 100144512,
+      "epochs": 13,
+      "unique_training_observations": 1486,
+      "training_sha256": "2336eca11af328c4dd4507bbc59c8f2b73c4019c412ce3172f599fbb6cc2b3c5",
+      "training_seconds": 0.621161300001404,
+      "baseline": {
+        "accuracy": 0.20625,
+        "correct": 33,
+        "n": 160,
+        "single_task_ms": 0.09816937499635969,
+        "work_proxy_per_task": 1728,
+        "first_failures": [
+          {
+            "target_ops": [
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              6,
+              0
+            ],
+            "expected": 5,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add"
+            ],
+            "operands": [
+              2,
+              1,
+              3
+            ],
+            "expected": 6,
+            "actual": 3
+          },
+          {
+            "target_ops": [
+              "max",
+              "xor"
+            ],
+            "operands": [
+              0,
+              6,
+              0
+            ],
+            "expected": 6,
+            "actual": 0
+          }
+        ]
+      },
+      "hybrid_accuracy": 0.4
+    },
+    {
+      "seed": 79,
+      "architecture": "gru",
+      "split": "composition",
+      "budget_proxy": 100210560,
+      "spent_proxy": 100161360,
+      "epochs": 3,
+      "unique_training_observations": 1392,
+      "training_sha256": "97a27fb4699bd33c36ad1c971ccee09e300373905ee16e33b4bed5c5027f28a4",
+      "training_seconds": 0.41604300000108196,
+      "baseline": {
+        "accuracy": 0.1625,
+        "correct": 26,
+        "n": 160,
+        "single_task_ms": 0.6920175000004747,
+        "work_proxy_per_task": 7995,
+        "first_failures": [
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              6,
+              2,
+              1
+            ],
+            "expected": 4,
+            "actual": 6
+          },
+          {
+            "target_ops": [
+              "max",
+              "add"
+            ],
+            "operands": [
+              0,
+              2,
+              3
+            ],
+            "expected": 5,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "min",
+              "max"
+            ],
+            "operands": [
+              2,
+              0,
+              0
+            ],
+            "expected": 0,
+            "actual": 2
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 79,
+      "architecture": "gru",
+      "split": "long",
+      "budget_proxy": 100210560,
+      "spent_proxy": 100161360,
+      "epochs": 3,
+      "unique_training_observations": 1392,
+      "training_sha256": "97a27fb4699bd33c36ad1c971ccee09e300373905ee16e33b4bed5c5027f28a4",
+      "training_seconds": 0.41604300000108196,
+      "baseline": {
+        "accuracy": 0.13125,
+        "correct": 21,
+        "n": 160,
+        "single_task_ms": 0.640520000001743,
+        "work_proxy_per_task": 7995,
+        "first_failures": [
+          {
+            "target_ops": [
+              "min",
+              "add",
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              4,
+              3,
+              1,
+              5
+            ],
+            "expected": 5,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add",
+              "add",
+              "min"
+            ],
+            "operands": [
+              7,
+              2,
+              5,
+              6,
+              6
+            ],
+            "expected": 0,
+            "actual": 1
+          },
+          {
+            "target_ops": [
+              "min",
+              "min",
+              "xor",
+              "min"
+            ],
+            "operands": [
+              3,
+              5,
+              7,
+              0,
+              4
+            ],
+            "expected": 3,
+            "actual": 1
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 79,
+      "architecture": "gru",
+      "split": "shift",
+      "budget_proxy": 100210560,
+      "spent_proxy": 100161360,
+      "epochs": 3,
+      "unique_training_observations": 1392,
+      "training_sha256": "97a27fb4699bd33c36ad1c971ccee09e300373905ee16e33b4bed5c5027f28a4",
+      "training_seconds": 0.41604300000108196,
+      "baseline": {
+        "accuracy": 0.11875,
+        "correct": 19,
+        "n": 160,
+        "single_task_ms": 0.6524200000058045,
+        "work_proxy_per_task": 7995,
+        "first_failures": [
+          {
+            "target_ops": [
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              6,
+              0
+            ],
+            "expected": 5,
+            "actual": 4
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add"
+            ],
+            "operands": [
+              2,
+              1,
+              3
+            ],
+            "expected": 6,
+            "actual": 2
+          },
+          {
+            "target_ops": [
+              "max",
+              "xor"
+            ],
+            "operands": [
+              0,
+              6,
+              0
+            ],
+            "expected": 6,
+            "actual": 3
+          }
+        ]
+      },
+      "hybrid_accuracy": 0.4
+    },
+    {
+      "seed": 79,
+      "architecture": "transformer",
+      "split": "composition",
+      "budget_proxy": 100210560,
+      "spent_proxy": 100186416,
+      "epochs": 3,
+      "unique_training_observations": 1454,
+      "training_sha256": "04e5ab9d88e16c80f482290bb54aeb4c1a30c09572ee9eb2778a7c2bb2307eee",
+      "training_seconds": 0.5594290999979421,
+      "baseline": {
+        "accuracy": 0.18125,
+        "correct": 29,
+        "n": 160,
+        "single_task_ms": 0.7798406250003609,
+        "work_proxy_per_task": 7656,
+        "first_failures": [
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              4,
+              3,
+              1
+            ],
+            "expected": 7,
+            "actual": 4
+          },
+          {
+            "target_ops": [
+              "xor",
+              "max"
+            ],
+            "operands": [
+              6,
+              2,
+              1
+            ],
+            "expected": 4,
+            "actual": 6
+          },
+          {
+            "target_ops": [
+              "max",
+              "add"
+            ],
+            "operands": [
+              0,
+              2,
+              3
+            ],
+            "expected": 5,
+            "actual": 6
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 79,
+      "architecture": "transformer",
+      "split": "long",
+      "budget_proxy": 100210560,
+      "spent_proxy": 100186416,
+      "epochs": 3,
+      "unique_training_observations": 1454,
+      "training_sha256": "04e5ab9d88e16c80f482290bb54aeb4c1a30c09572ee9eb2778a7c2bb2307eee",
+      "training_seconds": 0.5594290999979421,
+      "baseline": {
+        "accuracy": 0.175,
+        "correct": 28,
+        "n": 160,
+        "single_task_ms": 0.7611487500071235,
+        "work_proxy_per_task": 7656,
+        "first_failures": [
+          {
+            "target_ops": [
+              "min",
+              "add",
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              4,
+              3,
+              1,
+              5
+            ],
+            "expected": 5,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add",
+              "add",
+              "min"
+            ],
+            "operands": [
+              7,
+              2,
+              5,
+              6,
+              6
+            ],
+            "expected": 0,
+            "actual": 2
+          },
+          {
+            "target_ops": [
+              "min",
+              "min",
+              "xor",
+              "min"
+            ],
+            "operands": [
+              3,
+              5,
+              7,
+              0,
+              4
+            ],
+            "expected": 3,
+            "actual": 1
+          }
+        ]
+      },
+      "hybrid_accuracy": 1.0
+    },
+    {
+      "seed": 79,
+      "architecture": "transformer",
+      "split": "shift",
+      "budget_proxy": 100210560,
+      "spent_proxy": 100186416,
+      "epochs": 3,
+      "unique_training_observations": 1454,
+      "training_sha256": "04e5ab9d88e16c80f482290bb54aeb4c1a30c09572ee9eb2778a7c2bb2307eee",
+      "training_seconds": 0.5594290999979421,
+      "baseline": {
+        "accuracy": 0.14375,
+        "correct": 23,
+        "n": 160,
+        "single_task_ms": 0.7514256250033213,
+        "work_proxy_per_task": 7656,
+        "first_failures": [
+          {
+            "target_ops": [
+              "add",
+              "max"
+            ],
+            "operands": [
+              7,
+              6,
+              0
+            ],
+            "expected": 5,
+            "actual": 7
+          },
+          {
+            "target_ops": [
+              "xor",
+              "add"
+            ],
+            "operands": [
+              2,
+              1,
+              3
+            ],
+            "expected": 6,
+            "actual": 2
+          },
+          {
+            "target_ops": [
+              "max",
+              "xor"
+            ],
+            "operands": [
+              0,
+              6,
+              0
+            ],
+            "expected": 6,
+            "actual": 4
+          }
+        ]
+      },
+      "hybrid_accuracy": 0.4
+    }
+  ],
+  "contrasts": [
+    {
+      "architecture": "mlp",
+      "split": "composition",
+      "paired_difference": {
+        "mean": 0.7825,
+        "sd": 0.02355180460177095,
+        "ci95": [
+          0.7532612602870781,
+          0.8117387397129219
+        ],
+        "n": 5
+      }
+    },
+    {
+      "architecture": "mlp",
+      "split": "long",
+      "paired_difference": {
+        "mean": 0.85875,
+        "sd": 0.02053959590644375,
+        "ci95": [
+          0.833250811777627,
+          0.884249188222373
+        ],
+        "n": 5
+      }
+    },
+    {
+      "architecture": "mlp",
+      "split": "shift",
+      "paired_difference": {
+        "mean": 0.16625,
+        "sd": 0.03992179855667827,
+        "ci95": [
+          0.11668848670591264,
+          0.21581151329408738
+        ],
+        "n": 5
+      }
+    },
+    {
+      "architecture": "gru",
+      "split": "composition",
+      "paired_difference": {
+        "mean": 0.82125,
+        "sd": 0.014388580541526672,
+        "ci95": [
+          0.8033870817053876,
+          0.8391129182946124
+        ],
+        "n": 5
+      }
+    },
+    {
+      "architecture": "gru",
+      "split": "long",
+      "paired_difference": {
+        "mean": 0.78,
+        "sd": 0.06177706896575787,
+        "ci95": [
+          0.7033059347146078,
+          0.8566940652853923
+        ],
+        "n": 5
+      }
+    },
+    {
+      "architecture": "gru",
+      "split": "shift",
+      "paired_difference": {
+        "mean": 0.22374999999999998,
+        "sd": 0.06471089552772391,
+        "ci95": [
+          0.14341369189463582,
+          0.30408630810536413
+        ],
+        "n": 5
+      }
+    },
+    {
+      "architecture": "transformer",
+      "split": "composition",
+      "paired_difference": {
+        "mean": 0.8225,
+        "sd": 0.01800607536360991,
+        "ci95": [
+          0.800146088709132,
+          0.8448539112908681
+        ],
+        "n": 5
+      }
+    },
+    {
+      "architecture": "transformer",
+      "split": "long",
+      "paired_difference": {
+        "mean": 0.83625,
+        "sd": 0.021378289220608856,
+        "ci95": [
+          0.8097096034317496,
+          0.8627903965682505
+        ],
+        "n": 5
+      }
+    },
+    {
+      "architecture": "transformer",
+      "split": "shift",
+      "paired_difference": {
+        "mean": 0.21625,
+        "sd": 0.03496650182674842,
+        "ci95": [
+          0.17284031386890708,
+          0.2596596861310929
+        ],
+        "n": 5
+      }
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "source": "https://raw.githubusercontent.com/kai9987kai/supermix-dataproject/950ad8ee3dc1b824007f10dd25bfd606d364cbe1/data/lexical-hard/",
+  "splits": {
+    "train": "f05bdd86a229d40bfa13df07d666c64ed9dc1c41119cb95c78639961ad6daa6f",
+    "validation": "b61ebc71ff24cdffcf63d16cd9dde57cd7425e400eb299dfc9f6cd0ced49e745",
+    "test": "f81c42dfa434ad1339aef1e0a96bf2712f310a9c4f588d8c68c3126ce0678655"
+  },
+  "license": "LicenseRef-Princeton-WordNet-3.0",
+  "license_bytes": 1625,
+  "scope": "learned character hashes, exact group disjointness, no lexical model weights redistributed",
+  "runs": [
+    {
+      "seed": 11,
+      "training_seconds": 3.7140044000007038,
+      "training_examples": 70400,
+      "fp32_parameter_bytes": 24724,
+      "scores": {
+        "validation/synonym": {
+          "n": 1100,
+          "accuracy": 0.27909091114997864
+        },
+        "validation/broader_category": {
+          "n": 581,
+          "accuracy": 0.34251290559768677
+        },
+        "test/synonym": {
+          "n": 1100,
+          "accuracy": 0.2881818115711212
+        },
+        "test/broader_category": {
+          "n": 560,
+          "accuracy": 0.34464284777641296
+        }
+      }
+    },
+    {
+      "seed": 23,
+      "training_seconds": 3.6496714999993856,
+      "training_examples": 70400,
+      "fp32_parameter_bytes": 24724,
+      "scores": {
+        "validation/synonym": {
+          "n": 1100,
+          "accuracy": 0.25999999046325684
+        },
+        "validation/broader_category": {
+          "n": 581,
+          "accuracy": 0.32185885310173035
+        },
+        "test/synonym": {
+          "n": 1100,
+          "accuracy": 0.2781818211078644
+        },
+        "test/broader_category": {
+          "n": 560,
+          "accuracy": 0.32499998807907104
+        }
+      }
+    },
+    {
+      "seed": 37,
+      "training_seconds": 3.601469300003373,
+      "training_examples": 70400,
+      "fp32_parameter_bytes": 24724,
+      "scores": {
+        "validation/synonym": {
+          "n": 1100,
+          "accuracy": 0.2754545509815216
+        },
+        "validation/broader_category": {
+          "n": 581,
+          "accuracy": 0.32702237367630005
+        },
+        "test/synonym": {
+          "n": 1100,
+          "accuracy": 0.26818183064460754
+        },
+        "test/broader_category": {
+          "n": 560,
+          "accuracy": 0.3232142925262451
+        }
+      }
+    },
+    {
+      "seed": 53,
+      "training_seconds": 3.629525000000285,
+      "training_examples": 70400,
+      "fp32_parameter_bytes": 24724,
+      "scores": {
+        "validation/synonym": {
+          "n": 1100,
+          "accuracy": 0.27636364102363586
+        },
+        "validation/broader_category": {
+          "n": 581,
+          "accuracy": 0.37177279591560364
+        },
+        "test/synonym": {
+          "n": 1100,
+          "accuracy": 0.2627272605895996
+        },
+        "test/broader_category": {
+          "n": 560,
+          "accuracy": 0.3303571343421936
+        }
+      }
+    },
+    {
+      "seed": 79,
+      "training_seconds": 3.613744400001451,
+      "training_examples": 70400,
+      "fp32_parameter_bytes": 24724,
+      "scores": {
+        "validation/synonym": {
+          "n": 1100,
+          "accuracy": 0.2690909206867218
+        },
+        "validation/broader_category": {
+          "n": 581,
+          "accuracy": 0.32185885310173035
+        },
+        "test/synonym": {
+          "n": 1100,
+          "accuracy": 0.27272728085517883
+        },
+        "test/broader_category": {
+          "n": 560,
+          "accuracy": 0.31607142090797424
+        }
+      }
+    }
+  ],
+  "mean": {
+    "validation/synonym": 0.27200000286102294,
+    "validation/broader_category": 0.3370051562786102,
+    "test/synonym": 0.2740000009536743,
+    "test/broader_category": 0.3278571367263794
+  }
+}

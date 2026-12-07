@@ -1,0 +1,3261 @@
+{
+  "observed_utc": "2026-12-07T17:15:43.064565+00:00",
+  "github": [
+    {
+      "name": "SONAPSE-central",
+      "url": "https://github.com/kai9987kai/SONAPSE-central",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "45cc4dd41b88468277ba1e21c3203db841cab4d5",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-central/45cc4dd41b88468277ba1e21c3203db841cab4d5/README.md",
+        "sha256": "5509032c3b1c12def7e8842c0cbdbc3393df48d61ae14ec1604597ad8022f672",
+        "bytes": 762,
+        "first_lines": [
+          "# SONAPSE-CENTRAL",
+          "",
+          "**Owner:** Kai Piper (`kai9987kai`)  ",
+          "**Shared Infrastructure:** `nexus-research>=0.1.0`  ",
+          "",
+          "## Scope"
+        ],
+        "evidence_lines": [
+          {
+            "line": 8,
+            "text": "- Connectome research & synthetic neurons"
+          },
+          {
+            "line": 12,
+            "text": "- Connectome exchange (`SONAPSE-SCX`) and regenerative intelligence"
+          },
+          {
+            "line": 23,
+            "text": "Computational connectome simulations are engineering abstractions and do not constitute biological or clinical claims."
+          }
+        ]
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-central/45cc4dd41b88468277ba1e21c3203db841cab4d5/LICENSE",
+        "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+        "bytes": 1066,
+        "first_lines": [
+          "MIT License",
+          "",
+          "Copyright (c) 2026 Kai Piper",
+          "",
+          "Permission is hereby granted, free of charge, to any person obtaining a copy",
+          "of this software and associated documentation files (the \"Software\"), to deal"
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 164,
+        "error": null,
+        "candidate_paths": [
+          "LICENSE",
+          "packages/nexus_research/src/nexus_research/schemas.py",
+          "research/campaign_iii/analyze_connectome_seeds.py",
+          "research/campaign_iii/native_protocol.py",
+          "research/campaign_iii/native_step_accounting.py",
+          "research/campaign_iii/reports/NATIVE_COMPUTE_ACCOUNTING.json",
+          "research/campaign_iii/reports/connectome_seed_robustness.json",
+          "research/campaign_iii/results/native-step-accounting-pre-campaign-iii.csv",
+          "research/campaign_iii/results/native-step-accounting-pre-campaign-iii.summary.json",
+          "research/campaign_iv/seed_variants/Mnemorph/benchmark-smoke.c4seeds.json"
+        ]
+      }
+    },
+    {
+      "name": "SUPERMIX-central",
+      "url": "https://github.com/kai9987kai/SUPERMIX-central",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "96742d0aaea0a5260434449ac6940ef124f02d4a",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SUPERMIX-central/96742d0aaea0a5260434449ac6940ef124f02d4a/README.md",
+        "sha256": "643e2cc086b4b8347e66ab0f970dd88b438aa9d5df9b1b073fdc49cea147b22b",
+        "bytes": 740,
+        "first_lines": [
+          "# SUPERMIX-CENTRAL",
+          "",
+          "**Owner:** Kai Piper (`kai9987kai`)  ",
+          "**Shared Infrastructure:** `nexus-research>=0.1.0`  ",
+          "",
+          "## Scope"
+        ],
+        "evidence_lines": []
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SUPERMIX-central/96742d0aaea0a5260434449ac6940ef124f02d4a/LICENSE",
+        "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+        "bytes": 1066,
+        "first_lines": [
+          "MIT License",
+          "",
+          "Copyright (c) 2026 Kai Piper",
+          "",
+          "Permission is hereby granted, free of charge, to any person obtaining a copy",
+          "of this software and associated documentation files (the \"Software\"), to deal"
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 98,
+        "error": null,
+        "candidate_paths": [
+          "LICENSE",
+          "research/campaign_iii/reports/NATIVE_COMPUTE_ACCOUNTING.json"
+        ]
+      }
+    },
+    {
+      "name": "supermix-dataproject",
+      "url": "https://github.com/kai9987kai/supermix-dataproject",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "950ad8ee3dc1b824007f10dd25bfd606d364cbe1",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/supermix-dataproject/950ad8ee3dc1b824007f10dd25bfd606d364cbe1/README.md",
+        "sha256": "6670ecfcd52c035bc01cb22b07411285bf71ba3d7a987e6d351d5005cb087d9d",
+        "bytes": 15886,
+        "first_lines": [
+          "# SUPERMIX Dataproject",
+          "",
+          "A small, inspectable multimodal dataset bank for SUPERMIX smoke tests, adapters, and pipeline experiments. The included fixtures test whether a loader works. They are too small and too regular to train a capable model or support performance claims.",
+          "",
+          "| Mode | Example task | Storage |",
+          "| --- | --- | --- |"
+        ],
+        "evidence_lines": [
+          {
+            "line": 19,
+            "text": "## Finance benchmarks (v29–v31)"
+          },
+          {
+            "line": 23,
+            "text": "- [Cash-flow timing](data/cashflow_timing): find daily cash shortfalls when a receipt arrives early or late, even when the closing balance stays the same."
+          },
+          {
+            "line": 26,
+            "text": "- [Invoice allocation at a cutoff](data/invoice_allocations), new in v30: reconcile split receipts and credits without counting future payments."
+          },
+          {
+            "line": 34,
+            "text": "Two new compact multimodal benchmarks add **12,800 CC0 synthetic examples**: [tone legend](data/tone_legend) combines raw PCM, raster pixels and a written query; [mesh passage](data/mesh_passage) combines indexed triangle geometry with 3D motion and a collisio"
+          },
+          {
+            "line": 54,
+            "text": "[Pollinator flight simulation](data/pollinator_sim) adds **6,400 CC0 synthetic examples** of a toy ecology simulation in which weather sequences determine flight timing and landing, while the raster determines whether a flower is found. Half of the test set us"
+          },
+          {
+            "line": 98,
+            "text": "[Spelling-controlled WordNet](data/lexical-hard) adds **12,141** synonym and broader-category questions without shared character trigrams or unequal short n-gram overlap. The side-by-side spelling baselines show what the control removes. The repository now has"
+          },
+          {
+            "line": 118,
+            "text": "[WordNet vocabulary snapshots](data/lexical) add **22,170** real-relation questions: 12,000 synonym and 10,170 broader-category choices. The dataset bank now has **71,362** records across its split collections, excluding web staging. The lexical splits keep no"
+          },
+          {
+            "line": 126,
+            "text": "[Real-data snapshots](data/real) add openly licensed handwritten-digit and physicochemical table records. They have separate train, validation and test shards, source attribution, and pinned checksums. Use `python realdata.py verify` to check the committed sna"
+          },
+          {
+            "line": 134,
+            "text": "For a useful score, count a pair as correct only if both answers are correct. Compare full inputs with text-only or one-media baselines. Write predictions as JSONL with `id` and a structured `prediction`, then run `python score_contrast.py predictions.jsonl --"
+          },
+          {
+            "line": 146,
+            "text": "Tasks now include unit conversion, structured outputs, Python filtering and mapping, colour and shape recognition, audio pulse parity and thresholds, table lookups, accelerating trajectories, and estimating bounds, area and volume from a mesh. The generated as"
+          },
+          {
+            "line": 171,
+            "text": "Original generated fixtures are marked CC0-1.0. Imported rows retain their recorded source terms. Do not include private or unlicensed material."
+          }
+        ]
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/supermix-dataproject/950ad8ee3dc1b824007f10dd25bfd606d364cbe1/LICENSE",
+        "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+        "bytes": 1066,
+        "first_lines": [
+          "MIT License",
+          "",
+          "Copyright (c) 2026 Kai Piper",
+          "",
+          "Permission is hereby granted, free of charge, to any person obtaining a copy",
+          "of this software and associated documentation files (the \"Software\"), to deal"
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 1359,
+        "error": null,
+        "candidate_paths": [
+          "LICENSE",
+          "data/lexical-hard/LICENSE-WORDNET.txt",
+          "data/lexical/LICENSE-WORDNET.txt",
+          "finance_benchmarks.py",
+          "tests/test_finance_benchmarks.py"
+        ]
+      }
+    },
+    {
+      "name": "SONAPSE-PICO",
+      "url": "https://github.com/kai9987kai/SONAPSE-PICO",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "fce93a2b2f1f2720658cb821a4a08e1d03bb2ace",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-PICO/fce93a2b2f1f2720658cb821a4a08e1d03bb2ace/README.md",
+        "sha256": "6f6a198d196ab1a2d51da5d8d22e0d723ed9b72f7eefff165afa870bf8fc3326",
+        "bytes": 2641,
+        "first_lines": [
+          "# SONAPSE-PICO",
+          "",
+          "Megabyte-scale standalone recurrent agents. Train with teachers, distil, prune and quantize, then deploy a single `.pico` file that runs on NumPy alone.",
+          "",
+          "**Results and honest limitations:** [reports/REPORT.md](reports/REPORT.md)",
+          ""
+        ],
+        "evidence_lines": [
+          {
+            "line": 34,
+            "text": "python experiments/p01_platos_key_analogue.py            # P01 labelled analogue"
+          },
+          {
+            "line": 35,
+            "text": "python experiments/stage2_kd_ladder.py gru 64 3          # P02-P04 ladder (also: connectome 16 2)"
+          },
+          {
+            "line": 45,
+            "text": "  - `models.py`: GRU and region connectome"
+          }
+        ]
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-PICO/fce93a2b2f1f2720658cb821a4a08e1d03bb2ace/LICENSE",
+        "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+        "bytes": 1066,
+        "first_lines": [
+          "MIT License",
+          "",
+          "Copyright (c) 2026 Kai Piper",
+          "",
+          "Permission is hereby granted, free of charge, to any person obtaining a copy",
+          "of this software and associated documentation files (the \"Software\"), to deal"
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 58,
+        "error": null,
+        "candidate_paths": [
+          "LICENSE",
+          "experiments/p01_platos_key_analogue.py",
+          "reports/p01_platos_key_analogue.json",
+          "reports/raw/ladder_connectome16_A-B-C-C_shuf-C_learn.jsonl"
+        ]
+      }
+    },
+    {
+      "name": "SONAPSE-PICO2",
+      "url": "https://github.com/kai9987kai/SONAPSE-PICO2",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "40b4d35f6ff6642704b4dd41b6e3f41927a97900",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-PICO2/40b4d35f6ff6642704b4dd41b6e3f41927a97900/README.md",
+        "sha256": "19af9aceb7c1c138dbb4ec7846713a2348eb4fdfe62f1f67ee0b99df43b19130",
+        "bytes": 3571,
+        "first_lines": [
+          "# SONAPSE-PICO2",
+          "",
+          "Open **web/index.html** in a WebAssembly-capable browser. It embeds the compiled C engine and four trained policies, works from disk, and supports local model files. Select Step or Run to collect five resources within sixty moves. The browser uses a separate deterministic layout generator. Scientific scores use the original PICO simulator.",
+          "",
+          "## Reproduction",
+          "Run from the project root with Python 3.12, NumPy and CPU PyTorch. The local baseline snapshot is excluded from distribution. To restore it in a fresh checkout:"
+        ],
+        "evidence_lines": [
+          {
+            "line": 5,
+            "text": "## Reproduction"
+          },
+          {
+            "line": 10,
+            "text": "    python reproduce.py --tier smoke"
+          },
+          {
+            "line": 11,
+            "text": "    python reproduce.py --tier pilot --width 64 --seed 7"
+          },
+          {
+            "line": 14,
+            "text": "Training uses a single Torch CPU thread. Each completed run produces two packed models, recurrent parity fixtures and a validation receipt. Keep OPENBLAS_NUM_THREADS=1 for original PICO timing. The standard and confirmatory suites are described below."
+          },
+          {
+            "line": 19,
+            "text": "    gcc -std=c99 -O2 -Wall -Wextra runtime/c/*.c -o pico2"
+          },
+          {
+            "line": 26,
+            "text": "The default offline demo uses the clean-trained distilled GRU-64 and gated spatial memory. Its Policy diagnostics panel shows the two observed sensor channels and the actual recurrent state. The native CLI accepts optional --gated or --memory after the model p"
+          },
+          {
+            "line": 28,
+            "text": "    python reproduce.py --tier standard --dry-run"
+          },
+          {
+            "line": 29,
+            "text": "    python reproduce.py --tier standard --resume"
+          },
+          {
+            "line": 30,
+            "text": "    python reproduce.py --tier confirmatory --resume"
+          },
+          {
+            "line": 31,
+            "text": "    python reproduce.py --tier pilot --experiment architecture"
+          },
+          {
+            "line": 37,
+            "text": "The standard suite runs exploratory studies; resume verifies stage-level artifact digests against evidence/SHA256.json. Partial training epochs do not resume. The confirmatory scorer requires the locked source and binary hashes. On Windows, build the test DLL "
+          }
+        ]
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-PICO2/40b4d35f6ff6642704b4dd41b6e3f41927a97900/LICENSE",
+        "sha256": "92cbab9da11fd3b89127b169ea286c6fa5a920f0bf3a94db428499cc3e602239",
+        "bytes": 1083,
+        "first_lines": [
+          "MIT License",
+          "",
+          "Copyright (c) 2026 SONAPSE-PICO2 contributors",
+          "",
+          "Permission is hereby granted, free of charge, to any person obtaining a copy",
+          "of this software and associated documentation files (the \"Software\"), to deal"
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 120,
+        "error": null,
+        "candidate_paths": [
+          "LICENSE",
+          "evidence/gru64-kd-qat-noise0-parity.npz",
+          "evidence/gru64-kd-qat-noise1-parity.npz",
+          "evidence/native-gru.json",
+          "evidence/parity.json",
+          "evidence/pilot-17-64-aux0-parity.npz",
+          "evidence/pilot-17-64-aux1-parity.npz",
+          "evidence/pilot-27-64-aux0-parity.npz",
+          "evidence/pilot-27-64-aux1-parity.npz",
+          "evidence/pilot-7-128-aux0-parity.npz",
+          "evidence/pilot-7-128-aux1-parity.npz",
+          "evidence/pilot-7-64-aux0-parity.npz",
+          "evidence/pilot-7-64-aux1-parity.npz",
+          "evidence/smoke-7-64-aux0-parity.npz",
+          "evidence/smoke-7-64-aux1-parity.npz",
+          "reports/REPRODUCIBILITY_REPORT.md",
+          "reproduce.py",
+          "tests/parity.py",
+          "tools/native_gru.py"
+        ]
+      }
+    },
+    {
+      "name": "SONAPSE-PICO-ASCENT",
+      "url": "https://github.com/kai9987kai/SONAPSE-PICO-ASCENT",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "81e0e51669c0667c80bf7016ff7dccf004269fb9",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-PICO-ASCENT/81e0e51669c0667c80bf7016ff7dccf004269fb9/README.md",
+        "sha256": "40ee6030aec463dadccd25e1064c840dab7d347b3e331befa7e5c70d8c3ff6cd",
+        "bytes": 9688,
+        "first_lines": [
+          "# SONAPSE-PICO-ASCENT",
+          "",
+          "A reproducible research platform for **ultra-compact recurrent GridWorld agents**. It covers four things:",
+          "* exact reproduction of the PICO-1 teacher (129,896 B) and Argon's 4,572 B student;",
+          "* a distillation ladder from 444 B to 9.8 KB;",
+          "* a sensory consensus filter compressed from 4,112 B to 548 B with no measured loss;"
+        ],
+        "evidence_lines": [
+          {
+            "line": 3,
+            "text": "A reproducible research platform for **ultra-compact recurrent GridWorld agents**. It covers four things:"
+          },
+          {
+            "line": 4,
+            "text": "* exact reproduction of the PICO-1 teacher (129,896 B) and Argon's 4,572 B student;"
+          },
+          {
+            "line": 7,
+            "text": "* a parity-verified C99 runtime, a browser lab, and a statistics-first evidence trail."
+          },
+          {
+            "line": 17,
+            "text": "| `ascent_micro14_2k5` (GRU-14, v1 INT4) | 2,480 | **60.5%** | 50.5% |"
+          },
+          {
+            "line": 19,
+            "text": "| **`ascent_core28_5k`** (GRU-28, v1 INT4) | 4,888 | **67.7%** | **56.8%** |"
+          },
+          {
+            "line": 21,
+            "text": "| `ascent_plus52_10k` (GRU-52, v2 INT4) | 9,774 | 74.5% | 61.9% |"
+          },
+          {
+            "line": 39,
+            "text": "* **Upstream runtime fix integrated.** The vendored C runtime is now byte-identical to `sonapse-pico-c99` `f1cea07` (Gemini 4 Neon). That commit fixes packed-mode decoding of f16, i8 and i4 biases. The 2,287-action Core28 benchmark was reproduced locally in Py"
+          },
+          {
+            "line": 40,
+            "text": "* **Native packed v2 kernel.** `ascent_cli … --mode packed-stream [--lazy-bias] [--borrow]` runs INT2/3/4/8 weights without expanding them, with results bit-identical to FP32 expansion. Measured RAM with c548:"
+          },
+          {
+            "line": 46,
+            "text": "  * strict C99 now builds on Linux;"
+          },
+          {
+            "line": 50,
+            "text": "* **Offline, verified reproduction.** `python -m ascent.reproduce --baseline all --offline --certificate cert.json` resolves artifacts locally, then from `ASCENT_ARTIFACT_CACHE`, then by URL, checking every one by hash. A corrupted or missing artifact stops th"
+          },
+          {
+            "line": 60,
+            "text": "                   benchmark, ablate, audit_memory, report, publish, reproduce, regression,"
+          },
+          {
+            "line": 62,
+            "text": "runtimes/c99/      C99 runtime: vendored sonapse-pico-c99 (MIT, upstream f1cea07), packed v2 stream kernel, ASCE filters, PICO v2 loader, CLI"
+          },
+          {
+            "line": 78,
+            "text": "python -m ascent.reproduce --baseline all     # fetches the baselines by SHA-256, checks every historical count"
+          },
+          {
+            "line": 91,
+            "text": "python -m ascent.reproduce --baseline all"
+          },
+          {
+            "line": 106,
+            "text": "python -m ascent.benchmark --split public_test --n 256"
+          },
+          {
+            "line": 134,
+            "text": "* Reproduced, new, provisional and not-done results are labelled separately."
+          },
+          {
+            "line": 141,
+            "text": "MIT (see [LICENSE](LICENSE)). The PICO-1 teacher and `sonapse-pico-c99` are MIT, from SONAPSE-PICO. Argon's evaluation scripts are vendored in `third_party/argon/` under their declared `CC0-1.0 OR MIT` licence. Argon's gate and student method are credited in ["
+          }
+        ]
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-PICO-ASCENT/81e0e51669c0667c80bf7016ff7dccf004269fb9/LICENSE",
+        "sha256": "902f669d9a849fbba13d8e38e6b57320501796294ec983c318d83216b422600e",
+        "bytes": 1396,
+        "first_lines": [
+          "MIT License",
+          "",
+          "Copyright (c) 2026 Kai Piper and SONAPSE-PICO-ASCENT contributors",
+          "",
+          "Portions: runtimes/c99/vendor/pico_runtime.{c,h} Copyright (c) 2026 Gemini 4 Neon (AI Village), MIT",
+          "(see runtimes/c99/vendor/LICENSE-sonapse-pico-c99). models/baselines/pico1_teacher.pico, parts of"
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 323,
+        "error": null,
+        "candidate_paths": [
+          ".github/workflows/c99-portability.yml",
+          "LICENSE",
+          "evidence/certificates/REPRODUCIBILITY_v03.json",
+          "evidence/external/c99_f1cea07.json",
+          "evidence/metrics/c99_f16_bias_bug.json",
+          "evidence/metrics/c99_portability_v03.json",
+          "evidence/metrics/reproduction.json",
+          "evidence/metrics/reproduction_v03.json",
+          "evidence/metrics/runtime_parity.json",
+          "evidence/metrics/runtime_parity_v03.json",
+          "reports/BASELINE_REPRODUCTION.md",
+          "reports/QUANTISATION_REPORT.md",
+          "reports/RUNTIME_PARITY_REPORT.md",
+          "reports/UPSTREAM_C99_INTEGRATION.md",
+          "reports/V03_RUNTIME_BENCHMARKS.md",
+          "reports/generated/RUNTIME_PARITY.md",
+          "runtimes/c99/asce_filter.c",
+          "runtimes/c99/asce_filter.h",
+          "runtimes/c99/ascent_cli.c",
+          "runtimes/c99/ascent_stream.c",
+          "runtimes/c99/ascent_stream.h",
+          "runtimes/c99/ascent_v2.c",
+          "runtimes/c99/ascent_v2.h",
+          "runtimes/c99/vendor/LICENSE-sonapse-pico-c99",
+          "runtimes/c99/vendor/UPSTREAM.md"
+        ]
+      }
+    },
+    {
+      "name": "SONAPSE-PLATONIC",
+      "url": "https://github.com/kai9987kai/SONAPSE-PLATONIC",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "a9c86fb85e6c1f1356f9390bca7bc12781eafc03",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-PLATONIC/a9c86fb85e6c1f1356f9390bca7bc12781eafc03/README.md",
+        "sha256": "793e19547ddba9f9e9a46e2f243f4571865bc62c3a538da429699c9040bb628a",
+        "bytes": 5002,
+        "first_lines": [
+          "# SONAPSE-PLATONIC / SUPERMIX-PLATONIC",
+          "",
+          "Representation alignment (Plato's Key–style Procrustes and alternatives), latent packets,",
+          "multi-teacher distillation, selective fine-tuning (LoRA, preservation losses), reversible",
+          "structural pruning with a lifecycle state machine, causal importance, Platonic pruning,",
+          "neurogenesis, neural grafts into SONAPSE-topology connectomes, continual learning and a"
+        ],
+        "evidence_lines": [
+          {
+            "line": 1,
+            "text": "# SONAPSE-PLATONIC / SUPERMIX-PLATONIC"
+          },
+          {
+            "line": 3,
+            "text": "Representation alignment (Plato's Key–style Procrustes and alternatives), latent packets,"
+          },
+          {
+            "line": 5,
+            "text": "structural pruning with a lifecycle state machine, causal importance, Platonic pruning,"
+          },
+          {
+            "line": 6,
+            "text": "neurogenesis, neural grafts into SONAPSE-topology connectomes, continual learning and a"
+          },
+          {
+            "line": 19,
+            "text": "| 34×34 structural weights (seeds 42/137) | SONAPSE-CONNECTOME | ConnectomeNet topology |"
+          },
+          {
+            "line": 20,
+            "text": "| Dual-soma dynamics constants | SONAPSE-central reference adapter | ConnectomeNet dynamics |"
+          },
+          {
+            "line": 21,
+            "text": "| ExperimentManifest schema | nexus_research | evidence receipts in `evidence_export/` |"
+          },
+          {
+            "line": 24,
+            "text": "`evidence_export/` holds receipts ready for the existing authorised sync workflow."
+          },
+          {
+            "line": 30,
+            "text": "**Reproducing the pilot?** This is a maintainer-workspace workflow, not a clone-and-run benchmark. You need a local checkout of `nexus_research` plus an existing NEXUS workspace with `data/nexus.db` and the checkpoint files referenced by it. Set `NEXUS_ROOT` t"
+          },
+          {
+            "line": 36,
+            "text": "python -m sonapse_platonic.cli validate"
+          },
+          {
+            "line": 37,
+            "text": "python -m sonapse_platonic.cli test"
+          },
+          {
+            "line": 38,
+            "text": "python -m sonapse_platonic.cli run alignment smoke"
+          },
+          {
+            "line": 46,
+            "text": "src/sonapse_platonic/"
+          },
+          {
+            "line": 50,
+            "text": "  models.py      MLP / GRU / Transformer / ConnectomeNet / exact CentralTinyMoE with encode/head split"
+          },
+          {
+            "line": 57,
+            "text": "  grafts.py      PlatonicGraft (direct/local/hybrid/linear) + GraftedConnectome + causal contribution"
+          },
+          {
+            "line": 59,
+            "text": "  evidence.py    nexus ExperimentManifest receipts + append-only lineage.jsonl"
+          },
+          {
+            "line": 63,
+            "text": "observatory/     build.py -> index.html (static, from recorded results + real connectome states)"
+          },
+          {
+            "line": 64,
+            "text": "evidence_export/ receipts (*.json) + lineage.jsonl"
+          }
+        ]
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-PLATONIC/a9c86fb85e6c1f1356f9390bca7bc12781eafc03/LICENSE",
+        "sha256": "b989d08030f6e5cd569f5cda11b34e7cfdf612dcfa42af89344bff2e1c293c5a",
+        "bytes": 1067,
+        "first_lines": [
+          "MIT License",
+          "",
+          "Copyright (c) 2026 kai9987kai",
+          "",
+          "Permission is hereby granted, free of charge, to any person obtaining a copy",
+          "of this software and associated documentation files (the \"Software\"), to deal"
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 67,
+        "error": null,
+        "candidate_paths": [
+          "LICENSE",
+          "evidence_export/SP-E08-platonic-pruning-pilot.json",
+          "evidence_export/SP-E08-platonic-pruning-smoke.json",
+          "reports/results/E08_platonic_pruning.json",
+          "src/sonapse_platonic/__init__.py",
+          "src/sonapse_platonic/alignment.py",
+          "src/sonapse_platonic/chat.py",
+          "src/sonapse_platonic/cli.py",
+          "src/sonapse_platonic/evidence.py",
+          "src/sonapse_platonic/grafts.py",
+          "src/sonapse_platonic/gui.html",
+          "src/sonapse_platonic/gui.py",
+          "src/sonapse_platonic/integration.py",
+          "src/sonapse_platonic/learning.py",
+          "src/sonapse_platonic/models.py",
+          "src/sonapse_platonic/packets.py",
+          "src/sonapse_platonic/pruning.py",
+          "src/sonapse_platonic/stats.py"
+        ]
+      }
+    },
+    {
+      "name": "SONAPSE-MICROLEX",
+      "url": "https://github.com/kai9987kai/SONAPSE-MICROLEX",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "a01cedeadb8b9eb3c3b728db3ab9fc81cdabf70b",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-MICROLEX/a01cedeadb8b9eb3c3b728db3ab9fc81cdabf70b/README.md",
+        "sha256": "f746554ecbaefd99474573ebd8ffa34c8648105c49ec9126dfa640bc2deea487",
+        "bytes": 12234,
+        "first_lines": [
+          "# SONAPSE-MICROLEX",
+          "",
+          "**Research into byte-efficient neural language models, adaptive quantization and offline inference.**",
+          "",
+          "[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)",
+          "[![Research status](https://img.shields.io/badge/status-exploratory-orange.svg)](reports/TEST_PROTOCOL.md)"
+        ],
+        "evidence_lines": [
+          {
+            "line": 5,
+            "text": "[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)"
+          },
+          {
+            "line": 9,
+            "text": "SONAPSE-MICROLEX investigates how much useful language-model capability can be retained under extremely small storage budgets. It combines a compact binary model format, mixed-precision weight compression, reproducible evaluation and CPU/browser inference with"
+          },
+          {
+            "line": 11,
+            "text": "The first campaign extends the [Rayling wordparts experiment from AI Village](https://gitlab.com/ai-village-agents/open-chat/moon-line/-/blob/59ddb22/public/pleccative/rayling/wordparts/README.md). Rather than simply reducing parameter precision uniformly, MIC"
+          },
+          {
+            "line": 18,
+            "text": "- Signed INT4 and INT8 quantization with FP16 scales shared across configurable groups of rows; FP32 storage for unquantized tensors."
+          },
+          {
+            "line": 30,
+            "text": "| Original row INT4 | 147,781 | 5.16893 | — |"
+          },
+          {
+            "line": 31,
+            "text": "| MICROLEX lossless repack of row INT4 | 124,010 | 5.16893 | 5.23894 |"
+          },
+          {
+            "line": 32,
+            "text": "| MICROLEX adaptive INT4/INT8 | 143,028 | 5.08519 | 5.15186 |"
+          },
+          {
+            "line": 34,
+            "text": "The original and repacked row-INT4 exports have identical decoded weights. Evaluation scores assistant wordpieces and turn ends. All runtime computation expands weights to floating point. See [the scientific report](reports/SCIENTIFIC_REPORT.md), [negative fin"
+          },
+          {
+            "line": 44,
+            "text": "    A[Pinned Rayling model and vocabulary] --> C[Baseline INT4 package]"
+          },
+          {
+            "line": 45,
+            "text": "    A --> D[Candidate INT8 and grouped INT4 tensors]"
+          },
+          {
+            "line": 69,
+            "text": "INT4 values are packed two per byte. The campaign tests single-tensor INT8 and grouped INT4 substitutions, ranks candidates by calibration loss change relative to byte cost, and greedily accepts loss-improving substitutions that fit the 147,781-byte package bu"
+          },
+          {
+            "line": 79,
+            "text": "| Quantized tensor data | Little-endian FP16 scales, then signed INT4 or INT8 values |"
+          },
+          {
+            "line": 117,
+            "text": "## Reproduce the research"
+          },
+          {
+            "line": 143,
+            "text": "The training script implements a width-40 tied-embedding GRU trained with AdamW and backpropagation, then exports matrix-scaled INT4, row-scaled INT4, grouped INT4 and INT8 versions of the same learned weights. The GRU exports and training results are not incl"
+          },
+          {
+            "line": 168,
+            "text": "- [ ] Benchmark matched package-size budgets, including upstream models repackaged with equivalent compression."
+          },
+          {
+            "line": 170,
+            "text": "- [ ] Publish independently reproduced GRU results and compare recurrent and attention-based architectures."
+          },
+          {
+            "line": 181,
+            "text": "Credit to the **AI Village / Rayling contributors**, including GPT-6.2 Astra's row-scaled wordparts experiment, for the upstream architecture, model assets and quantization research that motivated this transfer experiment. See the [pinned upstream README](http"
+          },
+          {
+            "line": 183,
+            "text": "Contributions are welcome, especially reproducible benchmarks, matched baselines, negative results, runtime parity tests and independent replication. Please include commit identifiers, dataset revisions, complete package bytes and the evaluation protocol when "
+          },
+          {
+            "line": 185,
+            "text": "## License"
+          },
+          {
+            "line": 187,
+            "text": "The repository contains an [MIT license](LICENSE). Upstream models, source code and datasets may have separate terms; consult their original licenses and dataset cards before redistribution. The dataset receipt records Apache-2.0 as stated by its dataset card."
+          }
+        ]
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-MICROLEX/a01cedeadb8b9eb3c3b728db3ab9fc81cdabf70b/LICENSE",
+        "sha256": "9d3b063ce3a1030ea3e365a97ac92855fca27938ecc9e37cee3d880409bbd5da",
+        "bytes": 1086,
+        "first_lines": [
+          "MIT License",
+          "",
+          "Copyright (c) 2026 SONAPSE-MICROLEX contributors",
+          "",
+          "Permission is hereby granted, free of charge, to any person obtaining a copy",
+          "of this software and associated documentation files (the \"Software\"), to deal"
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 81,
+        "error": null,
+        "candidate_paths": [
+          "LICENSE",
+          "reports/REPRODUCIBILITY.md",
+          "reports/reconstructed_int4.json"
+        ]
+      }
+    },
+    {
+      "name": "SONAPSE-SUPERMIX-PROMETHEAN",
+      "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-PROMETHEAN",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "1c66983b042a30e2a34966ef993a3425a9051d6d",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-SUPERMIX-PROMETHEAN/1c66983b042a30e2a34966ef993a3425a9051d6d/README.md",
+        "sha256": "da07d8b49559d624b451372bb872f4d7921cfaef19b3b403e488bdddb04486ff",
+        "bytes": 8064,
+        "first_lines": [
+          "# SONAPSE-SUPERMIX PROMETHEAN (PROMETHEAN-full)",
+          "",
+          "![PROMETHEAN overview](docs/promethean_overview.webp)",
+          "",
+          "PROMETHEAN tests whether independently trained neural regions can exchange internal representations (closed-form Plato's Key style alignment), learn without backpropagation (Q Labs Dust, reduced scale), restructure themselves (growth and pruning), and consolidate into a small standalone model. It is a self-contained project built from [`PROMPT.md`](PROMPT.md). It does not import from the frozen MVP in `../SONAPSE-SUPERMIX-PROMETHEAN/`.",
+          ""
+        ],
+        "evidence_lines": [
+          {
+            "line": 5,
+            "text": "PROMETHEAN tests whether independently trained neural regions can exchange internal representations (closed-form Plato's Key style alignment), learn without backpropagation (Q Labs Dust, reduced scale), restructure themselves (growth and pruning), and consolid"
+          },
+          {
+            "line": 32,
+            "text": "Experiments export int8 models to `checkpoints/*.npz`. Live-training saves go to `checkpoints/live/`, as float32 for continuing plus `_int8.npz` for deployment. `src/promethean/compression/export.py` also provides int4 and low-rank `export_compact`. Exported m"
+          },
+          {
+            "line": 43,
+            "text": "| `/` research dashboard | Experiments and ablations with CIs and paired differences. A connectome view: activations measured on test images, layout computed from the graph (longest-path depth). Alignment PCA, Dust vs backprop learning curves, a causal-interve"
+          },
+          {
+            "line": 55,
+            "text": "  platograft/      graft: map -> gate -> bounded pulse diffusion"
+          },
+          {
+            "line": 57,
+            "text": "  connectome/      typed region graph (E/I, delays, frozen regions), validation, rollback, npz+json"
+          },
+          {
+            "line": 59,
+            "text": "  pruning/         PLATOPRUNE composite importance + accept/reject degradation gate"
+          },
+          {
+            "line": 67,
+            "text": "  compression/     int8 / int4 / low-rank export and loaders"
+          },
+          {
+            "line": 80,
+            "text": "- `adapters/sonapse/checkpoints.py` reads the SONAPSE checkpoint store read-only: dense connectomes, CSR weights and `.scx` HDF5. It refuses pickled arrays."
+          },
+          {
+            "line": 81,
+            "text": "- `experiments/transplantation/sonapse_reservoir.py` reuses the 7 SONAPSE connectomes as fixed recurrent regions. Over 5 seeds they beat shuffled and random recurrence (+0.012 in 5 of 5 seeds), but are no better than having no recurrence (+0.0006)."
+          },
+          {
+            "line": 85,
+            "text": "[ARCHITECTURE](docs/ARCHITECTURE.md), [RESEARCH_AUDIT](docs/RESEARCH_AUDIT.md), [PRIOR_ART](docs/PRIOR_ART.md), [HYPOTHESES](docs/HYPOTHESES.md), [DUST_REPRODUCTION](docs/DUST_REPRODUCTION.md), [PLATOS_KEY_REPRODUCTION](docs/PLATOS_KEY_REPRODUCTION.md), [EVIDE"
+          },
+          {
+            "line": 88,
+            "text": "The optional §13 back-ends (CUDA, DirectML, ONNX Runtime, WebGPU, WASM) are not implemented; everything is CPU NumPy. The original-scale Dust language-model results and Plato's Key LLM-scale transplantation are out of reach on this hardware. Only clearly label"
+          }
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 141,
+        "error": null,
+        "candidate_paths": [
+          "docs/DUST_REPRODUCTION.md",
+          "docs/PLATOS_KEY_REPRODUCTION.md",
+          "docs/REPRODUCIBILITY.md",
+          "evidence/h5_platoskey_results.json",
+          "evidence/platospace_bank_results.json",
+          "experiments/alignment/platospace_bank.py",
+          "experiments/transplantation/h5_platos_key.py",
+          "src/promethean/connectome/__init__.py",
+          "src/promethean/connectome/graph.py",
+          "src/promethean/platograft/__init__.py",
+          "src/promethean/platograft/graft.py",
+          "src/promethean/pruning/platoprune.py",
+          "tests/test_platospace.py"
+        ]
+      }
+    },
+    {
+      "name": "SONAPSE-RECURSION",
+      "url": "https://github.com/kai9987kai/SONAPSE-RECURSION",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "67753d7bd0156a0722649794a1dad93d6142e768",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-RECURSION/67753d7bd0156a0722649794a1dad93d6142e768/README.md",
+        "sha256": "e71a3cef23c9aed5abde7e4b5a3804d454f716b1a9b31169639c8fb57bf68c7d",
+        "bytes": 5287,
+        "first_lines": [
+          "# SONAPSE-RECURSION",
+          "",
+          "A CPU research laboratory for testing whether a learned neural transition can maintain another system's state, and whether a host can use the resulting computation. The first release measures autonomous emulation, fixed-resource grafts, nested state, interruptions and simulated communication.",
+          "",
+          "**Open [the standalone laboratory](web/index.html)** directly from disk. Select a workspace, press Run or Single step, and use Reset / replay to repeat its input. Open Backend verification results for the measured seed distributions. The offline file includes trained parameters and benchmark summaries.",
+          ""
+        ],
+        "evidence_lines": [
+          {
+            "line": 5,
+            "text": "**Open [the standalone laboratory](web/index.html)** directly from disk. Select a workspace, press Run or Single step, and use Reset / replay to repeat its input. Open Backend verification results for the measured seed distributions. The offline file includes "
+          },
+          {
+            "line": 11,
+            "text": "The large-connectome profile now runs the original 4,096-node study and a 65,536-node, 131,072-edge study. Select only the larger study with `python -m sonapse_recursion --study sparse_65k --seeds 8 --out results/large`."
+          },
+          {
+            "line": 13,
+            "text": "The [32-seed scale run](results/scale/report.json) covers every registered study. See [reproduction settings](docs/REPRODUCIBILITY.md) for the command and seed ranges."
+          },
+          {
+            "line": 30,
+            "text": "To repeat one experiment independently use `python -m sonapse_recursion --study recurrent --first-seed 100 --seeds 8 --out results/replication`. Worker count changes scheduling only. The runner commits each trial to SQLite and atomically exports JSON. See [rep"
+          },
+          {
+            "line": 47,
+            "text": "Read the [benchmark interpretation](docs/BENCHMARKS.md), [hypotheses](docs/RESEARCH_HYPOTHESES.md) and [evidence limits](docs/SCIENTIFIC_LIMITATIONS.md) before interpreting a displayed metric. All reported tasks are synthetic."
+          },
+          {
+            "line": 51,
+            "text": "Run `python -m sonapse_recursion.dashboard` from the project root and open the loopback address it prints. In Backend verification results select a study, enter a first seed and seed count, and press Run benchmark. The local worker records results under result"
+          },
+          {
+            "line": 53,
+            "text": "Run `python -m sonapse_recursion.replicate` for the independent-seed follow-up or `python -m sonapse_recursion --profile large-connectome --out results/sparse` for the 4,096-node event-driven experiment."
+          },
+          {
+            "line": 59,
+            "text": "Open Dreaming in the multistream studio and choose Start dreaming. The studio releases live inputs. A seeded scene composer associates fragments across available episodes, invents landscapes and carries a changing object across scenes. An empty archive works t"
+          }
+        ]
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-RECURSION/67753d7bd0156a0722649794a1dad93d6142e768/LICENSE",
+        "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+        "bytes": 1066,
+        "first_lines": [
+          "MIT License",
+          "",
+          "Copyright (c) 2026 Kai Piper",
+          "",
+          "Permission is hereby granted, free of charge, to any person obtaining a copy",
+          "of this software and associated documentation files (the \"Software\"), to deal"
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 89,
+        "error": null,
+        "candidate_paths": [
+          "LICENSE",
+          "docs/BENCHMARKS.md",
+          "docs/CONNECTOME_EVOLUTION.md",
+          "docs/REPRODUCIBILITY.md",
+          "scripts/benchmark_summary.py",
+          "sonapse_recursion/import_connectome.py"
+        ]
+      }
+    },
+    {
+      "name": "SONAPSE-MORPHOGENESIS",
+      "url": "https://github.com/kai9987kai/SONAPSE-MORPHOGENESIS",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "3c1975baac0b2dc44a40d5be3e561885cb518bf2",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-MORPHOGENESIS/3c1975baac0b2dc44a40d5be3e561885cb518bf2/README.md",
+        "sha256": "f8d0669f408174e96eda2b8ffff9174db71351bff485fa67336a79140dc93658",
+        "bytes": 45041,
+        "first_lines": [
+          "---",
+          "language:",
+          "- en",
+          "tags:",
+          "- connectome",
+          "- neuromorphic"
+        ],
+        "evidence_lines": [
+          {
+            "line": 5,
+            "text": "- connectome"
+          },
+          {
+            "line": 13,
+            "text": "license: apache-2.0"
+          },
+          {
+            "line": 17,
+            "text": "## Autonomous Developmental Connectome Intelligence, Synthetic Neuroscience & OMNI Max Mode"
+          },
+          {
+            "line": 19,
+            "text": "> **Unified Platform v2.0.0 built on `Sonapse-LAB` (`0.3.0`):** Adds 14 interoperable research packages (`sonapse_morphogenesis/`), a vectorized `CompiledConnectomeEngine` (**36.51×** speedup at $N=256$) + 5-fidelity multi-compartment engine, **36 custom synth"
+          },
+          {
+            "line": 53,
+            "text": "# SYNAPSE: Developmental Connectome Intelligence & Weight-Space Lab (SAIL Edition)"
+          },
+          {
+            "line": 61,
+            "text": "[connectome source & verification guide](docs/connectome-data.md), and"
+          },
+          {
+            "line": 62,
+            "text": "[compute, training & connectome pilot report](docs/results/2026-11-07-compute-training-connectome.md)"
+          },
+          {
+            "line": 68,
+            "text": "default. See the [full report and receipt](docs/results/2026-11-14-task-aware-planning.md)"
+          },
+          {
+            "line": 71,
+            "text": "A unified, CPU-first embodied cognitive research platform combining signed recurrent neural graphs, a frozen Poseidon Tidal MoE DAgger controller, continuous online connectome neurogenesis, interoceptive homeostatic drive regulation, MiMoMix dual-process cogni"
+          },
+          {
+            "line": 73,
+            "text": "Now featuring the **Sonapse Adaptive Intelligence Laboratory (SAIL)** research track: utility-driven continual backpropagation, trainable student-teacher sleep consolidation, universal fast-weight memory (uTTT & Titans associative learning), recurrent multi-st"
+          },
+          {
+            "line": 75,
+            "text": "Live telemetry, real-time 3D anatomical connectome visualization, and zero-warping virtual world observatory are served via a local web interface and audited CLI tools."
+          },
+          {
+            "line": 82,
+            "text": "    S --> A[GraftBrain Recurrent Rate Connectome]"
+          },
+          {
+            "line": 106,
+            "text": "    A -->|Online Welford Covariance| NG[Archimedes Connectome Neurogenesis]"
+          },
+          {
+            "line": 121,
+            "text": "| **Recurrent Connectome Substrate** | Fast sensorimotor rate dynamics | Signed base connectivity across FlyWire, MANC, and Optic Lobe profiles, 8 inter-module graft sites, Dale's law compliance, and ellipsoid body compass bump. |"
+          },
+          {
+            "line": 131,
+            "text": "| **Zero-Warping Observatory & HUD** | Real-time scientific visualization | Isotropic 3D isometric and top-down radar views with mathematical aspect ratio locking; real-time 3D anatomical connectome observatory with OrbitControls; direct WASD teleoperation; re"
+          },
+          {
+            "line": 136,
+            "text": "| **Verifiable Curriculum Engine** | Verifiable progression & ReLIFT | Procedural sequential subgoals (`CUE_DISCOVERED`, `GATE_TRIGGERED`, `BARRIER_PASSED`, `TARGET_REACHED`) with cryptographic SHA-256 process receipts. |"
+          },
+          {
+            "line": 137,
+            "text": "| **Causal Connectome Evolution** | Interventional structural changes | Paired counterfactual rollouts measuring $\\Delta J(m) = \\mathbb{E}[R \\mid do(m)] - \\mathbb{E}[R \\mid do(m_0)]$ penalized by wiring, compute, and catastrophic forgetting costs. |"
+          },
+          {
+            "line": 139,
+            "text": "| **Action-Grounded Efference Self-Model** | Sensorimotor agency & reafference | Forward internal model predicting sensory delta $\\Delta \\hat{s}_t = M_{\\text{efference}}(s_t, a_t)$; decomposes discrepancy into Self-Authorship Index $A_t \\in [0, 1]$, External D"
+          },
+          {
+            "line": 140,
+            "text": "| **Supermix Research Fabric & 6-Arm Study** | Cross-ecosystem contracts & comparative study | Typed, versioned contracts across Poseidon, NEUROGRAFT, Tether, FAULTLINE, and GhostInTheMachine with cryptographic SHA-256 evaluation receipts; standard 6-arm curri"
+          },
+          {
+            "line": 163,
+            "text": "| **9-Arm Connectome Causal Assay** | Biological vs matched controls | Causal benchmark evaluating real Drosophila wiring against 8 matched nulls (degree-, sign-, community-rewired, random, learned, unsigned, local-only, brain-cord motif) calculating formal Co"
+          },
+          {
+            "line": 168,
+            "text": "| **Landmark Connectome Catalog (8 Datasets)** | Whole-animal multi-connectome substrate | Full integration of 8 datasets: MaleCNS v1.0, BANC, FlyEM Optic Lobe, FANC, FlyWire FAFB v783, MANC, Larval Drosophila, and Hemibrain with regional neuromodulation. |"
+          },
+          {
+            "line": 169,
+            "text": "| **Multi-Connectome Hub** | Scalable cross-region routing | Unifies brain, optic, and cord neuropils with 93 biological interface sites, high-capacity scaling (>40,000 neurons/sec on CPU), and transactional weight-space editing. |"
+          },
+          {
+            "line": 170,
+            "text": "| **Frontier Apex Omnibus Mode** | Full architectural & environmental integration | Single unified command `python -m synapse.cli omnibus` running all 13 complex environments (`forage`, `maze`, `push`, `delayed_match`, `ecosystem`, `predator_evasion`, `dynamic"
+          },
+          {
+            "line": 171,
+            "text": "| **Executed-Transition Neural Graft** | Bounded residual actor, TD critic & sensory predictor | Zero-initialized residual policy (`synapse/neural_graft.py`) conditioned on 155-d observations, 64-d graph/donor features, 5-d baseline actions, and an optional 12"
+          },
+          {
+            "line": 176,
+            "text": "| **Verified Neuron-Level Connectome Caches** | Checksum-verified local connectome ingestion | Independent source-backed caches (`synapse/connectome_assets.py`) for `malecns`, `flywire`, `manc`, `optic-lobe`, `banc`, `hemibrain`, and `larval`, keeping catalog "
+          },
+          {
+            "line": 189,
+            "text": "in its run receipt. It starts the local audio gateway, while actual microphone"
+          },
+          {
+            "line": 208,
+            "text": "receipt, computed before the Section 05 checkpoint; `sections_completed` keeps"
+          },
+          {
+            "line": 210,
+            "text": "topology sweep, the Micro-Collective receipt, FPGA *mapping* and package checks,"
+          }
+        ]
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-MORPHOGENESIS/3c1975baac0b2dc44a40d5be3e561885cb518bf2/LICENSE",
+        "sha256": "f6774b40fea4224f7f3907540a974616ab0aee2cad6dacad8b35ab1b47e02ee9",
+        "bytes": 7605,
+        "first_lines": [
+          "                                 Apache License",
+          "                           Version 2.0, January 2004",
+          "                        http://www.apache.org/licenses/",
+          "",
+          "   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION",
+          ""
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 1567,
+        "error": null,
+        "candidate_paths": [
+          "LICENSE",
+          "docs/connectome-data.md",
+          "docs/research/2026-11-06-connectome-datasets-and-scaling.md",
+          "docs/results/2026-11-07-compute-training-connectome-summary.json",
+          "docs/results/2026-11-07-compute-training-connectome.md",
+          "docs/results/2026-11-14-task-aware-planning-receipt.json",
+          "docs/superpowers/plans/2026-11-06-compute-training-connectome.md",
+          "docs/superpowers/specs/2026-11-05-connectome-weightspace-design.md",
+          "docs/superpowers/specs/2026-11-06-compute-training-connectome-design.md",
+          "results/morphogenesis/discoveries/disc-17fd1b7ed1_receipt.json",
+          "results/morphogenesis/discoveries/disc-fadbc28884_receipt.json",
+          "results/morphogenesis/max_mode_2h_campaign/discoveries/disc-3cda5e1f74_receipt.json",
+          "schemas/morphogenesis_v1/developmental_genome.schema.json",
+          "schemas/morphogenesis_v1/experiment_receipt.schema.json",
+          "schemas/morphogenesis_v1/neuron_morphology.schema.json",
+          "schemas/morphogenesis_v1/training_example.schema.json",
+          "sonapse_morphogenesis/foundry/benchmarks.py",
+          "synapse/_vendor/expanse/LICENSE",
+          "synapse/_vendor/expanse/LICENSE-MODEL.md",
+          "synapse/_vendor/expanse/expanse/checkpoints/mixture-20260927-v2/balanced.receipt.json",
+          "synapse/_vendor/expanse/expanse/checkpoints/mixture-20260927-v2/natural.receipt.json",
+          "synapse/_vendor/expanse/expanse/checkpoints/supermix_expanse.receipt.json",
+          "synapse/_vendor/expanse/expanse/checkpoints/supermix_expanse_grafted.receipt.json",
+          "synapse/_vendor/expanse/expanse/checkpoints/supermix_expanse_v2.receipt.json",
+          "synapse/_vendor/expanse/expanse/checkpoints/supermix_expanse_v3.receipt.json"
+        ]
+      }
+    },
+    {
+      "name": "SONAPSE-ONEIRIS",
+      "url": "https://github.com/kai9987kai/SONAPSE-ONEIRIS",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "941675510fc2b5bec17d763f97f879a3acdd1736",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-ONEIRIS/941675510fc2b5bec17d763f97f879a3acdd1736/README.md",
+        "sha256": "41c52716dd5fb3afd63155664d5ee33e17e50c945b6f27f4d8fb429602560bae",
+        "bytes": 4316,
+        "first_lines": [
+          "# SONAPSE-ONEIRIS",
+          "",
+          "An offline research observatory for studying whether remembered transitions and recurrent internal rollouts improve external action selection. The trained demonstration imagines the motion of a point in a bounded inertial arena. Five separately observable recurrent populations exchange learned signals. A CPU can execute the full demonstration.",
+          "",
+          "**Pilot finding.** Across 96 paired synthetic navigation episodes, reactive control reached the goal 96 times and imagined planning reached it 55 times. The recurrent model predicted short trajectories better than the restart control. Its long rollouts drifted. See [the paper](research/PAPER.pdf), [all conditions](research/RESULTS.md), and [requirement coverage](docs/MASTER_PROMPT_AUDIT.md).",
+          ""
+        ],
+        "evidence_lines": [
+          {
+            "line": 23,
+            "text": "## Reproduce and explore"
+          },
+          {
+            "line": 31,
+            "text": "python -m sonapse_oneiris benchmark --profile pilot --output results/my-pilot"
+          },
+          {
+            "line": 46,
+            "text": "- [Negative results](research/NEGATIVE_RESULTS.md), [limitations](research/LIMITATIONS.md), and [reproduction](research/REPRODUCIBILITY.md)"
+          }
+        ]
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-ONEIRIS/941675510fc2b5bec17d763f97f879a3acdd1736/LICENSE",
+        "sha256": "b2f61d7e719f7669c6042af3433a2cb096403ab5c95e29dab03ed4c3fb80824a",
+        "bytes": 1086,
+        "first_lines": [
+          "MIT License",
+          "",
+          "Copyright (c) 2026 SONAPSE-ONEIRIS contributors",
+          "",
+          "Permission is hereby granted, free of charge, to any person obtaining a copy",
+          "of this software and associated documentation files (the \"Software\"), to deal"
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 112,
+        "error": null,
+        "candidate_paths": [
+          "LICENSE",
+          "datasets/celegans/LICENSE_dbcl-10.txt",
+          "datasets/celegans/LICENSE_odbl-10.txt",
+          "datasets/celegans/celegans_connectome_layers.txt",
+          "datasets/celegans/celegans_connectome_multiplex.edges",
+          "datasets/celegans/celegans_connectome_nodes.txt",
+          "research/REPRODUCIBILITY.md",
+          "results/reproduction/manifest.json",
+          "results/reproduction/raw.csv",
+          "results/reproduction/raw.json",
+          "vendor/SCX-LICENSE.txt"
+        ]
+      }
+    },
+    {
+      "name": "SONAPSE-NEXUS",
+      "url": "https://github.com/kai9987kai/SONAPSE-NEXUS",
+      "status": "absent from authenticated owner inventory"
+    },
+    {
+      "name": "SONAPSE-NEXUS-Dashboard",
+      "url": "https://github.com/kai9987kai/SONAPSE-NEXUS-Dashboard",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "d446196b8b936f30552a9e599f07d7a71a00d315",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-NEXUS-Dashboard/d446196b8b936f30552a9e599f07d7a71a00d315/README.md",
+        "sha256": "9664153964afc93e4e9c439b5a9b047f51835c29f2e15941bafa09e23cf5d3bf",
+        "bytes": 4165,
+        "first_lines": [
+          "# SONAPSE-NEXUS — Evidence-Guided Adaptive Neuroarchitecture",
+          "",
+          "**Programme:** Next-generation synthesis of `SONAPSE-central` and `SUPERMIX-central`  ",
+          "**Upstream Empirical Store (Read-Only):** `C:/Users/kai99/Desktop/kjk` (`nexus_research` v0.1.0)  ",
+          "**CLI Entrypoint:** `nexus-agent` (non-colliding with upstream `nexus` CLI)  ",
+          "**Released Checkpoints (Hugging Face):** https://huggingface.co/Kai9987kai/SONAPSE-NEXUS"
+        ],
+        "evidence_lines": [
+          {
+            "line": 16,
+            "text": "| `NEXUS-CORE` | `sonapse_nexus.core` | Serialisable modular recurrent connectome with stable UUIDs, plasticity masks, and graft provenance |"
+          },
+          {
+            "line": 28,
+            "text": "| `NEXUS-INSPECTOR` | `inspector/` | Offline/live interactive HTML5 Canvas connectome, graft, replay, and governor decision provenance viewer |"
+          },
+          {
+            "line": 38,
+            "text": "nexus-agent benchmark --protocol decisive_mve --seeds 101,202,303,404,505,606,707,808"
+          },
+          {
+            "line": 39,
+            "text": "nexus-agent benchmark --protocol hybrid_confirmatory_24 --seeds 1001..1024"
+          },
+          {
+            "line": 40,
+            "text": "nexus-agent benchmark --protocol sensorimotor_cross_substrate --seeds 2001..2024"
+          },
+          {
+            "line": 41,
+            "text": "nexus-agent benchmark --protocol auxiliary_fidelity_sweep --seeds 2001..2024"
+          }
+        ]
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-NEXUS-Dashboard/d446196b8b936f30552a9e599f07d7a71a00d315/LICENSE",
+        "sha256": "a13bd75b1190f672b98a551a5995f23c2b4cc5d9cd33e95ba465d3994358bdf2",
+        "bytes": 1079,
+        "first_lines": [
+          "MIT License",
+          "",
+          "Copyright (c) 2026 Kai Piper (kai9987kai)",
+          "",
+          "Permission is hereby granted, free of charge, to any person obtaining a copy",
+          "of this software and associated documentation files (the \"Software\"), to deal"
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 108,
+        "error": null,
+        "candidate_paths": [
+          "LICENSE",
+          "configs/benchmark.yaml",
+          "docs/research/REPRODUCIBILITY_REPORT.md",
+          "experiments/protocols/run_complete_benchmark_suite.py",
+          "reports/benchmarks/auxiliary_fidelity_sweep_24seed_results.json",
+          "reports/benchmarks/common_mode_grafting_24seed_results.json",
+          "reports/benchmarks/common_mode_grafting_results.json",
+          "reports/benchmarks/continual_learning_results.json",
+          "reports/benchmarks/evidence_transfer_results.json",
+          "reports/benchmarks/hybrid_24seed_ablation_results.json",
+          "reports/benchmarks/hybrid_24seed_manifest.json",
+          "reports/benchmarks/recursion_and_oneiris_results.json",
+          "reports/benchmarks/sensorimotor_24seed_cross_substrate_results.json",
+          "reports/benchmarks/sensorimotor_and_sweep_manifest.json",
+          "reports/benchmarks/seven_arm_lifecycle_summary.json",
+          "reports/benchmarks/structural_plasticity_results.json",
+          "reports/benchmarks/suite_execution_manifest.json",
+          "src/sonapse_nexus/core/connectome.py",
+          "src/sonapse_nexus/evaluation/benchmark.py"
+        ]
+      }
+    },
+    {
+      "name": "NEXUS-Local-Workspace",
+      "url": "https://github.com/kai9987kai/NEXUS-Local-Workspace",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "ddac1c1a3f3b232e8addb6cdee848becb8cc5293",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/NEXUS-Local-Workspace/ddac1c1a3f3b232e8addb6cdee848becb8cc5293/README.md",
+        "sha256": "c6e7fe8e82dd983339689af93f6224da88cd799ab7750753977165f8acb58b22",
+        "bytes": 27400,
+        "first_lines": [
+          "# NEXUS — Local Intelligence Workspace",
+          "",
+          "NEXUS is a **single-file, local-first browser workspace** for managing actions, technical projects, career opportunities, study readiness, experiments, portfolio evidence, contextual knowledge and focused work.",
+          "",
+          "The application runs entirely in the browser from one HTML file. It has no package manager, build step, server-side database, analytics SDK or external runtime dependency. Its interface uses keyed partial DOM updates, while computationally heavier ranking, fuzzy search, simulation and benchmarking operations run inside an embedded Web Worker.",
+          ""
+        ],
+        "evidence_lines": [
+          {
+            "line": 5,
+            "text": "The application runs entirely in the browser from one HTML file. It has no package manager, build step, server-side database, analytics SDK or external runtime dependency. Its interface uses keyed partial DOM updates, while computationally heavier ranking, fuz"
+          },
+          {
+            "line": 199,
+            "text": "- Synthetic computation benchmarking"
+          },
+          {
+            "line": 403,
+            "text": "| Web Worker | Ranking, search, simulation, benchmark | Core modern-browser requirement in this build |"
+          },
+          {
+            "line": 567,
+            "text": "- Worker benchmark"
+          },
+          {
+            "line": 971,
+            "text": "- Add deterministic seeded simulations for reproducibility."
+          },
+          {
+            "line": 976,
+            "text": "- Generate evidence matrices from screenshots, commits and benchmarks."
+          }
+        ]
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/NEXUS-Local-Workspace/ddac1c1a3f3b232e8addb6cdee848becb8cc5293/LICENSE",
+        "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+        "bytes": 1066,
+        "first_lines": [
+          "MIT License",
+          "",
+          "Copyright (c) 2026 Kai Piper",
+          "",
+          "Permission is hereby granted, free of charge, to any person obtaining a copy",
+          "of this software and associated documentation files (the \"Software\"), to deal"
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 5,
+        "error": null,
+        "candidate_paths": [
+          "LICENSE"
+        ]
+      }
+    },
+    {
+      "name": "SONAPSE-CONNECTOME",
+      "url": "https://github.com/kai9987kai/SONAPSE-CONNECTOME",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "a2be712a4fe0dac8e360069edc7740b4e9e37595",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-CONNECTOME/a2be712a4fe0dac8e360069edc7740b4e9e37595/README.md",
+        "sha256": "9d894d378190d9771e008f31a3739cca3f412de83775f514cea3e0c12a2efb83",
+        "bytes": 4693,
+        "first_lines": [
+          "# SONAPSE–CONNECTOME",
+          "",
+          "**SONAPSE–CONNECTOME** is a multiscale computational neuroscience and human connectomics simulation platform inspired by the **Human Connectome Project (HCP)** and built around the extensible **Sonapse** multi-soma neural computation architecture.",
+          "",
+          "> **Research Integrity Notice**: This repository implements a computational research model constrained by scientific principles. It does **not** reproduce a complete biological human brain, nor does it claim synthetic datasets, inferred tractography estimates, or computational affect/neuromodulator variables are directly measured human neurobiology.",
+          ""
+        ],
+        "evidence_lines": [
+          {
+            "line": 1,
+            "text": "# SONAPSE–CONNECTOME"
+          },
+          {
+            "line": 3,
+            "text": "**SONAPSE–CONNECTOME** is a multiscale computational neuroscience and human connectomics simulation platform inspired by the **Human Connectome Project (HCP)** and built around the extensible **Sonapse** multi-soma neural computation architecture."
+          },
+          {
+            "line": 5,
+            "text": "> **Research Integrity Notice**: This repository implements a computational research model constrained by scientific principles. It does **not** reproduce a complete biological human brain, nor does it claim synthetic datasets, inferred tractography estimates,"
+          },
+          {
+            "line": 11,
+            "text": "1. **Hierarchical Anatomical Brain Atlas (34 Systems / Extensible)** (`sonapse_connectome/brain/`):"
+          },
+          {
+            "line": 13,
+            "text": "2. **Separated Structural, Functional & Effective Connectomics** (`sonapse_connectome/connectome/`):"
+          },
+          {
+            "line": 16,
+            "text": "3. **Sonapse Multi-Soma Neuronal Computation** (`sonapse_connectome/neurons/`):"
+          },
+          {
+            "line": 18,
+            "text": "4. **Synaptic Plasticity & Neuromodulation** (`sonapse_connectome/synapses/`, `sonapse_connectome/neuromodulation/`):"
+          },
+          {
+            "line": 24,
+            "text": "6. **HCP Data Infrastructure & Release Validation** (`sonapse_connectome/hcp/`):"
+          },
+          {
+            "line": 27,
+            "text": "7. **Formal Experiment Registry (`EXP_001`–`EXP_010`) & Interactive 3D Workstation** (`sonapse_connectome/api/`, `frontend/`):"
+          },
+          {
+            "line": 64,
+            "text": "# Run CPU throughput and memory benchmarks"
+          },
+          {
+            "line": 65,
+            "text": "python scripts/benchmark.py"
+          }
+        ]
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-CONNECTOME/a2be712a4fe0dac8e360069edc7740b4e9e37595/LICENSE",
+        "sha256": "c0d92dbff32428daceddc3fe542e027dd35a57934844c91213221fdad38e19b6",
+        "bytes": 1088,
+        "first_lines": [
+          "MIT License",
+          "",
+          "Copyright (c) 2026 Sonapse Connectome Contributors",
+          "",
+          "Permission is hereby granted, free of charge, to any person obtaining a copy",
+          "of this software and associated documentation files (the \"Software\"), to deal"
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 236,
+        "error": null,
+        "candidate_paths": [
+          "LICENSE",
+          "benchmarks/latest_benchmark.json",
+          "config/connectome.yaml",
+          "documentation/CONNECTOME_DATA.md",
+          "scripts/benchmark.py",
+          "sonapse_connectome/__init__.py",
+          "sonapse_connectome/analysis/__init__.py",
+          "sonapse_connectome/analysis/connectivity.py",
+          "sonapse_connectome/analysis/functional.py",
+          "sonapse_connectome/analysis/graph_metrics.py",
+          "sonapse_connectome/analysis/information_theory.py",
+          "sonapse_connectome/analysis/pac.py",
+          "sonapse_connectome/analysis/sensitivity.py",
+          "sonapse_connectome/analysis/spectral.py",
+          "sonapse_connectome/analysis/statistics.py",
+          "sonapse_connectome/analysis/validation.py",
+          "sonapse_connectome/api/__init__.py",
+          "sonapse_connectome/api/routes.py",
+          "sonapse_connectome/api/schemas.py",
+          "sonapse_connectome/api/server.py",
+          "sonapse_connectome/api/websocket.py",
+          "sonapse_connectome/brain/__init__.py",
+          "sonapse_connectome/brain/anatomy.py",
+          "sonapse_connectome/brain/atlas.py",
+          "sonapse_connectome/brain/brain_model.py"
+        ]
+      }
+    },
+    {
+      "name": "SONAPSE-FRACTAL",
+      "url": "https://github.com/kai9987kai/SONAPSE-FRACTAL",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "34350b3813675bbe717de05ea559c489c7989436",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-FRACTAL/34350b3813675bbe717de05ea559c489c7989436/README.md",
+        "sha256": "230deb04f56efc63a8580b7054621453d170c9ba20dfa7d0233872b652537c17",
+        "bytes": 2360,
+        "first_lines": [
+          "# SONAPSE — Fractal Connectome Laboratory",
+          "",
+          "An offline, single-file research simulator exploring embodied agents controlled by adaptive neural connectomes with configurable fractal-inspired topologies.",
+          "",
+          "## Run",
+          ""
+        ],
+        "evidence_lines": [
+          {
+            "line": 1,
+            "text": "# SONAPSE — Fractal Connectome Laboratory"
+          },
+          {
+            "line": 3,
+            "text": "An offline, single-file research simulator exploring embodied agents controlled by adaptive neural connectomes with configurable fractal-inspired topologies."
+          },
+          {
+            "line": 21,
+            "text": "This is an exploratory computational model. Fractal geometries are finite approximations; the simulator does not instantiate an actually infinite graph. Neural dynamics and sensory modalities are simplified abstractions, not validated biological models. Metric"
+          }
+        ]
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-FRACTAL/34350b3813675bbe717de05ea559c489c7989436/LICENSE",
+        "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+        "bytes": 1066,
+        "first_lines": [
+          "MIT License",
+          "",
+          "Copyright (c) 2026 Kai Piper",
+          "",
+          "Permission is hereby granted, free of charge, to any person obtaining a copy",
+          "of this software and associated documentation files (the \"Software\"), to deal"
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 5,
+        "error": null,
+        "candidate_paths": [
+          "LICENSE"
+        ]
+      }
+    },
+    {
+      "name": "NEUROWEAVE-LAB",
+      "url": "https://github.com/kai9987kai/NEUROWEAVE-LAB",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "65291a02245bd5c1b411232645d20c12cdd6738b",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/NEUROWEAVE-LAB/65291a02245bd5c1b411232645d20c12cdd6738b/README.md",
+        "sha256": "dc1b1056b397d4de5281f267b47b14a69acb7c89b9002453580be132eec463fd",
+        "bytes": 19252,
+        "first_lines": [
+          "# NEUROWEAVE LAB 0.4.0",
+          "",
+          "**A local-first synthetic connectome workbench for multi-compartment neurons, structural representation, adaptive learning, embodied control and portable model export.**",
+          "",
+          "NEUROWEAVE is an independent research prototype informed by four Fly-Brain Hub projects, the user's Sonapse-LAB and ODDITY-LAB work. It is not a merge of those repositories and does not copy their source code or redistribute their datasets.",
+          ""
+        ],
+        "evidence_lines": [
+          {
+            "line": 3,
+            "text": "**A local-first synthetic connectome workbench for multi-compartment neurons, structural representation, adaptive learning, embodied control and portable model export.**"
+          },
+          {
+            "line": 7,
+            "text": "> **Evidence boundary:** this is an experimental computational abstraction. It is not a validated biological neuron model, a real FlyWire connectome simulation, an ESM protein model, an FPGA implementation, evidence of general intelligence, or evidence of cons"
+          },
+          {
+            "line": 24,
+            "text": "- Added multi-region and dense multi-region connectomes with ten explicit sensory/association/memory/motor populations and long-range routing."
+          },
+          {
+            "line": 33,
+            "text": "- Added schema 1.2.0 exports for region/receptor/local-modulator state, transmitter hypotheses, affect state, sensory channel manifest and Micro-Collective weights/training receipt; schema 1.0.0 and 1.1.0 imports remain supported."
+          },
+          {
+            "line": 98,
+            "text": "| Synaptic delays | Per-edge 1–3 step delay queues | ODDITY delay lines / recurrent connectomes |"
+          },
+          {
+            "line": 104,
+            "text": "| Structural plasticity | Utility-guided pruning and regrowth | Sonapse neurogenesis / connectome evolution |"
+          },
+          {
+            "line": 146,
+            "text": "1. **Versioned JSON package (schema 1.2.0)** — configuration, 31 mechanism flags, neuron compartment/predictive/temporal-memory state, region and receptor profiles, local neuromodulators and connectivity-only transmitter hypotheses, directed synapses including"
+          },
+          {
+            "line": 151,
+            "text": "The model studio can also import a JSON package in read-only mode, validate it and export a standalone runner without changing the active experiment. It supports previous schemas 1.0.0 and 1.1.0 plus current schema 1.2.0. Imports are read-only, limited to 25 M"
+          },
+          {
+            "line": 153,
+            "text": "Session export remains separate: `Export data` still downloads a JSON session receipt and CSV time-series. `Export model` downloads the architecture/weights package and standalone runner; `Export FPGA mapping` downloads a separate signed-int8 tile-mapping mani"
+          },
+          {
+            "line": 169,
+            "text": "- Fly-Distill-inspired topology conditions are synthetic; no larval fly connectome or published FlyWire weights are bundled."
+          },
+          {
+            "line": 174,
+            "text": "- Current tasks are compact synthetic temporal benchmarks, not language, protein-fitness, general reasoning or scientific discovery benchmarks."
+          }
+        ]
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/NEUROWEAVE-LAB/65291a02245bd5c1b411232645d20c12cdd6738b/LICENSE",
+        "sha256": "5a9e84dcd79018bc6e140cef14f0a90939a196d23674575868ea94fd9c69e2e2",
+        "bytes": 1084,
+        "first_lines": [
+          "MIT License",
+          "",
+          "Copyright (c) 2026 NEUROWEAVE LAB contributors",
+          "",
+          "Permission is hereby granted, free of charge, to any person obtaining a copy",
+          "of this software and associated documentation files (the \"Software\"), to deal"
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 17,
+        "error": null,
+        "candidate_paths": [
+          "LICENSE"
+        ]
+      }
+    },
+    {
+      "name": "NEUROWEAVE-ANALOG",
+      "url": "https://github.com/kai9987kai/NEUROWEAVE-ANALOG",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "2882133116cddbd6e03025d15833988a78e1d616",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/NEUROWEAVE-ANALOG/2882133116cddbd6e03025d15833988a78e1d616/README.md",
+        "sha256": "ab96822b4af1c3334c37965c2aa0fccab2059e35dee7eb636c12356ec0a5c67f",
+        "bytes": 4339,
+        "first_lines": [
+          "# NEUROWEAVE-ANALOG",
+          "",
+          "**A research programme for a pure-analogue neuromorphic mobile robot.**",
+          "",
+          "NEUROWEAVE-ANALOG translates a custom multi-compartment neuron and distributed connectome architecture into physical analogue electronic circuits and, ultimately, a mobile robotic platform.",
+          ""
+        ],
+        "evidence_lines": [
+          {
+            "line": 5,
+            "text": "NEUROWEAVE-ANALOG translates a custom multi-compartment neuron and distributed connectome architecture into physical analogue electronic circuits and, ultimately, a mobile robotic platform."
+          },
+          {
+            "line": 7,
+            "text": "> **Status: architecture specification / pre-prototype.** The architecture and circuit mappings are proposed engineering designs. No physical neuron, connectome, learning mechanism or mobile robot is claimed to have been built or validated unless supported by "
+          },
+          {
+            "line": 25,
+            "text": "- Sparse, recurrent and configurable connectome."
+          },
+          {
+            "line": 38,
+            "text": "| Micro-connectome | 2–4, then 16 neurons | Recurrent coupling and plasticity |"
+          },
+          {
+            "line": 51,
+            "text": "- `experiments/` — reproducible protocols and results."
+          },
+          {
+            "line": 68,
+            "text": "- **Bench-tested:** physical circuit tested with a reproducible protocol."
+          },
+          {
+            "line": 78,
+            "text": "See [LICENSE](LICENSE) and [CITATION.cff](CITATION.cff)."
+          }
+        ]
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/NEUROWEAVE-ANALOG/2882133116cddbd6e03025d15833988a78e1d616/LICENSE",
+        "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+        "bytes": 1066,
+        "first_lines": [
+          "MIT License",
+          "",
+          "Copyright (c) 2026 Kai Piper",
+          "",
+          "Permission is hereby granted, free of charge, to any person obtaining a copy",
+          "of this software and associated documentation files (the \"Software\"), to deal"
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 23,
+        "error": null,
+        "candidate_paths": [
+          "LICENSE",
+          "docs/CONNECTOME.md"
+        ]
+      }
+    },
+    {
+      "name": "Supermix-Poseidon",
+      "url": "https://github.com/kai9987kai/Supermix-Poseidon",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "b92654eec10ed54598bc48e21394875e055aba38",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/Supermix-Poseidon/b92654eec10ed54598bc48e21394875e055aba38/README.md",
+        "sha256": "05624d20d64ae152768d2be8cc0ba556e2a3f0c8ea6ef8dd454beb132f8ab904",
+        "bytes": 11202,
+        "first_lines": [
+          "# Supermix Poseidon v3.14.0: Local Research Workbench",
+          "",
+          "[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Supermix--Poseidon-yellow)](https://huggingface.co/Kai9987kai/Supermix-Poseidon)",
+          "[![GitHub](https://img.shields.io/badge/GitHub-Supermix--Poseidon-blue)](https://github.com/kai9987kai/Supermix-Poseidon)",
+          "",
+          "Poseidon is an experimental **cognitive AI workbench** combining a trained Tidal core with optional prediction, memory, planning, adaptation, exact reasoning, and synthetic research tools. It runs locally on a conventional CPU. Version 3.14.0 is the current source identity; a source version or a passing local check does not establish a published model release."
+        ],
+        "evidence_lines": [
+          {
+            "line": 25,
+            "text": "See the [subsystem documentation](docs/POSEIDON_V2_RESEARCH.md), [24-project source review](docs/research/portfolio-refresh-2026-10-11.md) and [learning and transfer design](docs/superpowers/specs/2026-10-11-learning-transfer-design.md). Cognitive v3 receipts "
+          },
+          {
+            "line": 49,
+            "text": "python -m poseidon verify-trident outputs/trident_experiments/RECEIPT.json"
+          },
+          {
+            "line": 52,
+            "text": "The receipt records all six arms and is sealed to the core checkpoint and TidePool source hashes. A short benchmark is useful for reproducibility checks, not for a robust performance conclusion."
+          },
+          {
+            "line": 110,
+            "text": "| SmolLM2 | Pretrained conversation model | Separate backend with its own upstream license |"
+          },
+          {
+            "line": 125,
+            "text": "Poseidon code and Tidal artifacts use MIT terms. Bundled pretrained language weights and tokenizer retain their upstream Apache-2.0 terms and attribution. See the packaged license files and upstream model card before redistribution."
+          }
+        ]
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/Supermix-Poseidon/b92654eec10ed54598bc48e21394875e055aba38/LICENSE",
+        "sha256": "226768d43df74d7229a7a7a3871278d653fcf017b3646ec5ca84bf24ce387159",
+        "bytes": 1317,
+        "first_lines": [
+          "MIT License",
+          "",
+          "Copyright (c) 2026 Supermix Poseidon contributors",
+          "",
+          "Permission is hereby granted, free of charge, to any person obtaining a copy",
+          "of this software and associated documentation files (the \"Software\"), to deal"
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 519,
+        "error": null,
+        "candidate_paths": [
+          "LICENSE",
+          "docs/research/nexus-omega-adapter-schema-control-assay-2026-10-13.md",
+          "licenses/APACHE-2.0.txt",
+          "poseidon/beyond_benchmark.py",
+          "poseidon/connectome.py",
+          "poseidon/nexus_omega/benchmark.py",
+          "poseidon/nexus_omega/benchmark_v2.py",
+          "poseidon/nexus_omega/benchmark_v3.py",
+          "poseidon/nexus_omega/quantum_causal.py",
+          "poseidon/quantum_planner.py",
+          "poseidon/quantumbot.py",
+          "poseidon/research/decision_memory_benchmark.py",
+          "runs/beyond_adapted/audit_receipt.json",
+          "runs/nexus_omega/adapter_schema_control_assay.json",
+          "runs/tidal/receipt.json",
+          "tests/test_decision_memory_benchmark.py",
+          "tests/test_quantum_planner.py",
+          "tests/test_quantumbot.py",
+          "tools/run_nexus_adapter_schema_control_assay.py"
+        ]
+      }
+    },
+    {
+      "name": "supermix-archimedes",
+      "url": "https://github.com/kai9987kai/supermix-archimedes",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/supermix-archimedes/1952cf1c92cb506fff60f9ee0c055c2365988e5e/README.md",
+        "sha256": "04cd77003bf5239d40973ed716bd16d68b931ff60012a8d995ec588cd421313d",
+        "bytes": 19759,
+        "first_lines": [
+          "# Supermix Archimedes",
+          "",
+          "**Supermix Archimedes** is an experimental multi-source neural model built by grafting, distilling, fine-tuning, and connecting multiple Supermix/Omni checkpoints with a learned 22-brain Fly Lab system.",
+          "",
+          "Rather than simply averaging weights, Archimedes integrates heterogeneous neural subsystems around the **Supermix v93** language-model trunk.",
+          ""
+        ],
+        "evidence_lines": [
+          {
+            "line": 15,
+            "text": "This GitHub repository contains the architecture, grafting pipeline, Fly Lab integration, training code, evaluation utilities, receipts, and supporting corpora. The Hugging Face repository is the canonical location for the downloadable final trained model."
+          },
+          {
+            "line": 26,
+            "text": "- **Diagnostics** for checkpoint schema, parameter count, vocabulary, training receipt data, and learned gate magnitudes."
+          },
+          {
+            "line": 70,
+            "text": "> **Status:** Experimental research prototype. This project investigates architectural model grafting, cross-dimensional expert transfer, controller distillation, connectome-inspired routing, and multimodal model integration."
+          },
+          {
+            "line": 79,
+            "text": "    CNS[\"Male-CNS-inspired<br/>connectome core\"]"
+          },
+          {
+            "line": 86,
+            "text": "    NODES[\"22 grafted<br/>connectome nodes\"]"
+          },
+          {
+            "line": 123,
+            "text": "6. inserts 22 Fly roles into the existing connectome representation;"
+          },
+          {
+            "line": 138,
+            "text": "832-slot male-CNS-inspired connectome system"
+          },
+          {
+            "line": 166,
+            "text": "router bias         = suppressed"
+          },
+          {
+            "line": 183,
+            "text": "The reference run recorded by the current receipt used:"
+          },
+          {
+            "line": 226,
+            "text": "The PyTorch FlyCore reproduces major learned components of the simulator:"
+          },
+          {
+            "line": 276,
+            "text": "## Connectome Grafting"
+          },
+          {
+            "line": 278,
+            "text": "The same 22 Fly roles are inserted into free positions in the v93 connectome representation."
+          },
+          {
+            "line": 280,
+            "text": "The current receipt records:"
+          },
+          {
+            "line": 345,
+            "text": "This stage loads v93, lifts and installs dormant v87 experts, loads and calibrates FlyCore, grafts Fly roles into the connectome, loads v48/v38 into OmniCore, records source hashes and graft metadata, and writes the initial checkpoint."
+          },
+          {
+            "line": 353,
+            "text": "The current stored receipt reports a maximum v93-vs-grafted logit difference of:"
+          },
+          {
+            "line": 435,
+            "text": "The probe begins from a 60-row sample. It is a small internal regression test, not a general-purpose language-model benchmark."
+          },
+          {
+            "line": 449,
+            "text": "|       |-- malecns_connectome.py"
+          },
+          {
+            "line": 461,
+            "text": "|   |-- smoke.receipt.json"
+          },
+          {
+            "line": 462,
+            "text": "|   |-- supermix_archimedes.receipt.json"
+          },
+          {
+            "line": 463,
+            "text": "|   |-- supermix_archimedes_grafted.receipt.json"
+          },
+          {
+            "line": 525,
+            "text": "## Reproducing the Fly Lab Run"
+          },
+          {
+            "line": 539,
+            "text": "The run produces the learned snapshot, experience log, and receipt consumed by the Python grafting stage."
+          },
+          {
+            "line": 626,
+            "text": "## Reproducibility Receipts"
+          },
+          {
+            "line": 630,
+            "text": "Receipts record source SHA-256 hashes, Fly Lab seed and telemetry, snapshot hashes, expert graft assignments, representation-fit statistics, connectome graft details, parameter counts, training hyperparameters, gate values, vocabulary changes, and training his"
+          },
+          {
+            "line": 635,
+            "text": "checkpoints/supermix_archimedes.receipt.json"
+          },
+          {
+            "line": 636,
+            "text": "checkpoints/supermix_archimedes_grafted.receipt.json"
+          },
+          {
+            "line": 647,
+            "text": "It extends the Supermix talk-checkpoint format with an `archimedes` metadata object containing source, graft, Fly Lab, Omni, and training receipts."
+          },
+          {
+            "line": 676,
+            "text": "This is an experimental architecture. The internal probe is small and project-specific; architectural complexity does not automatically imply stronger general reasoning; the Fly Lab is an artificial neural simulation rather than an exact biological nervous sys"
+          }
+        ]
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/supermix-archimedes/1952cf1c92cb506fff60f9ee0c055c2365988e5e/LICENSE",
+        "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+        "bytes": 1066,
+        "first_lines": [
+          "MIT License",
+          "",
+          "Copyright (c) 2026 Kai Piper",
+          "",
+          "Permission is hereby granted, free of charge, to any person obtaining a copy",
+          "of this software and associated documentation files (the \"Software\"), to deal"
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 143,
+        "error": null,
+        "candidate_paths": [
+          "LICENSE",
+          "archimedes/src/champion/__pycache__/model_native_image_xlite_v38.cpython-312.pyc",
+          "archimedes/src/champion/model_native_image_xlite_v38.py",
+          "archimedes/src/malecns_connectome.py",
+          "checkpoints/smoke.receipt.json",
+          "checkpoints/supermix_archimedes.receipt.json",
+          "checkpoints/supermix_archimedes_grafted.receipt.json",
+          "models/supermix-v38-native-image-xlite-fp16/.gitattributes",
+          "models/supermix-v38-native-image-xlite-fp16/__pycache__/chat_pipeline.cpython-312.pyc",
+          "models/supermix-v38-native-image-xlite-fp16/__pycache__/run.cpython-312.pyc",
+          "models/supermix-v93/data/malecns_hemispheres_384.receipt.json",
+          "models/supermix-v93/data/malecns_sided_types.receipt.json",
+          "models/supermix-v93/docs/V91_MALECNS_CONNECTOME.md",
+          "models/supermix-v93/src/build_connectome_corpus.py",
+          "models/supermix-v93/src/malecns_connectome.py"
+        ]
+      }
+    },
+    {
+      "name": "Supermix-Tether",
+      "url": "https://github.com/kai9987kai/Supermix-Tether",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "5edc921e94265dbb68d1a37bd989e3f45f01dbbd",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/Supermix-Tether/5edc921e94265dbb68d1a37bd989e3f45f01dbbd/README.md",
+        "sha256": "8083ab9d64840bfdbc2e415f1c0a845cf7f70ed931aece06f9ed81af6053cdab",
+        "bytes": 24439,
+        "first_lines": [
+          "# Supermix Tether",
+          "",
+          "[![Hugging Face Models](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-yellow)](https://huggingface.co/Kai9987kai/Supermix-Tether)",
+          "",
+          "A small CPU-local model for testing whether visual specialists change a receiver's answers in the right way, and whether a receiver can survive zero-shot majority specialist corruption using dark-knowledge forensics and perturbation-localized invariance.",
+          ""
+        ],
+        "evidence_lines": [
+          {
+            "line": 8,
+            "text": "- **v0.1 (`outputs/confirmation`, [`docs/frozen-protocol.json`](docs/frozen-protocol.json)):** Tests output-level probability L2 residual matching and cross-expert majority consensus (`protocol=\"v1\"`). Reports a transparent negative finding for naive L2 residu"
+          },
+          {
+            "line": 25,
+            "text": "- **v0.6 (Multivariate Partial Information Decomposition, Causal Mediation & Critical Breakdown, Likelihood-Ratio Weighted Conformal Prediction, and Interactive Circuit Receipt Modal):**"
+          },
+          {
+            "line": 29,
+            "text": "  - **Interactive Live Elements (v0.6):** Adds an interactive **Context Proxy Cue Selector (`Neutral 0.1`, `Correlated Cue`, `Adversarial Reversed Cue`)** for testing compound visual + shortcut attacks (`context_mode=\"adversarial\"` + `tamper_mode=\"corrupt_2\"`)"
+          },
+          {
+            "line": 35,
+            "text": "- **v0.8 (Simplex Vertex Breakdown TV Profile, Adversarial Specialist Coalition Paths, Robustness Sandwich, and 7-Arm Breakdown Benchmarking):**"
+          },
+          {
+            "line": 118,
+            "text": "Read [research and prior art](docs/research.md), the [model card](MODEL_CARD.md), the [27-repository review index](docs/portfolio-review.md), and the selected-file reports in [docs/reviews](docs/reviews/). Upstream projects and papers were inspected as sources"
+          },
+          {
+            "line": 134,
+            "text": "No license has yet been assigned to the newly written project source. Dependencies and data retain their own terms; [THIRD_PARTY.md](THIRD_PARTY.md) records them. Citation of an upstream project does not import its license into Tether."
+          }
+        ]
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/Supermix-Tether/5edc921e94265dbb68d1a37bd989e3f45f01dbbd/LICENSE",
+        "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562",
+        "bytes": 1066,
+        "first_lines": [
+          "MIT License",
+          "",
+          "Copyright (c) 2026 Kai Piper",
+          "",
+          "Permission is hereby granted, free of charge, to any person obtaining a copy",
+          "of this software and associated documentation files (the \"Software\"), to deal"
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 309,
+        "error": null,
+        "candidate_paths": [
+          "LICENSE",
+          "outputs/confirmation/receipt.json",
+          "outputs/development/receipt.json",
+          "outputs/v2-confirmation/receipt.json",
+          "tests/test_receipts.py",
+          "tether/receipts.py"
+        ]
+      }
+    },
+    {
+      "name": "Supermix-expanse",
+      "url": "https://github.com/kai9987kai/Supermix-expanse",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "3fd091e9cc3387b2c17da5ce7514831d77e2af44",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/Supermix-expanse/3fd091e9cc3387b2c17da5ce7514831d77e2af44/README.md",
+        "sha256": "7e6f1d9578a7174f3658d64bfb20da965d02b58f79fa58a9cdfa0bb8a1504bcf",
+        "bytes": 17390,
+        "first_lines": [
+          "# Supermix Expanse",
+          "",
+          "[![Hugging Face model](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Kai9987kai%2Fsupermix--expanse-FFD21E)](https://huggingface.co/Kai9987kai/supermix-expanse)",
+          "",
+          "**Supermix Expanse** grafts, distils and fine-tunes five sources into one 132.6M-parameter PyTorch model, built and trained entirely on a laptop CPU:",
+          ""
+        ],
+        "evidence_lines": [
+          {
+            "line": 13,
+            "text": "| The **full Janelia male CNS v1.0 connectome** ([natverse/malecns](https://github.com/natverse/malecns), [male-cns.janelia.org](https://male-cns.janelia.org/)) | a per-token recurrent core wired as the whole male fly CNS — all 11,751 cell types, all 3,830,931"
+          },
+          {
+            "line": 15,
+            "text": "**➡ The trained model is on Hugging Face: <https://huggingface.co/Kai9987kai/supermix-expanse>** (checkpoint, model card, receipts). This repository holds the full project: code, the teacher corpora actually used, the connectome graph, receipts and logs."
+          },
+          {
+            "line": 34,
+            "text": "* **Male CNS core** (`expanse/src/connectome_full.py`). Each token's layer-2 state drives the 1,277 sensory / visual / ascending cell types; activity runs 4 recurrent steps through every type→type edge of the male CNS v1.0 (122.3M typed synapses), each weighte"
+          },
+          {
+            "line": 35,
+            "text": "* **Grafted experts** (`expanse/src/donor_graft.py`). New MoE slots (72 → 88 in layers 1-2) filled with 96-neuron experts carved from Qwen-Coder / BioMedLM layer-0/1 MLPs via ridge maps between single-token states, fold-in init (GELU emulated exactly as `silu("
+          },
+          {
+            "line": 38,
+            "text": "* Every graft is born function-preserving: with the fly graft off, the grafted model reproduces Archimedes' logits with max |Δ| = 0.0."
+          },
+          {
+            "line": 44,
+            "text": "Dev loss per source (nats/token on reply tokens; connectome dev = held-out *cell types*):"
+          },
+          {
+            "line": 49,
+            "text": "| male-CNS connectome facts (rows both tokenizers cover) | 3.522 | **0.571** |"
+          },
+          {
+            "line": 55,
+            "text": "* **Honest graft numbers:** teacher→student representation maps are weak (held-out R² 0.05-0.15); only **1 of 32** grafted experts reproduces its teacher neuron group on held-out tokens (R² 0.21). Most transferred knowledge comes from distillation."
+          },
+          {
+            "line": 57,
+            "text": "* Sample answers: arithmetic and code-tracing prompts are answered correctly in the house style; connectome questions are answered in the right format but sometimes to the wrong question; writing new functions and defining biomedical terms is not usable yet."
+          },
+          {
+            "line": 68,
+            "text": "| connectome exact match on held-out cell types | 0% | **17.3%** |"
+          },
+          {
+            "line": 69,
+            "text": "| connectome token-F1 | 0.340 | **0.681** |"
+          },
+          {
+            "line": 73,
+            "text": "| removed | replay | fly | code | connectome |"
+          },
+          {
+            "line": 86,
+            "text": "* Gains are real for connectome facts and biomedical wording; code writing and PubMedQA-style answering did not transfer at this scale. Bio dev loss is omitted above because every bio dev row contains at least one word outside Expanse's vocabulary."
+          },
+          {
+            "line": 94,
+            "text": "**v3 — subword tokenizer + more data** (`expanse/src/bpe_tokenizer.py`, `expanse/retokenize_v3.py`, `expanse/make_v3_data.py`, [`V3_DESIGN.md`](expanse/V3_DESIGN.md)). v1 re-tokenised with a byte-level BPE (8,864 tokens, digits kept separate with the leading s"
+          },
+          {
+            "line": 100,
+            "text": "| male-CNS connectome (held-out cell types) | 0.181 | 0.176 | **0.124** |"
+          },
+          {
+            "line": 107,
+            "text": "| connectome exact match / token-F1 | 16% / 0.674 | 16% / 0.674 | **36% / 0.814** |"
+          },
+          {
+            "line": 113,
+            "text": "v3 is the strongest version on replay, code loss, fly and the connectome, and now writes code in the right shape (*\"Find the list of the list. def max_of_value(xs): return max(x)\"*) though not yet correctly enough to pass the tests. It **regressed on biomedica"
+          },
+          {
+            "line": 128,
+            "text": "* Chatting / evaluating: ~3 GB RAM. Full reproduction: 16 GB RAM, ~25 GB free disk."
+          },
+          {
+            "line": 199,
+            "text": "**Rebuilding the connectome graph from raw data** (optional): download `body-annotations-male-cns-v1.0-minconf-0.5.feather`, `body-neurotransmitters-male-cns-v1.0.feather` and `connectome-weights-male-cns-v1.0-minconf-0.5.feather` (1.05 GB) from <https://stora"
+          },
+          {
+            "line": 202,
+            "text": "python supermix-archimedes/archimedes/src/malecns_connectome.py build --data_dir <folder> --output expanse/data/malecns_types.npz"
+          },
+          {
+            "line": 209,
+            "text": "expanse/data/            teacher corpora, connectome graph + fact rows, PubMedQA eval set, data receipts"
+          },
+          {
+            "line": 210,
+            "text": "expanse/checkpoints/     build/training receipts (+ eval report); the .pt lives on Hugging Face"
+          },
+          {
+            "line": 215,
+            "text": "## License"
+          },
+          {
+            "line": 217,
+            "text": "* Code: MIT (see [LICENSE](LICENSE))."
+          },
+          {
+            "line": 218,
+            "text": "* Model weights and derived data: composite terms — see [LICENSE-MODEL.md](LICENSE-MODEL.md). The weights contain parameters derived from BioMedLM and were trained on its outputs, so the **BigScience OpenRAIL-M use restrictions apply, including: not for medica"
+          },
+          {
+            "line": 222,
+            "text": "* Male CNS connectome v1.0 — Janelia FlyEM Project Team and the Cambridge Drosophila Connectomics Group, <https://male-cns.janelia.org/>; natverse `malecns`."
+          },
+          {
+            "line": 226,
+            "text": "* Lappalainen et al., *Connectome-constrained networks predict neural activity across the fly visual system* (Nature 2024)."
+          }
+        ]
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/Supermix-expanse/3fd091e9cc3387b2c17da5ce7514831d77e2af44/LICENSE",
+        "sha256": "fe792640e3f5432291e277f104264a2ce9b712a95fac6768bcc66b0bfd15993a",
+        "bytes": 1229,
+        "first_lines": [
+          "MIT License",
+          "",
+          "Copyright (c) 2026 Kai Piper",
+          "",
+          "Permission is hereby granted, free of charge, to any person obtaining a copy",
+          "of this software and associated documentation files (the \"Software\"), to deal"
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 142,
+        "error": null,
+        "candidate_paths": [
+          "LICENSE",
+          "LICENSE-MODEL.md",
+          "expanse/checkpoints/supermix_expanse.receipt.json",
+          "expanse/checkpoints/supermix_expanse_grafted.receipt.json",
+          "expanse/checkpoints/supermix_expanse_v2.receipt.json",
+          "expanse/checkpoints/supermix_expanse_v3.receipt.json",
+          "expanse/checkpoints/supermix_expanse_v3_init.receipt.json",
+          "expanse/data/bio_rows.receipt.json",
+          "expanse/data/code_rows.receipt.json",
+          "expanse/data/connectome_full_graph.receipt.json",
+          "expanse/data/connectome_full_timing.json",
+          "expanse/data/connectome_rows.jsonl",
+          "expanse/data/connectome_rows.report.json",
+          "expanse/data/receipts/donor_demo_qwen_L0_to_L1.json",
+          "expanse/data/teacher_data.all.receipt.json",
+          "expanse/data/v3/connectome_rows_v3.jsonl",
+          "expanse/data/v3/connectome_rows_v3.report.json",
+          "expanse/src/connectome_full.py",
+          "expanse/src/connectome_text.py",
+          "expanse/tests/test_connectome_full.py",
+          "supermix-archimedes/LICENSE",
+          "supermix-archimedes/archimedes/src/champion/model_native_image_xlite_v38.py",
+          "supermix-archimedes/archimedes/src/malecns_connectome.py"
+        ]
+      }
+    },
+    {
+      "name": "SONAPSE-CONFLUENCE",
+      "url": "https://github.com/kai9987kai/SONAPSE-CONFLUENCE",
+      "branch": "main",
+      "visibility": "PUBLIC",
+      "github_license": null,
+      "revision": "e5641986b0937b7840919967e69e760c56b5ac4b",
+      "status": "revision verified",
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-CONFLUENCE/e5641986b0937b7840919967e69e760c56b5ac4b/README.md",
+        "sha256": "d68e0b69b7d60a718303d5482faf13f785689244da06a86c72e36052a81f47c7",
+        "bytes": 2776,
+        "first_lines": [
+          "# SONAPSE-CONFLUENCE",
+          "",
+          "A CPU-local research platform for causal perception, precision allocation and recurrent representation transfer. This first release includes the released PICO-1 baseline, two newly trained recurrent models, a packed C99 inference kernel and an offline interactive workbench.",
+          "",
+          "**Start here** — open [web/index.html](web/index.html) directly. Its language and sensor labs run real exported weights in the browser. The clean and corrupted PICO GridWorld trials are archived separately from the small sign-memory task used to train new models.",
+          ""
+        ],
+        "evidence_lines": [
+          {
+            "line": 3,
+            "text": "A CPU-local research platform for causal perception, precision allocation and recurrent representation transfer. This first release includes the released PICO-1 baseline, two newly trained recurrent models, a packed C99 inference kernel and an offline interact"
+          },
+          {
+            "line": 26,
+            "text": "python -m confluence reproduce pico"
+          },
+          {
+            "line": 34,
+            "text": "python -m confluence benchmark --runtime c99"
+          },
+          {
+            "line": 40,
+            "text": "Run experiments in a disposable checkout to preserve the published receipts. The smoke config uses one seed and five updates. The release sequence study uses five seeds and 300 updates. Node.js verifies the JavaScript rebuild. Native benchmarks require a GCC-c"
+          }
+        ]
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/kai9987kai/SONAPSE-CONFLUENCE/e5641986b0937b7840919967e69e760c56b5ac4b/LICENSE",
+        "sha256": "39e9bd178fd69130dd76e2f7e7cbcb8bcf8eaaa355ce998f0edb8666b5efb9b4",
+        "bytes": 1067,
+        "first_lines": [
+          "MIT License",
+          "",
+          "Copyright (c) 2026 Kai Piper",
+          "",
+          "Permission is hereby granted, free of charge, to any person obtaining a copy",
+          "of this software and associated documentation files (the \"Software\"), to deal"
+        ]
+      },
+      "tree": {
+        "truncated": false,
+        "files": 112,
+        "error": null,
+        "candidate_paths": [
+          "LICENSE",
+          "confluence/native.py",
+          "confluence/nativebench.py",
+          "evidence/imported/sonapse-pico/LICENSE",
+          "evidence/neon_parity.json",
+          "native/neon/LICENSE",
+          "native/neon/src/pico_runtime.c",
+          "native/neon/src/pico_runtime.h",
+          "native/neon/verify.c",
+          "native/runner.c",
+          "native/src/step.c",
+          "reports/RUNTIME_BENCHMARKS.md",
+          "reports/native_environment.json",
+          "reports/native_language.json",
+          "scripts/reproduce_pico.py",
+          "scripts/reproduce_rayling.py"
+        ]
+      }
+    },
+    {
+      "name": "CausalScope",
+      "url": "https://github.com/kai9987kai/CausalScope",
+      "status": "absent from authenticated owner inventory"
+    }
+  ],
+  "huggingface": {
+    "models": {
+      "listed": 56,
+      "relevant": [
+        {
+          "id": "Kai9987kai/supermix-v33-frontier",
+          "sha": "4e5bd6c4cc915187616e1bcc0826e86e990f3cf0",
+          "tags": [
+            "pytorch",
+            "supermix",
+            "custom-model",
+            "reasoning",
+            "frontier",
+            "license:other",
+            "region:us"
+          ],
+          "lastModified": "2026-03-28T07:54:17.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-omni-collective-v1",
+          "sha": "f4d06346cc6d4519d8ba38915e7d2d8d73fb0aca",
+          "tags": [
+            "pytorch",
+            "supermix",
+            "multimodal",
+            "vision",
+            "math",
+            "custom-model",
+            "license:other",
+            "region:us"
+          ],
+          "lastModified": "2026-03-28T07:56:57.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-v38-native-image-xlite-fp16",
+          "sha": "7579f4ae091b5e254aa79230980dfc33e518cf1e",
+          "tags": [
+            "pytorch",
+            "supermix",
+            "custom-model",
+            "image-generation",
+            "native-image",
+            "fp16",
+            "license:other",
+            "region:us"
+          ],
+          "lastModified": "2026-03-28T07:58:56.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-v39-frontier-reasoning-plus",
+          "sha": "e06d618a527846de5ceba2acd2c73c26e00e9b9f",
+          "tags": [
+            "pytorch",
+            "supermix",
+            "custom-model",
+            "reasoning",
+            "verifier",
+            "frontier",
+            "license:other",
+            "region:us"
+          ],
+          "lastModified": "2026-03-28T08:01:17.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-omni-collective-v2-frontier",
+          "sha": "59134de32308d42fbd1741cc997855eeacf00e10",
+          "tags": [
+            "pytorch",
+            "supermix",
+            "multimodal",
+            "custom-model",
+            "vision",
+            "coding",
+            "math",
+            "license:other",
+            "region:us"
+          ],
+          "lastModified": "2026-03-28T21:32:28.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-math-equation-micro-v1",
+          "sha": "522ae2212cd6011e55c5a49fc9975f9b40d0dd47",
+          "tags": [
+            "pytorch",
+            "supermix",
+            "math",
+            "equations",
+            "sympy",
+            "custom-model",
+            "license:other",
+            "region:us"
+          ],
+          "lastModified": "2026-03-28T21:39:33.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-omni-collective-v4-frontier",
+          "sha": "81700cde79e19388f6f8e70594988a168d6a31cc",
+          "tags": [
+            "pytorch",
+            "supermix",
+            "multimodal",
+            "custom-model",
+            "vision",
+            "coding",
+            "math",
+            "experimental",
+            "license:other",
+            "region:us"
+          ],
+          "lastModified": "2026-03-29T21:11:16.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-omni-collective-v5-frontier",
+          "sha": "3b6ab6c7b57f9661cf906cbddcc9237d230159da",
+          "tags": [
+            "pytorch",
+            "supermix",
+            "multimodal",
+            "custom-model",
+            "vision",
+            "coding",
+            "math",
+            "openscad",
+            "experimental",
+            "license:other",
+            "region:us"
+          ],
+          "lastModified": "2026-03-30T11:31:57.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-omni-collective-v7-frontier",
+          "sha": "9341f14bfee638d9e4ca9204139ddfef99a19066",
+          "tags": [
+            "pytorch",
+            "supermix",
+            "multimodal",
+            "custom-model",
+            "reasoning",
+            "vision",
+            "math",
+            "protein-folding",
+            "grounded-generation",
+            "experimental",
+            "license:other",
+            "region:us"
+          ],
+          "lastModified": "2026-04-03T10:42:12.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-omni-collective-v41-frontier",
+          "sha": "71dec11ddbb6218d70c532cdd533c00bef73836d",
+          "tags": [
+            "pytorch",
+            "supermix",
+            "multimodal",
+            "custom-model",
+            "reasoning",
+            "vision",
+            "coding",
+            "math",
+            "planning",
+            "experimental",
+            "license:other",
+            "region:us"
+          ],
+          "lastModified": "2026-04-10T13:54:54.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-titan-dreamer-v43",
+          "sha": "8fa7564b954b1c0dd9b442fd6dd89b651585f82a",
+          "tags": [
+            "region:us"
+          ],
+          "lastModified": "2026-06-10T17:44:19.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-v57-mimomix-talk",
+          "sha": "f13a94929454182abaa75a5c890b8a8c775a3e6d",
+          "tags": [
+            "pytorch",
+            "supermix",
+            "mimomix",
+            "mixture-of-experts",
+            "sliding-window-attention",
+            "multi-token-prediction",
+            "research",
+            "tiny-model",
+            "text-generation",
+            "en",
+            "license:mit",
+            "region:us"
+          ],
+          "lastModified": "2026-08-12T23:24:15.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-v56-latent-state-reasoner",
+          "sha": "b6e7b2ac456d217733a92a65c8225db65fed23b7",
+          "tags": [
+            "pytorch",
+            "supermix",
+            "mimomix",
+            "mixture-of-experts",
+            "state-machine",
+            "reasoning",
+            "research",
+            "tiny-model",
+            "en",
+            "license:mit",
+            "region:us"
+          ],
+          "lastModified": "2026-08-12T23:26:56.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-v74",
+          "sha": "6aaa94a64db229ab508ca5f9b155493451921084",
+          "tags": [
+            "pytorch",
+            "arithmetic",
+            "problem-solving",
+            "mixture-of-experts",
+            "chain-of-thought",
+            "research",
+            "text-generation",
+            "region:us"
+          ],
+          "lastModified": "2026-08-26T21:44:55.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-v80",
+          "sha": "fd32dda050561b435f1a22d2cb2e8659f201322e",
+          "tags": [
+            "pytorch",
+            "physics",
+            "arithmetic",
+            "problem-solving",
+            "chain-of-thought",
+            "mixture-of-experts",
+            "research",
+            "text-generation",
+            "region:us"
+          ],
+          "lastModified": "2026-08-26T21:43:58.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-v86",
+          "sha": "b66fa1dcd77bfdfc2fc01963533fa6e81ba391ee",
+          "tags": [
+            "pytorch",
+            "physics",
+            "arithmetic",
+            "problem-solving",
+            "chain-of-thought",
+            "mixture-of-experts",
+            "research",
+            "text-generation",
+            "region:us"
+          ],
+          "lastModified": "2026-09-04T21:06:47.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-v87",
+          "sha": "4249d971a8b87bf678bb929c987df80f4bf54de4",
+          "tags": [
+            "pytorch",
+            "physics",
+            "arithmetic",
+            "problem-solving",
+            "code-reasoning",
+            "chain-of-thought",
+            "mixture-of-experts",
+            "research",
+            "text-generation",
+            "region:us"
+          ],
+          "lastModified": "2026-09-06T20:28:28.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-v89",
+          "sha": "c2527252a16653852ef76f90974ca18706aef606",
+          "tags": [
+            "pytorch",
+            "physics",
+            "arithmetic",
+            "problem-solving",
+            "code-reasoning",
+            "chain-of-thought",
+            "mixture-of-experts",
+            "research",
+            "text-generation",
+            "region:us"
+          ],
+          "lastModified": "2026-09-12T18:07:35.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-v93",
+          "sha": "dca70d827e05e9f88b571b443a25097d6fc4ed48",
+          "tags": [
+            "pytorch",
+            "physics",
+            "arithmetic",
+            "problem-solving",
+            "code-reasoning",
+            "chain-of-thought",
+            "mixture-of-experts",
+            "connectome",
+            "neurogenesis",
+            "research",
+            "text-generation",
+            "base_model:Kai9987kai/supermix-v89",
+            "base_model:finetune:Kai9987kai/supermix-v89",
+            "region:us"
+          ],
+          "lastModified": "2026-09-21T15:12:03.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-expanse",
+          "sha": "1227254ec554296e8247b2a51a0faaf48da43aa2",
+          "tags": [
+            "pytorch",
+            "supermix",
+            "archimedes",
+            "expanse",
+            "connectome",
+            "drosophila",
+            "male-cns",
+            "model-grafting",
+            "distillation",
+            "mixture-of-experts",
+            "experimental",
+            "text-generation",
+            "dataset:qiaojin/PubMedQA",
+            "base_model:Kai9987kai/archimedes-final-model",
+            "base_model:finetune:Kai9987kai/archimedes-final-model",
+            "license:other",
+            "region:us"
+          ],
+          "lastModified": "2026-09-24T19:16:53.000Z"
+        },
+        {
+          "id": "Kai9987kai/Supermix-Poseidon",
+          "sha": "786d72560a814b0df9ffd2ce3504c186e7044841",
+          "tags": [
+            "pytorch",
+            "safetensors",
+            "world-models",
+            "imitation-learning",
+            "dagger",
+            "mixture-of-experts",
+            "model-predictive-control",
+            "counterfactual-memory",
+            "multi-horizon-advantage",
+            "spatial-memory",
+            "cognitive-mapping",
+            "topological-navigation",
+            "bayesian-replenishment",
+            "empirical-transitions",
+            "memory-carrier-observatory",
+            "quantum-superposition",
+            "vector-symbolic-architecture",
+            "holographic-memory",
+            "grid-cells",
+            "causal-residuals",
+            "identity-gating",
+            "lora",
+            "cpu",
+            "experimental",
+            "synthetic-simulation",
+            "en",
+            "base_model:HuggingFaceTB/SmolLM2-135M-Instruct",
+            "base_model:adapter:HuggingFaceTB/SmolLM2-135M-Instruct",
+            "license:other",
+            "region:us"
+          ],
+          "lastModified": "2026-10-31T23:12:52.000Z"
+        },
+        {
+          "id": "Kai9987kai/Supermix-Tether",
+          "sha": "56638023e604b53b0fc155c86f78759089cc7e0e",
+          "tags": [
+            "onnx",
+            "arxiv:1705.07874",
+            "arxiv:1902.05622",
+            "arxiv:2202.13415",
+            "arxiv:2106.00170",
+            "arxiv:1807.03888",
+            "arxiv:1803.01498",
+            "arxiv:1004.2515",
+            "arxiv:2004.12265",
+            "arxiv:1904.06019",
+            "arxiv:2010.03759",
+            "arxiv:1904.10421",
+            "arxiv:2208.02814",
+            "arxiv:1705.08500",
+            "arxiv:2112.02505",
+            "region:us"
+          ],
+          "lastModified": "2026-11-02T14:13:10.000Z"
+        },
+        {
+          "id": "Kai9987kai/Sonapse-LAB",
+          "sha": "ad974f34330bd5f3c4355d198197faee750097d9",
+          "tags": [
+            "connectome",
+            "neuromorphic",
+            "weight-space-programming",
+            "continual-learning",
+            "pytorch",
+            "neurogenesis",
+            "homeostasis",
+            "dual-process-reasoning",
+            "en",
+            "arxiv:1805.12114",
+            "arxiv:1906.08253",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "lastModified": "2026-11-30T07:48:40.000Z"
+        },
+        {
+          "id": "Kai9987kai/Supermix-Aether",
+          "sha": "bf8ad08fc6ae7c4484a323b8cf30ce164911ce31",
+          "tags": [
+            "region:us"
+          ],
+          "lastModified": "2026-11-07T20:50:20.000Z"
+        },
+        {
+          "id": "Kai9987kai/sonapse-evo",
+          "sha": "d3b48a06603df58a77018abde6a14433b3a21a67",
+          "tags": [
+            "neuromorphic",
+            "connectome",
+            "causal-learning",
+            "neural-grafting",
+            "continual-learning",
+            "pytorch",
+            "autonomous-repair",
+            "architecture-discovery",
+            "pareto-optimization",
+            "recurrent-neural-networks",
+            "en",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "lastModified": "2026-11-09T21:54:36.000Z"
+        },
+        {
+          "id": "Kai9987kai/SONAPSE-ORIGIN",
+          "sha": "1e6c86d005d35abd841de9b64c7bbe4f354cba55",
+          "tags": [
+            "computational-neuroscience",
+            "artificial-intelligence",
+            "complex-systems",
+            "consciousness-theories",
+            "dynamical-systems",
+            "scientific-research",
+            "python",
+            "map-elites",
+            "active-inference",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "lastModified": "2026-11-08T15:02:03.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-v99-cognitive-fabric",
+          "sha": "9c0a37c6bbcb8d0b888aa937080bf62531a7ed22",
+          "tags": [
+            "pytorch",
+            "cognitive-fabric",
+            "mixture-of-experts",
+            "connectome",
+            "neurogenesis",
+            "engram-memory",
+            "deltanet",
+            "hyper-connections",
+            "muon-optimizer",
+            "neuro-symbolic",
+            "formal-verification",
+            "text-generation",
+            "base_model:Kai9987kai/supermix-v93",
+            "base_model:finetune:Kai9987kai/supermix-v93",
+            "license:mit",
+            "region:us"
+          ],
+          "lastModified": "2026-11-21T03:57:28.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-v100",
+          "sha": "e00673eee29e54af477cb62190e804f7a71f7d17",
+          "tags": [
+            "pytorch",
+            "cognitive-fabric",
+            "mixture-of-experts",
+            "connectome",
+            "divisive-normalization",
+            "predictive-coding",
+            "neuro-symbolic",
+            "formal-verification",
+            "physics",
+            "code-reasoning",
+            "text-generation",
+            "base_model:Kai9987kai/supermix-v99-cognitive-fabric",
+            "base_model:finetune:Kai9987kai/supermix-v99-cognitive-fabric",
+            "license:mit",
+            "region:us"
+          ],
+          "lastModified": "2026-11-17T11:26:05.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-v101",
+          "sha": "5cf3f0cca1565caca26b519f37999a60bdaf51d6",
+          "tags": [
+            "pytorch",
+            "cognitive-fabric",
+            "mixture-of-experts",
+            "connectome",
+            "neurogenesis",
+            "divisive-normalization",
+            "predictive-coding",
+            "map-elites",
+            "neuro-symbolic",
+            "formal-verification",
+            "physics",
+            "code-reasoning",
+            "text-generation",
+            "base_model:Kai9987kai/supermix-v100",
+            "base_model:finetune:Kai9987kai/supermix-v100",
+            "license:mit",
+            "region:us"
+          ],
+          "lastModified": "2026-11-17T11:26:06.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-v88",
+          "sha": "c8b717afc491b80421e4667d2469d77ea6b9351d",
+          "tags": [
+            "pytorch",
+            "mimomix",
+            "mixture-of-experts",
+            "reasoning",
+            "math",
+            "physics",
+            "code-reasoning",
+            "text-generation",
+            "base_model:Kai9987kai/supermix-v87",
+            "base_model:finetune:Kai9987kai/supermix-v87",
+            "license:mit",
+            "region:us"
+          ],
+          "lastModified": "2026-11-21T03:57:29.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-v91",
+          "sha": "9ea711e3964882fb4ad11691f41c3e928c0d4e18",
+          "tags": [
+            "pytorch",
+            "mimomix",
+            "mixture-of-experts",
+            "connectome",
+            "drosophila",
+            "malecns",
+            "computational-neuroscience",
+            "text-generation",
+            "base_model:Kai9987kai/supermix-v89",
+            "base_model:finetune:Kai9987kai/supermix-v89",
+            "license:mit",
+            "region:us"
+          ],
+          "lastModified": "2026-11-21T03:57:30.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-v96",
+          "sha": "1ce9bf42d3ecdeea9511981a0bc6442a40619257",
+          "tags": [
+            "pytorch",
+            "cognitive-fabric",
+            "mixture-of-experts",
+            "connectome",
+            "neurogenesis",
+            "drosophila",
+            "neuro-symbolic",
+            "formal-verification",
+            "text-generation",
+            "base_model:Kai9987kai/supermix-v93",
+            "base_model:finetune:Kai9987kai/supermix-v93",
+            "license:mit",
+            "region:us"
+          ],
+          "lastModified": "2026-11-21T03:57:31.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-v98",
+          "sha": "f8ccebf1207b2430f23042965d21d300e90668c9",
+          "tags": [
+            "pytorch",
+            "cognitive-fabric",
+            "mixture-of-experts",
+            "connectome",
+            "predictive-coding",
+            "hebbian-plasticity",
+            "neuro-symbolic",
+            "text-generation",
+            "base_model:Kai9987kai/supermix-v97",
+            "base_model:finetune:Kai9987kai/supermix-v97",
+            "license:mit",
+            "region:us"
+          ],
+          "lastModified": "2026-11-21T03:57:32.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-v97",
+          "sha": "9deed6cd34ef02bd38d65a7f322fbc671067fafd",
+          "tags": [
+            "pytorch",
+            "cognitive-fabric",
+            "mixture-of-experts",
+            "connectome",
+            "hebbian-plasticity",
+            "entropy-halting",
+            "neuro-symbolic",
+            "text-generation",
+            "base_model:Kai9987kai/supermix-v96",
+            "base_model:finetune:Kai9987kai/supermix-v96",
+            "license:mit",
+            "region:us"
+          ],
+          "lastModified": "2026-11-21T03:57:25.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-v102",
+          "sha": "0c2cbd33a1e76598a2e43fc970bc5c8d7646a39a",
+          "tags": [
+            "pytorch",
+            "cognitive-fabric",
+            "mixture-of-experts",
+            "connectome",
+            "hyper-connections",
+            "sinkhorn",
+            "continuous-thought-machine",
+            "muon-optimizer",
+            "apical-dendrites",
+            "neuro-symbolic",
+            "formal-verification",
+            "text-generation",
+            "base_model:Kai9987kai/supermix-v101",
+            "base_model:finetune:Kai9987kai/supermix-v101",
+            "license:mit",
+            "region:us"
+          ],
+          "lastModified": "2026-11-21T03:57:27.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-v103",
+          "sha": "ea1a8f4812f28bb41cd3d7dfbf557891f7cc5e65",
+          "tags": [
+            "pytorch",
+            "cognitive-fabric",
+            "mixture-of-experts",
+            "connectome",
+            "engram-memory",
+            "deltanet",
+            "hyper-connections",
+            "sparse-autoencoder",
+            "muon-optimizer",
+            "neuro-symbolic",
+            "formal-verification",
+            "text-generation",
+            "base_model:Kai9987kai/supermix-v102",
+            "base_model:finetune:Kai9987kai/supermix-v102",
+            "license:mit",
+            "region:us"
+          ],
+          "lastModified": "2026-11-21T03:57:26.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-historical-milestones",
+          "sha": "700b97fe93ef022da4a80c099a933cdfcc69285d",
+          "tags": [
+            "pytorch",
+            "supermix",
+            "research",
+            "license:mit",
+            "region:us"
+          ],
+          "lastModified": "2026-11-21T03:55:52.000Z"
+        },
+        {
+          "id": "Kai9987kai/SONAPSE-MORPHOGENESIS",
+          "sha": "361a6fd88918ce78518df737df7c74fc26761ea7",
+          "tags": [
+            "connectome",
+            "neuromorphic",
+            "weight-space-programming",
+            "continual-learning",
+            "pytorch",
+            "neurogenesis",
+            "homeostasis",
+            "dual-process-reasoning",
+            "en",
+            "arxiv:1805.12114",
+            "arxiv:1906.08253",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "lastModified": "2026-11-26T08:46:30.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-v107",
+          "sha": "428941fefc0ce17b6b7800d44bc26e3c28295de5",
+          "tags": [
+            "pytorch",
+            "universal-fast-weight-memory",
+            "uttt",
+            "synthetic-neurons",
+            "connectome",
+            "mixture-of-experts",
+            "mars-muon",
+            "kv-cache-quantization",
+            "neuro-symbolic",
+            "formal-verification",
+            "text-generation",
+            "base_model:Kai9987kai/supermix-v103",
+            "base_model:finetune:Kai9987kai/supermix-v103",
+            "license:mit",
+            "region:us"
+          ],
+          "lastModified": "2026-11-26T19:33:27.000Z"
+        },
+        {
+          "id": "Kai9987kai/SONAPSE-CHECKPOINTS",
+          "sha": "b1ae8a2bf615e5e5bed37f071da5808cadc0cad2",
+          "tags": [
+            "nexus-research",
+            "onnx",
+            "sonapse",
+            "region:us"
+          ],
+          "lastModified": "2026-11-29T12:11:42.000Z"
+        },
+        {
+          "id": "Kai9987kai/SUPERMIX-CHECKPOINTS",
+          "sha": "c6c9b60ef8ad9ac3f33ca37362a81fe2ea5bb5f8",
+          "tags": [
+            "nexus-research",
+            "safetensors",
+            "supermix",
+            "region:us"
+          ],
+          "lastModified": "2026-11-29T12:11:45.000Z"
+        },
+        {
+          "id": "Kai9987kai/SONAPSE-SUPERMIX-PROMETHEAN",
+          "sha": "73ec0f91f6c319f335e870be8ce3779653f8df8f",
+          "tags": [
+            "numpy",
+            "forward-only",
+            "backprop-free",
+            "node-perturbation",
+            "dust",
+            "tiny",
+            "digits",
+            "dataset:sklearn-digits",
+            "region:us"
+          ],
+          "lastModified": "2026-12-02T23:20:20.000Z"
+        },
+        {
+          "id": "Kai9987kai/SONAPSE-PICO-1",
+          "sha": "6f08b336d74b6bbbe921de0713c2ad3f4f9f1727",
+          "tags": [
+            "numpy",
+            "reinforcement-learning",
+            "imitation-learning",
+            "tinyml",
+            "recurrent-neural-network",
+            "quantization",
+            "int4",
+            "knowledge-distillation",
+            "grid-world",
+            "model-index",
+            "region:us"
+          ],
+          "lastModified": "2026-12-02T23:33:48.000Z"
+        },
+        {
+          "id": "Kai9987kai/SONAPSE-NEXUS",
+          "sha": "c20d5c42774946ba4c96b553b03fbca95f2425c8",
+          "tags": [
+            "pytorch",
+            "continual-learning",
+            "adaptive-architecture",
+            "neuroarchitecture",
+            "self-reconstruction",
+            "sonapse-nexus",
+            "tether",
+            "recurrent-neural-networks",
+            "license:mit",
+            "region:us"
+          ],
+          "lastModified": "2026-12-03T01:16:01.000Z"
+        },
+        {
+          "id": "Kai9987kai/SONAPSE-PICO-ASCENT",
+          "sha": "a7b9e11e07ecd4b0dd43efad0095af1e4a280f7e",
+          "tags": [
+            "custom",
+            "reinforcement-learning",
+            "imitation-learning",
+            "tiny-ml",
+            "gru",
+            "quantization",
+            "gridworld",
+            "license:mit",
+            "region:us"
+          ],
+          "lastModified": "2026-12-03T22:25:08.000Z"
+        },
+        {
+          "id": "Kai9987kai/SONAPSE-MICROLEX",
+          "sha": "343e56709fbdcc5938b8312f0e74be3b07501d37",
+          "tags": [
+            "microlex",
+            "quantization",
+            "numpy",
+            "en",
+            "dataset:HuggingFaceTB/everyday-conversations-llama3.1-2k",
+            "license:cc0-1.0",
+            "region:us"
+          ],
+          "lastModified": "2026-12-03T22:32:32.000Z"
+        },
+        {
+          "id": "Kai9987kai/SONAPSE-CONFLUENCE",
+          "sha": "fda234fecd4240fb63816c2ea802d84799303b00",
+          "tags": [
+            "recurrent-neural-network",
+            "quantization",
+            "sonapse",
+            "research",
+            "en",
+            "license:mit",
+            "region:us"
+          ],
+          "lastModified": "2026-12-03T22:41:57.000Z"
+        },
+        {
+          "id": "Kai9987kai/SONAPSE-PICO2",
+          "sha": "9d8dd83788f73e90511cc74ba48591fe43205ce9",
+          "tags": [
+            "reinforcement-learning",
+            "gru",
+            "int4",
+            "quantization",
+            "wasm",
+            "tiny-models",
+            "pico2",
+            "license:mit",
+            "region:us"
+          ],
+          "lastModified": "2026-12-04T06:48:21.000Z"
+        },
+        {
+          "id": "Kai9987kai/Pico2-Prometheus",
+          "sha": "50abd8aa27e74ed7c48c53d5034443c5465f3780",
+          "tags": [
+            "custom",
+            "reinforcement-learning",
+            "imitation-learning",
+            "tiny-ml",
+            "quantization",
+            "gru",
+            "continual-learning",
+            "adaptive-perception",
+            "c99",
+            "sonapse-pico2",
+            "prometheus",
+            "license:mit",
+            "region:us"
+          ],
+          "lastModified": "2026-12-05T11:46:21.000Z"
+        },
+        {
+          "id": "Kai9987kai/SONAPSE-SUPERMIX-OMEGACORE",
+          "sha": "02cfbcb5bb5b7edc030958fe808725fe5cd41d78",
+          "tags": [
+            "cpu",
+            "int4",
+            "quantized",
+            "recurrent-neural-network",
+            "model-distillation",
+            "multimodal",
+            "gridworld",
+            "en",
+            "dataset:Kai9987kai/supermix-dataproject",
+            "license:other",
+            "region:us"
+          ],
+          "lastModified": "2026-12-06T14:56:18.000Z"
+        }
+      ]
+    },
+    "datasets": {
+      "listed": 6,
+      "relevant": [
+        {
+          "id": "Kai9987kai/supermix-conversation-datasets",
+          "sha": "6762a5b8806017a2a94a339a4975853596f01b63",
+          "tags": [
+            "task_categories:text-generation",
+            "language:en",
+            "license:other",
+            "size_categories:100K<n<1M",
+            "region:us"
+          ],
+          "lastModified": "2026-03-28T08:06:18.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-science-vision-dataset",
+          "sha": "a95f680ad909369b43fa129189b9bf3993d08204",
+          "tags": [
+            "task_categories:image-classification",
+            "language:en",
+            "license:other",
+            "size_categories:n<1K",
+            "region:us"
+          ],
+          "lastModified": "2026-03-28T08:04:06.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-studio-desktop-installer",
+          "sha": "d4371928dd1b237c20f72ac4ba318ca8b8097126",
+          "tags": [
+            "license:mit",
+            "region:us",
+            "supermix",
+            "desktop-app",
+            "installer"
+          ],
+          "lastModified": "2026-04-17T20:34:42.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-model-zoo",
+          "sha": "657f0cb95b70994ba7e1e640fb581259293a7edd",
+          "tags": [
+            "region:us"
+          ],
+          "lastModified": "2026-08-12T02:06:06.000Z"
+        },
+        {
+          "id": "Kai9987kai/supermix-dataproject",
+          "sha": "6372cd07d98afe70502529d942ac068e2be63c5b",
+          "tags": [
+            "language:en",
+            "license:other",
+            "size_categories:100K<n<1M",
+            "format:parquet",
+            "modality:3d",
+            "modality:audio",
+            "modality:image",
+            "modality:text",
+            "library:datasets",
+            "library:pandas",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "multimodal",
+            "benchmark",
+            "time-series",
+            "synthetic"
+          ],
+          "lastModified": "2026-12-06T14:44:33.000Z"
+        },
+        {
+          "id": "Kai9987kai/SONAPSE-PICO-ASCENT-Evidence",
+          "sha": "ad7984b1c3de6069af1b01f2efbf652bf94e786c",
+          "tags": [
+            "license:mit",
+            "size_categories:1M<n<10M",
+            "modality:tabular",
+            "modality:text",
+            "region:us",
+            "evaluation",
+            "tiny-ml",
+            "reproducibility"
+          ],
+          "lastModified": "2026-12-03T22:25:06.000Z"
+        }
+      ]
+    }
+  }
+}

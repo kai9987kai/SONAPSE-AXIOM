@@ -1,0 +1,11 @@
+{
+  "target": "aarch64-windows-gnu",
+  "host": "ARM64",
+  "file": "axiom-decoder-windows-arm64.exe",
+  "bytes": 190464,
+  "sha256": "3e63dee99357e224e48d1d8f4d19ca0f83d4f74e4bea304182306c7fc6133b7b",
+  "package_sha256": "f982cb2e6bb4789569c1970b076be5de5d3999c9a4de97d27ecabbd12d16117a",
+  "observations": 320,
+  "argmax_mismatches": 0,
+  "max_logit_difference": 1.9073486328125e-06
+}
