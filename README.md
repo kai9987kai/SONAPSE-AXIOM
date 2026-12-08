@@ -33,6 +33,7 @@ Calibration and associative retrieval helped during sensor shift. The ten-seed a
 
 ## Release artifacts
 
+- [Hugging Face model release](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM) includes the reference AXIOM-NANO package and individually indexed pilot and full campaign seed exports.
 - [AXIOM-NANO model directory](exports/AXIOM-NANO/) has a Hugging Face-ready card and 1,353 bytes of required inference assets.
 - [Windows runtime archive](exports/SONAPSE-AXIOM-nano-windows-x64.zip) provides source, the local dashboard, verified x64 decoder and graph libraries, and a standalone ARM64 decoder.
 - [Release manifest](exports/release-manifest.json) pins model and runtime hashes. [Resource accounting](RESOURCE_ACCOUNTING.md)
