@@ -1,0 +1,423 @@
+{
+  "compiler": "gcc.exe (Rev8, Built by MSYS2 project) 15.2.0",
+  "implementations": [
+    {
+      "bits": 2,
+      "bytes": 440,
+      "programs": {
+        "2": {
+          "hard": {
+            "cases": 1024,
+            "max_abs_error": 0.0,
+            "mismatches": 0
+          },
+          "marginal": {
+            "cases": 1024,
+            "max_abs_error": 8.323161309053972e-07,
+            "mismatches": 0
+          },
+          "software_table_exact": true,
+          "test_sha256": "6ab0d23348ab946440c0dea32e93a077f2b6074224d9ae219e97b31025c1d614"
+        },
+        "4": {
+          "hard": {
+            "cases": 1024,
+            "max_abs_error": 0.0,
+            "mismatches": 0
+          },
+          "marginal": {
+            "cases": 1024,
+            "max_abs_error": 8.312718792202745e-07,
+            "mismatches": 0
+          },
+          "software_table_exact": true,
+          "test_sha256": "30444a8d0a2ab8812e0773ab955d06a5d454949a47c5001e2a5ff0e399c596b7"
+        },
+        "8": {
+          "hard": {
+            "cases": 1024,
+            "max_abs_error": 0.0,
+            "mismatches": 0
+          },
+          "marginal": {
+            "cases": 1024,
+            "max_abs_error": 8.314594847624868e-07,
+            "mismatches": 0
+          },
+          "software_table_exact": true,
+          "test_sha256": "e53d6c79d3747d994a703afce886463559840ae01767d7999e024a60ae07ef29"
+        }
+      },
+      "symbols": {
+        "cases": 720,
+        "max_abs_error": 3.814697265625e-06,
+        "mismatches": 0
+      }
+    },
+    {
+      "bits": 4,
+      "bytes": 712,
+      "programs": {
+        "2": {
+          "hard": {
+            "cases": 1024,
+            "max_abs_error": 0.0,
+            "mismatches": 0
+          },
+          "marginal": {
+            "cases": 1024,
+            "max_abs_error": 3.5715506890854343e-07,
+            "mismatches": 0
+          },
+          "software_table_exact": true,
+          "test_sha256": "6ab0d23348ab946440c0dea32e93a077f2b6074224d9ae219e97b31025c1d614"
+        },
+        "4": {
+          "hard": {
+            "cases": 1024,
+            "max_abs_error": 0.0,
+            "mismatches": 0
+          },
+          "marginal": {
+            "cases": 1024,
+            "max_abs_error": 3.594449617394524e-07,
+            "mismatches": 0
+          },
+          "software_table_exact": true,
+          "test_sha256": "30444a8d0a2ab8812e0773ab955d06a5d454949a47c5001e2a5ff0e399c596b7"
+        },
+        "8": {
+          "hard": {
+            "cases": 1024,
+            "max_abs_error": 0.0,
+            "mismatches": 0
+          },
+          "marginal": {
+            "cases": 1024,
+            "max_abs_error": 3.5799028091920704e-07,
+            "mismatches": 0
+          },
+          "software_table_exact": true,
+          "test_sha256": "e53d6c79d3747d994a703afce886463559840ae01767d7999e024a60ae07ef29"
+        }
+      },
+      "symbols": {
+        "cases": 720,
+        "max_abs_error": 3.0994415283203125e-06,
+        "mismatches": 0
+      }
+    },
+    {
+      "bits": 8,
+      "bytes": 1256,
+      "programs": {
+        "2": {
+          "hard": {
+            "cases": 1024,
+            "max_abs_error": 0.0,
+            "mismatches": 0
+          },
+          "marginal": {
+            "cases": 1024,
+            "max_abs_error": 5.31749158927397e-07,
+            "mismatches": 0
+          },
+          "software_table_exact": true,
+          "test_sha256": "6ab0d23348ab946440c0dea32e93a077f2b6074224d9ae219e97b31025c1d614",
+          "timing": {
+            "c99_hard": {
+              "median_us_per_task": 10.99794921875,
+              "samples": [
+                12.87783203125,
+                7.82197265625,
+                12.61806640625,
+                7.71689453125,
+                11.93671875,
+                9.63681640625,
+                10.99794921875
+              ]
+            },
+            "c99_marginal": {
+              "median_us_per_task": 11.9005859375,
+              "samples": [
+                14.47451171875,
+                9.46474609375,
+                11.7734375,
+                11.473828125,
+                16.90693359375,
+                12.13408203125,
+                11.9005859375
+              ]
+            },
+            "numpy_hard": {
+              "median_us_per_task": 6.64130859375,
+              "samples": [
+                6.72734375,
+                6.64130859375,
+                5.20869140625,
+                7.394140625,
+                8.58466796875,
+                6.49677734375,
+                5.08076171875
+              ]
+            },
+            "numpy_marginal": {
+              "median_us_per_task": 12.00576171875,
+              "samples": [
+                9.9974609375,
+                12.651171875,
+                7.91171875,
+                10.4423828125,
+                12.00576171875,
+                13.48173828125,
+                13.3171875
+              ]
+            }
+          }
+        },
+        "4": {
+          "hard": {
+            "cases": 1024,
+            "max_abs_error": 0.0,
+            "mismatches": 0
+          },
+          "marginal": {
+            "cases": 1024,
+            "max_abs_error": 5.830418418062422e-07,
+            "mismatches": 0
+          },
+          "software_table_exact": true,
+          "test_sha256": "30444a8d0a2ab8812e0773ab955d06a5d454949a47c5001e2a5ff0e399c596b7",
+          "timing": {
+            "c99_hard": {
+              "median_us_per_task": 23.9755859375,
+              "samples": [
+                23.36220703125,
+                26.47138671875,
+                23.1052734375,
+                22.470703125,
+                27.24208984375,
+                23.9755859375,
+                24.0611328125
+              ]
+            },
+            "c99_marginal": {
+              "median_us_per_task": 24.84208984375,
+              "samples": [
+                24.84208984375,
+                26.50107421875,
+                22.812109375,
+                25.8181640625,
+                22.43310546875,
+                26.3826171875,
+                23.87880859375
+              ]
+            },
+            "numpy_hard": {
+              "median_us_per_task": 8.166796875,
+              "samples": [
+                9.31435546875,
+                13.12021484375,
+                8.166796875,
+                8.40537109375,
+                6.2115234375,
+                7.855078125,
+                7.84072265625
+              ]
+            },
+            "numpy_marginal": {
+              "median_us_per_task": 15.36728515625,
+              "samples": [
+                15.284375,
+                16.90810546875,
+                14.513671875,
+                15.36728515625,
+                16.7248046875,
+                13.8984375,
+                17.84267578125
+              ]
+            }
+          }
+        },
+        "8": {
+          "hard": {
+            "cases": 1024,
+            "max_abs_error": 0.0,
+            "mismatches": 0
+          },
+          "marginal": {
+            "cases": 1024,
+            "max_abs_error": 5.305960396606579e-07,
+            "mismatches": 0
+          },
+          "software_table_exact": true,
+          "test_sha256": "e53d6c79d3747d994a703afce886463559840ae01767d7999e024a60ae07ef29",
+          "timing": {
+            "c99_hard": {
+              "median_us_per_task": 44.737890625,
+              "samples": [
+                44.737890625,
+                47.2109375,
+                44.01630859375,
+                50.53564453125,
+                50.21845703125,
+                42.4880859375,
+                43.4552734375
+              ]
+            },
+            "c99_marginal": {
+              "median_us_per_task": 44.2869140625,
+              "samples": [
+                44.2869140625,
+                43.283984375,
+                49.06220703125,
+                41.42060546875,
+                40.7171875,
+                47.80029296875,
+                48.7228515625
+              ]
+            },
+            "numpy_hard": {
+              "median_us_per_task": 16.9345703125,
+              "samples": [
+                13.20263671875,
+                17.22314453125,
+                13.826171875,
+                13.3654296875,
+                16.9345703125,
+                19.63212890625,
+                18.27255859375
+              ]
+            },
+            "numpy_marginal": {
+              "median_us_per_task": 27.209375,
+              "samples": [
+                24.5009765625,
+                27.209375,
+                27.19443359375,
+                28.54140625,
+                28.17197265625,
+                22.57353515625,
+                33.85830078125
+              ]
+            }
+          }
+        }
+      },
+      "symbols": {
+        "cases": 720,
+        "max_abs_error": 3.814697265625e-06,
+        "mismatches": 0
+      }
+    }
+  ],
+  "library": "glyph.dll",
+  "library_bytes": 98240,
+  "library_sha256": "49963396b19f51bbc09d52c4abf57fe49f243665fcf50615833ded62c8e82345",
+  "machine": "ARM64",
+  "malformed_models_rejected": 6,
+  "package": {
+    "asset_bytes": 1852,
+    "contract": {
+      "accumulator_bits": 3,
+      "activation": "relu",
+      "bias": "fp32",
+      "digits": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "execution": "independent symbol softmax and finite-state sum-product",
+      "format": "AXG1",
+      "input": "8x8 row-major block counts 0..16 / 16",
+      "layers": [
+        64,
+        16,
+        4
+      ],
+      "max_operations": 8,
+      "min_operations": 1,
+      "operators": [
+        "add",
+        "xor",
+        "min",
+        "max"
+      ],
+      "precision": 8,
+      "scales": "row-fp32"
+    },
+    "manifest": {
+      "assets": {
+        "contract.json": {
+          "bytes": 339,
+          "sha256": "8adbd5ad108879ce5db33a60eed48e486e0103c4ff574f3578c812008d974bdb"
+        },
+        "glyph.axg": {
+          "bytes": 1256,
+          "sha256": "3539d60a8b6a40b77b3077d8a07a330d9ce49a4b690e5a3e69f4a7fde163c141"
+        }
+      },
+      "schema": "axiom-glyph-manifest-v1"
+    },
+    "ok": true,
+    "parameters": 1108
+  },
+  "pass": true,
+  "protocol": "axiom-glyph-native-v1",
+  "source": {
+    "logical_cpu": 8,
+    "machine": "ARM64",
+    "numpy": "2.4.3",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "revision": "16bb7c9be4449f70264ce697c7161a1d5fda5988",
+    "source_sha256": {
+      "axiom/runtime/glyph.py": "355484e0e532417060c51c3b0c9db0ce9103276916feb8a315fe178beadabc93",
+      "experiments/glyph_native.py": "366b1c39a6864f5698b05507d432268339dd6ebf944fc5c16c3567b25df66dba",
+      "native/c99/glyph.c": "32961ecc76a3e524ded18d9788ea72b808706a76ec5ca607f10992e725a2a469",
+      "native/c99/glyph_cli.c": "5f800b51628d55b0de620ab0173163f655a892e4b2951a27fe734ccf5bb4548b"
+    },
+    "system": "Windows-11-10.0.28120-SP0",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "standalone": [
+    {
+      "bytes": 146242,
+      "file": "glyph.exe",
+      "hard": {
+        "cases": 3072,
+        "max_abs_error": 0.0,
+        "mismatches": 0
+      },
+      "invalid_inputs_rejected": 4,
+      "marginal": {
+        "cases": 3072,
+        "max_abs_error": 5.830418418062422e-07,
+        "mismatches": 0
+      },
+      "sha256": "7899510a4eefa8bb60ac17fd2fd0559bb61ad21f4b9f4748cfeb128371dcfb3a"
+    },
+    {
+      "bytes": 190976,
+      "file": "glyph-arm64.exe",
+      "hard": {
+        "cases": 3072,
+        "max_abs_error": 0.0,
+        "mismatches": 0
+      },
+      "invalid_inputs_rejected": 4,
+      "marginal": {
+        "cases": 3072,
+        "max_abs_error": 5.830418418062422e-07,
+        "mismatches": 0
+      },
+      "sha256": "be7651aba9e75d490cc4b9bdaec2a11636ee8e7e6a1e324b65464664164d3f08"
+    }
+  ],
+  "timing_boundary": "batched Python API incl. input checks, classifier and executor, no disk reads or initial model load, seven warm samples"
+}

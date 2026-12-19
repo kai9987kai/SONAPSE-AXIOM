@@ -1,0 +1,10 @@
+{
+  "protocol":"axiom-remap-v1",
+  "seed":513121,
+  "repeats_per_mapping":4,
+  "queries":[0,1,2,4,8],
+  "policies":["random","credit","information","future"],
+  "tasks_per_episode":16,
+  "length":4,
+  "uniform_mix":0.01
+}
