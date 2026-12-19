@@ -6,7 +6,7 @@ from axiom.compiler.marginal import execute_distribution
 from axiom.router.mapping import MappingMemory, INVERSE, pair_mass
 
 
-def response_update(memory, digit_pair, response_tables, replies, error_rate=0.0):
+def response_update(memory, digit_pair, response_tables, replies, error_rate=0.0, *, skip_impossible=False):
     """Use an [episodes,16] table for the actual queries, without a search catalogue.
 
     Returns a fresh mapping memory. With probability error_rate the reply is
@@ -24,6 +24,9 @@ def response_update(memory, digit_pair, response_tables, replies, error_rate=0.0
         raise ValueError("mismatched calibration batch")
     clean = (joint * (tables == y[:, None])[:, None, :]).sum(axis=2).clip(0, 1)
     likelihood = (1-error_rate)*clean + (error_rate/7)*(1-clean)
+    if skip_impossible and not error_rate:
+        # A response outside this probe's entire range cannot differentiate any two rules.
+        likelihood[~(tables == y[:, None]).any(axis=1)] = 1.0
     updated = weights * likelihood
     normalizer = updated.sum(axis=1, keepdims=True)
     if np.any(normalizer <= 0):

@@ -52,6 +52,7 @@ def block(model, data, cfg):
     for mode, (add_noise, assumed) in SCENARIOS.items():
         memories = {k: MappingMemory(n) for k in cfg["policies"]}
         traces = {k: [] for k in cfg["policies"]}
+        contradictions = {k: 0 for k in cfg["policies"]}
         ordering = list(memories)
         for step in range(horizon+1):
             pair = p[calibration[:, min(step, horizon-1)]]
@@ -72,17 +73,23 @@ def block(model, data, cfg):
                 y = execute_top1(oracle_ops[:, step], full.operands[ids])
                 if add_noise:
                     y = (y+offset[:, step]) % 8
-                traces[policy].append(np.stack((ids, y), axis=1))
                 t1 = perf_counter()
                 if policy.startswith("short_"):
                     tables = menu()[(ids[:, None] == IDS).argmax(axis=1)]
                 else:
                     tables = full.answers[ids]
-                memories[policy] = response_update(memory, pair, tables, y, assumed)
+                impossible = ~(tables == y[:, None]).any(axis=1)
+                contradictions[policy] += int(impossible.sum())
+                if impossible.any() and not add_noise:
+                    raise ValueError("clean simulation returned an impossible response")
+                memories[policy] = response_update(memory, pair, tables, y, assumed,
+                                                   skip_impossible=add_noise and not assumed)
                 measured[key]["update_us"].append((perf_counter()-t1)*1e6/n)
+                traces[policy].append(np.stack((ids, y, impossible), axis=1))
             ordering = ordering[1:]+ordering[:1]
         for policy in ordering:
             log["transcript-"+mode+"-"+policy] = np.stack(traces[policy], axis=1).astype("<u2")
+        info[mode+"_impossible_replies"] = contradictions
     return log, measured
 
 

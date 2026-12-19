@@ -67,3 +67,5 @@ def test_uninformative_feedback_and_impossible_answer():
         assert np.allclose(initial.weights, response_update(initial, pair, response, [y], noise).weights)
     with pytest.raises(ValueError):
         response_update(initial, pair, response, [2], 0)
+    skipped = response_update(initial, pair, response, [2], 0, skip_impossible=True)
+    assert np.allclose(initial.weights, skipped.weights)

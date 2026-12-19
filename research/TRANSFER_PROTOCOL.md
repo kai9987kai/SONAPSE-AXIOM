@@ -1,5 +1,7 @@
 # Transfer check after the first remapping experiment
 
+**Amendment before the first completed block.** The run from af19e3e halted on its first block. A corrupted answer fell outside the entire range of its chosen probe, making the posterior undefined for the zero-noise comparator. Preserve the original reply and an impossibility flag. That comparator skips the impossible update by applying a constant likelihood. The explicit noise model already gives every mapping the same likelihood for such a reply. Keep all episodes and stop if an impossible reply occurs in the clean condition.
+
 Freeze this extension before scoring the compact policies. The first 96 scenarios motivated the replication. All scores use new episode streams. The dataset and trained classifiers are reused, so these are fresh combinations and assignment schedules on familiar files. No new independent cohort is implied.
 
 Use the 20 training seeds of the 512-answer credit condition for each digit group, including the previously unevaluated 6–9 mapping task. Pair each model with a distinct episode seed. Each block has four repeats for each of 24 mappings, new random pair order and calibration/scoring images from separate partitions within the block. Each episode has 16 held-out four-operation programs. Use frozen INT8 models, 1% uniform mixing, and no teacher feedback on the scored programs. Keep the 0, 1, 2, 4 and 8 query budgets.
