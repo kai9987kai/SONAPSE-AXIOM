@@ -18,8 +18,7 @@ from experiments.glyph_native import archived_model
 FIELDS = ("symbols", "program", "joint", "independent", "greedy", "mapping")
 
 
-def episodes(config):
-    a = [0, 1, 2, 3]
+def episodes(config, a=(0, 1, 2, 3)):
     images, labels, ids = population(a, train=False)
     rng = np.random.default_rng(config["seed"])
     # Deduplicate before partitioning. Split by image identity, without inspecting model output.

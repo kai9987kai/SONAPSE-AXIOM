@@ -1,0 +1,22 @@
+{
+  "independent_verifier": "standard library, ordinary arithmetic, canonical digit orbits",
+  "status": "verified",
+  "state_orbits": 160,
+  "policy_states": 257,
+  "cover_checks": 261632,
+  "minimum_menu": 4,
+  "root_errors_0_to_5": [
+    23,
+    272,
+    1292,
+    5060,
+    20084,
+    80036
+  ],
+  "all_horizon_root_coefficients": [
+    44928,
+    432,
+    612
+  ],
+  "seconds": 5.975004200001422
+}

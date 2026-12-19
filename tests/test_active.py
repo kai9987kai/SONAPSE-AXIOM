@@ -35,3 +35,35 @@ def test_nonnegativity_including_long_transients():
         for b in range(-30, 5):
             for c in range(-5, 15):
                 assert nonnegative(a, b, c) == all(a*4**k+b*k+c >= 0 for k in range(17))
+
+
+def test_online_and_batch_updates_match():
+    from axiom.router.calibration import next_probe, learn, predict
+    from experiments.remap import conditional_answers
+    rng = np.random.default_rng(839)
+    n = 16
+    pair = rng.dirichlet(np.ones(4), size=(n, 2))
+    initial = MappingMemory(n)
+    operands = next_probe(initial, pair)
+    ids = np.array([catalogue().index(x) for x in operands])
+    y = catalogue().answers[ids, rng.integers(16, size=n)]
+    posterior = learn(initial, pair, operands, y)
+    noisy = learn(initial, pair, operands, y, 0.1)
+    assert not np.allclose(noisy.weights, posterior.weights)
+    initial.observe(pair, ids, y)
+    assert np.allclose(initial.weights, posterior.weights)
+    test = rng.dirichlet(np.ones(4), size=(n, 4))
+    values = rng.integers(8, size=(n, 5))
+    full = conditional_answers(test[:, None], values[:, None])[:, 0]
+    assert np.allclose(predict(posterior, test, values), (full * initial.weights[:, :, None]).sum(1))
+
+
+def test_uninformative_feedback_and_impossible_answer():
+    from axiom.router.calibration import response_update
+    initial = MappingMemory()
+    pair = np.full((1, 2, 4), 0.25)
+    response = np.zeros((1, 16), dtype=int)
+    for y, noise in ((0, 0), (2, 0.1)):
+        assert np.allclose(initial.weights, response_update(initial, pair, response, [y], noise).weights)
+    with pytest.raises(ValueError):
+        response_update(initial, pair, response, [2], 0)
