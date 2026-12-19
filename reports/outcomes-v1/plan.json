@@ -1,0 +1,142 @@
+{
+  "config": {
+    "alphabets": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        6,
+        7,
+        8,
+        9
+      ]
+    ],
+    "export": {
+      "alphabet": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bits": 8,
+      "condition": "credit",
+      "queries": 512,
+      "seed": 211
+    },
+    "lengths": [
+      2,
+      4,
+      8
+    ],
+    "policies": [
+      "random",
+      "entropy",
+      "credit",
+      "guaranteed",
+      "pair",
+      "wide",
+      "labels",
+      "blind"
+    ],
+    "primary": {
+      "alphabet": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "condition": "credit",
+      "control": "random",
+      "metric": "symbol_accuracy",
+      "queries": 128
+    },
+    "protocol": "axiom-outcomes-v1",
+    "queries": [
+      32,
+      128,
+      512
+    ],
+    "seeds": [
+      211,
+      223,
+      227,
+      229,
+      233,
+      239,
+      241,
+      251,
+      257,
+      263,
+      269,
+      271,
+      277,
+      281,
+      283,
+      293,
+      307,
+      311,
+      313,
+      317
+    ],
+    "test_cases": 1024,
+    "test_seed": 810017,
+    "training": {
+      "hidden": 16,
+      "learning_rate": 0.02,
+      "steps": 100,
+      "weight_decay": 0.01
+    }
+  },
+  "data_sha256": {
+    "tes": "6ebb3d2fee246a4e99363262ddf8a00a3c41bee6014c373ed9d9216ba7f651b8",
+    "tra": "e1b683cc211604fe8fd8c4417e6a69f31380e0c61d4af22e93cc21e9257ffedd"
+  },
+  "environment": {
+    "logical_cpu": 8,
+    "machine": "AMD64",
+    "numpy": "2.4.3",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "revision": "2c8094f10a9c977fa63dc27df9b39eeba879e560",
+    "source_sha256": {
+      "axiom/auditing/probes.py": "19b78701a6e48c5f532514aa8ea8aeab9164f5ae1e8ae66ca39be05409bfa695",
+      "axiom/compiler/__init__.py": "792e5cefac9d8322373809e6d54d47ea0f5c14f807d8fc3ad4dcdfb00bd3f063",
+      "axiom/compiler/marginal.py": "48d444c9797d468508ef732863d5fbff90b7b433c7564d896c3d1f9547fe1d6a",
+      "axiom/compiler/probes.py": "e74da879381d638ec947427e31617c472a51957f3d2e191b1aab251268a63503",
+      "axiom/learning/glyph.py": "f0ff8997fca208cd172c83d93f108d0c5c9c8efdfaa0f9b3caf25dec60229e59",
+      "axiom/learning/outcomes.py": "057bb14838669cd22838ccfde1537841646e744a5bcdddccecf8ddb842df1ae4",
+      "axiom/quantisation/__init__.py": "b04500e68d503732132e57f054b57be81aa816b210279a4fcff092cf853b1902",
+      "axiom/quantisation/glyph.py": "a5197a145b9b016f796ff929dfd4521282a6870871dfbfc06db3b87e83c01916",
+      "benchmarks/handwriting.py": "307516f83d3cfa6936a4e9a78df56d084b921689467132f979dda57ee3c9b060",
+      "configs/outcomes.json": "bad95c0fd8150b290ee8e1a6382d8eefac4024999a86f55ba505751db667b7b2",
+      "datasets/handwriting.py": "1b2b4c40165e3fb8543e7b0049a33e822533a7813e78c97d395503258f748c4a",
+      "experiments/evidence.py": "ac8213fcaac80f7b31b214058f341d5ac6e6f6864a67c53cc2d1916c21ea5395",
+      "experiments/outcomes.py": "353fe74d015757f21f163ebdfec7b5a2866648637cb2016dbed154e715e3039f",
+      "research/OUTCOME_PROTOCOL.md": "8b25f1f87954053bb82c86a811fb04157b2acfb1c985dbcfe818569ecbc387f5"
+    },
+    "system": "Windows-11-10.0.28120-SP0",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "profile": "full",
+  "protocol": "axiom-outcomes-v1",
+  "test_sha256": {
+    "0123": {
+      "2": "6ab0d23348ab946440c0dea32e93a077f2b6074224d9ae219e97b31025c1d614",
+      "4": "30444a8d0a2ab8812e0773ab955d06a5d454949a47c5001e2a5ff0e399c596b7",
+      "8": "e53d6c79d3747d994a703afce886463559840ae01767d7999e024a60ae07ef29"
+    },
+    "6789": {
+      "2": "3d02da7f7250f7357fdb6b8cd2638a239c107d44fb402688d80e9b88c6d72a20",
+      "4": "65c658c00899304a3c816994d24f1b061b58692d824abb4a663d4756a51f1a45",
+      "8": "79dc7d56f3d32fde61665c23f1149d671bed3c31402e61103384db46a9dd21bb"
+    }
+  },
+  "torch": "2.11.0+cpu"
+}

@@ -1,0 +1,1 @@
+{"accumulator_bits":3,"activation":"relu","bias":"fp32","digits":[0,1,2,3],"execution":"independent symbol softmax and finite-state sum-product","format":"AXG1","input":"8x8 row-major block counts 0..16 / 16","layers":[64,16,4],"max_operations":8,"min_operations":1,"operators":["add","xor","min","max"],"precision":8,"scales":"row-fp32"}

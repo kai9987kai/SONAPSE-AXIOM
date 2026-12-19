@@ -1,0 +1,1321 @@
+{
+  "constructive_witnesses": [
+    {
+      "answers": [
+        [
+          1,
+          1,
+          0,
+          1,
+          5,
+          5,
+          1,
+          4,
+          3,
+          3,
+          1,
+          2,
+          7,
+          7,
+          1,
+          6
+        ],
+        [
+          0,
+          6,
+          3,
+          5,
+          4,
+          2,
+          1,
+          3,
+          5,
+          1,
+          2,
+          3,
+          6,
+          0,
+          3,
+          3
+        ]
+      ],
+      "distinct_answer_pairs": 16,
+      "first_entropy_bits": 2.6556390622295662,
+      "first_singletons": 4,
+      "mean_queries_with_early_stop": 1.75,
+      "operands": [
+        [
+          2,
+          6,
+          1
+        ],
+        [
+          2,
+          3,
+          3
+        ]
+      ],
+      "width": 3,
+      "worst_case_queries": 2
+    },
+    {
+      "answers": [
+        [
+          0,
+          14,
+          1,
+          15,
+          8,
+          6,
+          9,
+          15,
+          3,
+          11,
+          4,
+          15,
+          12,
+          2,
+          13,
+          15
+        ],
+        [
+          4,
+          4,
+          0,
+          4,
+          2,
+          2,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1,
+          3,
+          3,
+          0,
+          3
+        ]
+      ],
+      "distinct_answer_pairs": 16,
+      "first_entropy_bits": 3.5,
+      "first_singletons": 12,
+      "mean_queries_with_early_stop": 1.25,
+      "operands": [
+        [
+          4,
+          13,
+          15
+        ],
+        [
+          1,
+          3,
+          0
+        ]
+      ],
+      "width": 4,
+      "worst_case_queries": 2
+    },
+    {
+      "answers": [
+        [
+          0,
+          30,
+          1,
+          31,
+          24,
+          6,
+          25,
+          31,
+          3,
+          27,
+          4,
+          31,
+          28,
+          2,
+          29,
+          31
+        ],
+        [
+          4,
+          4,
+          0,
+          4,
+          2,
+          2,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1,
+          3,
+          3,
+          0,
+          3
+        ]
+      ],
+      "distinct_answer_pairs": 16,
+      "first_entropy_bits": 3.5,
+      "first_singletons": 12,
+      "mean_queries_with_early_stop": 1.25,
+      "operands": [
+        [
+          4,
+          29,
+          31
+        ],
+        [
+          1,
+          3,
+          0
+        ]
+      ],
+      "width": 5,
+      "worst_case_queries": 2
+    },
+    {
+      "answers": [
+        [
+          0,
+          62,
+          1,
+          63,
+          56,
+          6,
+          57,
+          63,
+          3,
+          59,
+          4,
+          63,
+          60,
+          2,
+          61,
+          63
+        ],
+        [
+          4,
+          4,
+          0,
+          4,
+          2,
+          2,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1,
+          3,
+          3,
+          0,
+          3
+        ]
+      ],
+      "distinct_answer_pairs": 16,
+      "first_entropy_bits": 3.5,
+      "first_singletons": 12,
+      "mean_queries_with_early_stop": 1.25,
+      "operands": [
+        [
+          4,
+          61,
+          63
+        ],
+        [
+          1,
+          3,
+          0
+        ]
+      ],
+      "width": 6,
+      "worst_case_queries": 2
+    },
+    {
+      "answers": [
+        [
+          0,
+          126,
+          1,
+          127,
+          120,
+          6,
+          121,
+          127,
+          3,
+          123,
+          4,
+          127,
+          124,
+          2,
+          125,
+          127
+        ],
+        [
+          4,
+          4,
+          0,
+          4,
+          2,
+          2,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1,
+          3,
+          3,
+          0,
+          3
+        ]
+      ],
+      "distinct_answer_pairs": 16,
+      "first_entropy_bits": 3.5,
+      "first_singletons": 12,
+      "mean_queries_with_early_stop": 1.25,
+      "operands": [
+        [
+          4,
+          125,
+          127
+        ],
+        [
+          1,
+          3,
+          0
+        ]
+      ],
+      "width": 7,
+      "worst_case_queries": 2
+    },
+    {
+      "answers": [
+        [
+          0,
+          254,
+          1,
+          255,
+          248,
+          6,
+          249,
+          255,
+          3,
+          251,
+          4,
+          255,
+          252,
+          2,
+          253,
+          255
+        ],
+        [
+          4,
+          4,
+          0,
+          4,
+          2,
+          2,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1,
+          3,
+          3,
+          0,
+          3
+        ]
+      ],
+      "distinct_answer_pairs": 16,
+      "first_entropy_bits": 3.5,
+      "first_singletons": 12,
+      "mean_queries_with_early_stop": 1.25,
+      "operands": [
+        [
+          4,
+          253,
+          255
+        ],
+        [
+          1,
+          3,
+          0
+        ]
+      ],
+      "width": 8,
+      "worst_case_queries": 2
+    },
+    {
+      "answers": [
+        [
+          0,
+          510,
+          1,
+          511,
+          504,
+          6,
+          505,
+          511,
+          3,
+          507,
+          4,
+          511,
+          508,
+          2,
+          509,
+          511
+        ],
+        [
+          4,
+          4,
+          0,
+          4,
+          2,
+          2,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1,
+          3,
+          3,
+          0,
+          3
+        ]
+      ],
+      "distinct_answer_pairs": 16,
+      "first_entropy_bits": 3.5,
+      "first_singletons": 12,
+      "mean_queries_with_early_stop": 1.25,
+      "operands": [
+        [
+          4,
+          509,
+          511
+        ],
+        [
+          1,
+          3,
+          0
+        ]
+      ],
+      "width": 9,
+      "worst_case_queries": 2
+    },
+    {
+      "answers": [
+        [
+          0,
+          1022,
+          1,
+          1023,
+          1016,
+          6,
+          1017,
+          1023,
+          3,
+          1019,
+          4,
+          1023,
+          1020,
+          2,
+          1021,
+          1023
+        ],
+        [
+          4,
+          4,
+          0,
+          4,
+          2,
+          2,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1,
+          3,
+          3,
+          0,
+          3
+        ]
+      ],
+      "distinct_answer_pairs": 16,
+      "first_entropy_bits": 3.5,
+      "first_singletons": 12,
+      "mean_queries_with_early_stop": 1.25,
+      "operands": [
+        [
+          4,
+          1021,
+          1023
+        ],
+        [
+          1,
+          3,
+          0
+        ]
+      ],
+      "width": 10,
+      "worst_case_queries": 2
+    },
+    {
+      "answers": [
+        [
+          0,
+          2046,
+          1,
+          2047,
+          2040,
+          6,
+          2041,
+          2047,
+          3,
+          2043,
+          4,
+          2047,
+          2044,
+          2,
+          2045,
+          2047
+        ],
+        [
+          4,
+          4,
+          0,
+          4,
+          2,
+          2,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1,
+          3,
+          3,
+          0,
+          3
+        ]
+      ],
+      "distinct_answer_pairs": 16,
+      "first_entropy_bits": 3.5,
+      "first_singletons": 12,
+      "mean_queries_with_early_stop": 1.25,
+      "operands": [
+        [
+          4,
+          2045,
+          2047
+        ],
+        [
+          1,
+          3,
+          0
+        ]
+      ],
+      "width": 11,
+      "worst_case_queries": 2
+    },
+    {
+      "answers": [
+        [
+          0,
+          4094,
+          1,
+          4095,
+          4088,
+          6,
+          4089,
+          4095,
+          3,
+          4091,
+          4,
+          4095,
+          4092,
+          2,
+          4093,
+          4095
+        ],
+        [
+          4,
+          4,
+          0,
+          4,
+          2,
+          2,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1,
+          3,
+          3,
+          0,
+          3
+        ]
+      ],
+      "distinct_answer_pairs": 16,
+      "first_entropy_bits": 3.5,
+      "first_singletons": 12,
+      "mean_queries_with_early_stop": 1.25,
+      "operands": [
+        [
+          4,
+          4093,
+          4095
+        ],
+        [
+          1,
+          3,
+          0
+        ]
+      ],
+      "width": 12,
+      "worst_case_queries": 2
+    },
+    {
+      "answers": [
+        [
+          0,
+          8190,
+          1,
+          8191,
+          8184,
+          6,
+          8185,
+          8191,
+          3,
+          8187,
+          4,
+          8191,
+          8188,
+          2,
+          8189,
+          8191
+        ],
+        [
+          4,
+          4,
+          0,
+          4,
+          2,
+          2,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1,
+          3,
+          3,
+          0,
+          3
+        ]
+      ],
+      "distinct_answer_pairs": 16,
+      "first_entropy_bits": 3.5,
+      "first_singletons": 12,
+      "mean_queries_with_early_stop": 1.25,
+      "operands": [
+        [
+          4,
+          8189,
+          8191
+        ],
+        [
+          1,
+          3,
+          0
+        ]
+      ],
+      "width": 13,
+      "worst_case_queries": 2
+    },
+    {
+      "answers": [
+        [
+          0,
+          16382,
+          1,
+          16383,
+          16376,
+          6,
+          16377,
+          16383,
+          3,
+          16379,
+          4,
+          16383,
+          16380,
+          2,
+          16381,
+          16383
+        ],
+        [
+          4,
+          4,
+          0,
+          4,
+          2,
+          2,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1,
+          3,
+          3,
+          0,
+          3
+        ]
+      ],
+      "distinct_answer_pairs": 16,
+      "first_entropy_bits": 3.5,
+      "first_singletons": 12,
+      "mean_queries_with_early_stop": 1.25,
+      "operands": [
+        [
+          4,
+          16381,
+          16383
+        ],
+        [
+          1,
+          3,
+          0
+        ]
+      ],
+      "width": 14,
+      "worst_case_queries": 2
+    },
+    {
+      "answers": [
+        [
+          0,
+          32766,
+          1,
+          32767,
+          32760,
+          6,
+          32761,
+          32767,
+          3,
+          32763,
+          4,
+          32767,
+          32764,
+          2,
+          32765,
+          32767
+        ],
+        [
+          4,
+          4,
+          0,
+          4,
+          2,
+          2,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1,
+          3,
+          3,
+          0,
+          3
+        ]
+      ],
+      "distinct_answer_pairs": 16,
+      "first_entropy_bits": 3.5,
+      "first_singletons": 12,
+      "mean_queries_with_early_stop": 1.25,
+      "operands": [
+        [
+          4,
+          32765,
+          32767
+        ],
+        [
+          1,
+          3,
+          0
+        ]
+      ],
+      "width": 15,
+      "worst_case_queries": 2
+    },
+    {
+      "answers": [
+        [
+          0,
+          65534,
+          1,
+          65535,
+          65528,
+          6,
+          65529,
+          65535,
+          3,
+          65531,
+          4,
+          65535,
+          65532,
+          2,
+          65533,
+          65535
+        ],
+        [
+          4,
+          4,
+          0,
+          4,
+          2,
+          2,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1,
+          3,
+          3,
+          0,
+          3
+        ]
+      ],
+      "distinct_answer_pairs": 16,
+      "first_entropy_bits": 3.5,
+      "first_singletons": 12,
+      "mean_queries_with_early_stop": 1.25,
+      "operands": [
+        [
+          4,
+          65533,
+          65535
+        ],
+        [
+          1,
+          3,
+          0
+        ]
+      ],
+      "width": 16,
+      "worst_case_queries": 2
+    }
+  ],
+  "exhaustive": [
+    {
+      "max_distinct_answers": 8,
+      "max_singletons": 4,
+      "policies": {
+        "credit": {
+          "designs": 4,
+          "first": {
+            "entropy_bits": 2.875,
+            "guaranteed_symbols": 0,
+            "operands": [
+              3,
+              4,
+              1
+            ],
+            "singleton_programs": 2,
+            "symbol_information_bits": [
+              1.0,
+              1.75
+            ],
+            "table": [
+              [
+                0,
+                6,
+                1,
+                7
+              ],
+              [
+                0,
+                6,
+                1,
+                7
+              ],
+              [
+                4,
+                2,
+                1,
+                3
+              ],
+              [
+                5,
+                5,
+                1,
+                4
+              ]
+            ],
+            "width": 3
+          },
+          "maps_preserving_every_program": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "mean_answer_bits": 2.875,
+          "mean_individual_bits": [
+            1.0,
+            1.75
+          ]
+        },
+        "entropy": {
+          "designs": 16,
+          "first": {
+            "entropy_bits": 2.875,
+            "guaranteed_symbols": 0,
+            "operands": [
+              1,
+              4,
+              3
+            ],
+            "singleton_programs": 2,
+            "symbol_information_bits": [
+              1.0,
+              1.5471804688852169
+            ],
+            "table": [
+              [
+                0,
+                6,
+                3,
+                5
+              ],
+              [
+                0,
+                6,
+                3,
+                5
+              ],
+              [
+                4,
+                2,
+                1,
+                3
+              ],
+              [
+                7,
+                7,
+                3,
+                4
+              ]
+            ],
+            "width": 3
+          },
+          "maps_preserving_every_program": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "mean_answer_bits": 2.875,
+          "mean_individual_bits": [
+            0.96875,
+            1.4610902344426082
+          ]
+        },
+        "guaranteed": {
+          "designs": 16,
+          "first": {
+            "entropy_bits": 2.311278124459133,
+            "guaranteed_symbols": 1,
+            "operands": [
+              1,
+              3,
+              0
+            ],
+            "singleton_programs": 0,
+            "symbol_information_bits": [
+              1.5,
+              0.8112781244591325
+            ],
+            "table": [
+              [
+                4,
+                4,
+                0,
+                4
+              ],
+              [
+                2,
+                2,
+                0,
+                2
+              ],
+              [
+                1,
+                1,
+                0,
+                1
+              ],
+              [
+                3,
+                3,
+                0,
+                3
+              ]
+            ],
+            "width": 3
+          },
+          "maps_preserving_every_program": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "mean_answer_bits": 2.311278124459133,
+          "mean_individual_bits": [
+            1.5,
+            0.8112781244591325
+          ]
+        },
+        "random": {
+          "designs": 512,
+          "first": {
+            "entropy_bits": -0.0,
+            "guaranteed_symbols": 0,
+            "operands": [
+              0,
+              0,
+              0
+            ],
+            "singleton_programs": 0,
+            "symbol_information_bits": [
+              0.0,
+              0.0
+            ],
+            "table": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "width": 3
+          },
+          "maps_preserving_every_program": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "mean_answer_bits": 2.257315063325753,
+          "mean_individual_bits": [
+            0.767347973600315,
+            1.0651826507438822
+          ]
+        }
+      },
+      "program_cases": 8192,
+      "separating_pairs": 700,
+      "singleton_histogram": [
+        140,
+        120,
+        138,
+        84,
+        30
+      ],
+      "table_sha256": "f75ff52fd8d998cc40fd4224a084c33c6a7b9ac541d2d220d453c0d984edd2c5",
+      "triples": 512,
+      "unordered_pairs": 130816,
+      "width": 3
+    },
+    {
+      "max_distinct_answers": 13,
+      "max_singletons": 12,
+      "policies": {
+        "credit": {
+          "designs": 16,
+          "first": {
+            "entropy_bits": 3.5,
+            "guaranteed_symbols": 1,
+            "operands": [
+              4,
+              13,
+              15
+            ],
+            "singleton_programs": 12,
+            "symbol_information_bits": [
+              1.5,
+              2.0
+            ],
+            "table": [
+              [
+                0,
+                14,
+                1,
+                15
+              ],
+              [
+                8,
+                6,
+                9,
+                15
+              ],
+              [
+                3,
+                11,
+                4,
+                15
+              ],
+              [
+                12,
+                2,
+                13,
+                15
+              ]
+            ],
+            "width": 4
+          },
+          "maps_preserving_every_program": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "mean_answer_bits": 3.5,
+          "mean_individual_bits": [
+            1.5,
+            2.0
+          ]
+        },
+        "entropy": {
+          "designs": 36,
+          "first": {
+            "entropy_bits": 3.5,
+            "guaranteed_symbols": 0,
+            "operands": [
+              1,
+              13,
+              7
+            ],
+            "singleton_programs": 12,
+            "symbol_information_bits": [
+              1.5,
+              1.7971804688852169
+            ],
+            "table": [
+              [
+                5,
+                9,
+                7,
+                14
+              ],
+              [
+                3,
+                11,
+                7,
+                12
+              ],
+              [
+                8,
+                6,
+                1,
+                7
+              ],
+              [
+                4,
+                10,
+                7,
+                13
+              ]
+            ],
+            "width": 4
+          },
+          "maps_preserving_every_program": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "mean_answer_bits": 3.5,
+          "mean_individual_bits": [
+            1.5,
+            1.8820802083934294
+          ]
+        },
+        "guaranteed": {
+          "designs": 16,
+          "first": {
+            "entropy_bits": 3.5,
+            "guaranteed_symbols": 1,
+            "operands": [
+              4,
+              13,
+              15
+            ],
+            "singleton_programs": 12,
+            "symbol_information_bits": [
+              1.5,
+              2.0
+            ],
+            "table": [
+              [
+                0,
+                14,
+                1,
+                15
+              ],
+              [
+                8,
+                6,
+                9,
+                15
+              ],
+              [
+                3,
+                11,
+                4,
+                15
+              ],
+              [
+                12,
+                2,
+                13,
+                15
+              ]
+            ],
+            "width": 4
+          },
+          "maps_preserving_every_program": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "mean_answer_bits": 3.5,
+          "mean_individual_bits": [
+            1.5,
+            2.0
+          ]
+        },
+        "random": {
+          "designs": 4096,
+          "first": {
+            "entropy_bits": -0.0,
+            "guaranteed_symbols": 0,
+            "operands": [
+              0,
+              0,
+              0
+            ],
+            "singleton_programs": 0,
+            "symbol_information_bits": [
+              0.0,
+              0.0
+            ],
+            "table": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "width": 4
+          },
+          "maps_preserving_every_program": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "mean_answer_bits": 2.70718293405839,
+          "mean_individual_bits": [
+            1.0339862788483452,
+            1.3531846397099576
+          ]
+        }
+      },
+      "program_cases": 65536,
+      "singleton_histogram": [
+        402,
+        504,
+        720,
+        340,
+        714,
+        228,
+        460,
+        40,
+        448,
+        40,
+        164,
+        0,
+        36
+      ],
+      "table_sha256": "b99304c0668b1444c313accbf5ebb6e9c9fcd900a25eb6191bdee9bbd2135b74",
+      "triples": 4096,
+      "width": 4
+    }
+  ],
+  "ok": true,
+  "schema": "axiom-probe-certificate-v1",
+  "scope": "two unknown independent uniform operators, exact terminal answers, same pair on re-query, no image side information"
+}
