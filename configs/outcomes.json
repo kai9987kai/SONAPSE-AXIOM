@@ -1,0 +1,13 @@
+{
+  "protocol": "axiom-outcomes-v1",
+  "seeds": [211, 223, 227, 229, 233, 239, 241, 251, 257, 263, 269, 271, 277, 281, 283, 293, 307, 311, 313, 317],
+  "training": {"hidden": 16, "steps": 100, "learning_rate": 0.02, "weight_decay": 0.01},
+  "queries": [32,128,512],
+  "alphabets": [[0,1,2,3], [6,7,8,9]],
+  "policies": ["random", "entropy", "credit", "guaranteed", "pair", "wide", "labels", "blind"],
+  "lengths": [2,4,8],
+  "test_cases": 1024,
+  "test_seed": 810017,
+  "primary": {"alphabet": [0,1,2,3], "queries":128, "condition":"credit", "control":"random", "metric":"symbol_accuracy"},
+  "export": {"alphabet": [0,1,2,3], "queries":512, "condition":"credit", "seed":211, "bits":8}
+}
