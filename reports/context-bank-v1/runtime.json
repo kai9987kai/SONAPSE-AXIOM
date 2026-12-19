@@ -1,0 +1,26 @@
+{
+  "seconds": 21.72906960000182,
+  "source": {
+    "logical_cpu": 8,
+    "machine": "AMD64",
+    "numpy": "2.4.3",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "revision": "e3a248b5bdfebcbb07ef1bcf35e4d354eea0df71",
+    "source_sha256": {
+      "axiom/compiler/marginal.py": "48d444c9797d468508ef732863d5fbff90b7b433c7564d896c3d1f9547fe1d6a",
+      "axiom/compiler/probes.py": "e74da879381d638ec947427e31617c472a51957f3d2e191b1aab251268a63503",
+      "axiom/memory/contexts.py": "c12ded20c33257b0178bf2c905cff5b0ff16a01f67b027f59ee4ea79b1bff48f",
+      "axiom/router/__init__.py": "72f6f6c6139d914110c43667ae20ece7371e0d6b9b79db51e01f96f01e778413",
+      "datasets/__init__.py": "a2c8a37ede13e457f6c9ec02c01f7b6738729e4f89547117bb8b1efd30cd1f3d",
+      "experiments/evidence.py": "ac8213fcaac80f7b31b214058f341d5ac6e6f6864a67c53cc2d1916c21ea5395",
+      "experiments/sensors.py": "5d79ac054add5b2c8c615fd61b77f88eb51821e19ac3db40ece74121d26d8676"
+    },
+    "system": "Windows-11-10.0.28120-SP0",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  }
+}
