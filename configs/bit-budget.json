@@ -1,0 +1,11 @@
+{
+  "protocol":"axiom-bit-budget-v1",
+  "stream_offset":2112451,
+  "repeats_per_mapping":8,
+  "queries":[1,2,3,4,8],
+  "policies":["three","one_extra","second","wide","gain_three","gain_wide","random"],
+  "tasks_per_episode":16,
+  "length":4,
+  "uniform_mix":0.01,
+  "noninferiority_margin":0.01
+}

@@ -1,0 +1,34 @@
+{
+  "native": {
+    "bytes": 96364,
+    "file": "questions.dll",
+    "mismatches": 0,
+    "questions": 10800,
+    "sha256": "4306e70bd10a443499e1c585a6cdfe8f229d3a77737b1301041d24292f1e107e"
+  },
+  "seconds": 8.90605360000336,
+  "source": {
+    "logical_cpu": 8,
+    "machine": "AMD64",
+    "numpy": "2.4.3",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "revision": "0e3abdbb2cf497e92d9ae0b7b3256458fe835cb8",
+    "source_sha256": {
+      "axiom/auditing/active.py": "0dd208e81e6342b3255de1ce9499b82753091908d82d1e8dba016cc3692e630b",
+      "axiom/auditing/width.py": "25da1980117f0d44b06536b89fabf6e77ac0b7e322265c9e9fcbe7a815b4390d",
+      "axiom/compiler/active.py": "72d32b1ca52d8ee1dab030372bfe2f81a137001423e2a3bdd934076dd9cf0ba1",
+      "axiom/compiler/width.py": "abc6a70b17f1be58609b38d7da711d65b9cd93a07bd0b4b2c597ef3df331036e",
+      "axiom/router/questions.py": "c5dd42e086252e31cffe74db213a06be2eafaccc9fe5cf14083978afd76f94da",
+      "experiments/width.py": "8198ca5cb10e6b2ca7a971c32a0fdb2ce723a69c262de232282b35dc69c57387",
+      "native/c99/questions.c": "e08d05e6c91ea6057568bd139a857fe5d6151cb38f7e41cf091fe7f6755a8492",
+      "scripts/check_width.py": "460ee2e2c19e21c684c1e1d1a971674f3af763ba7bd77801ee55838ea581cb5b"
+    },
+    "system": "Windows-11-10.0.28120-SP0",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  }
+}
