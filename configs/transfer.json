@@ -1,0 +1,11 @@
+{
+  "protocol":"axiom-transfer-v1",
+  "stream_offset": 617119,
+  "repeats_per_mapping": 4,
+  "queries": [0,1,2,4,8],
+  "policies": ["random","fixed","cycle","information","short_information","short_count"],
+  "tasks_per_episode":16,
+  "length":4,
+  "uniform_mix":0.01,
+  "noninferiority_margin":0.01
+}
