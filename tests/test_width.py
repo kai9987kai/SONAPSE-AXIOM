@@ -44,3 +44,25 @@ def test_uncertain_wide_updates_match_direct_formula():
         ask(FULL, 0, 0).accept(16)
     with pytest.raises(ValueError):
         ask(0, 0, 1)
+
+
+def test_mixed_strategy_reduces_to_ideal_controller():
+    from axiom.router.precision import plan, observe
+    from experiments.bit_budget import answer
+    rng = np.random.default_rng(943)
+    for profile in PROFILES:
+        masks, bank = [FULL]*24, MappingMemory(24)
+        for j in range(8):
+            seen = rng.integers(4, size=(24, 2))
+            p = np.eye(4)[seen]
+            action = plan(bank, p, j, profile)
+            target = answer(MAPS[np.arange(24)[:, None], seen], action)
+            bank = observe(bank, p, action, target)
+            for i, pair in enumerate(seen.tolist()):
+                q = ask(masks[i], *pair, profile)
+                assert q.operands == tuple(action.operands[i]) and q.width == action.width[i]
+                masks[i] = q.accept(int(target[i]))
+                assert masks[i] == sum(1 << int(k) for k in np.flatnonzero(bank.weights[i]))
+        action.operands[0, 0] += 1
+        with pytest.raises(ValueError):
+            observe(bank, p, action, target)
