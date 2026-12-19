@@ -26,6 +26,8 @@ UI = ROOT / "dashboard"
 STATE = ROOT / "dashboard-state"
 PACKAGE_FILES = FILES | {"manifest.json"}
 STATIC = {"/": ("index.html", "text/html"), "/style.css": ("style.css", "text/css"),
+          "/lab": ("lab.html", "text/html"), "/lab.css": ("lab.css", "text/css"),
+          "/lab.js": ("lab.js", "text/javascript"),
           "/app.js": ("app.js", "text/javascript")}
 
 
@@ -71,7 +73,9 @@ EXPERIMENTS = ExperimentManager()
 
 
 def models():
-    candidates = list((ROOT / "exports").glob("*/manifest.json"))
+    # The original workbench consumes AXM1 decoders. AXG1 has its own input contract.
+    candidates = [x for x in (ROOT / "exports").glob("*/manifest.json")
+                  if (x.parent / "decoder.axm").is_file()]
     candidates += list((ROOT / "reports").glob("*/seed-*/axiom-nano/manifest.json"))
     candidates += list(STATE.glob("*/manifest.json"))
     return {x.parent.relative_to(ROOT).as_posix(): x.parent for x in sorted(candidates)}
@@ -235,6 +239,12 @@ class Handler(BaseHTTPRequestHandler):
             elif path == "/api/record":
                 from urllib.parse import parse_qs
                 self._json(read_record(parse_qs(query).get("id", [""])[0]))
+            elif path == "/api/lab/evidence":
+                from axiom.lab import evidence
+                self._json(evidence())
+            elif path == "/api/lab/package":
+                from axiom.lab import package
+                self._send(package(), "application/zip", filename="AXIOM-GLYPH.zip")
             elif path == "/api/export":
                 from urllib.parse import parse_qs
                 folder = models().get(parse_qs(query).get("id", [""])[0])
@@ -262,6 +272,9 @@ class Handler(BaseHTTPRequestHandler):
                 raise ValueError("expected JSON object")
             if self.path == "/api/run":
                 result = execute_trial(cfg)
+            elif self.path in ("/api/lab/trial", "/api/lab/classify"):
+                from axiom import lab
+                result = lab.trial(cfg) if self.path.endswith("trial") else lab.classify(cfg)
             elif self.path == "/api/audit":
                 folder = models().get(cfg.get("model"))
                 result = {"package": verify_package(folder) if folder else None,

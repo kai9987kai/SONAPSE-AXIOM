@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calibration lab · SONAPSE-AXIOM</title>
+<link rel="stylesheet" href="/lab.css">
+<script src="/lab.js" defer></script>
+</head>
+<body>
+<header>
+ <nav aria-label="Research areas">
+  <a href="/" class="identity"><span class="mark" aria-hidden="true">✳</span>SONAPSE<span>·</span>AXIOM</a>
+  <a href="/">Workbench</a><a href="/lab" aria-current="page">Calibration lab</a><a href="#evidence">Results</a>
+  <span id="connection" role="status">Connecting</span>
+ </nav>
+</header>
+<main>
+ <section class="lead">
+  <div><p class="eyebrow">AXIOM-GLYPH &nbsp; / &nbsp; Active learning</p>
+   <h1>What do the <em>digits mean?</em></h1></div>
+  <p>Each digit stands for a different operation. AXIOM sees handwriting and chooses three numbers. How quickly can it recover the rule from the final answers?</p>
+ </section>
+ <p id="error" role="alert" hidden></p>
+ <section class="tools" aria-label="Simulation controls">
+  <label>Question strategy
+   <select id="policy">
+    <option value="short_information">Information gain · 4 choices</option>
+    <option value="information">Information gain · 512 choices</option>
+    <option value="short_count">Distinct answers · 4 choices</option>
+    <option value="fixed">Fixed numbers · 3, 4, 1</option>
+    <option value="random">Random numbers</option>
+    <option value="manual">Choose my own numbers</option>
+   </select>
+  </label>
+  <div><label for="episode">Episode</label>
+   <div class="steppers"><button id="previous" aria-label="Previous episode">‹</button>
+    <select id="episode"></select><button id="next" aria-label="Next episode">›</button></div>
+  </div>
+  <label class="check"><input id="corrupt" type="checkbox"> Alter first reply</label>
+  <button id="reset" class="light">Restart</button><button id="export" class="light">Save trace ↓</button>
+ </section>
+ <section class="split" id="live" aria-label="Live experiment">
+  <article class="panel console">
+   <div class="row"><h2 id="round">Next question</h2><span class="tag">Simulated rule</span></div>
+   <p class="note" id="last" aria-live="polite">Read left to right. Each calculation wraps to 0–7.</p>
+   <div class="equation" aria-label="Three operands and two handwritten operations">
+    <span id="op0"></span>
+    <figure><canvas id="left" width="128" height="128" role="img" aria-label="First digit"></canvas><figcaption id="lprob"></figcaption></figure>
+    <span id="op1"></span>
+    <figure><canvas id="right" width="128" height="128" role="img" aria-label="Second digit"></canvas><figcaption id="rprob"></figcaption></figure>
+    <span id="op2"></span><span class="equals">=</span><span id="reply">?</span>
+   </div>
+   <div id="manual" hidden>
+    <label>First<select id="a"></select></label><label>Second<select id="b"></select></label>
+    <label>Third<select id="c"></select></label>
+   </div>
+   <div class="row"><span id="gain"></span><span id="progress"></span></div>
+   <div class="track" id="steps" aria-hidden="true"></div>
+   <div class="run"><button id="ask" disabled>Ask for an answer →</button>
+    <button id="undo" disabled>Undo</button><button id="finish" disabled>Run all 8</button></div>
+   <p class="note" id="description"></p>
+   <p class="note warning" id="warning" hidden>The first reply increases by one, wrapping at 8. Both learners allow a 10% chance of a wrong reply at every step.</p>
+  </article>
+  <article class="panel posterior">
+   <div class="row"><h2>What AXIOM believes</h2><button id="reveal" class="light" aria-pressed="false">Reveal rule</button></div>
+   <p class="note">Each cell gives the probability of a digit having that meaning.</p>
+   <table id="matrix">
+    <thead><tr><th>Digit</th><th scope="col">Add</th><th scope="col">XOR</th><th scope="col">Min</th><th scope="col">Max</th></tr></thead>
+    <tbody></tbody>
+   </table>
+   <p id="truth" class="note" hidden></p>
+   <div class="duo">
+    <div>Most likely rule<strong id="confidence"></strong></div>
+    <div>Uncertainty<strong id="bits"></strong></div>
+   </div>
+  </article>
+ </section>
+ <section class="split details">
+  <article class="panel">
+   <div class="row"><h2>Question history</h2><span class="tag green">Live replay</span></div>
+   <p class="note" id="history-note">Ask for an answer to start. The two handwritten digits may change with each question.</p>
+   <table class="journal" id="history" hidden>
+    <thead><tr><th>#</th><th>Read as</th><th>Numbers</th><th>Reply</th><th>Bits left</th></tr></thead><tbody></tbody>
+   </table>
+   <details><summary>Inspect expected replies</summary><div id="predicted"></div>
+    <p class="note">The bars show the model’s prediction before feedback. Expected gain is the average reduction in uncertainty over the 24 rules.</p></details>
+  </article>
+  <article class="panel">
+   <div class="row"><h2>New four-step problems</h2><span id="difference" role="status"></span></div>
+   <div id="score"></div>
+   <p class="note">Both strategies face the same 16 problems using separate handwriting samples. Test answers never enter calibration.</p>
+   <details><summary>Inspect all predictions</summary>
+    <table class="journal" id="tests"><thead><tr><th>#</th><th>Digits read</th><th>Guess</th><th>Answer</th><th>Result</th></tr></thead><tbody></tbody></table>
+   </details>
+  </article>
+ </section>
+ <section class="section" id="evidence">
+  <p class="eyebrow">Saved experiments &nbsp; / &nbsp; Historical data</p>
+  <h2>Does the smaller menu hold up?</h2>
+  <div class="split">
+   <article class="panel">
+    <div class="row"><h3>Four-step answer accuracy</h3><span class="tag violet">20 paired seeds</span></div>
+    <div class="filters">
+     <label>Digits<select id="alphabet"><option value="0123">0 1 2 3</option><option value="6789">6 7 8 9</option></select></label>
+     <label>Feedback<select id="noise"><option value="clean">Truthful</option><option value="corrupted">10% wrong</option><option value="modelled">10% wrong, model aware</option></select></label>
+     <label>Replies<select id="budget"></select></label>
+    </div>
+    <div id="comparison"></div>
+    <p class="note" id="interval"></p>
+    <p class="note" id="timing"></p>
+   </article>
+   <article class="panel">
+    <div class="row"><h3>Ideal rule recovery</h3><span class="tag violet">Exact calculation</span></div>
+    <p class="note">With perfect digit recognition, independent uniform pairs and truthful replies, four choices match the best of 512 at every question budget. Three fixed choices cannot do so with the same policy across budgets.</p>
+    <div id="menu"></div>
+    <table class="journal" id="ideal">
+     <thead><tr><th>Replies</th><th>Four choices</th><th>Best of 512</th><th>No tie-break</th></tr></thead><tbody></tbody>
+    </table>
+    <p class="note">Recovery means getting all four meanings right. This is a different task from answering a single problem.</p>
+   </article>
+  </div>
+  <article class="panel findings"><div><h3>During training</h3><p class="note" id="negative"></p></div><div><h3>After a sensor change</h3><p class="note" id="sensor"></p></div></article>
+ </section>
+ <section class="section" id="sketch">
+  <p class="eyebrow">Input inspection &nbsp; / &nbsp; Live INT8</p>
+  <h2>Try your handwriting</h2>
+  <article class="panel drawing">
+   <canvas id="pad" width="256" height="256" role="img" aria-label="Draw digit 0, 1, 2 or 3"></canvas>
+   <div>
+    <h3 id="readout" role="status">Draw a 0, 1, 2 or 3</h3>
+    <p class="note">Use a tall stroke in the centre. Each square becomes a count from 0 to 16. This four-class model always chooses one digit and can be confidently wrong.</p>
+    <div class="run"><button id="sample" class="light">Use left sample</button><button id="clear" class="light">Clear pad</button></div>
+   </div>
+   <div><div id="ink"></div><p class="note">Your drawing stays on this computer and does not update the checkpoint.</p></div>
+  </article>
+ </section>
+ <footer>
+  <p>Live demo · AXG1 seed 211 · CPU only · <a href="/api/lab/package">Download verified model ↓</a></p>
+  <p>Alpaydin &amp; Kaynak · <a href="https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits">UCI Optdigits</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+ </footer>
+</main>
+</body>
+</html>
