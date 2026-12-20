@@ -105,3 +105,16 @@ def test_return_disagreements_explain_the_delivery_difference():
     assert differing == {18142: (1, 0, True), 15598: (0, 1, False)}
     assert sum(r["wait"][0]-r["bank"][0] for r in misses) == 0
     assert sum(r["wait"][0]-r["bank"][0] for r in misses if r["right"]) == 1
+
+
+def test_published_exg1_assets_without_network(monkeypatch):
+    from docs.verification import published_models
+
+    def no_connection(*args, **kwargs):
+        raise AssertionError("an offline check attempted a network request")
+
+    monkeypatch.setattr(published_models, "urlopen", no_connection)
+    result = published_models.verify()
+    assert len(result["shared_models"]) == 6
+    assert len(result["shared_binaries"]) == 2
+    assert result["bytes"] == 340368

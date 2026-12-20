@@ -1,0 +1,220 @@
+{
+  "result": {
+    "bytes": 340368,
+    "check_sha256": "79c38c42b0b42d3ddf2057c6800cde83aaf4fc381b20f4c60f850ce912577279",
+    "files": {
+      "Kai9987kai/SONAPSE-AXIOM": {
+        "files": {},
+        "sha": "e2b09557583a6a4b92aa03e5ec6293658b9e6b69"
+      },
+      "Kai9987kai/SONAPSE-AXIOM-EXG1": {
+        "files": {
+          "models/AXIOM-GATE-0123/README.md": {
+            "bytes": 5237,
+            "sha256": "e2b3ccad33b2672a22819fd1af980ce0fa10c296817cbe6546bb2d636336091b"
+          },
+          "models/AXIOM-GATE-0123/model.axf": {
+            "bytes": 4976,
+            "sha256": "59a043d0ddd7460672be04f75974f0a6bf2e558b528acf193133e81b79dba48e"
+          },
+          "models/AXIOM-GATE-0123/rank.exg": {
+            "bytes": 20,
+            "sha256": "51a728d7be60e6ea06413533434ae656361103246023fcc82ac194115f4b16be"
+          },
+          "models/AXIOM-GATE-6789/README.md": {
+            "bytes": 5237,
+            "sha256": "baaafe47598d9a101ad1d4a1cf26e42d558e92454d1b4259da2e1a9f72aa051a"
+          },
+          "models/AXIOM-GATE-6789/model.axf": {
+            "bytes": 4976,
+            "sha256": "46b18116815dda989638d5823678fdac90bcd049fe9bd1fed37838b32054d5ac"
+          },
+          "models/AXIOM-GATE-6789/rank.exg": {
+            "bytes": 20,
+            "sha256": "871e32fe5aecd1ea9e00005333bd3d1f842bed8b83391b36b2b156f2e35fff50"
+          },
+          "releases/SONAPSE-AXIOM-gate-numpy.zip": {
+            "bytes": 60854,
+            "sha256": "1a3812bc3c45dc9664348c3badb98d11d6e869ab1c41555c35a7af522827918e"
+          },
+          "releases/SONAPSE-AXIOM-gate-windows.zip": {
+            "bytes": 166086,
+            "sha256": "b66bcd71ee057b6bfe5ef7ae8f2b7ddc86b030d3d6861be0734d547ce2b9ae30"
+          }
+        },
+        "sha": "4ee1d951bd3fcbbc0f7e03046b61f18f12f90899"
+      },
+      "Kai9987kai/SONAPSE-AXIOM-Lab": {
+        "files": {
+          "models/AXIOM-COURIER-0123/README.md": {
+            "bytes": 4540,
+            "sha256": "a3cf391aba51183947983439d3f565bab63a36c0a38de2f070a92b559e59b18d"
+          },
+          "models/AXIOM-COURIER-0123/model.axw": {
+            "bytes": 4976,
+            "sha256": "30ea4a3fe9c4435440db1387ff050ea5231038a215570eb9544666784d8e8f5d"
+          },
+          "models/AXIOM-COURIER-6789/README.md": {
+            "bytes": 4540,
+            "sha256": "0d57f7348448e9903f1819e5ff58cdacd997527cb3fd4788c35027f0235544ef"
+          },
+          "models/AXIOM-COURIER-6789/model.axw": {
+            "bytes": 4976,
+            "sha256": "76c5d48064716b7e27c19576c331cd8bf29363e374b918a271990c8037b73620"
+          },
+          "models/AXIOM-FACES-0123/README.md": {
+            "bytes": 4663,
+            "sha256": "633edef07edab21c1adfb7c58aa7d42e89e1faf14e743f77f26ce1f0018978c5"
+          },
+          "models/AXIOM-FACES-0123/model.axf": {
+            "bytes": 4976,
+            "sha256": "59a043d0ddd7460672be04f75974f0a6bf2e558b528acf193133e81b79dba48e"
+          },
+          "models/AXIOM-FACES-6789/README.md": {
+            "bytes": 4663,
+            "sha256": "58c550cb790599e29dde6bdb12120e7c96870d8e4ef6ad85f218c233a81a481e"
+          },
+          "models/AXIOM-FACES-6789/model.axf": {
+            "bytes": 4976,
+            "sha256": "46b18116815dda989638d5823678fdac90bcd049fe9bd1fed37838b32054d5ac"
+          },
+          "models/AXIOM-GLYPH-6789/README.md": {
+            "bytes": 2562,
+            "sha256": "b41271adedf412cad5ec9998989d3dc192e9a0a1d0a7bf48edc396b544294299"
+          },
+          "models/AXIOM-GLYPH-6789/contract.json": {
+            "bytes": 339,
+            "sha256": "d2cd187ba2e50408ec4226c1de839c963fd1aa127db4a5882ab5ec898121a7ff"
+          },
+          "models/AXIOM-GLYPH-6789/glyph.axg": {
+            "bytes": 1256,
+            "sha256": "e300ae0b3e3d714ef7ee85640bc3ea79f670732a52026e00d7343c976fe6c03d"
+          },
+          "models/AXIOM-GLYPH-6789/manifest.json": {
+            "bytes": 253,
+            "sha256": "ab972e875a228c6a39213a35f9c4f4def994cc35167a865f37ab0d68ddb46322"
+          },
+          "models/AXIOM-GLYPH/README.md": {
+            "bytes": 4414,
+            "sha256": "f1cba1836e0d2032afee272681a20fe2112f2fb3537952fd683e9e53e09259fd"
+          },
+          "models/AXIOM-GLYPH/contract.json": {
+            "bytes": 339,
+            "sha256": "8adbd5ad108879ce5db33a60eed48e486e0103c4ff574f3578c812008d974bdb"
+          },
+          "models/AXIOM-GLYPH/glyph.axg": {
+            "bytes": 1256,
+            "sha256": "3539d60a8b6a40b77b3077d8a07a330d9ce49a4b690e5a3e69f4a7fde163c141"
+          },
+          "models/AXIOM-GLYPH/manifest.json": {
+            "bytes": 257,
+            "sha256": "40d0c9730c6d9cde016cc7fd3f8116d521cbbb7e8c2dd5e4580bae7f29c20fd3"
+          },
+          "models/AXIOM-PEN-0123/README.md": {
+            "bytes": 2658,
+            "sha256": "fea6e30d0a79c22b5ae490278081ab9272e5d793687d953c5f97cbde28339501"
+          },
+          "models/AXIOM-PEN-0123/contract.json": {
+            "bytes": 382,
+            "sha256": "117d09074e2cf71038aeff6e6f83711a362951bec2c466364131bc3717968ced"
+          },
+          "models/AXIOM-PEN-0123/manifest.json": {
+            "bytes": 244,
+            "sha256": "0b8ee6ac7d66f1f92b4e3317d02fecdab695dcfd7c7fb08865b5d2e581f5a947"
+          },
+          "models/AXIOM-PEN-0123/pen.axk": {
+            "bytes": 1884,
+            "sha256": "61ef8e5c921ad6db1cfe988fa3ed9204c046df20d2982aa4628717a2ed4a0987"
+          },
+          "models/AXIOM-PEN-6789/README.md": {
+            "bytes": 2658,
+            "sha256": "d2a5a1b4b2796dc357b25ebfbef90f55c5aa52f75fa3a6ba6b4484fc7eb29b94"
+          },
+          "models/AXIOM-PEN-6789/contract.json": {
+            "bytes": 382,
+            "sha256": "863c33d7801b746ec5b010524dbf7005e4f762cf7550a5830890fe65703aaefd"
+          },
+          "models/AXIOM-PEN-6789/manifest.json": {
+            "bytes": 244,
+            "sha256": "701f42d4c23ef2c46b6823c27b8b36eaf6b446f343852ed28ac8e7ccb162d53d"
+          },
+          "models/AXIOM-PEN-6789/pen.axk": {
+            "bytes": 1924,
+            "sha256": "043d33c6711a08333d2d1ccae7703b2a420eb0b34f1576e9379ee7426d38123e"
+          },
+          "models/AXIOM-SENSORS-0123/README.md": {
+            "bytes": 4907,
+            "sha256": "6b85ec241414b447fbe19004d5f6417f61530ce6accb8006e54c15edfb0a3dcb"
+          },
+          "models/AXIOM-SENSORS-0123/model.axj": {
+            "bytes": 4992,
+            "sha256": "c2e427ec94cc89b1bf567ac9fd9a7d3475490eb6ff2b8e7ae11057e6a2eb29a1"
+          },
+          "models/AXIOM-SENSORS-6789/README.md": {
+            "bytes": 4907,
+            "sha256": "2c0d59a3b99a26bf8470659dc9e7fbda4dd4f7bd1a4c3056667636c53b9ced95"
+          },
+          "models/AXIOM-SENSORS-6789/model.axj": {
+            "bytes": 4992,
+            "sha256": "e057eb9110800176b96b7ff4ecd0dbef8ee09824802b6db3f3d415f2f3f92701"
+          },
+          "models/AXIOM-VOICE-0123/README.md": {
+            "bytes": 2602,
+            "sha256": "9d986e305ff67fad1738e44d533ae70f8bcbe1ad28a22b1ce13e889345d843aa"
+          },
+          "models/AXIOM-VOICE-0123/contract.json": {
+            "bytes": 394,
+            "sha256": "df15c5ecc810cf52ae2b73cd5234d56897b07b21ef0dc77f703b75dc12a34483"
+          },
+          "models/AXIOM-VOICE-0123/manifest.json": {
+            "bytes": 249,
+            "sha256": "d242510c7f13148971a766081a034fbdda958976c1d0a42b84b0367959a7e8ea"
+          },
+          "models/AXIOM-VOICE-0123/voice.axs": {
+            "bytes": 3656,
+            "sha256": "95249590b042fe169f404d7d10e6bb45c0859115affd646081151d3d455ddb81"
+          },
+          "models/AXIOM-VOICE-6789/README.md": {
+            "bytes": 2602,
+            "sha256": "e13db8d5ba7616e331abd216e116f234b153d32d329f63de48fd539f7709c301"
+          },
+          "models/AXIOM-VOICE-6789/contract.json": {
+            "bytes": 394,
+            "sha256": "f1154564597e55f0de78c14e1a8c21c6edb42917cfe7837ed3617c2896070401"
+          },
+          "models/AXIOM-VOICE-6789/manifest.json": {
+            "bytes": 249,
+            "sha256": "76c13a37ae6efdc092b5cc621c2c04cac472b1ca5483569e3bc4be26a23423c2"
+          },
+          "models/AXIOM-VOICE-6789/voice.axs": {
+            "bytes": 3656,
+            "sha256": "8169863cde06ea0b28e72a4edaecc140830b859344420cef18773e17fed97e9b"
+          }
+        },
+        "sha": "dde6470cd7c414b8c7ab50fe11a7597e14591a79"
+      }
+    },
+    "format": "axiom-published-models-v1",
+    "motion_sha256": "3a7e7e949fc361f5dd36da3bdef79a0aad8fd79bed6c52ef83f7367591df853f",
+    "shared_binaries": {
+      "bin/axiom-gate-arm64.exe": {
+        "bytes": 34304,
+        "sha256": "04657c55822d54b092c2eaf6e2508226699a6e1cd35176df4c79997f3c641c18"
+      },
+      "bin/axiom-gate.exe": {
+        "bytes": 36864,
+        "sha256": "d2b4aeab3b5b0867cb3183fa5f3fa14baf25590253a1246e0754f91feb49b303"
+      }
+    },
+    "shared_models": [
+      "models/AXIOM-GATE-0123/README.md",
+      "models/AXIOM-GATE-0123/model.axf",
+      "models/AXIOM-GATE-0123/rank.exg",
+      "models/AXIOM-GATE-6789/README.md",
+      "models/AXIOM-GATE-6789/model.axf",
+      "models/AXIOM-GATE-6789/rank.exg"
+    ]
+  },
+  "scope": "Anonymous Hub metadata for all three repositories plus actual model, card, contract and EXG1 ZIP downloads for the two recent releases. The first pilot was checked by revision only.",
+  "utc": "2026-12-20T08:39:01.313325+00:00"
+}

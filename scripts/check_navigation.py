@@ -78,6 +78,8 @@ def index_at(tip):
 
 
 def check_release():
+    from docs.verification.published_models import verify
+    require(verify() == read(VERIFY/"hub-to-motion.json")["result"], "Hub-to-motion identity")
     release = read(ROOT/"exports/motion-release.json")
     public = read(VERIFY/"motion-public.json")
     require(public["revision"] == WINDOWS and len(public["files"]) == 20, "deployment revision")
