@@ -1,0 +1,136 @@
+{
+  "benchmark": {
+    "2": {
+      "decode": {
+        "median_us": 4902.089999814052,
+        "samples_us": [
+          5169.050000404241,
+          5791.74000013154,
+          4819.99999974505,
+          4768.099999637343,
+          4902.089999814052,
+          4779.93999957107,
+          5146.860000240849
+        ]
+      },
+      "encode": {
+        "median_us": 14804.060000460595,
+        "samples_us": [
+          17951.9800003618,
+          14804.060000460595,
+          31382.559999474324,
+          17994.219999673078,
+          13810.599999851547,
+          11706.380000396166,
+          12785.160000203177
+        ]
+      },
+      "interactions": 1024,
+      "packet_bytes": 264,
+      "payload_bits": 2048,
+      "raw_reply_bits": 2048
+    },
+    "3": {
+      "decode": {
+        "median_us": 10107.57999974885,
+        "samples_us": [
+          9730.190000118455,
+          9707.170000183396,
+          9556.259999953909,
+          10417.700000107288,
+          10867.349999898579,
+          10107.57999974885,
+          11162.84000017913
+        ]
+      },
+      "encode": {
+        "median_us": 15370.000000257278,
+        "samples_us": [
+          15370.000000257278,
+          13894.509999954607,
+          13807.610000367276,
+          16743.500000302447,
+          16135.800000483869,
+          20688.710000104038,
+          14886.90999976825
+        ]
+      },
+      "interactions": 696,
+      "packet_bytes": 264,
+      "payload_bits": 2048,
+      "raw_reply_bits": 2088
+    },
+    "4": {
+      "decode": {
+        "median_us": 7338.929999968968,
+        "samples_us": [
+          5801.910000445787,
+          6994.60000032559,
+          7782.859999861103,
+          7516.0000000323635,
+          7338.929999968968,
+          7399.199999781558,
+          5895.8800000255
+        ]
+      },
+      "encode": {
+        "median_us": 11596.280000230763,
+        "samples_us": [
+          19701.250000071013,
+          14068.280000356026,
+          13149.269999848912,
+          11596.280000230763,
+          8697.270000266144,
+          10130.320000462234,
+          10556.060000089929
+        ]
+      },
+      "interactions": 583,
+      "packet_bytes": 264,
+      "payload_bits": 2048,
+      "raw_reply_bits": 2332
+    },
+    "direct": {
+      "bytes": 256,
+      "encode": {
+        "median_us": 9.819999831961468,
+        "samples_us": [
+          13.639999815495685,
+          10.309999925084412,
+          9.819999831961468,
+          9.719999798107892,
+          9.589999535819516,
+          11.900000390596688,
+          9.620000491850078
+        ]
+      }
+    },
+    "n": 1024,
+    "seed": 13521
+  },
+  "seconds": 68.83282570000301,
+  "source": {
+    "logical_cpu": 8,
+    "machine": "AMD64",
+    "numpy": "2.4.3",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "revision": "129b31b8d67189a5e353ccea878495b5f17852af",
+    "source_sha256": {
+      "axiom/compiler/__init__.py": "792e5cefac9d8322373809e6d54d47ea0f5c14f807d8fc3ad4dcdfb00bd3f063",
+      "axiom/compiler/annotation.py": "34dda58027f5dad3b753b1b8f2249b75c052e542ea74d3a0fc8cf82da1a07806",
+      "axiom/compiler/probes.py": "e74da879381d638ec947427e31617c472a51957f3d2e191b1aab251268a63503",
+      "axiom/compiler/replies.py": "6be357acce3f2260956e6cd712647342e9918458f0c1782bc48ffca7996319a0",
+      "experiments/channels.py": "6de4e623c7c9a68f2f604ea5d407f3d06fdd624d09178cd2272939e80199b8c6",
+      "experiments/evidence.py": "ac8213fcaac80f7b31b214058f341d5ac6e6f6864a67c53cc2d1916c21ea5395",
+      "research/REPLY_CHANNEL.md": "4598ed2716c1ebdeb94028c105c009fe7c464991cb688ff83823bb63eb14d364",
+      "scripts/check_channels.py": "d3c0c2c36f2dbcf551588644f73fa511c620f28a341846699f4d8c4cb12508fd"
+    },
+    "system": "Windows-11-10.0.28120-SP0",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  }
+}

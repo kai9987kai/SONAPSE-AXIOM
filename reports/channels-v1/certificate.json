@@ -1,0 +1,960 @@
+{
+  "completion": [
+    {
+      "budget": null,
+      "labels": "1",
+      "n": 1,
+      "replies": "1",
+      "width": 2,
+      "worlds": 4
+    },
+    {
+      "budget": null,
+      "labels": "2",
+      "n": 2,
+      "replies": "2",
+      "width": 2,
+      "worlds": 16
+    },
+    {
+      "budget": null,
+      "labels": "3",
+      "n": 3,
+      "replies": "3",
+      "width": 2,
+      "worlds": 64
+    },
+    {
+      "budget": null,
+      "labels": "4",
+      "n": 4,
+      "replies": "4",
+      "width": 2,
+      "worlds": 256
+    },
+    {
+      "budget": null,
+      "labels": "5",
+      "n": 5,
+      "replies": "5",
+      "width": 2,
+      "worlds": 1024
+    },
+    {
+      "budget": null,
+      "labels": "6",
+      "n": 6,
+      "replies": "6",
+      "width": 2,
+      "worlds": 4096
+    },
+    {
+      "budget": null,
+      "labels": "7",
+      "n": 7,
+      "replies": "7",
+      "width": 2,
+      "worlds": 16384
+    },
+    {
+      "budget": null,
+      "labels": "8",
+      "n": 8,
+      "replies": "8",
+      "width": 2,
+      "worlds": 65536
+    },
+    {
+      "budget": null,
+      "labels": "1",
+      "n": 1,
+      "replies": "1",
+      "width": 3,
+      "worlds": 4
+    },
+    {
+      "budget": null,
+      "labels": "2",
+      "n": 2,
+      "replies": "15/8",
+      "width": 3,
+      "worlds": 16
+    },
+    {
+      "budget": null,
+      "labels": "3",
+      "n": 3,
+      "replies": "71/32",
+      "width": 3,
+      "worlds": 64
+    },
+    {
+      "budget": null,
+      "labels": "4",
+      "n": 4,
+      "replies": "389/128",
+      "width": 3,
+      "worlds": 256
+    },
+    {
+      "budget": null,
+      "labels": "5",
+      "n": 5,
+      "replies": "1963/512",
+      "width": 3,
+      "worlds": 1024
+    },
+    {
+      "budget": null,
+      "labels": "6",
+      "n": 6,
+      "replies": "8909/2048",
+      "width": 3,
+      "worlds": 4096
+    },
+    {
+      "budget": null,
+      "labels": "7",
+      "n": 7,
+      "replies": "41707/8192",
+      "width": 3,
+      "worlds": 16384
+    },
+    {
+      "budget": null,
+      "labels": "8",
+      "n": 8,
+      "replies": "191293/32768",
+      "width": 3,
+      "worlds": 65536
+    },
+    {
+      "budget": null,
+      "labels": "1",
+      "n": 1,
+      "replies": "1",
+      "width": 4,
+      "worlds": 4
+    },
+    {
+      "budget": null,
+      "labels": "2",
+      "n": 2,
+      "replies": "5/4",
+      "width": 4,
+      "worlds": 16
+    },
+    {
+      "budget": null,
+      "labels": "3",
+      "n": 3,
+      "replies": "33/16",
+      "width": 4,
+      "worlds": 64
+    },
+    {
+      "budget": null,
+      "labels": "4",
+      "n": 4,
+      "replies": "157/64",
+      "width": 4,
+      "worlds": 256
+    },
+    {
+      "budget": null,
+      "labels": "5",
+      "n": 5,
+      "replies": "809/256",
+      "width": 4,
+      "worlds": 1024
+    },
+    {
+      "budget": null,
+      "labels": "6",
+      "n": 6,
+      "replies": "3717/1024",
+      "width": 4,
+      "worlds": 4096
+    },
+    {
+      "budget": null,
+      "labels": "7",
+      "n": 7,
+      "replies": "17521/4096",
+      "width": 4,
+      "worlds": 16384
+    },
+    {
+      "budget": null,
+      "labels": "8",
+      "n": 8,
+      "replies": "78509/16384",
+      "width": 4,
+      "worlds": 65536
+    },
+    {
+      "budget": null,
+      "labels": "1",
+      "n": 1,
+      "replies": "1",
+      "width": 5,
+      "worlds": 4
+    },
+    {
+      "budget": null,
+      "labels": "2",
+      "n": 2,
+      "replies": "5/4",
+      "width": 5,
+      "worlds": 16
+    },
+    {
+      "budget": null,
+      "labels": "3",
+      "n": 3,
+      "replies": "33/16",
+      "width": 5,
+      "worlds": 64
+    },
+    {
+      "budget": null,
+      "labels": "4",
+      "n": 4,
+      "replies": "157/64",
+      "width": 5,
+      "worlds": 256
+    },
+    {
+      "budget": null,
+      "labels": "1",
+      "n": 1,
+      "replies": "1",
+      "width": 6,
+      "worlds": 4
+    },
+    {
+      "budget": null,
+      "labels": "2",
+      "n": 2,
+      "replies": "5/4",
+      "width": 6,
+      "worlds": 16
+    },
+    {
+      "budget": null,
+      "labels": "3",
+      "n": 3,
+      "replies": "33/16",
+      "width": 6,
+      "worlds": 64
+    },
+    {
+      "budget": null,
+      "labels": "4",
+      "n": 4,
+      "replies": "157/64",
+      "width": 6,
+      "worlds": 256
+    },
+    {
+      "budget": null,
+      "labels": "1",
+      "n": 1,
+      "replies": "1",
+      "width": 7,
+      "worlds": 4
+    },
+    {
+      "budget": null,
+      "labels": "2",
+      "n": 2,
+      "replies": "5/4",
+      "width": 7,
+      "worlds": 16
+    },
+    {
+      "budget": null,
+      "labels": "3",
+      "n": 3,
+      "replies": "33/16",
+      "width": 7,
+      "worlds": 64
+    },
+    {
+      "budget": null,
+      "labels": "4",
+      "n": 4,
+      "replies": "157/64",
+      "width": 7,
+      "worlds": 256
+    },
+    {
+      "budget": null,
+      "labels": "1",
+      "n": 1,
+      "replies": "1",
+      "width": 8,
+      "worlds": 4
+    },
+    {
+      "budget": null,
+      "labels": "2",
+      "n": 2,
+      "replies": "5/4",
+      "width": 8,
+      "worlds": 16
+    },
+    {
+      "budget": null,
+      "labels": "3",
+      "n": 3,
+      "replies": "33/16",
+      "width": 8,
+      "worlds": 64
+    },
+    {
+      "budget": null,
+      "labels": "4",
+      "n": 4,
+      "replies": "157/64",
+      "width": 8,
+      "worlds": 256
+    },
+    {
+      "budget": null,
+      "labels": "1",
+      "n": 1,
+      "replies": "1",
+      "width": 9,
+      "worlds": 4
+    },
+    {
+      "budget": null,
+      "labels": "2",
+      "n": 2,
+      "replies": "5/4",
+      "width": 9,
+      "worlds": 16
+    },
+    {
+      "budget": null,
+      "labels": "3",
+      "n": 3,
+      "replies": "33/16",
+      "width": 9,
+      "worlds": 64
+    },
+    {
+      "budget": null,
+      "labels": "4",
+      "n": 4,
+      "replies": "157/64",
+      "width": 9,
+      "worlds": 256
+    },
+    {
+      "budget": null,
+      "labels": "1",
+      "n": 1,
+      "replies": "1",
+      "width": 10,
+      "worlds": 4
+    },
+    {
+      "budget": null,
+      "labels": "2",
+      "n": 2,
+      "replies": "5/4",
+      "width": 10,
+      "worlds": 16
+    },
+    {
+      "budget": null,
+      "labels": "3",
+      "n": 3,
+      "replies": "33/16",
+      "width": 10,
+      "worlds": 64
+    },
+    {
+      "budget": null,
+      "labels": "4",
+      "n": 4,
+      "replies": "157/64",
+      "width": 10,
+      "worlds": 256
+    },
+    {
+      "budget": null,
+      "labels": "1",
+      "n": 1,
+      "replies": "1",
+      "width": 11,
+      "worlds": 4
+    },
+    {
+      "budget": null,
+      "labels": "2",
+      "n": 2,
+      "replies": "5/4",
+      "width": 11,
+      "worlds": 16
+    },
+    {
+      "budget": null,
+      "labels": "3",
+      "n": 3,
+      "replies": "33/16",
+      "width": 11,
+      "worlds": 64
+    },
+    {
+      "budget": null,
+      "labels": "4",
+      "n": 4,
+      "replies": "157/64",
+      "width": 11,
+      "worlds": 256
+    },
+    {
+      "budget": null,
+      "labels": "1",
+      "n": 1,
+      "replies": "1",
+      "width": 12,
+      "worlds": 4
+    },
+    {
+      "budget": null,
+      "labels": "2",
+      "n": 2,
+      "replies": "5/4",
+      "width": 12,
+      "worlds": 16
+    },
+    {
+      "budget": null,
+      "labels": "3",
+      "n": 3,
+      "replies": "33/16",
+      "width": 12,
+      "worlds": 64
+    },
+    {
+      "budget": null,
+      "labels": "4",
+      "n": 4,
+      "replies": "157/64",
+      "width": 12,
+      "worlds": 256
+    },
+    {
+      "budget": null,
+      "labels": "1",
+      "n": 1,
+      "replies": "1",
+      "width": 13,
+      "worlds": 4
+    },
+    {
+      "budget": null,
+      "labels": "2",
+      "n": 2,
+      "replies": "5/4",
+      "width": 13,
+      "worlds": 16
+    },
+    {
+      "budget": null,
+      "labels": "3",
+      "n": 3,
+      "replies": "33/16",
+      "width": 13,
+      "worlds": 64
+    },
+    {
+      "budget": null,
+      "labels": "4",
+      "n": 4,
+      "replies": "157/64",
+      "width": 13,
+      "worlds": 256
+    },
+    {
+      "budget": null,
+      "labels": "1",
+      "n": 1,
+      "replies": "1",
+      "width": 14,
+      "worlds": 4
+    },
+    {
+      "budget": null,
+      "labels": "2",
+      "n": 2,
+      "replies": "5/4",
+      "width": 14,
+      "worlds": 16
+    },
+    {
+      "budget": null,
+      "labels": "3",
+      "n": 3,
+      "replies": "33/16",
+      "width": 14,
+      "worlds": 64
+    },
+    {
+      "budget": null,
+      "labels": "4",
+      "n": 4,
+      "replies": "157/64",
+      "width": 14,
+      "worlds": 256
+    },
+    {
+      "budget": null,
+      "labels": "1",
+      "n": 1,
+      "replies": "1",
+      "width": 15,
+      "worlds": 4
+    },
+    {
+      "budget": null,
+      "labels": "2",
+      "n": 2,
+      "replies": "5/4",
+      "width": 15,
+      "worlds": 16
+    },
+    {
+      "budget": null,
+      "labels": "3",
+      "n": 3,
+      "replies": "33/16",
+      "width": 15,
+      "worlds": 64
+    },
+    {
+      "budget": null,
+      "labels": "4",
+      "n": 4,
+      "replies": "157/64",
+      "width": 15,
+      "worlds": 256
+    },
+    {
+      "budget": null,
+      "labels": "1",
+      "n": 1,
+      "replies": "1",
+      "width": 16,
+      "worlds": 4
+    },
+    {
+      "budget": null,
+      "labels": "2",
+      "n": 2,
+      "replies": "5/4",
+      "width": 16,
+      "worlds": 16
+    },
+    {
+      "budget": null,
+      "labels": "3",
+      "n": 3,
+      "replies": "33/16",
+      "width": 16,
+      "worlds": 64
+    },
+    {
+      "budget": null,
+      "labels": "4",
+      "n": 4,
+      "replies": "157/64",
+      "width": 16,
+      "worlds": 256
+    }
+  ],
+  "hard_budget": [
+    {
+      "budget": 1,
+      "labels": "1",
+      "n": 2,
+      "replies": "1",
+      "width": 3,
+      "worlds": 16
+    },
+    {
+      "budget": 2,
+      "labels": "11/4",
+      "n": 4,
+      "replies": "2",
+      "width": 3,
+      "worlds": 256
+    },
+    {
+      "budget": 3,
+      "labels": "129/32",
+      "n": 6,
+      "replies": "3",
+      "width": 3,
+      "worlds": 4096
+    },
+    {
+      "budget": 4,
+      "labels": "1435/256",
+      "n": 8,
+      "replies": "4",
+      "width": 3,
+      "worlds": 65536
+    },
+    {
+      "budget": 1,
+      "labels": "7/4",
+      "n": 2,
+      "replies": "1",
+      "width": 4,
+      "worlds": 16
+    },
+    {
+      "budget": 2,
+      "labels": "7/2",
+      "n": 4,
+      "replies": "2",
+      "width": 4,
+      "worlds": 256
+    },
+    {
+      "budget": 3,
+      "labels": "21/4",
+      "n": 6,
+      "replies": "3",
+      "width": 4,
+      "worlds": 4096
+    },
+    {
+      "budget": 4,
+      "labels": "7",
+      "n": 8,
+      "replies": "4",
+      "width": 4,
+      "worlds": 65536
+    }
+  ],
+  "premises": {
+    "binary_functions": 16,
+    "maps": 256,
+    "projections_with_collisions": 232,
+    "shapes": {
+      "10": {
+        "code_lengths": [
+          2,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "q": [
+          4,
+          1021,
+          1023
+        ]
+      },
+      "11": {
+        "code_lengths": [
+          2,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "q": [
+          4,
+          2045,
+          2047
+        ]
+      },
+      "12": {
+        "code_lengths": [
+          2,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "q": [
+          4,
+          4093,
+          4095
+        ]
+      },
+      "13": {
+        "code_lengths": [
+          2,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "q": [
+          4,
+          8189,
+          8191
+        ]
+      },
+      "14": {
+        "code_lengths": [
+          2,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "q": [
+          4,
+          16381,
+          16383
+        ]
+      },
+      "15": {
+        "code_lengths": [
+          2,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "q": [
+          4,
+          32765,
+          32767
+        ]
+      },
+      "16": {
+        "code_lengths": [
+          2,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "q": [
+          4,
+          65533,
+          65535
+        ]
+      },
+      "3": {
+        "code_lengths": [
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4
+        ],
+        "q": [
+          3,
+          6,
+          7
+        ]
+      },
+      "4": {
+        "code_lengths": [
+          2,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "q": [
+          4,
+          13,
+          15
+        ]
+      },
+      "5": {
+        "code_lengths": [
+          2,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "q": [
+          4,
+          29,
+          31
+        ]
+      },
+      "6": {
+        "code_lengths": [
+          2,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "q": [
+          4,
+          61,
+          63
+        ]
+      },
+      "7": {
+        "code_lengths": [
+          2,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "q": [
+          4,
+          125,
+          127
+        ]
+      },
+      "8": {
+        "code_lengths": [
+          2,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "q": [
+          4,
+          253,
+          255
+        ]
+      },
+      "9": {
+        "code_lengths": [
+          2,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "q": [
+          4,
+          509,
+          511
+        ]
+      }
+    },
+    "status": "verified",
+    "wide_recurrence_through": 256
+  },
+  "protocol": "axiom-reply-channel-v1",
+  "transcripts": 406028
+}
