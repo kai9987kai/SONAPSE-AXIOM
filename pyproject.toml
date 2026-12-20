@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sonapse-axiom"
-version = "0.1.0"
-description = "CPU-first research pilot for constructed and learned neural computation"
+version = "0.2.0"
+description = "CPU research laboratory for compiled reasoning, small sensor models and adaptive memory"
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24"]
 

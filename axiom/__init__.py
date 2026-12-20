@@ -1,2 +1,2 @@
-"""SONAPSE-AXIOM research pilot."""
-__version__ = "0.1.0"
+"""SONAPSE-AXIOM research laboratory."""
+__version__ = "0.2.0"
