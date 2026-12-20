@@ -1,0 +1,17 @@
+{
+  "protocol": "axiom-exchange-v1",
+  "seed": 285641963,
+  "streams": 40,
+  "length": 128,
+  "sizes": [9, 13, 17, 19],
+  "step_factor": 12,
+  "schedule": ["drift", "independent", "bursts", "swaps"],
+  "hazard": 0.08,
+  "block": 32,
+  "swap_chance": 0.25,
+  "rank_limit": 6,
+  "streak": 4,
+  "minimum_gain": 0.15,
+  "maximum_delivery_loss": 0.015,
+  "maximum_stable_loss": 0.02
+}
