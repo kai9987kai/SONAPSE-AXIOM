@@ -14,6 +14,16 @@ Open `http://127.0.0.1:8788`. The dashboard runs on loopback and uses local file
 
 ## Reproduce the EXG1 addendum
 
+To try the two released models without the research checkout, use the [60,854-byte NumPy ZIP](docs/GATE_NUMPY.md) or the [166,086-byte Windows archive](docs/GATE.md). To check these packages from a source tree, use the following commands.
+
+```powershell
+python -m scripts.package_gate_numpy --check
+python -m scripts.package_gate --check
+python -m docs.verification.check_numpy --check
+```
+
+The first command reconstructs the Python package and runs it in isolation against recorded decisions. The second checks the Windows archive without launching its binaries. The third runs the isolated Python application across 81,920 evaluation rows and compares its exact outputs to the recorded Python and Windows results. Use a few minutes for that replay. Inference, verification and the demonstrations never train on the supplied test packets.
+
 Use this branch or the [EXG1 release](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1). Its Python packaging base remains 0.2.0. Run from source so relative paths resolve to the bundled datasets and evidence. The original 0.2 snapshot predates the new commands. Use the exact Python 3.12.10 and NumPy 2.4.3 environment for the recorded numeric comparisons. No remote API or further data download is required once the dependencies and archive are local.
 
 ```powershell

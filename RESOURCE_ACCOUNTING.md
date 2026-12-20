@@ -2,6 +2,8 @@
 
 ## EXG1 readout
 
+The [directly runnable Python distribution](exports/gate-numpy.json) occupies 60,854 bytes compressed and 122,070 uncompressed, including both model pairs, inference code, metadata, examples and licences. It depends on the Python interpreter and NumPy. The separate [native Windows bundle](exports/gate-release.json) takes 166,086 bytes compressed and includes its own example sets and C99 sources. Neither distribution size is a RAM measurement or an indication that a larger model tier has been validated.
+
 Each [EXG1 deployment](exports/gate-release.json) contains 4,976 AXF1 bytes and 20 additional bytes for format, four learned bytes and the binding digest. A stream retains one byte. The generated C tables occupy 10,956 bytes and the scratch structure 2,760 bytes. Peak RAM also depends on input buffers, stack, process, feature extraction and planner. The Windows x64 and ARM64 commands are 36,864 and 34,304 bytes respectively. The two search families each score 485,990,400 candidate transitions in addition to shared feature generation and certification. [Raw timings and costs](research/EXCHANGE_RESULTS.md#compute-and-portability) distinguish combined fitting time, simulation and native microbenchmarks.
 
 ## Sensor and memory packages

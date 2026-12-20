@@ -10,6 +10,8 @@ A CPU-first laboratory for a specific question. When does it pay to build a comp
 
 ## When should the agent trust its memory?
 
+**[Run both models from a 60,854-byte ZIP](exports/SONAPSE-AXIOM-gate-numpy.zip)** with Python and NumPy. The ZIP includes the inference code, two trained model packages and examples. Check the [digest](exports/gate-numpy.json), then run `python SONAPSE-AXIOM-gate-numpy.zip demo 0123` from its download directory. No extraction or data download is needed. [Commands and input format](docs/GATE_NUMPY.md)
+
 **Try the new [EXG1 models](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1).** Each combines two trained sensors with a four-byte learned rule about when to use history. With format and checksums the two inference files total **4,996 bytes per alphabet**. The agent carries one additional byte per stream. The runtime and working memory are larger.
 
 In a new test of 20 paired fits across 160 simulated streams per digit group, EXG1 gained **1.46 and 1.60 percentage points** over the original AXF1 when cameras were rewired independently on every trip. Under gradual drift it lost **0.94 and 1.38 points** to AXF1, while beating a fixed gate by **0.30 and 0.44 points**. The known environment matters. We retain the existing models and default commands.
@@ -89,6 +91,9 @@ Across ten seeds, the learned decoder and compiled graph reached **99.82%** on u
 Calibration and associative retrieval helped during sensor shift. The ten-seed adaptive software control still led the complete hybrid, **70.74% to 68.54%**. The additional prototype fallback hurt the hybrid on both campaigns. The grid controller's memory for local obstacles helped, and the conventional controller with the same map matched completion.
 
 ## Release artifacts
+
+* [Portable NumPy application](exports/SONAPSE-AXIOM-gate-numpy.zip) with both EXG1 models, eight replay examples and an internal manifest. [Instructions](docs/GATE_NUMPY.md) · [Digest](exports/gate-numpy.json)
+* [Windows EXG1 bundle](exports/SONAPSE-AXIOM-gate-windows.zip) with x64 and ARM64 commands, C99 source, both models and 64 example packets. [Instructions](docs/GATE.md) · [Digest](exports/gate-release.json)
 
 The EXG1 addendum has its own [model repository](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1), [card for 0–3](exports/AXIOM-GATE-0123/README.md), [card for 6–9](exports/AXIOM-GATE-6789/README.md) and [additional integrity index](docs/verification/exchange-index.json).
 

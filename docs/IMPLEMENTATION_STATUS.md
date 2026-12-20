@@ -2,6 +2,8 @@
 
 ## EXG1 addendum to 0.2
 
+Two download paths are available. The [NumPy application](GATE_NUMPY.md) is a runnable ZIP with both trained models. The [Windows bundle](GATE.md) contains the C99 sources and two verified architectures. The [offline interactive proof](verification/RECOVERY.md) addresses carrying trust between wiring regimes.
+
 [EX1 and EXG1](../research/EXCHANGE_RESULTS.md) add an exchange-constrained integer readout, learned transition programs, a transient bound, a local memory lab, two separately packaged 4,996-byte models and C99 checking on Windows x64 and ARM64. The existing AXF1 format and primary defaults remain intact. The learned program receives a rank and a support transition. It has no access to simulator truth or a change flag. The certificate concerns independent uniform wiring and order accuracy under symmetry. The simulator includes a separate deadline and navigation test. General transfer, externally replicated results and guarantees for arbitrary stream changes remain open.
 
 ## Version 0.2 · additional tested capabilities
