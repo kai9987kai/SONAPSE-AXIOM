@@ -57,6 +57,26 @@
     <p class="note">The order model starts with 25% on each possibility. These estimates can be wrong.</p>
    </article>
   </div>
+  <article class="panel reading" id="reading" hidden>
+   <div>
+    <div class="row"><h2>How many images did it need?</h2><span class="chip live">Live requests</span></div>
+    <p id="read-summary"></p>
+    <p class="note" id="read-reason"></p>
+    <div class="buttons">
+     <button id="read-example">Try a partial read →</button>
+     <a id="model-download" download>Save model ↓</a>
+    </div>
+   </div>
+   <div>
+    <div id="requests"></div>
+    <p class="note">Numbers show the requested images in order. A dash means no request. The display and the full check load all four separately.</p>
+   </div>
+   <details>
+    <summary>Inspect the stopping rules</summary>
+    <p class="note">All four tests target the order model, even if you select a different control above. The quick test bounds the probability of the most likely four operators against every possible optical reading. It either skips the camera or uses all images. The other three test the final answer after each request, taking the next image in planned, information-greedy or fixed order. Planning minimises expected reads for categorical future readings and replans after each soft observation. It can cost more CPU time than reading everything.</p>
+    <p class="note" id="bounds"></p>
+   </details>
+  </article>
   <article class="panel expression">
    <div class="row"><h2>One operator per letter, used twice</h2><button id="reveal" aria-pressed="false">Reveal true operators</button></div>
    <div id="equation"></div>
@@ -82,7 +102,7 @@
     <p id="filtered" class="note" role="status"></p>
     <h3 class="ruled">Can the computation stop early?</h3>
     <div id="proof"></div>
-    <p class="note">These checks apply to two independent-variable controls with 16-bit integer masses. They certify a decision under that arithmetic. The order model uses dependent assignments and runs all 256.</p>
+    <p class="note">These checks apply to two independent-variable controls with 16-bit integer masses. They certify a decision under that arithmetic. The full order model uses all 256 assignments and has its own image request tests above.</p>
    </article>
   </div>
   <details class="panel provenance"><summary>Inputs, assumptions and reproducibility</summary>
@@ -158,6 +178,12 @@
    <div class="table-scroll"><table><thead><tr><th>Condition</th><th>Order model</th><th>Speech</th><th>Trust pairing</th><th>Order model Brier ↓</th></tr></thead><tbody id="conditions"></tbody></table></div>
    <p class="note">The order model gives up accuracy when all links are correct and when all images are unrelated. Its average depends on the mix of conditions. Lower Brier score means less squared probability error.</p>
    <p class="note">Archived alignment-v1 uses 2,048 artificial programs per condition and alphabet. The four versions reuse each spoken program. Images may repeat. No same-person audio and image pairs were collected.</p>
+  </article>
+  <article class="panel" id="read-study" hidden>
+   <div class="row"><h2>What did early stopping save?</h2><span class="chip">Separate study</span></div>
+   <p class="note" id="read-population"></p>
+   <div class="table-scroll"><table><thead><tr><th>Request policy</th><th>Mean images</th><th>Answers changed</th></tr></thead><tbody id="read-history"></tbody></table></div>
+   <p class="note">Fewer image requests and lower latency are different goals. The Python planner saved the most images and took longer than full inference. The native quick test was faster on these sensor batches and slower under simulated low confidence.</p>
   </article>
  </section>
  <footer><span>SONAPSE-AXIOM · Offline CPU research</span><span>UCI Spoken Arabic Digit · Optdigits · PenDigits · CC BY 4.0</span></footer>

@@ -152,6 +152,33 @@ function renderProgram(d) {
     return e;
   }));
 }
+const readNames={five:"Quick test", optimal_discrete:"Planned", information:"Information", fixed:"Left to right",
+  full:"Read all", threshold:"99% confidence"};
+function renderReading(d) {
+  const a=d.acquisition;
+  $("reading").hidden=!a;
+  if (!a) return;
+  const quick=a.plans.five, planned=a.plans.optimal_discrete;
+  text("read-summary","Answer "+quick.answer+" · "+planned.requests.length+" of 4 images with planning");
+  text("read-reason", (quick.requests.length ?
+      "The quick test asked for all four images." :
+      "The quick test settled the answer from speech alone.")+
+    " All four policies matched the full order model. "+(quick.answer===d.truth ?
+      "This answer was correct." : "This answer was wrong. Stopping preserves the decision, including its mistakes."));
+  $("requests").replaceChildren(...Object.entries(a.plans).map(([name,p])=>{
+    const row=node("div");
+    row.append(node("b",readNames[name]));
+    for (let i=0;i<4;i++) row.append(i<p.requests.length ? node("span",p.requests[i]+1,"read") : node("span","–"));
+    row.append(node("small",p.requests.length+"/4"),node("strong","→ "+p.answer));
+    row.setAttribute("aria-label",readNames[name]+", reads "+(p.requests.map(i=>i+1).join(", ")||"none")+", answer "+p.answer);
+    return row;
+  }));
+  text("bounds","The quick test's lower bound on the word lead was "+quick.margin.toPrecision(5)+
+    ". The planner's final minimum answer lead was "+planned.margin.toPrecision(5)+
+    ". These are unnormalised differences, with a stopping threshold of "+a.guard+". A failed check asks for more evidence.");
+  $("model-download").href="/api/studio/model?alphabet="+d.alphabet;
+  text("model-download","Save AXJ1 · "+a.bytes.toLocaleString("en-US")+" bytes ↓");
+}
 function renderSensor(d) {
   sensor=d;
   chosen=null;
@@ -179,6 +206,7 @@ function renderSensor(d) {
   }));
   $("regimes").replaceChildren(...["Aligned","Rotated","Shuffled","Unrelated"].map((s,i)=>
     bar(s,d.regimes[i],pct(d.regimes[i]),winner(d.regimes)===i)));
+  renderReading(d);
   renderProgram(d);
   $("methods").replaceChildren(...Object.entries(methods).map(([k,label])=>{
     const m=d.predictions[k], value=m.scores[d.truth];
@@ -201,7 +229,8 @@ function renderSensor(d) {
   }));
   text("provenance","Speech row IDs: "+d.voice_ids.join(", ")+"\nImage row IDs: "+d.visual_ids.join(", ")+
     "\nOrder: "+d.order.join(", ")+"\nSeed: "+d.model.seed+"\nVoice SHA-256: "+d.model.voice+
-    "\nVisual SHA-256: "+d.model.visual+"\nFixture SHA-256: "+d.archive_sha256);
+    "\nVisual SHA-256: "+d.model.visual+"\nFixture SHA-256: "+d.archive_sha256+
+    (d.acquisition?"\nAXJ1 SHA-256: "+d.acquisition.sha256:""));
 }
 
 function stroke(d, i) {
@@ -269,6 +298,16 @@ function renderEvidence(d) {
     const {accuracy,brier}=data[k];
     return [names[k], ...["mixture","voice","paired"].map(m=>pct(accuracy[m].mean,2)), brier.mixture.mean.toFixed(4)];
   }));
+  $("read-study").hidden=!d.acquisition;
+  if (d.acquisition) {
+    const key=$("hist-alphabet").value, row=d.acquisition.rows[key];
+    text("read-population","Digit set "+key+" · All four conditions combined, regardless of the condition selected above. "+
+      "The separate test used "+row.programs+" new programs per condition and 20 models. The quick test skipped all images "+
+      pct(row.skip.mean,2)+" of the time. Counts compare answers with full inference, including incorrect answers.");
+    const rows=Object.entries(row.policies).map(([k,v])=>[readNames[k],v.reads.mean.toFixed(3),v.changed]);
+    rows.splice(1,0,[readNames.five,(4*(1-row.skip.mean)).toFixed(3),row.changed]);
+    table("read-history",rows);
+  }
 }
 async function refresh(extra={}) {
   const id=++request, pane=page;
@@ -288,7 +327,10 @@ async function refresh(extra={}) {
   text("status","Computing…");
   $(pane).setAttribute("aria-busy","true");
   $("error").hidden=true;
-  if (isSensor) $("export").disabled=true;
+  if (isSensor) {
+    $("export").disabled=true;
+    $("model-download").removeAttribute("href");
+  }
   if (isLesson) for (const k of ["ask","undo","restart","finish","save-packet","save-lesson"]) $(k).disabled=true;
   try {
     const response=await fetch("/api/studio/"+pane,payload ? {
@@ -336,6 +378,13 @@ function changeCase(delta=0) {
 $("back").onclick=()=>changeCase(-1);
 $("next").onclick=()=>changeCase(1);
 $("restore").onclick=()=>changeCase();
+$("read-example").onclick=()=>{
+  $("alphabet").value="0123";
+  $("regime").value="permutation";
+  $("case").value=3;
+  $("method").value="mixture";
+  changeCase();
+};
 for (const k of ["case","alphabet","regime"]) $(k).onchange=()=>changeCase();
 $("method").onchange=()=>refresh();
 $("reveal").onclick=()=>{if(sensor){showTruth=!showTruth;renderProgram(sensor);}};

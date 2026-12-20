@@ -1,5 +1,6 @@
 """Exercise all three offline sensor studio views against a running local server."""
 import argparse
+from hashlib import sha256
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -64,6 +65,18 @@ def main():
             expect(page.locator(selector)).to_have_count(count)
         widths("studio")
         assert json.loads(download("#export")) == first
+        assert first["acquisition"]["plans"]["five"]["requests"] == []
+        expect(page.locator("#requests > div")).to_have_count(4)
+        expect(page.locator("#read-summary")).to_contain_text("0 of 4")
+        for bad in ("", "?alphabet=0000", "?alphabet=0123&alphabet=6789", "?alphabet=..%2F"):
+            assert page.request.get(base+"/api/studio/model"+bad).status == 400
+        asset = download("#model-download")
+        assert asset[:4] == b"AXJ1" and len(asset) == 4992
+        assert sha256(asset).hexdigest() == first["acquisition"]["sha256"]
+        partial = action("#read-example")
+        expect(page.locator("#read-summary")).to_contain_text("2 of 4")
+        assert partial["acquisition"]["plans"]["optimal_discrete"]["requests"] == [0, 2]
+        assert action("#next") == first
         page.locator("#reveal").click()
         expect(page.locator("#rule")).to_contain_text("True operators")
         page.locator("#reveal").click()
@@ -91,7 +104,10 @@ def main():
             t = d["truth"]
             assert d["filter_size"] and {"rescue": mixed==t!=voice, "loss": mixed!=t==voice,
                 "both": mixed!=t and voice!=t, "conflict": mixed!=paired}[mode]
-        assert action("#alphabet", "6789")["alphabet"] == "6789"
+        second = action("#alphabet", "6789")
+        assert second["alphabet"] == "6789"
+        alt = download("#model-download")
+        assert asset != alt and sha256(alt).hexdigest() == second["acquisition"]["sha256"]
 
         def labels(selector, value=None):
             return action(selector, value, "lesson")
@@ -118,8 +134,11 @@ def main():
             result = labels("#finish")
             assert result["known"] == 48 and result["width"] == w and result["seed"] == 212
         archived = action('[data-page="evidence"]', route="evidence")
+        assert archived["acquisition"]["cases"] == 40960
+        expect(page.locator("#read-history tr")).to_have_count(6)
         widths("evidence")
         page.locator("#hist-alphabet").select_option("6789")
+        expect(page.locator("#read-population")).to_contain_text("6789")
         page.locator("#hist-regime").select_option("unrelated")
         expect(page.locator("#delta")).to_have_text("-0.27 pp")
         page.locator("#hist-control").select_option("paired")

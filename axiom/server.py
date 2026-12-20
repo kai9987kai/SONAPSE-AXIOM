@@ -247,6 +247,12 @@ class Handler(BaseHTTPRequestHandler):
             elif path == "/api/studio/evidence":
                 from axiom.studio import evidence
                 self._json(evidence())
+            elif path == "/api/studio/model":
+                from urllib.parse import parse_qs
+                from axiom.studio import model_asset
+                params = parse_qs(query, strict_parsing=True, keep_blank_values=True, max_num_fields=1)
+                key = params["alphabet"][0]
+                self._send(model_asset(key), "application/octet-stream", filename=f"AXIOM-SENSORS-{key}.axj")
             elif path == "/api/lab/package":
                 from axiom.lab import package
                 self._send(package(), "application/zip", filename="AXIOM-GLYPH.zip")

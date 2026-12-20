@@ -10,7 +10,8 @@ from axiom.compiler import SYMBOLS, reference
 from axiom.compiler.binding import fuse
 from axiom.compiler.replies import encode, decode, expected_replies
 from axiom.learning.pen import fit
-from axiom.quantisation import glyph, speech
+from axiom.quantisation import glyph, speech, joint
+from axiom.router.acquisition import acquire
 from axiom.router.alignment import WORDS, mass, combine, answers, marginals
 from axiom.router.certified import TOTAL, integer_rows, certify, verify
 from axiom.runtime import ROOT
@@ -107,6 +108,51 @@ def _select_case(cfg, data, region):
     return int(choices[np.searchsorted(choices, index, side="right") % len(choices)]), len(choices)
 
 
+def model_asset(key):
+    """Serve only the two audited, frozen INT8 models from this checkout."""
+    if not isinstance(key, str) or key not in KEYS:
+        raise ValueError("unknown alphabet")
+    folder = ROOT/"exports"/("AXIOM-SENSORS-"+key)
+    manifest = joint.inspect(folder)
+    reference = _json(ROOT/"reports/joint-v1a/receipt.json")["groups"][key]["models"][0]
+    raw = (folder/"model.axj").read_bytes()
+    if (reference["seed"] != 211 or sha256(raw).hexdigest() != reference["sha256"][0]
+            or manifest["precision"] != [8, 8] or joint.sections(raw) != pair(key)):
+        raise ValueError("unexpected AXJ1 package")
+    return raw
+
+
+def _acquisition(key, x, features, images, ids, a, table, optical):
+    """Fresh optical requests on the same input. Never pass the panel's dense image scores."""
+    raw = model_asset(key)
+    reads = []
+
+    def all_images():
+        reads.extend(range(4))
+        return images[ids]
+
+    decision = joint.decode(raw).predict(x, features, all_images)
+    if decision["images"] != len(reads):
+        raise ValueError("incorrect AXJ1 read count")
+    plans = {"five": {"answer": int(decision["answer"]), "margin": decision["bound"],
+                      "requests": reads, "branch": decision["route"]}}
+    for policy in ("optimal_discrete", "information", "fixed"):
+        requested = []
+
+        def fetch(rows, j):
+            if rows.tolist() != [0] or j in requested:
+                raise ValueError("invalid optical request")
+            requested.append(j)
+            return optical.probabilities(images[ids[j:j+1]])
+
+        result = acquire(a, table, fetch, policy)
+        if requested != [int(j) for j in result.route[0] if j >= 0]:
+            raise ValueError("incorrect read trace")
+        plans[policy] = {"answer": int(result.actions[0]), "margin": float(result.minimum_gap[0]),
+                         "requests": requested, "fallback": bool(result.fallback[0])}
+    return {"plans": plans, "bytes": len(raw), "sha256": sha256(raw).hexdigest(), "guard": joint.GUARD}
+
+
 def sensor(cfg):
     key = _choice(cfg, "alphabet", KEYS)
     regime = _choice(cfg, "regime", REGIMES)
@@ -135,6 +181,9 @@ def sensor(cfg):
     voice_model = speech.decode(va)
     a = .99*voice_model.probabilities(voices[a_ids])[None]+.0025
     optical = glyph.decode(vb)
+    states = _worlds(x)
+    reading = _acquisition(key, x, voices[a_ids], images, b_ids, a, states[-1:], optical)
+    # Only the display, controls and replay below unconditionally use all images.
     b = .99*optical.probabilities(images[b_ids])[None]+.0025
     d, regimes = combine(a, b)
     d["paired"] = d["aligned"]
@@ -143,13 +192,14 @@ def sensor(cfg):
     # Only the marked oracle control gets privileged access to the correct links.
     ideal = .99*optical.probabilities(images[paired_ids])[None]+.0025
     d["oracle"] = d["voice"] if regime == "unrelated" else combine(a, ideal)[0]["aligned"]
-    states = _worlds(x)
     predictions = {}
     for m in METHODS:
         scores = answers(d[m], states[-1:])[0]
         predictions[m] = {"answer": int(scores.argmax()), "scores": scores.tolist()}
         if not swapped and scores.argmax() != data["saved"][region, r["methods"].index(m), index]:
             raise ValueError("live sensor replay disagrees with the archive")
+    if any(p["answer"] != predictions["mixture"]["answer"] for p in reading["plans"].values()):
+        raise ValueError("early decision disagrees with full order model")
     weights = d[method]
     trace = [answers(weights, s[None])[0].tolist() for s in states]
     posterior = marginals(weights)[0]
@@ -170,7 +220,7 @@ def sensor(cfg):
             "standardized": ((voices[a_ids]-voice_model.mean)/voice_model.std).tolist(),
             "voice": a[0].tolist(), "visual": b[0].tolist(), "symbols": posterior.tolist(),
             "regimes": regimes[0].tolist(), "predictions": predictions, "trace": trace,
-            "certificates": [cert, cert_voice]}
+            "certificates": [cert, cert_voice], "acquisition": reading}
 
 
 def evidence():
@@ -184,8 +234,21 @@ def evidence():
                 "delta": {m: {k: block["paired_improvement"]["mixture vs "+m]["accuracy"][k]
                               for k in ("mean", "ci95", "wins", "losses", "ties")}
                           for m in METHODS if m != "mixture"}}
+    plan = _json(ROOT/"reports/acquisition-v1a/receipt.json")
+    skip = _json(ROOT/"reports/skip-v1/receipt.json")
+    cost = {}
+    for key in KEYS:
+        summary = plan["groups"][key]["regimes"]["average"]["summary"]
+        fast = skip["groups"][key]["paths"]["end_to_end"]
+        cost[key] = {"programs": plan["config"]["cases"],
+                     "skip": fast["mean_skipped"]["five"],
+                     "changed": fast["differences_from_full"]["five"],
+                     "policies": {m: {"reads": summary[m]["reads"],
+                                      "changed": summary[m]["disagreements"]} for m in
+                                  ("full", "fixed", "information", "optimal_discrete", "threshold")}}
     return {"source": "historical alignment-v1", "cases": r["config"]["cases"],
-            "prior": r["config"]["prior"], "rows": rows}
+            "prior": r["config"]["prior"], "rows": rows,
+            "acquisition": {"cases": skip["cases"], "source": "acquisition-v1a and skip-v1", "rows": cost}}
 
 
 @lru_cache(maxsize=16)

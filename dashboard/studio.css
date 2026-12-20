@@ -94,6 +94,23 @@ progress::-moz-progress-bar {background:#ac9adf}
 .top progress::-webkit-progress-value {background:var(--violet)}
 .top progress::-moz-progress-bar {background:var(--violet)}
 .expression {margin-bottom:16px}
+.reading {display:grid;grid-template-columns:1fr 1fr;gap:10px 32px;margin-bottom:16px}
+.reading>details {grid-column:1/-1;border-top:1px solid var(--stroke);padding-top:12px}
+.reading .buttons {margin-bottom:0}
+.reading a {font-size:.82rem;font-weight:650;padding:6px;text-underline-offset:3px}
+#read-summary {font-size:1.12rem;font-weight:600;color:var(--violet);margin-top:14px}
+#requests {display:grid;gap:6px}
+#requests>div {display:grid;grid-template-columns:minmax(92px,1fr) repeat(4,32px) 60px 42px;align-items:center;gap:8px;font-size:.82rem}
+#requests span {display:grid;place-items:center;background:var(--paper);border-radius:6px;height:29px;color:var(--muted);font-weight:650}
+#requests .read {color:#124f40;background:#d2f1e6}
+#requests strong {text-align:right;color:var(--violet)}
+#requests small {font-size:.77rem;color:var(--muted);text-align:center}
+#read-study {margin-top:16px}
+@media(max-width:900px){.reading {grid-template-columns:minmax(0,1fr);gap:16px}}
+@media(max-width:520px){
+ #requests>div {grid-template-columns:minmax(78px,1fr) repeat(4,23px) 32px 33px;gap:4px;font-size:.74rem}
+ #requests small {font-size:.7rem}
+}
 #equation {display:flex;flex-wrap:wrap;gap:7px;align-items:center;justify-content:space-between;margin:17px 0}
 .term {display:flex;gap:10px;align-items:center}
 .term b,#equation>b {font:600 1.23rem/1.1 "Segoe UI",sans-serif}

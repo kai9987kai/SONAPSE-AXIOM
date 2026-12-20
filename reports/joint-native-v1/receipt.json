@@ -1,0 +1,638 @@
+{
+  "compilers": [
+    {
+      "compiler": "gcc.exe (Rev8, Built by MSYS2 project) 15.2.0",
+      "flags": [
+        "-std=c99",
+        "-O2",
+        "-ffp-contract=off",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-s",
+        "-Wl,--no-insert-timestamp"
+      ],
+      "library": "-lbcrypt"
+    },
+    {
+      "compiler": "clang version 22.1.8",
+      "flags": [
+        "-std=c99",
+        "-O2",
+        "-ffp-contract=off",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-s"
+      ],
+      "library": "-lbcrypt"
+    }
+  ],
+  "protocol": "axiom-joint-c99-v1",
+  "seconds": 113.76900349999778,
+  "source": {
+    "logical_cpu": 8,
+    "machine": "ARM64",
+    "numpy": "2.4.3",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "revision": "7d5bae67eb17ad45b11907347bb7e86f91f55fc6",
+    "source_sha256": {
+      "axiom/quantisation/joint.py": "d92b8aef3c9e0c4d69c3316d69d8bb38012ba39a44865ec4b3e28ae2e5382f5f",
+      "axiom/router/acquisition.py": "e5bd76d232eec22adea3e445501fd30606d7ebeee3099970d94f50c31e945a72",
+      "experiments/joint.py": "50de3192bdc4ec5c26170e2922e9c21415bdbdf2ce93417f90c84fbfdc4d658d",
+      "experiments/joint_native.py": "418f91a3e4f0475b7edf49dbe96ca04788338a52090750de42a9861a5931405d",
+      "experiments/lab_native.py": "2cc761db8339227a664038d672e52b3404bc19529fd24b69591118c1786a617c",
+      "experiments/sensors_native.py": "c74cbf339d983f4b51d6ad4a7349e86d366f4541b4237fb83a37968e1b1a7308",
+      "native/c99/glyph.c": "32961ecc76a3e524ded18d9788ea72b808706a76ec5ca607f10992e725a2a469",
+      "native/c99/joint_cli.c": "55a0ab854be40d4a9fd3bbf88a3ee0ebf752149d981c3f31faf498b84a220f75",
+      "native/c99/orbits.c": "526963f9bfe166601c65974eb950e0c92b07c01b408f3ab3066d88a4c8e51f49",
+      "native/c99/orbits.h": "1a75d5e7fad7d9574f4120576b576a1a10dc7a53b567b45b6b282090d26aebd5",
+      "native/c99/skip.c": "993f3c856c6a44e0f83b4cbe6752b9e7574e238e965ba806dad988d0e486b6b4",
+      "native/c99/voice.c": "273fbfa32bd3d32f930f9fd99ac19e9004371e9a2d63df062b9783a54d00cea2",
+      "reports/joint-v1a/receipt.json": "4372b07d825bb7c82ed81ce496d0bc21218314781ef4afb305081a2fb2fd79f4"
+    },
+    "system": "Windows-11-10.0.28120-SP0",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "verified": [
+    {
+      "alphabets": {
+        "0123": {
+          "bytes": 4992,
+          "diagnostics": [
+            {
+              "mismatches": 0,
+              "mode": "five",
+              "n": 128,
+              "precision": 8,
+              "routes": [
+                52,
+                76,
+                0
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "refined",
+              "n": 128,
+              "precision": 8,
+              "routes": [
+                46,
+                76,
+                6
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "full",
+              "n": 128,
+              "precision": 8,
+              "routes": [
+                128,
+                0,
+                0
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "five",
+              "n": 128,
+              "precision": 4,
+              "routes": [
+                52,
+                76,
+                0
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "refined",
+              "n": 128,
+              "precision": 4,
+              "routes": [
+                46,
+                76,
+                6
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "full",
+              "n": 128,
+              "precision": 4,
+              "routes": [
+                128,
+                0,
+                0
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "five",
+              "n": 128,
+              "precision": 2,
+              "routes": [
+                52,
+                76,
+                0
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "refined",
+              "n": 128,
+              "precision": 2,
+              "routes": [
+                46,
+                76,
+                6
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "full",
+              "n": 128,
+              "precision": 2,
+              "routes": [
+                128,
+                0,
+                0
+              ]
+            }
+          ],
+          "sha256": "c2e427ec94cc89b1bf567ac9fd9a7d3475490eb6ff2b8e7ae11057e6a2eb29a1",
+          "standard": {
+            "aligned": {
+              "choice_sha256": "1a1670895f9fc650c76777f98734ff439051e1181a738760a271af3fab6e8cd5",
+              "correct": 2032,
+              "mismatches": 0,
+              "n": 2048,
+              "requests": 791,
+              "speech_only": 1257
+            },
+            "permutation": {
+              "choice_sha256": "7c464a873eaa8695afc2a33a8b5469098451fd95a6b3a3987a8648aae541d85e",
+              "correct": 2013,
+              "mismatches": 0,
+              "n": 2048,
+              "requests": 791,
+              "speech_only": 1257
+            },
+            "rotation": {
+              "choice_sha256": "84d50533d94359f93fb740fdcca13cdd0e83c71922a65d92eb5ed98b5471796f",
+              "correct": 2022,
+              "mismatches": 0,
+              "n": 2048,
+              "requests": 791,
+              "speech_only": 1257
+            },
+            "unrelated": {
+              "choice_sha256": "a6748161c22e83be5dfa2dccba4521382ea4616d04e226f16b7bcbc340c485ad",
+              "correct": 1969,
+              "mismatches": 0,
+              "n": 2048,
+              "requests": 791,
+              "speech_only": 1257
+            }
+          }
+        },
+        "6789": {
+          "bytes": 4992,
+          "diagnostics": [
+            {
+              "mismatches": 0,
+              "mode": "five",
+              "n": 128,
+              "precision": 8,
+              "routes": [
+                59,
+                69,
+                0
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "refined",
+              "n": 128,
+              "precision": 8,
+              "routes": [
+                48,
+                69,
+                11
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "full",
+              "n": 128,
+              "precision": 8,
+              "routes": [
+                128,
+                0,
+                0
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "five",
+              "n": 128,
+              "precision": 4,
+              "routes": [
+                59,
+                69,
+                0
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "refined",
+              "n": 128,
+              "precision": 4,
+              "routes": [
+                48,
+                69,
+                11
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "full",
+              "n": 128,
+              "precision": 4,
+              "routes": [
+                128,
+                0,
+                0
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "five",
+              "n": 128,
+              "precision": 2,
+              "routes": [
+                59,
+                69,
+                0
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "refined",
+              "n": 128,
+              "precision": 2,
+              "routes": [
+                48,
+                69,
+                11
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "full",
+              "n": 128,
+              "precision": 2,
+              "routes": [
+                128,
+                0,
+                0
+              ]
+            }
+          ],
+          "sha256": "e057eb9110800176b96b7ff4ecd0dbef8ee09824802b6db3f3d415f2f3f92701",
+          "standard": {
+            "aligned": {
+              "choice_sha256": "08489a2cf6b720c0793b5858cd212bac9aab030a14509eaec4ed5be0f2bca9bd",
+              "correct": 2032,
+              "mismatches": 0,
+              "n": 2048,
+              "requests": 882,
+              "speech_only": 1166
+            },
+            "permutation": {
+              "choice_sha256": "d68bcb626e495b214d7cc5dbcd5d454a3384228cdd76c6a810996d6849e17cf4",
+              "correct": 2021,
+              "mismatches": 0,
+              "n": 2048,
+              "requests": 882,
+              "speech_only": 1166
+            },
+            "rotation": {
+              "choice_sha256": "924c64d67b2455642bfa16c3392cc5e08628c5da3693f54f348c42d9567b9143",
+              "correct": 2024,
+              "mismatches": 0,
+              "n": 2048,
+              "requests": 882,
+              "speech_only": 1166
+            },
+            "unrelated": {
+              "choice_sha256": "e47e29156db391db9332320cc3439bc4c34c0489b988e64311ad7a655c8707f7",
+              "correct": 1990,
+              "mismatches": 0,
+              "n": 2048,
+              "requests": 882,
+              "speech_only": 1166
+            }
+          }
+        }
+      },
+      "bytes": 29696,
+      "file": "axiom-joint.exe",
+      "machine": "x64",
+      "rejections": 33,
+      "sha256": "175e0c7c017e24d77ef7b1946cd9e6445e4273c094c0d856d7e8305432086343"
+    },
+    {
+      "alphabets": {
+        "0123": {
+          "bytes": 4992,
+          "diagnostics": [
+            {
+              "mismatches": 0,
+              "mode": "five",
+              "n": 128,
+              "precision": 8,
+              "routes": [
+                52,
+                76,
+                0
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "refined",
+              "n": 128,
+              "precision": 8,
+              "routes": [
+                46,
+                76,
+                6
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "full",
+              "n": 128,
+              "precision": 8,
+              "routes": [
+                128,
+                0,
+                0
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "five",
+              "n": 128,
+              "precision": 4,
+              "routes": [
+                52,
+                76,
+                0
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "refined",
+              "n": 128,
+              "precision": 4,
+              "routes": [
+                46,
+                76,
+                6
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "full",
+              "n": 128,
+              "precision": 4,
+              "routes": [
+                128,
+                0,
+                0
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "five",
+              "n": 128,
+              "precision": 2,
+              "routes": [
+                52,
+                76,
+                0
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "refined",
+              "n": 128,
+              "precision": 2,
+              "routes": [
+                46,
+                76,
+                6
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "full",
+              "n": 128,
+              "precision": 2,
+              "routes": [
+                128,
+                0,
+                0
+              ]
+            }
+          ],
+          "sha256": "c2e427ec94cc89b1bf567ac9fd9a7d3475490eb6ff2b8e7ae11057e6a2eb29a1",
+          "standard": {
+            "aligned": {
+              "choice_sha256": "1a1670895f9fc650c76777f98734ff439051e1181a738760a271af3fab6e8cd5",
+              "correct": 2032,
+              "mismatches": 0,
+              "n": 2048,
+              "requests": 791,
+              "speech_only": 1257
+            },
+            "permutation": {
+              "choice_sha256": "7c464a873eaa8695afc2a33a8b5469098451fd95a6b3a3987a8648aae541d85e",
+              "correct": 2013,
+              "mismatches": 0,
+              "n": 2048,
+              "requests": 791,
+              "speech_only": 1257
+            },
+            "rotation": {
+              "choice_sha256": "84d50533d94359f93fb740fdcca13cdd0e83c71922a65d92eb5ed98b5471796f",
+              "correct": 2022,
+              "mismatches": 0,
+              "n": 2048,
+              "requests": 791,
+              "speech_only": 1257
+            },
+            "unrelated": {
+              "choice_sha256": "a6748161c22e83be5dfa2dccba4521382ea4616d04e226f16b7bcbc340c485ad",
+              "correct": 1969,
+              "mismatches": 0,
+              "n": 2048,
+              "requests": 791,
+              "speech_only": 1257
+            }
+          }
+        },
+        "6789": {
+          "bytes": 4992,
+          "diagnostics": [
+            {
+              "mismatches": 0,
+              "mode": "five",
+              "n": 128,
+              "precision": 8,
+              "routes": [
+                59,
+                69,
+                0
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "refined",
+              "n": 128,
+              "precision": 8,
+              "routes": [
+                48,
+                69,
+                11
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "full",
+              "n": 128,
+              "precision": 8,
+              "routes": [
+                128,
+                0,
+                0
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "five",
+              "n": 128,
+              "precision": 4,
+              "routes": [
+                59,
+                69,
+                0
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "refined",
+              "n": 128,
+              "precision": 4,
+              "routes": [
+                48,
+                69,
+                11
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "full",
+              "n": 128,
+              "precision": 4,
+              "routes": [
+                128,
+                0,
+                0
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "five",
+              "n": 128,
+              "precision": 2,
+              "routes": [
+                59,
+                69,
+                0
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "refined",
+              "n": 128,
+              "precision": 2,
+              "routes": [
+                48,
+                69,
+                11
+              ]
+            },
+            {
+              "mismatches": 0,
+              "mode": "full",
+              "n": 128,
+              "precision": 2,
+              "routes": [
+                128,
+                0,
+                0
+              ]
+            }
+          ],
+          "sha256": "e057eb9110800176b96b7ff4ecd0dbef8ee09824802b6db3f3d415f2f3f92701",
+          "standard": {
+            "aligned": {
+              "choice_sha256": "08489a2cf6b720c0793b5858cd212bac9aab030a14509eaec4ed5be0f2bca9bd",
+              "correct": 2032,
+              "mismatches": 0,
+              "n": 2048,
+              "requests": 882,
+              "speech_only": 1166
+            },
+            "permutation": {
+              "choice_sha256": "d68bcb626e495b214d7cc5dbcd5d454a3384228cdd76c6a810996d6849e17cf4",
+              "correct": 2021,
+              "mismatches": 0,
+              "n": 2048,
+              "requests": 882,
+              "speech_only": 1166
+            },
+            "rotation": {
+              "choice_sha256": "924c64d67b2455642bfa16c3392cc5e08628c5da3693f54f348c42d9567b9143",
+              "correct": 2024,
+              "mismatches": 0,
+              "n": 2048,
+              "requests": 882,
+              "speech_only": 1166
+            },
+            "unrelated": {
+              "choice_sha256": "e47e29156db391db9332320cc3439bc4c34c0489b988e64311ad7a655c8707f7",
+              "correct": 1990,
+              "mismatches": 0,
+              "n": 2048,
+              "requests": 882,
+              "speech_only": 1166
+            }
+          }
+        }
+      },
+      "bytes": 27648,
+      "file": "axiom-joint-arm64.exe",
+      "machine": "arm64",
+      "rejections": 33,
+      "sha256": "194b73c305ee7fce2e7dae93521e183553073d7c0ad9fcd59c3a9739295f00ef"
+    }
+  ]
+}
