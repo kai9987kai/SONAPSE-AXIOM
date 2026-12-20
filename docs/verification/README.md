@@ -4,6 +4,10 @@ These checks are separated from the model-building experiments. They do not add 
 
 ## From released models to motion
 
+The [navigation inventory](navigation-index.json) covers all 300 files added between the [EXG1 source snapshot](https://github.com/kai9987kai/SONAPSE-AXIOM/tree/50807a114a11ca0fe04c8253f9509f21556dd557) and [8713bc0](https://github.com/kai9987kai/SONAPSE-AXIOM/tree/8713bc040545baa69dd075185431d9ca9dc4789e), totalling 15,043,316 bytes. Existing paths changed only in Markdown. The index SHA-256 is `7b2c7a1471b91890d1f9891979f2976f55d22d05aa3630815af7fd702e1414aa`. The index and [local check record](navigation-local.json) follow the indexed revision to avoid circular dependencies.
+
+`python -m scripts.check_navigation --git --arch both --js` passed 12 jobs in 206.00 s. The checks recreated the inventory from Git, reviewed the earlier releases, recounted the results and reconstructed the examples, report and package. They verified the complete saved JavaScript and native comparison records, then exercised fresh samples with both Windows builds and Node. The full reruns and test suite have separate receipts below. [How to repeat the checks](../../REPRODUCTION_GUIDE.md#native-motion-and-paired-replay)
+
 [Windows x64 and ARM64 package](https://raw.githubusercontent.com/kai9987kai/SONAPSE-AXIOM/64a0dd689f5dc961276d24058b19ce3343ad4e6e/exports/SONAPSE-AXIOM-motion-windows.zip) · [One-file interactive results](https://raw.githubusercontent.com/kai9987kai/SONAPSE-AXIOM/0d2fb47571a64c4240d8093c77201217109d9baa/exports/SONAPSE-AXIOM-deliveries.html) · [Study report](../../research/ROUTE_RESULTS.md) · [Run the checks](../../REPRODUCTION_GUIDE.md#native-motion-and-paired-replay)
 
 | Record | Scope |
