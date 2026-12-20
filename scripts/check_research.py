@@ -29,7 +29,8 @@ PORTABLE = {
     "annotation": "annotation-v1", "speech": "speech-v1", "binding": "binding-v1",
     "alignment": "alignment-v1", "acquisition": "acquisition-v1a", "joint": "joint-v1a",
     "deferred": "deferred-v1", "wiring": "wiring-v1", "courier": "courier-v1",
-    "posterior": "posterior-v1", "faces": "faces-v1a", "ties": "ties-v1", "fixed_faces": "fixed-faces-v1"}
+    "posterior": "posterior-v1", "faces": "faces-v1a", "ties": "ties-v1", "fixed_faces": "fixed-faces-v1",
+    "observability": "observability-v1"}
 NATIVE = {"certification": "certification-v1", "parallel": "parallel-v1", "skip": "skip-v1",
           "lab_native": "lab-native-v1", "sensors_native": "sensors-native-v1",
           "joint_native": "joint-native-v1", "courier_native": "courier-native-v1",
