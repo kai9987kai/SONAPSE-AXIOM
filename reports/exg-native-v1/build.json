@@ -1,0 +1,109 @@
+{
+  "compilers": {
+    "axiom-gate-arm64.exe": {
+      "compiler": "clang version 22.1.8",
+      "flags": [
+        "-std=c99",
+        "-O2",
+        "-ffp-contract=off",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-s"
+      ],
+      "libraries": [
+        "-lm",
+        "-lbcrypt"
+      ],
+      "sources": [
+        "native/c99/exg_cli.c",
+        "native/c99/exg.c",
+        "native/c99/exchange.c",
+        "native/c99/fixed.c",
+        "native/c99/voice.c",
+        "native/c99/glyph.c"
+      ]
+    },
+    "axiom-gate.exe": {
+      "compiler": "gcc.exe (Rev8, Built by MSYS2 project) 15.2.0",
+      "flags": [
+        "-std=c99",
+        "-O2",
+        "-ffp-contract=off",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-s",
+        "-Wl,--no-insert-timestamp"
+      ],
+      "libraries": [
+        "-lm",
+        "-lbcrypt"
+      ],
+      "sources": [
+        "native/c99/exg_cli.c",
+        "native/c99/exg.c",
+        "native/c99/exchange.c",
+        "native/c99/fixed.c",
+        "native/c99/voice.c",
+        "native/c99/glyph.c"
+      ]
+    },
+    "gate.dll": {
+      "compiler": "gcc.exe (Rev8, Built by MSYS2 project) 15.2.0",
+      "flags": [
+        "-std=c99",
+        "-O2",
+        "-ffp-contract=off",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-s",
+        "-Wl,--no-insert-timestamp",
+        "-shared"
+      ],
+      "libraries": [
+        "-lm"
+      ],
+      "sources": [
+        "native/c99/exg.c",
+        "native/c99/exchange.c",
+        "native/c99/fixed.c",
+        "native/c99/voice.c",
+        "native/c99/glyph.c"
+      ]
+    }
+  },
+  "files": [
+    {
+      "bytes": 28160,
+      "file": "gate.dll",
+      "machine": "x64",
+      "sha256": "240190dfd53888597edab9d0ba43692d67051b770ed0cc72c67c77699bcdd579"
+    },
+    {
+      "bytes": 36864,
+      "file": "axiom-gate.exe",
+      "machine": "x64",
+      "sha256": "d2b4aeab3b5b0867cb3183fa5f3fa14baf25590253a1246e0754f91feb49b303"
+    },
+    {
+      "bytes": 34304,
+      "file": "axiom-gate-arm64.exe",
+      "machine": "arm64",
+      "sha256": "04657c55822d54b092c2eaf6e2508226699a6e1cd35176df4c79997f3c641c18"
+    }
+  ],
+  "seconds": 91.35234420000052,
+  "sources": {
+    "native/c99/exchange.c": "13403f2377a43504f7f93b132dab2ba9ecec5680d477ec7d7f3075a949fb12f3",
+    "native/c99/exchange.h": "71b3cb5f32825aaffffc64defa350cd2ea7b54140c3b3bf76bfc7ffc417543f3",
+    "native/c99/exg.c": "97f86865a595233bbdc3935c99faeea44d97165fb3fa29cec0fcf1af877dd8d1",
+    "native/c99/exg.h": "bf169f750d8ce408a351933a4ab12adc0d620e1a4fbdf7a4874434e625dbddca",
+    "native/c99/exg_cli.c": "9153204a9bc1ed3666a8e207fbb760d3dc6de50325273733d4bfc37a54bb7e7c",
+    "native/c99/fixed.c": "c1084aa2f6c1a6836b8d8efcb1ec9021170f4d83738928992c11bcfba00160b4",
+    "native/c99/fixed.h": "8aa5876570208494872be22138fdf580a7eb47c52a01f4fbd11a930dae31ff8f",
+    "native/c99/glyph.c": "32961ecc76a3e524ded18d9788ea72b808706a76ec5ca607f10992e725a2a469",
+    "native/c99/voice.c": "273fbfa32bd3d32f930f9fd99ac19e9004371e9a2d63df062b9783a54d00cea2"
+  }
+}
