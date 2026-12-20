@@ -2,6 +2,23 @@
 
 These checks are separated from the model-building experiments. They do not add independent samples to the published results. For commands and dependency versions see the [reproduction guide](../../REPRODUCTION_GUIDE.md). Use `python -m docs.verification.suite` at the project root to start.
 
+## Published release 0.2
+
+The [public Lab snapshot](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-Lab/tree/dde6470cd7c414b8c7ab50fe11a7597e14591a79) contains twelve specialist packages, four Windows bundles, a decision explorer and the [complete source archive](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-Lab/resolve/dde6470cd7c414b8c7ab50fe11a7597e14591a79/source/SONAPSE-AXIOM-882cb07606d9.zip). It pins [GitHub source 882cb07](https://github.com/kai9987kai/SONAPSE-AXIOM/tree/882cb07606d90761d2fd89d1b757f086ec827b7d). The publication checks and these links were added to GitHub after the upload. The [original pilot](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM/tree/e2b09557583a6a4b92aa03e5ec6293658b9e6b69) remains separately available.
+
+* [Distribution check](distribution-check.json) used a new directory for the exact 1,204-file source ZIP. It checked imports, the eight offline checks, all 153 unit tests and five Chrome interfaces. The temporary workbench trained a smoke model, displayed the report and exercised checkpoint import. All 1,145 indexed files matched after the tests.
+* [Public downloads](public-downloads.json) records unauthenticated HTTPS downloads of all 64 authored Hub files (63,940,754 bytes) and 28 GitHub files at the two pinned revisions. Length and SHA-256 matched for each file. The Hub-managed `.gitattributes` is excluded. Total download size includes duplicate copies inside archives, documentation, examples and checkpoints.
+
+Check the 62,879,767-byte source ZIP before extraction. Its SHA-256 is `13dac216b806427aaa6e0066de8130b7c73d5fbb4d2680c16b945e8fc800aaf4`. To check a full, locally downloaded Lab snapshot, use the following command **from that snapshot's root**, with the files stored directly under it. The verifier uses the Python standard library. Inspect downloaded code before running it.
+
+```powershell
+python verify_release.py --index-sha256 3b57a8d95af1fc43c5579346f5784871aa383c3b45e4d334252cf24053771b04
+```
+
+That command checks the index digest and all 63 files described by the index. For a partial download, append a path such as `models/AXIOM-FACES-0123`. Exact bytes establish file identity relative to the recorded release. They cannot establish the correctness or safety of a program.
+
+## Experiment verification
+
 | Evidence | Check and limits |
 |---|---|
 | [Preservation](preservation.json) | All original 537 report files and 6 exports matched the original Git blobs. No tracked file disappeared. The schema, source, readmes and workbench did evolve. |

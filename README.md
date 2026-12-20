@@ -70,6 +70,8 @@ Calibration and associative retrieval helped during sensor shift. The ten-seed a
 
 ## Release artifacts
 
+**[Download the complete source and evidence archive](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-Lab/resolve/dde6470cd7c414b8c7ab50fe11a7597e14591a79/source/SONAPSE-AXIOM-882cb07606d9.zip)** (62.88 MB). [Checksums, clean-install results and public download checks](docs/verification/README.md#published-release-02) · [Pinned model files](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-Lab/tree/dde6470cd7c414b8c7ab50fe11a7597e14591a79/models)
+
 - [Sensor and memory models on Hugging Face](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-Lab) with specialist cards, Windows downloads and a complete source and evidence snapshot. The twelve packages share trained sensor weights.
 - [One-byte courier ZIP](exports/SONAPSE-AXIOM-faces-windows.zip) with two 4,976-byte AXF1 models, commands for Windows x64 and ARM64, C99 source, replay examples and a verifier. [Scoring and state](docs/FACES.md) · [Checksums](exports/faces-release.json)
 

@@ -1,0 +1,112 @@
+{
+  "files": 1204,
+  "jobs": [
+    {
+      "args": [
+        "-c",
+        "import axiom,datasets,experiments; from pathlib import Path; assert all(Path.cwd() in Path(x.__file__).resolve().parents for x in [axiom,datasets,experiments]);print('Imports resolved in the extracted source tree')"
+      ],
+      "exit_code": 0,
+      "log_sha256": "78a26e7540c65fdb67da91b97a75d8d07108b5722f64f1215f9944d6889fd946",
+      "name": "local_resolution",
+      "seconds": 0.43681310000101803
+    },
+    {
+      "args": [
+        "-m",
+        "docs.verification.suite"
+      ],
+      "exit_code": 0,
+      "log_sha256": "97373b0d20b694e3b5d4985ed7fa42059e627354a7da94f8a170c138ff67d101",
+      "name": "quick_suite",
+      "seconds": 53.15179920000082
+    },
+    {
+      "args": [
+        "-m",
+        "pytest",
+        "-q",
+        "--disable-warnings"
+      ],
+      "exit_code": 0,
+      "log_sha256": "9a4e24895c44273a53d18e3df1e8a69befe0d7e784c1fdd465b00dfa847770e9",
+      "name": "pytest",
+      "seconds": 56.17105430000083
+    },
+    {
+      "args": [
+        "docs/verification/check_action_ui.py",
+        "--browser",
+        "C:/Program Files/Google/Chrome/Application/chrome.exe"
+      ],
+      "exit_code": 0,
+      "log_sha256": "59c7d541f45ccbfade7e86c763143f2737045d11effb6201a2d11a1a3df9b8c9",
+      "name": "action_explorer",
+      "seconds": 4.092381099995691
+    },
+    {
+      "args": [
+        "scripts/check_lab.py",
+        "--browser",
+        "C:/Program Files/Google/Chrome/Application/chrome.exe",
+        "--url",
+        "<loopback>"
+      ],
+      "exit_code": 0,
+      "log_sha256": "4e91db1976873abe2470fecc285537957bbd142d97a901df2c5b9df8e63b2929",
+      "name": "lab",
+      "seconds": 7.3256040999986
+    },
+    {
+      "args": [
+        "scripts/check_studio.py",
+        "--browser",
+        "C:/Program Files/Google/Chrome/Application/chrome.exe",
+        "--url",
+        "<loopback>"
+      ],
+      "exit_code": 0,
+      "log_sha256": "ae70b93c67113974779e3c91873ff9a60a7203a0f39072109cc0be717b0c8e71",
+      "name": "studio",
+      "seconds": 10.86188029999903
+    },
+    {
+      "args": [
+        "scripts/check_courier_ui.py",
+        "--browser",
+        "C:/Program Files/Google/Chrome/Application/chrome.exe",
+        "--url",
+        "<loopback>"
+      ],
+      "exit_code": 0,
+      "log_sha256": "97e23e8afcd429f1e973384a179b84ca51f2686f960859a320a5facdb72c3048",
+      "name": "courier_ui",
+      "seconds": 11.50334770000336
+    },
+    {
+      "args": [
+        "scripts/check_dashboard.py",
+        "--browser",
+        "C:/Program Files/Google/Chrome/Application/chrome.exe",
+        "--url",
+        "<loopback>",
+        "--train"
+      ],
+      "exit_code": 0,
+      "log_sha256": "5cbed81924253b9e95ed05ec8a869a98a70cf371b0ac1f29bde57cab83fafe02",
+      "name": "dashboard",
+      "seconds": 23.368384200002765
+    }
+  ],
+  "protocol": "axiom-extracted-distribution-v1",
+  "release_index_sha256": "3b57a8d95af1fc43c5579346f5784871aa383c3b45e4d334252cf24053771b04",
+  "revision": "882cb07606d90761d2fd89d1b757f086ec827b7d",
+  "scope": "Extracted distribution on the same host, fresh loopback server, original workbench smoke training and temporary checkpoint import. No external reproduction claim.",
+  "seconds": 170.9138968000043,
+  "source_archive": {
+    "bytes": 62879767,
+    "sha256": "13dac216b806427aaa6e0066de8130b7c73d5fbb4d2680c16b945e8fc800aaf4"
+  },
+  "unchanged_after_smoke": 1145,
+  "utc": "2026-12-20T05:05:43.187457+00:00"
+}

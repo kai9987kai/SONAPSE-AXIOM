@@ -14,6 +14,8 @@ Open `http://127.0.0.1:8788`. The dashboard runs on loopback and uses local file
 
 ## Verify a complete checkout or source archive
 
+For the exact 0.2 distribution, [check the source ZIP or the complete Hub snapshot](docs/verification/README.md#published-release-02) first. Extract into a new directory and run the commands below in its `SONAPSE-AXIOM` folder. The [distribution record](docs/verification/distribution-check.json) covers the ZIP, offline suite, 153 tests and browser checks on the publication machine.
+
 Use the **combined suite** for a new checkout. It runs the frozen research suite and the later decision, compact-package and history checks. Each optional `--record` target must be a fresh path. The output lists core checks separately from the supplement. The original index reports a source absent from Git history. Look for the final successful resolution of all 589 recorded references.
 
 ```powershell
