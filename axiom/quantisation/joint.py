@@ -72,7 +72,7 @@ def inspect(path):
 
 def program_table(operands):
     x = np.asarray(operands)
-    if (x.ndim!=2 or x.shape[1]!=9 or not 1<=len(x)<=1024 or not np.issubdtype(x.dtype,np.integer)
+    if (x.ndim!=2 or x.shape[1]!=9 or not 1<=len(x)<=4096 or not np.issubdtype(x.dtype,np.integer)
             or x.min()<0 or x.max()>7):
         raise ValueError("expected batches of nine three-bit integers")
     state = np.broadcast_to(x[:,:1],(len(x),256))
