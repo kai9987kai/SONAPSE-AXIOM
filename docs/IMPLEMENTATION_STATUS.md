@@ -1,5 +1,9 @@
 # Implementation status
 
+## Navigation follow-ups
+
+[Motion lab](../research/LOOP_RESULTS.md) and [Contact lab](../research/CONTACT_RESULTS.md) add an exact threshold graph, reversible choice of local policy, eight matching Python/C99 simulation paths in the second study, a recurrence checker, replayable cases and trace exports. The six-movement detector was tested retrospectively on saved neural orders. The contact benchmark isolates assigned orders. The single-gate assumptions exclude arbitrary obstacle schedules and imperfect local sensing. Existing model and planner defaults are unchanged.
+
 ## EXG1 addendum to 0.2
 
 Two download paths are available. The [NumPy application](GATE_NUMPY.md) is a runnable ZIP with both trained models. The [Windows bundle](GATE.md) contains the C99 sources and two verified architectures. The [offline interactive proof](verification/RECOVERY.md) addresses carrying trust between wiring regimes.

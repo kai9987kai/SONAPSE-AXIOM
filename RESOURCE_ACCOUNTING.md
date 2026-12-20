@@ -1,5 +1,9 @@
 # Resource accounting
 
+## Optional motion policies
+
+The [movement comparison](research/LOOP_RESULTS.md) counts five bits of logical detection state. The [contact comparison](research/CONTACT_RESULTS.md#resource-accounting) uses one byte per scalar detector or 3–12 bytes in a packed bank. Shared C99 code reserves 12 bytes of counter workspace. The contact library measured 18,432 bytes in the x64 build. The armed detector can require two path searches per tick on a blocked step. Maps, routes, program text, Python objects, instrumentation and model assets are separate. The 32 new contact archives occupy 1,952,722 bytes compressed. Both studies retain earlier model packages intact.
+
 ## EXG1 readout
 
 The [directly runnable Python distribution](exports/gate-numpy.json) occupies 60,854 bytes compressed and 122,070 uncompressed, including both model pairs, inference code, metadata, examples and licences. It depends on the Python interpreter and NumPy. The separate [native Windows bundle](exports/gate-release.json) takes 166,086 bytes compressed and includes its own example sets and C99 sources. Neither distribution size is a RAM measurement or an indication that a larger model tier has been validated.

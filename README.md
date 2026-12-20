@@ -8,6 +8,12 @@ A CPU-first laboratory for a specific question. When does it pay to build a comp
 
 [Sensor and memory results](research/RESULTS.md) · [A0–A11 report](SCIENTIFIC_REPORT.md) · [Reproduction guide](REPRODUCTION_GUIDE.md) · [Implementation status](docs/IMPLEMENTATION_STATUS.md) · [Research dependency graph](research/SOURCES.md) · [Model cards](MODEL_CARD.md) · [Central integration](docs/CENTRAL_INTEGRATION.md)
 
+## When is a repeated obstruction enough evidence to change course?
+
+**[Contact lab](research/CONTACT_RESULTS.md)** tests five new memory rules against three controls on 32,768 additional simulated missions with random initial gate phases. The one-byte primary candidate **missed its target**. A 3–12 byte counter bank detected all 971 recurring failures in this sample and completed 32,763 missions. Simply waiting completed 32,765, but changed one original success into a miss. [Read the bounded proof](research/CONTACT_PROOF.md) · [Inspect every failure](reports/contact-results-v1/misses.csv)
+
+Run `python -m axiom.contact_lab --port 8806` in the checkout for all seven local interfaces. Open [a rescue](http://127.0.0.1:8806/contacts?number=320&arm=first&base=six) and [a loss](http://127.0.0.1:8806/contacts?number=18&arm=first&base=six). Select a contact tick to inspect the byte transition, change the deadline or save all eight traces. The hidden phase is visible to the reviewer only. The [reproduction guide](REPRODUCTION_GUIDE.md#contact-lab) includes the offline checks.
+
 ## Can the courier tell when it is stuck?
 
 **[Motion lab](research/LOOP_RESULTS.md)** compares a compiled movement monitor with the original planner, early intervention and always waiting for an obstructed step. On 32,768 new simulated missions, six alternating movements on a stable map identified 860 doomed routes in time to intervene. The courier rescued 856 of them. All 31,812 original successes kept exactly the same actions. Completion rose from 97.08% to 99.69%. Always waiting did better on average, and lost 182 original successes at the shortest deadline. [Read the proof and assumptions](research/LOOP_PROOF.md) · [Inspect all paired outcomes](reports/loop-results-v1/receipt.json)

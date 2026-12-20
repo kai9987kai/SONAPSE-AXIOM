@@ -1,5 +1,9 @@
 # Dataset card
 
+## Simulated motion
+
+The [first set](research/LOOP_PROTOCOL.md) has 32,768 assigned itineraries plus a separate transfer evaluation reusing 40,960 EXG1 missions. The [second set](research/CONTACT_PROTOCOL.md) has 32,768 new assignments with random initial phase. Both use 32 balanced blocks, sides 5 to 20 and four stops per order. No side and seed pair overlaps between the two assigned-order sets. The second study was motivated by errors in the first. Neither set supplies new human data. All maps are generated locally. [First index](reports/loop-v1/receipt.json) · [Second index](reports/contact-v1/receipt.json)
+
 ## EX1 and EXG1 reuse of UCI data
 
 The [EXG1 training record](reports/learn-exchange-v1/receipt.json) identifies pooled speech and image features by SHA-256. Training uses 2,614 speech and 1,534 image rows for 0–3, and 2,590 and 1,526 rows for 6–9. The [test record](reports/exg-test-v1/receipt.json) records 869 and 720 rows for 0–3, 866 and 714 for 6–9. Source attribution, preprocessing and licensing follow the sensor sections below. EXG1 adds synthetic pairing, erasure, permutation, simulated orders, constrained program fitting and alternative hidden labels. The old and new test suites reuse these human examples. Fresh generator seeds isolate the new missions, with no claim of previously unseen human cohorts.

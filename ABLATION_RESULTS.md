@@ -1,5 +1,9 @@
 # Ablation results
 
+## Motion memory
+
+The [first study](research/LOOP_RESULTS.md) varied movement run length, removed the detector and always waited on a blocked preferred step. The [second study](research/CONTACT_RESULTS.md) used eight matched paths per mission. Tracking just the first obstruction could miss a later recurring obstruction. The [per-mission table](reports/contact-results-v1/misses.csv) lists returns and switch ticks for every original miss. Only a subset of detectors was evaluated on neural predictions in the first study.
+
 ## Trust in changing connections
 
 [Eleven matched-sensor readouts](research/EXCHANGE_RESULTS.md) include memory off, two support families, restricted and unrestricted use, repetition, fixed rank, a two-byte variant, a 192-byte Bayesian estimate, and two equal-size searches. Under gradual drift, the learned gate gained 0.935 and 1.226 points over always restricting the answer, yet lost 0.194 and 0.340 points versus counting repetitions. The rank gate tied learned independent delivery. The [paired CSV](docs/verification/exchange-comparisons.csv) gives effects for both delivery and exact order. The [level-clearing intervention](docs/verification/RECOVERY.md) illustrates the cost of carried trust when a shift is signalled by the evaluator.

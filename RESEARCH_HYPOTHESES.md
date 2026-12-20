@@ -1,5 +1,9 @@
 # Research hypotheses
 
+## Motion studies
+
+The [first plan](research/LOOP_PROTOCOL.md) required a positive lower 95% endpoint against the original planner and no original successes lost. Six alternating movements passed. Its errors motivated the [second plan](research/CONTACT_PROTOCOL.md), which used new maps and random initial phases. First contact failed the lower endpoint criterion against six moves. The [packed bank](research/CONTACT_RESULTS.md) was a secondary comparison. Post-hoc full-state checks do not change the decisions.
+
 ## Additional tests of adaptive trust
 
 The [EX1 protocol](research/EXCHANGE_PROTOCOL.md) and the subsequent [EXG1 protocol](research/LEARN_EXCHANGE_PROTOCOL.md) record separate decisions made before their respective runs. EX1 failed its overall criteria. EXG1 met its own tolerances and improved on fixed rank under drift. The [secondary recovery plan](docs/verification/RECOVERY_PLAN.md) uses known trials to characterise carry-over, without changing either outcome. These are internal versioned plans. [Read results](research/EXCHANGE_RESULTS.md).

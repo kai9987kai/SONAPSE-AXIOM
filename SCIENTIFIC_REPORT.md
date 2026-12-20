@@ -1,5 +1,9 @@
 # SONAPSE-AXIOM scientific report
 
+## Motion under a hidden clock
+
+The [random-phase follow-up](research/CONTACT_RESULTS.md) tested a different observation on 32,768 additional simulated missions. The first-contact rule missed the target against monitoring six moves, with a difference of +0.024 points [−0.069, +0.117]. A packed bank descriptively gained 0.342 points [0.264, 0.419] over six moves, while waiting from the start had the highest average completion. All five new detectors preserved the original planner’s successful trajectories. Their [conditional proof](research/CONTACT_PROOF.md) depends on a single deterministic gate. The [full-state audit](reports/contact-witnesses-v1/receipt.json) used the simulator phase after the decisions were made.
+
 The [movement study](research/LOOP_RESULTS.md) is a separate comparison on 32,768 new assigned orders and a retrospective transfer to frozen neural predictions. The original pilot results below retain their original environment and planner.
 
 ## Follow-up on the cost of trusting history

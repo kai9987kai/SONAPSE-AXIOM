@@ -12,6 +12,22 @@ python -m axiom serve --port 8788
 
 Open `http://127.0.0.1:8788`. The dashboard runs on loopback and uses local files. No installation is needed on a machine with the listed dependencies already available.
 
+## Contact lab
+
+Use the current GitHub branch. The [second navigation study](research/CONTACT_RESULTS.md) postdates the EXG1 model archive. Python and NumPy suffice for the reports and server. The syntax below is for a C99 compiler named `gcc` on PATH. Omit both `--cc gcc` pairs for Python-only replay. All check commands are read-only on existing records.
+
+```powershell
+python -m scripts.contact_report --check
+python -m scripts.contact_witnesses --check
+python -m experiments.contact_checks --check --cc gcc
+python -m experiments.contact --output reports/contact-v1 --check --cc gcc
+python -m axiom.contact_lab --port 8806
+```
+
+The last command serves [Contact lab](http://127.0.0.1:8806/contacts) and all earlier workbenches. In a second terminal run `python scripts/check_contacts.py --browser "C:/Program Files/Google/Chrome/Application/chrome.exe"` with Playwright and local Chrome. For a console replay run `python -c "from axiom.contact_lab import replay; print(replay(320)['arms']['first']['witness'])"`. Expect label 19 at ticks 25, 29 and 33. The test compares eight regenerated action sequences with a pinned archive. The contact controls switch before their triggering action. Six moves switches after its triggering action.
+
+The [raw index](reports/contact-v1/receipt.json) defines the column order for cases, policies and metrics. Shards hold 1,024 rows and use the same tick codes as Motion lab. Each mission includes the zero-based starting phase, gate period and a static shortest-distance bound. Replaying the full action sweep took about six minutes on the recorded machine. The additional [witness audit](scripts/contact_witnesses.py) independently recomputes labels from the original routes and checks hidden state only after the fact.
+
 ## Motion lab
 
 Use the current GitHub branch. The earlier Hugging Face EXG1 snapshot contains the trained models used here. The [motion comparison](research/LOOP_RESULTS.md) is a later experiment on unchanged predictions. Its [data recount](scripts/loop_report.py) works with Python and NumPy only. The full check regenerates the 32,768 original benchmark maps of this study and 40,960 archived neural missions. Under `--cc` it builds an independent C99 implementation in a temporary directory. Its controller runs in a child process so Windows can release the mapped file. Omit `--cc gcc` to use only Python. Each recording command requires an unused output name.

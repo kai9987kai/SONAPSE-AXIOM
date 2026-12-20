@@ -1,5 +1,10 @@
 # Negative and inconclusive results
 
+## Motion detectors
+
+* A [five-bit detector](research/LOOP_RESULTS.md) missed 94 longer cycles in the first study. A shorter trigger could disrupt successful paths. The compiled monitor had no measured speed advantage over ordinary updates.
+* [First contact](research/CONTACT_RESULTS.md) gained 96 returns and lost 88 against six moves on randomly phased gates. The paired lower endpoint missed the target. Guaranteed eventual detection by counting contacts helped little with deadlines. The packed bank triggered on 971 recurring paths but three recoveries finished late. Always waiting completed two more missions than the bank, while losing one previously successful trip. No trained model or controller default changed.
+
 ## EX1 failures and EXG1 trade-offs
 
 * Both EX1 independent-delivery lower bounds missed the −1.5 point margin. The 6–9 drift comparison against AXF1 missed −2. [Original evidence](reports/exchange-v1/receipt.json)

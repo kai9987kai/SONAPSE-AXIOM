@@ -1,0 +1,55 @@
+#controls label{min-width:152px}
+#controls #pickField{min-width:236px;flex:1.5}
+#controls #numField{min-width:112px;flex:.8}
+#controls #run{align-self:end}
+#arrows span{font-size:1.04rem}
+#event{min-height:1.55em}
+#stateCode{font-family:Consolas,monospace}
+#bits span{min-width:0}
+#bits.packed{display:grid;grid-template-columns:repeat(6,1fr)}
+#bits span.latched{color:white;background:#14725f}
+#signals{min-height:3em}
+#signals,#why{overflow-wrap:anywhere}
+#signals code{color:#fff}
+#witness,#witnessTicks,#witnessTicks button{display:flex;align-items:center;gap:12px}
+#witness{border-radius:12px;margin:12px 0;background:#ebe9fa;padding:13px 18px;justify-content:space-between;flex-wrap:wrap}
+#witness .tag{margin-bottom:2px}
+#witnessTicks{gap:7px;flex-wrap:wrap}
+#witnessTicks button{padding:5px 12px;min-height:32px;background:#fff;border-color:#d2c8ed;color:var(--violet);font-size:.88rem}
+#witnessTicks button:hover,#witnessTicks button[aria-pressed=true]{background:var(--violet);color:white}
+#proofText,#cost,#registered{font-size:.89rem}
+#registered{margin-top:13px;padding:9px 13px;border-left:3px solid #d38253;color:#723b24;background:#fff5ed}
+#cost{margin-top:15px;color:var(--dim)}
+.finding p{max-width:56ch}
+#arrows{max-width:100%;gap:5px}
+#arrows span{font-family:Consolas,monospace}
+@media(max-width:1090px){
+ #controls #pickField{min-width:195px}
+ #controls label{min-width:120px}
+ .links{gap:12px}
+ nav{gap:16px}
+}
+@media(max-width:930px){
+ #controls #pickField,#controls #numField{min-width:0}
+ form#controls label,form#controls #run{grid-column:span 2}
+ form#controls #pickField,form#controls #numField{grid-column:span 3}
+ #arrows{max-width:370px}
+}
+@media(max-width:625px){
+ #witness{padding:12px}
+ #controls #pickField{grid-column:span 2!important}
+ #controls #numField{grid-column:span 1!important}
+ #controls #run{grid-column:span 1!important}
+ #table{overflow-x:auto}
+ .links{gap:0 11px}
+ #controls label{min-width:0}
+ #witnessTicks{gap:5px}
+ #witnessTicks button{font-size:.8rem;padding:5px 8px}
+ #registered{font-size:.83rem}
+}
+@media(max-width:375px){
+ .links{grid-template-columns:repeat(4,1fr);gap:0 6px}
+ .links a{font-size:.75rem}
+ .line.foot{display:block}
+ .foot span{display:block}
+}

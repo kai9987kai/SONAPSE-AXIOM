@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact lab · SONAPSE-AXIOM</title>
+  <link rel="stylesheet" href="/loops.css">
+  <link rel="stylesheet" href="/contacts.css">
+  <script defer src="/loops.js"></script>
+  <script defer src="/contacts.js"></script>
+</head>
+<body data-contacts>
+<header>
+  <nav aria-label="Research areas">
+    <a class="brand" href="/"><span aria-hidden="true">✳</span> SONAPSE · AXIOM</a>
+    <div class="links"><a href="/">Workbench</a><a href="/lab">Calibration</a><a href="/studio">Sensors</a><a href="/courier">Courier</a><a href="/gate">Memory</a><a href="/loops">Motion</a><a aria-current="page" href="/contacts">Contacts</a></div>
+    <div id="status" role="status">Loading</div>
+  </nav>
+</header>
+<main>
+  <div class="intro">
+    <div>
+      <p class="tag">Contact lab &nbsp; / &nbsp; Random gate phases</p>
+      <h1>Remembering a <em>blocked step</em></h1>
+      <p id="subtitle">Compare how a courier adapts to a moving gate.</p>
+    </div>
+    <button class="primary" id="save" disabled>Save all 8 traces <span aria-hidden="true">↓</span></button>
+  </div>
+  <form id="controls">
+    <label id="pickField">Jump to a case<select id="examples">
+      <option value="">Choose a comparison…</option>
+      <option value="first_recovered">First rescues a longer loop</option>
+      <option value="first_lost">First misses a loop</option>
+      <option value="bank_gain">Bank rescues a longer loop</option>
+      <option value="bank_late">Bank detects too late</option>
+      <option value="count_recovered">Count narrowly succeeds</option>
+      <option value="streak_lost">Streak misses a loop</option>
+      <option value="hybrid_lost">Hybrid misses a deadline</option>
+      <option value="wait_lost">Always waiting loses</option>
+      <option value="timeout">Timeout without a loop</option>
+    </select></label>
+    <label id="numField">Mission number<input type="number" min="1" max="32768" id="number" value="320" required></label>
+    <label>Reference<select id="base">
+      <option value="six">Six-move detector</option><option value="local">Original planner</option>
+    </select></label>
+    <label>Compare with<select id="arm">
+      <option value="first">First contact</option><option value="streak">Contact streak</option>
+      <option value="count">Count all</option><option value="hybrid">Hybrid count</option>
+      <option value="bank">Packed bank</option><option value="wait">Wait when blocked</option>
+      <option value="six">Six-move detector</option><option value="local">Original planner</option>
+    </select></label>
+    <button type="submit" id="run">Replay</button>
+  </form>
+  <p id="error" role="alert" hidden></p>
+  <div id="scene" hidden>
+    <div class="line context">
+      <div class="mission"><b id="case"></b><span id="geometry"></span></div>
+      <div class="mission"><b id="orderLabel">Collect in order</b><div id="stations"></div><span id="decision"></span></div>
+      <div class="toggle" aria-label="World display" role="group"><button type="button" id="observed" aria-pressed="false">Local view</button><button type="button" id="full" aria-pressed="true">Full map</button></div>
+    </div>
+    <div class="panels">
+      <section class="map">
+        <div class="line"><h2 id="baseLabel">Six-move detector</h2><span id="leftState" class="badge"></span></div>
+        <svg id="left" role="img" aria-label="Reference route" xmlns="http://www.w3.org/2000/svg"></svg>
+        <div class="line foot"><b id="leftAction"></b><span id="leftScore"></span></div>
+      </section>
+      <section class="map">
+        <div class="line"><h2 id="armLabel">Six-move detector</h2><span id="rightState" class="badge"></span></div>
+        <svg id="right" role="img" aria-label="Alternative route" xmlns="http://www.w3.org/2000/svg"></svg>
+        <div class="line foot"><b id="rightAction"></b><span id="rightScore"></span></div>
+      </section>
+      <section class="inspect">
+        <div class="line"><p class="tag">Decision trace</p><span id="phase" class="badge"></span></div>
+        <h2 id="headline"></h2>
+        <p id="why"></p>
+        <div id="arrows" aria-label="Recent observations"></div>
+        <div id="event"></div>
+        <hr>
+        <div class="line"><b id="bitLabel">Monitor state</b><strong id="stateCode"></strong></div>
+        <div class="bits" id="bits"></div>
+        <div id="signals"></div>
+        <div class="line outcome"><span>Reference finish</span><b id="finishOld"></b></div>
+        <div class="line"><span>Comparison finish</span><b id="finishNew"></b></div>
+      </section>
+    </div>
+    <div class="line legend">
+      <div><span class="agent">●</span><span class="alternative">●</span> Courier <span class="goal">◎</span> Stop <span class="gate">◆</span> Gate <span class="wall">■</span> Wall <b>D</b> Depot</div>
+      <span id="visibility"></span>
+    </div>
+    <div class="transport">
+      <button id="play" class="primary">▶ Play</button>
+      <button id="previous" aria-label="Previous tick">‹</button>
+      <input type="range" id="tick" min="0" value="0" aria-label="Current simulation tick">
+      <button id="next" aria-label="Next tick">›</button>
+      <output id="count" for="tick"></output>
+      <button id="trigger">Jump to detection</button>
+    </div>
+    <div id="witness" hidden>
+      <div><p class="tag">Full-state check · after the run</p><p id="proofText"></p></div>
+      <div id="witnessTicks" aria-label="Inspect the three matching contacts"></div>
+    </div>
+    <p id="scope"></p>
+  </div>
+  <section class="study" id="study" hidden>
+    <div class="line">
+      <div><p class="tag">Recorded · 32,768 simulated missions · random initial phases</p><h2>How often does a switch help?</h2></div>
+      <div role="group" aria-label="Deadline" class="toggle" id="horizons">
+        <button data-h="4" aria-pressed="false">4 × side</button><button data-h="6" aria-pressed="false">6 × side</button><button data-h="12" aria-pressed="true">12 × side</button>
+      </div>
+    </div>
+    <p id="registered"></p>
+    <div class="comparison">
+      <div id="table"></div>
+      <div class="finding"><strong id="lift"></strong><p id="interval"></p><p id="contrast"></p></div>
+    </div>
+    <p id="cost"></p>
+  </section>
+  <details id="proof">
+    <summary>Why are three matching contacts enough?</summary>
+    <div class="prose">
+      <p>The courier plans around remembered walls. When the gate occupies the next preferred step, the courier records a contact. Its label equals three times the courier’s row, plus the horizontal offset from the gate, plus one. With a fixed gate column, this label identifies the position.</p>
+      <p>A pickup or a newly learned wall clears the history before the next decision. Between resets, at the same position, the plan calls for the same step. The gate passes that step at most twice in its cycle. Three matching contacts force two identical positions, maps, targets and hidden phases. From that state the original planner repeats forever.</p>
+      <p>After detection, the courier waits for a blocked step to clear. A return can still be late. The rule assumes one gate moving up and down without a pause and deterministic local planning. The clock is available only in the replay. The table counts gains and losses against the selected reference, including deadline misses.</p>
+      <p id="cert"></p>
+    </div>
+  </details>
+  <footer><span id="timing"></span><a href="/loops">Try assigned and neural orders in Motion lab →</a></footer>
+</main>
+</body>
+</html>

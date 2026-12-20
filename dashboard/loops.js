@@ -29,7 +29,8 @@ const returned = a => a.returned && a.ticks<=deadline();
 const end = a => Math.min(deadline(),a.ticks);
 const finish = a => returned(a) ? "Tick "+a.ticks : "Missed at "+deadline();
 const selected = () => state.packet.arms[state.arm];
-const replayEnd = () => Math.max(end(selected()),end(state.packet.arms.local));
+const baseline = () => state.packet.arms[state.base||"local"];
+const replayEnd = () => Math.max(end(selected()),end(baseline()));
 const pressed = (id,v) => $(id).setAttribute("aria-pressed",String(v));
 function badge(id,text,style=""){
   $(id).className="badge "+style;
@@ -108,7 +109,7 @@ function draw(id,arm,color){
   set(id+"Score",(row?.known||0)+" walls known");
   const done=t===end(a);
   if(done)badge(id+"State",returned(a)?"On time":"Timed out",returned(a)?"good":"bad");
-  else if(row?.fallback)badge(id+"State","Wait rule","good");
+  else if(row?.fallback||row?.active)badge(id+"State","Wait rule","good");
   else badge(id+"State",row?"En route":"At start");
 }
 function inspect(){
@@ -139,7 +140,7 @@ function inspect(){
   set("signals",six&&row?[...row.activations].filter(x=>x==="1").length+" / "+row.activations.length+
      " gates active · INT8 verified":wait?"The next free step follows the static route.":
      six?"Ready for the first movement.":"Four-move heuristic · software only");
-  set("finishOld",finish(state.packet.arms.local));
+  set("finishOld",finish(baseline()));
   set("finishNew",finish(a));
 }
 function render(){
@@ -153,9 +154,9 @@ function render(){
   $("previous").disabled=state.t===0;
   $("next").disabled=state.t===replayEnd();
   $("trigger").disabled=!selected().trigger||selected().trigger>deadline();
-  draw("left","local","#205cb2");
+  draw("left",state.base||"local","#205cb2");
   draw("right",state.arm,"#127d66");
-  inspect();
+  (state.inspector||inspect)();
 }
 function pause(){
   clearInterval(state.timer);state.timer=null;set("play","▶ Play");
@@ -257,6 +258,7 @@ async function refresh(){
     if(request===state.request){state.packet=null;set("status","Unavailable");error(e.message);}
   }
 }
+function setupLoop(){
 $("controls").onsubmit=event=>{event.preventDefault();refresh();};
 $("arm").onchange=()=>{state.arm=$("arm").value;if(state.packet)start();report();};
 $("examples").onchange=()=>{
@@ -270,6 +272,9 @@ $("source").onchange=()=>{
 };
 $("schedule").onchange=refresh;
 $("number").onchange=()=>{$("examples").value="";refresh();};
+}
+// Both motion pages use the same tick controls, map and deadline convention.
+function bindTransport(onHorizon){
 $("observed").onclick=()=>{state.full=false;render();};
 $("full").onclick=()=>{state.full=true;render();};
 $("play").onclick=()=>{
@@ -285,8 +290,10 @@ $("trigger").onclick=()=>go(selected().trigger);
 $("horizons").onclick=e=>{
   if(!e.target.dataset.h)return;
   pause();state.factor=+e.target.dataset.h;
-  render();report();
+  render();onHorizon();
 };
+}
+function setupLoopExport(){
 $("save").onclick=()=>{
   const data={...state.packet,view:{arm:state.arm,deadline:deadline(),tick:state.t,full_map:state.full}};
   const a=document.createElement("a");
@@ -294,6 +301,7 @@ $("save").onclick=()=>{
   a.download="axiom-loop-"+data.source+"-"+(data.number||data.seed)+".json";
   a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500);
 };
+}
 async function init(){
   try{state.summary=await json("/api/loops/summary");summaryView();}
   catch(e){$("pickField").hidden=true;set("cert","Historical report unavailable.");}
@@ -306,4 +314,9 @@ async function init(){
   if(!$("source").value)$("source").value="fresh";
   fields();await refresh();
 }
-init();
+if(!document.body.hasAttribute("data-contacts")){
+  setupLoop();
+  bindTransport(report);
+  setupLoopExport();
+  init();
+}

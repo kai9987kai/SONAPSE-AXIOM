@@ -2,6 +2,13 @@
 
 These checks are separated from the model-building experiments. They do not add independent samples to the published results. For commands and dependency versions see the [reproduction guide](../../REPRODUCTION_GUIDE.md). Use `python -m docs.verification.suite` at the project root to start.
 
+## Motion checks
+
+* The [first clean replay](motion-replay.json) used [6441bd2](https://github.com/kai9987kai/SONAPSE-AXIOM/tree/6441bd2172857aacbbbeada487976e9abff14780). Six jobs passed in 880.35 s, including 180 tests and Python/C99 checks of 32,768 assigned and 40,960 transfer missions. All 1,401 extracted files still matched.
+* The [random-phase replay](contact-replay.json) used [d7c4f93](https://github.com/kai9987kai/SONAPSE-AXIOM/tree/d7c4f93707e7c7cb017339967601bbaa70565389). The encoding check, recount and regeneration of all eight action tapes per mission passed in 378.76 s including file verification. All 1,450 extracted files still matched. The primary efficacy criterion [failed](../../research/CONTACT_RESULTS.md). The independent [full-state check](../../reports/contact-witnesses-v1/receipt.json) was added afterward.
+
+Both replays used clean Git archives on the same machine. No model in the two Hub releases was changed.
+
 ## EXG1 publication
 
 The [Hugging Face revision](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1/tree/4ee1d951bd3fcbbc0f7e03046b61f18f12f90899) contains two models, both runtimes, the proof explorer and [all 1,299 files](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1/resolve/4ee1d951bd3fcbbc0f7e03046b61f18f12f90899/source/SONAPSE-AXIOM-50807a114a11.zip?download=true) from [GitHub 50807a1](https://github.com/kai9987kai/SONAPSE-AXIOM/tree/50807a114a11ca0fe04c8253f9509f21556dd557). The two receipts in this section were added after publication.

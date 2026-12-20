@@ -1,5 +1,9 @@
 # Novelty assessment
 
+## Monitoring a moving obstruction
+
+Shortest-path search, counting arguments and [recurrence checks](research/LOOP_PROTOCOL.md#why-this-experiment) have prior work. The project-specific claims concern two local interfaces for this simulator. The [movement proof](research/LOOP_PROOF.md) uses six alternating movements along one edge, and the [contact proof](research/CONTACT_PROOF.md) uses equal contact labels with at most two possible hidden phases. One-byte counting ensures eventual completion here. The 96-bit minimum concerns immediate triplicate detection on arbitrary streams of 60 symbols. Neither result establishes a universal minimum for real navigation.
+
 ## EX1 and EXG1
 
 Permutation ranks, finite controllers, averaging over groups and monotone Markov kernels are established. The [study](research/EXCHANGE_RESULTS.md#research-lineage) combines an explicit two-order decision restriction with a one-byte codebook, constrained learning of four threshold bytes and a matched search control. The [recovery proof](docs/verification/RECOVERY.md) classifies the boundary within this finite family. Claims are limited to the stated model and bounded evidence. The work is not an independent priority assessment.
