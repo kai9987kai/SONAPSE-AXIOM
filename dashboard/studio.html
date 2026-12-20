@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sensor studio · SONAPSE-AXIOM</title>
+<link rel="stylesheet" href="/studio.css">
+<script src="/studio.js" defer></script>
+</head>
+<body>
+<header>
+ <nav aria-label="Research areas">
+  <a href="/" class="identity"><span class="mark" aria-hidden="true">✳</span>SONAPSE<span>·</span>AXIOM</a>
+  <a href="/">Workbench</a><a href="/lab">Calibration lab</a><a href="/studio" aria-current="page">Sensor studio</a>
+  <span id="status" role="status">Connecting</span>
+ </nav>
+</header>
+<main>
+ <section class="lead">
+  <div><p class="eyebrow" id="category">Speech × handwriting</p>
+   <h1 id="title">When signals <em>disagree</em></h1></div>
+  <p id="intro">Four spoken digits set the rules for a calculation. The writing might be in the wrong order. Can AXIOM still find the answer?</p>
+ </section>
+ <div class="subnav" role="group" aria-label="Choose an experiment">
+   <button data-page="sensor" aria-pressed="true">Match signals</button>
+   <button data-page="lesson" aria-pressed="false">Learn from replies</button>
+   <button data-page="evidence" aria-pressed="false">Study results</button>
+ </div>
+ <p id="error" role="alert" hidden></p>
+ <section id="sensor" aria-busy="true">
+  <div class="toolbar">
+   <label>Digit set<select id="alphabet"><option value="0123">0, 1, 2, 3</option><option value="6789">6, 7, 8, 9</option></select></label>
+   <label>Image order<select id="regime"><option value="aligned">Aligned</option><option value="rotation">Rotated</option><option value="permutation" selected>Shuffled</option><option value="unrelated">Unrelated</option></select></label>
+   <label>Reasoning method<select id="method"></select></label>
+   <div class="case"><label for="case">Case out of 2,048</label>
+    <div class="steps"><button id="back" aria-label="Previous case">‹</button><input id="case" type="number" min="1" max="2048" value="4"><button id="next" aria-label="Next case">›</button></div>
+   </div>
+   <button class="dark" id="export">Save trace ↓</button>
+  </div>
+  <div class="main-grid">
+   <article class="signals">
+    <div class="row"><h2>Sensor inputs</h2><span id="source" class="chip">Live inference</span></div>
+    <div class="legend"><span>UCI speech features</span><span>8 time bins × 13 coefficients</span></div>
+    <div id="voices" class="sensors"></div>
+    <svg viewBox="0 0 640 52" role="img" id="links" aria-label="Shown positions between the two inputs"></svg>
+    <div id="images" class="sensors"></div>
+    <div class="legend bottom"><span>UCI handwriting</span><button id="restore" disabled>Restore image order ↺</button></div>
+    <p id="instruction">Choose two images to swap their positions. The speech stays fixed.</p>
+    <p class="key">Brighter lines indicate stronger agreement between the two classifiers.</p>
+   </article>
+   <article class="panel decision">
+    <div class="row"><h2>Predicted answer</h2><span class="chip" id="verdict"></span></div>
+    <div class="answer" aria-live="polite"><strong id="answer"></strong><div><b id="mass"></b><span id="expected"></span></div></div>
+    <div id="choices" aria-label="Probability of each answer"></div>
+    <div class="row ruled"><h3>How are the images related?</h3></div>
+    <div id="regimes"></div>
+    <p class="note">The order model starts with 25% on each possibility. These estimates can be wrong.</p>
+   </article>
+  </div>
+  <article class="panel expression">
+   <div class="row"><h2>One operator per letter, used twice</h2><button id="reveal" aria-pressed="false">Reveal true operators</button></div>
+   <div id="equation"></div>
+   <p class="note" id="rule"></p>
+   <details><summary>Inspect the eight calculation steps</summary>
+    <div id="steps"></div><p class="note">Each row sums the probabilities of the 256 possible assignments by running total. Repeated letters keep the same meaning.</p>
+   </details>
+  </article>
+  <div class="equal">
+   <article class="panel">
+    <div class="row"><h2>Try the same inputs</h2><span class="chip live">Live controls</span></div>
+    <p class="note">Select a row to use its method. Each bar shows the probability it gives to the correct answer.</p>
+    <div id="methods"></div>
+    <p class="note" id="explanation"></p>
+   </article>
+   <article class="panel">
+    <div class="row"><h2>Find a counterexample</h2></div>
+    <p class="note">Look through all 2,048 recorded cases in this condition. These filters compare the order model with speech alone and reset manual swaps.</p>
+    <div class="buttons" id="filters">
+     <button data-find="rescue">Images help →</button><button data-find="loss">Images hurt →</button>
+     <button data-find="both">Both wrong →</button><button data-find="conflict">Pairing changes answer →</button>
+    </div>
+    <p id="filtered" class="note" role="status"></p>
+    <h3 class="ruled">Can the computation stop early?</h3>
+    <div id="proof"></div>
+    <p class="note">These checks apply to two independent-variable controls with 16-bit integer masses. They certify a decision under that arithmetic. The order model uses dependent assignments and runs all 256.</p>
+   </article>
+  </div>
+  <details class="panel provenance"><summary>Inputs, assumptions and reproducibility</summary>
+   <p>The two recognisers use seed 211. The images are real 8 × 8 optical block counts. The heat maps show 13 speech coefficients over eight time bins, standardised with the model's training statistics for display. No microphone or camera is used. Each classifier has four choices. Scores include 1% uniform smoothing.</p>
+   <p>Speech and writing were collected in separate UCI datasets. We simulate the connection by sampling each source conditional on an operator. Speakers and writers are different people. Correct links, true symbols and answers are isolated from the inference methods except for the explicitly privileged control. The starting example illustrates a disagreement. See Study results for the full distribution.</p>
+   <pre id="provenance"></pre>
+  </details>
+ </section>
+ <section id="lesson" hidden>
+  <div class="toolbar">
+   <label>Digit set<select id="lesson-alphabet"><option value="0123">0, 1, 2, 3</option><option value="6789">6, 7, 8, 9</option></select></label>
+   <label>Reply width<select id="width"><option value="2">2 bits</option><option value="3">3 bits</option><option value="4" selected>4 bits</option></select></label>
+   <label>Items<select id="items"><option>8</option><option selected>16</option><option>24</option><option>32</option><option>48</option></select></label>
+   <label>Shuffle seed<input type="number" id="seed" min="0" max="99999" value="211"></label>
+   <button id="shuffle">New order ↻</button><button id="save-lesson" class="dark">Save trace ↓</button>
+  </div>
+  <div class="main-grid">
+   <article class="panel">
+    <div class="row"><h2>Which labels follow from the replies?</h2><span class="chip live">Live fit</span></div>
+    <div class="row progress"><b id="known"></b><span id="spent"></span></div>
+    <div id="strokes"></div>
+    <div class="buttons navsteps">
+     <button id="ask">Ask once →</button><button id="undo">Undo</button><button id="finish">Finish</button><button id="restart">Restart</button>
+    </div>
+    <p class="note" id="round"></p>
+    <p class="note">The simulator knows each label and returns only the result of two operations. The decoder rules out impossible label pairs. A question mark means multiple labels still fit.</p>
+   </article>
+   <article class="panel">
+    <h2>Recognition on other writers</h2>
+    <p class="note">A kernel classifier refits with each reply. Controls use the same ordered pool of items.</p>
+    <div id="learned"></div>
+    <p class="note" id="heldout"></p>
+    <div class="row ruled"><h3>What did it cost?</h3><span class="chip" id="framing"></span></div>
+    <div id="cost"></div>
+    <button id="save-packet" disabled>Save complete AXR1 packet ↓</button>
+    <p class="note">A complete packet adds an eight-byte header and byte padding. Directly packing known labels also takes two payload bits per item.</p>
+   </article>
+  </div>
+  <div class="equal">
+   <article class="panel">
+    <h2>Public exchange</h2><p id="read-question" class="note"></p>
+    <div class="table-scroll"><table><thead><tr><th>Step</th><th>Items</th><th>Numbers</th><th>Reply</th><th>Known</th></tr></thead><tbody id="log"></tbody></table></div>
+   </article>
+   <article class="panel">
+    <h2>What the bounds predict</h2>
+    <p class="note">These expectations use independent, uniformly distributed labels and truthful replies. Real pen samples can differ.</p>
+    <table><thead><tr><th>Width</th><th>Expected replies</th><th>Long-run labels / reply</th></tr></thead><tbody id="theory"></tbody></table>
+    <p class="note">The 3-bit strategy resolves some ambiguous pairs with a third item. The 4-bit strategy can distinguish more pairs immediately. A wider reply does not improve the ideal long-run limit beyond 7/4.</p>
+    <p class="note">Source data are UCI PenDigits trajectories of eight points each. This experiment uses the original test writers for fitting and filtered training writers for scoring. Line segments connect successive points for display.</p>
+   </article>
+  </div>
+ </section>
+ <section id="evidence" hidden>
+  <div class="toolbar">
+   <label>Digit set<select id="hist-alphabet"><option value="0123">0, 1, 2, 3</option><option value="6789">6, 7, 8, 9</option></select></label>
+   <label>Image order<select id="hist-regime"><option value="average">All four equally weighted</option><option value="aligned">Aligned</option><option value="rotation">Rotated</option><option value="permutation">Shuffled</option><option value="unrelated">Unrelated</option></select></label>
+   <label>Control<select id="hist-control"></select></label>
+   <button class="dark" id="save-data">Save results ↓</button>
+  </div>
+  <div class="main-grid">
+   <article class="panel">
+    <div class="row"><h2>How often was the answer correct?</h2><span class="chip">Historical</span></div>
+    <div id="summary"></div>
+    <p class="note">Bars run from 0 to 100%. Each mean covers 20 training seeds on the same held-out sensor pools. The link oracle has privileged information.</p>
+   </article>
+   <article class="panel"><h2 id="delta-heading"></h2>
+    <div id="delta"></div><p id="interval"></p><p class="note" id="wins"></p>
+    <p class="note">Two-sided paired 95% Student t interval over the 20 seed differences. It describes seed variation on fixed data, with no correction for exploring secondary comparisons.</p>
+   </article>
+  </div>
+  <article class="panel">
+   <h2>Where extra evidence hurts</h2>
+   <div class="table-scroll"><table><thead><tr><th>Condition</th><th>Order model</th><th>Speech</th><th>Trust pairing</th><th>Order model Brier ↓</th></tr></thead><tbody id="conditions"></tbody></table></div>
+   <p class="note">The order model gives up accuracy when all links are correct and when all images are unrelated. Its average depends on the mix of conditions. Lower Brier score means less squared probability error.</p>
+   <p class="note">Archived alignment-v1 uses 2,048 artificial programs per condition and alphabet. The four versions reuse each spoken program. Images may repeat. No same-person audio and image pairs were collected.</p>
+  </article>
+ </section>
+ <footer><span>SONAPSE-AXIOM · Offline CPU research</span><span>UCI Spoken Arabic Digit · Optdigits · PenDigits · CC BY 4.0</span></footer>
+</main>
+</body>
+</html>

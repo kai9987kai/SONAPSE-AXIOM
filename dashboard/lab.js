@@ -6,12 +6,17 @@ const pct = (value, places = 1) => (100 * value).toFixed(places) + "%";
 const digits = ["Add", "XOR", "Min", "Max"];
 const methods = {
   short_information: "Gain · 4", information: "Gain · 512", short_count: "Distinct · 4",
-  random: "Random", cycle: "Cycle", fixed: "Fixed", manual: "Your choices"
+  random: "Random", cycle: "Cycle", fixed: "Fixed", manual: "Your choices",
+  one_extra: "Extra · first", second: "Extra · second", wide: "Distinct · 4 bits", gain_wide: "Gain · 4 bits"
 };
 const descriptions = {
   short_information: "AXIOM compares four triples and chooses the one expected to reveal the most about the rule.",
   information: "AXIOM searches all 512 triples for the greatest expected information gain.",
   short_count: "Using its best digit guesses, AXIOM favours distinct replies, then fewer pairs of similar rules left unresolved.",
+  one_extra: "Use four bits on the first question if the digit guesses differ. The exact optimality result assumes perfect perception and noiseless replies.",
+  second: "Delay the optional fourth bit until question two. All other questions use three bits.",
+  wide: "Choose among three four-bit questions at every step, favouring distinct replies and fewer similar rules left unresolved.",
+  gain_wide: "Compare three four-bit questions by expected reduction in uncertainty.",
   fixed: "The same three numbers are used every time. The handwriting can still change.",
   random: "A seeded random choice from 512 triples. Replaying this episode reuses the same numbers.",
   manual: "Try 0, 0, 0. Every operation gives zero, so even a perfect answer tells you nothing."
@@ -78,7 +83,7 @@ function renderQuestion(data) {
   text("last", previous ? "Reply " + count + " was " + previous.answer +
     (previous.corrupted ? " (altered)" : "") + "    ·    Uncertainty changed from " +
     previous.entropy_before.toFixed(2) + " to " + previous.entropy_after.toFixed(2) + " bits." :
-    "Read left to right. Each calculation wraps to 0–7.");
+    "Read left to right. Addition wraps within the reply range.");
   for (const [i, value] of event.operands.entries()) {
     text("op" + i, value);
     byId("abc"[i]).value = value;
@@ -94,7 +99,8 @@ function renderQuestion(data) {
   text("gain", (done ? "Last expected gain " : "Expected gain ") + event.expected_gain_bits.toFixed(2) + " bits");
   text("progress", count + " / 8 replies");
   byId("steps").replaceChildren(...Array.from({length: 8}, (_, i) => node("span", "", i < count ? "filled" : "")));
-  text("description", done ? "All eight replies recorded. Reveal the rule or try another strategy on the same episode." : descriptions[policy]);
+  text("description", done ? "All eight replies recorded. Reveal the rule or try another strategy on the same episode." :
+    "Reply range 0–" + (2 ** event.width - 1) + ". " + descriptions[policy]);
   byId("warning").hidden = !data.corrupt;
   byId("predicted").replaceChildren();
   event.predicted_answers.forEach((p, i) => bar(byId("predicted"), String(i), p));
@@ -128,7 +134,7 @@ function renderDetails(data) {
   byId("history").hidden = !data.count;
   byId("history-note").hidden = !!data.count;
   const log = rows("history", past.map((e, i) => [i + 1, e.images.join(" · "), e.operands.join(", "),
-    e.answer + (e.corrupted ? " (altered)" : ""), e.entropy_after.toFixed(2)]));
+    e.answer + " / " + e.width + "b" + (e.corrupted ? " (altered)" : ""), e.entropy_after.toFixed(2)]));
   if (past[0]?.corrupted) log.rows[0].className = "fail";
   const chart = byId("score");
   chart.replaceChildren();
@@ -137,6 +143,8 @@ function renderDetails(data) {
   byId("difference").classList.toggle("negative", delta < 0);
   bar(chart, methods[data.policy], data.correct / data.cases, data.correct + " / " + data.cases, true);
   bar(chart, methods[data.control], data.control_correct / data.cases, data.control_correct + " / " + data.cases);
+  text("reply-budget", "Raw reply bits used · " + data.reply_bits + " for " + methods[data.policy] + ", " +
+    data.control_bits + " for " + methods[data.control] + ". The two strategies get the same number of replies.");
   const tests = rows("tests", data.tests.map((t, i) => [i + 1, t.digits.join(" · "), t.prediction, t.expected,
     t.prediction === t.expected ? "Correct" : "Miss"]));
   for (const row of tests.rows) row.cells[4].className = row.cells[4].textContent === "Correct" ? "good" : "fail";

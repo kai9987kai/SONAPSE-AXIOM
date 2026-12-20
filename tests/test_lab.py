@@ -55,3 +55,19 @@ def test_bad_lab_requests():
     for image in ([], None, [0.0]*64, [True]*64, [17]*64):
         with pytest.raises(ValueError):
             lab.classify({"image": image})
+
+
+def test_bit_budget_controls():
+    for policy in lab.PRECISION:
+        for corrupt in (True, False):
+            row = lab.trial({"policy": policy, "corrupt": corrupt, "count": 8})
+            widths = [q["width"] for q in row["events"]]
+            assert sum(widths) == row["reply_bits"] and row["control_bits"] == 24
+            if policy in ("wide", "gain_wide"):
+                assert widths == [4]*8
+            else:
+                assert sum(widths) <= 25
+                assert all(w == 3 or i == int(policy == "second") for i, w in enumerate(widths))
+            for q in row["events"]:
+                assert len(q["predicted_answers"]) == 1 << q["width"]
+                assert q["answer"] < 1 << q["width"]

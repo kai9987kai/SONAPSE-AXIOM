@@ -8,6 +8,8 @@ import numpy as np
 from axiom.compiler import SYMBOLS, reference
 from axiom.compiler.active import IDS, PROBES, menu, select_small
 from axiom.compiler.probes import catalogue
+from axiom.compiler.width import tables, update as wide_update
+from axiom.router.precision import plan
 from axiom.quantisation.glyph import decode, inspect
 from axiom.router.calibration import response_update, predict
 from axiom.router.mapping import MAPS, MappingMemory, deployment_posterior, pair_mass
@@ -16,7 +18,8 @@ from datasets.handwriting import population
 
 FOLDER = ROOT / "exports/AXIOM-GLYPH"
 EXPECTED = "3539d60a8b6a40b77b3077d8a07a330d9ce49a4b690e5a3e69f4a7fde163c141"
-POLICIES = ("short_information", "short_count", "information", "random", "fixed", "manual")
+PRECISION = ("one_extra", "second", "wide", "gain_wide")
+POLICIES = ("short_information", "short_count", "information", "random", "fixed", "manual", *PRECISION)
 
 
 def _model():
@@ -89,8 +92,8 @@ def _probe(policy, pair, prior, random, custom):
     return tuple(map(int, catalogue().operands[idx])), catalogue().answers[idx]
 
 
-def _oracle(rule, labels, pair, triple):
-    return reference(tuple(SYMBOLS[rule[labels[i]]] for i in pair), triple)
+def _oracle(rule, labels, pair, triple, width=3):
+    return reference(tuple(SYMBOLS[rule[labels[i]]] for i in pair), triple, width)
 
 
 def _entropy(p):
@@ -102,22 +105,35 @@ def _replay(policy, rows, p, labels, rule, random, past, corrupt, custom):
     events = []
     for j, row in enumerate(rows):
         observation = p[row][None, ...]
-        triple, table = _probe(policy, observation, prior, random[j], custom[j])
-        likelihood = pair_mass(observation)[0] @ np.eye(8)[table]
+        width = 3
+        if policy in PRECISION:
+            action = plan(prior, observation, j, policy)
+            width = int(action.width[0])
+            triple = tuple(map(int, action.operands[0]))
+            query = int(action.indices[0])
+            table = tables()[query] if width == 4 else catalogue().answers[query]
+        else:
+            triple, table = _probe(policy, observation, prior, random[j], custom[j])
+        size = 1 << width
+        likelihood = pair_mass(observation)[0] @ np.eye(size)[table]
         if corrupt:
-            likelihood = 0.9 * likelihood + (1-likelihood) * (0.1/7)
+            likelihood = 0.9 * likelihood + (1-likelihood) * (0.1/(size-1))
         replies = prior.weights[0] @ likelihood
         gain = _entropy(replies) - sum(w*_entropy(row) for w, row in zip(prior.weights[0], likelihood))
-        entry = {"operands": triple, "images": row.tolist(), "entropy_before": _entropy(prior.weights),
+        entry = {"operands": triple, "width": width, "images": row.tolist(), "entropy_before": _entropy(prior.weights),
                  "predicted_answers": replies.tolist(), "expected_gain_bits": max(0.0, gain)}
         if j >= past:
             events.append(entry)
             break
-        y = _oracle(rule, labels, row, triple)
+        y = _oracle(rule, labels, row, triple, width)
         # Explicit user-chosen intervention on the first reply in demonstration mode.
         if corrupt and j == 0:
-            y = (y+1) % 8
-        prior = response_update(prior, observation, table[None, :], [y], 0.1 if corrupt else 0.0)
+            y = (y+1) % size
+        rate = 0.1 if corrupt else 0.0
+        if width == 4:
+            prior = wide_update(prior, observation, [query], [y], rate)
+        else:
+            prior = response_update(prior, observation, table[None, :], [y], rate)
         entry.update(answer=int(y), corrupted=bool(corrupt and j == 0), entropy_after=_entropy(prior.weights),
                      top_probability=float(prior.weights.max()))
         events.append(entry)
@@ -165,6 +181,7 @@ def trial(config):
         "confidence": float(memory.weights.max()), "uncertainty_bits": _entropy(memory.weights),
         "rule": known.tolist() if reveal else None, "best_rule": MAPS[memory.weights.argmax()].tolist(),
         "correct": int((proposed.argmax(axis=1) == y).sum()), "cases": len(tests),
+        "reply_bits": sum(e["width"] for e in events[:count]), "control_bits": 3*count,
         "control": other, "control_correct": int((control.argmax(axis=1) == y).sum()),
         "tests": [{"digits": p[tests[i]].argmax(1).tolist(), "operands": x[i].tolist(),
                    "expected": int(y[i]), "prediction": int(proposed[i].argmax()),

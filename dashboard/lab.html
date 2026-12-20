@@ -11,7 +11,7 @@
 <header>
  <nav aria-label="Research areas">
   <a href="/" class="identity"><span class="mark" aria-hidden="true">✳</span>SONAPSE<span>·</span>AXIOM</a>
-  <a href="/">Workbench</a><a href="/lab" aria-current="page">Calibration lab</a><a href="#evidence">Results</a>
+  <a href="/">Workbench</a><a href="/lab" aria-current="page">Calibration lab</a><a href="/studio">Sensor studio</a><a href="#evidence">Results</a>
   <span id="connection" role="status">Connecting</span>
  </nav>
 </header>
@@ -28,6 +28,10 @@
     <option value="short_information">Information gain · 4 choices</option>
     <option value="information">Information gain · 512 choices</option>
     <option value="short_count">Distinct answers · 4 choices</option>
+    <option value="one_extra">One extra bit · first reply</option>
+    <option value="second">One extra bit · second reply</option>
+    <option value="wide">Distinct answers · 4 bits</option>
+    <option value="gain_wide">Information gain · 4 bits</option>
     <option value="fixed">Fixed numbers · 3, 4, 1</option>
     <option value="random">Random numbers</option>
     <option value="manual">Choose my own numbers</option>
@@ -60,7 +64,7 @@
    <div class="run"><button id="ask" disabled>Ask for an answer →</button>
     <button id="undo" disabled>Undo</button><button id="finish" disabled>Run all 8</button></div>
    <p class="note" id="description"></p>
-   <p class="note warning" id="warning" hidden>The first reply increases by one, wrapping at 8. Both learners allow a 10% chance of a wrong reply at every step.</p>
+   <p class="note warning" id="warning" hidden>The first reply increases by one, wrapping at the selected width. Both learners allow a 10% chance of a wrong reply at every step.</p>
   </article>
   <article class="panel posterior">
    <div class="row"><h2>What AXIOM believes</h2><button id="reveal" class="light" aria-pressed="false">Reveal rule</button></div>
@@ -89,6 +93,7 @@
   <article class="panel">
    <div class="row"><h2>New four-step problems</h2><span id="difference" role="status"></span></div>
    <div id="score"></div>
+   <p class="note" id="reply-budget"></p>
    <p class="note">Both strategies face the same 16 problems using separate handwriting samples. Test answers never enter calibration.</p>
    <details><summary>Inspect all predictions</summary>
     <table class="journal" id="tests"><thead><tr><th>#</th><th>Digits read</th><th>Guess</th><th>Answer</th><th>Result</th></tr></thead><tbody></tbody></table>

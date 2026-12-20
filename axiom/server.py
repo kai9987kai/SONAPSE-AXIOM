@@ -28,6 +28,8 @@ PACKAGE_FILES = FILES | {"manifest.json"}
 STATIC = {"/": ("index.html", "text/html"), "/style.css": ("style.css", "text/css"),
           "/lab": ("lab.html", "text/html"), "/lab.css": ("lab.css", "text/css"),
           "/lab.js": ("lab.js", "text/javascript"),
+          "/studio": ("studio.html", "text/html"), "/studio.css": ("studio.css", "text/css"),
+          "/studio.js": ("studio.js", "text/javascript"),
           "/app.js": ("app.js", "text/javascript")}
 
 
@@ -242,6 +244,9 @@ class Handler(BaseHTTPRequestHandler):
             elif path == "/api/lab/evidence":
                 from axiom.lab import evidence
                 self._json(evidence())
+            elif path == "/api/studio/evidence":
+                from axiom.studio import evidence
+                self._json(evidence())
             elif path == "/api/lab/package":
                 from axiom.lab import package
                 self._send(package(), "application/zip", filename="AXIOM-GLYPH.zip")
@@ -275,6 +280,9 @@ class Handler(BaseHTTPRequestHandler):
             elif self.path in ("/api/lab/trial", "/api/lab/classify"):
                 from axiom import lab
                 result = lab.trial(cfg) if self.path.endswith("trial") else lab.classify(cfg)
+            elif self.path in ("/api/studio/sensor", "/api/studio/lesson"):
+                from axiom import studio
+                result = studio.sensor(cfg) if self.path.endswith("sensor") else studio.lesson(cfg)
             elif self.path == "/api/audit":
                 folder = models().get(cfg.get("model"))
                 result = {"package": verify_package(folder) if folder else None,
