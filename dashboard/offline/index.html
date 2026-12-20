@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Route replay · SONAPSE-AXIOM</title>
+<style>@STYLE@</style>
+<script type="application/json" id="examples">@DATA@</script>
+<script>@CHECK@</script>
+</head>
+<body>
+<header>
+  <nav>
+    <div class="brand"><span class="mark" aria-hidden="true">✳</span> SONAPSE <span>/</span> AXIOM</div>
+    <div class="crumb">Native motion</div>
+    <span id="status" role="status">Opening examples</span>
+  </nav>
+</header>
+<main>
+  <div class="intro">
+    <div><h1>Route replay</h1><p>Follow a recorded order through a moving gate. Check each action on this device.</p></div>
+    <div class="actions"><button id="verify">Check all examples</button><button id="save" class="primary" disabled>Save case ↓</button></div>
+  </div>
+  <p id="notice" role="status" hidden></p>
+  <p id="error" role="alert" hidden></p>
+  <div class="choose">
+    <label>Recording<select id="group"></select></label>
+    <div><label for="case">Example</label><div class="row"><button id="back" aria-label="Previous example">‹</button><select id="case"></select><button id="forward" aria-label="Next example">›</button></div></div>
+    <label>Motion policy<select id="policy"></select></label>
+    <label>Jump to<select id="jump"></select></label>
+  </div>
+  <div id="scene" hidden>
+    <section id="mapPanel" aria-label="Route playback">
+      <div class="line">
+        <div><span class="eyebrow" id="board"></span><h2 id="policyName"></h2></div>
+        <div class="switch"><button id="map" aria-pressed="true">Map</button><button id="local" aria-pressed="false">Local</button></div>
+      </div>
+      <canvas width="900" height="900" id="grid" role="img" aria-label="Courier simulation"></canvas>
+      <div class="legend"><span><i class="player"></i>Courier</span><span><i class="block"></i>Gate</span><span><i class="stop"></i>Next stop</span><span><i class="wall"></i>Wall</span></div>
+      <div class="timeline">
+        <input type="range" min="0" value="0" id="tick" aria-label="Tick">
+        <div id="events" aria-hidden="true"></div>
+      </div>
+      <div class="transport">
+        <button id="play">▶ Play</button><button id="prev" aria-label="Previous tick">‹</button><button id="next" aria-label="Next tick">›</button>
+        <output for="tick" id="at"></output><button id="detect">Switch</button>
+      </div>
+      <div id="decision"></div>
+    </section>
+    <div class="info">
+      <section id="packet">
+        <div class="line"><span id="source" class="eyebrow"></span><span id="outcome" class="pill"></span></div>
+        <div class="orders">
+          <div><span id="predictionTitle">Predicted</span><strong id="predicted"></strong></div>
+          <div><span>Requested</span><strong id="expected"></strong></div>
+          <div><span>Gate byte</span><strong id="byte"></strong></div>
+        </div>
+        <p id="explanation"></p>
+      </section>
+      <section id="choices">
+        <div class="line"><h2>Same order, different routes</h2><span id="budget"></span></div>
+        <table>
+          <thead><tr><th>Policy</th><th>Return</th><th>Switch</th><th>Moves</th><th>Searches</th></tr></thead>
+          <tbody id="paths"></tbody>
+        </table>
+        <p id="distinct"></p>
+      </section>
+      <section id="integrity">
+        <div class="line"><span id="passed" class="eyebrow">Local check</span><span id="count"></span></div>
+        <p id="what"></p>
+      </section>
+    </div>
+  </div>
+  <details id="transfer">
+    <summary>Check your own AXN1 record</summary>
+    <p>Paste one board line and one route line from the command, or use the current example. The checker reads only these fields. A route line alone cannot establish a correct delivery.</p>
+    <div class="paste">
+      <label>Board line<textarea id="inputMap" maxlength="640" spellcheck="false" rows="4"></textarea></label>
+      <label>Route line<textarea id="inputRoute" maxlength="1200" spellcheck="false" rows="4"></textarea></label>
+    </div>
+    <div class="actions"><button id="copy">Fill from current case</button><button id="import" class="primary">Check and view</button></div>
+    <p id="issue" role="alert" hidden></p>
+  </details>
+  <details>
+    <summary>How to read the evidence</summary>
+    <p>These are simulated trips with a single vertical gate. The first two highlighted cases are rescues on trips 49 and 110 of the 0–3 drift stream. Trip 23 is a wrong prediction and also appears in the first 32. The examples illustrate behaviours. They do not estimate accuracy.</p>
+    <p>Reference orders are shown only for scoring. This viewer reruns a separate JavaScript planner on the recorded order and compares all eight metrics and the entire action sequence. It does not run the neural networks or validate file authorship. The C99 commands in the Windows archive replay the sensor inputs without Python.</p>
+    <p>The courier learns adjacent walls and observes the gate only when adjacent. The reviewer can reveal the full map. S, E, N, W mean movement. A dot means wait. P collects a requested stop. In the timeline, violet marks pickups, orange marks a blocked preferred step and green marks the switch. One tick can have multiple events.</p>
+  </details>
+  <footer><span>AXN1 · Offline trajectory checker</span><span>Kai William Piper · SONAPSE-AXIOM</span></footer>
+</main>
+<noscript>JavaScript is required for local replay.</noscript>
+<script>@APP@</script>
+</body></html>

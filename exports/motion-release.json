@@ -1,0 +1,37 @@
+{
+  "archive": "SONAPSE-AXIOM-motion-windows.zip",
+  "binary_files": {
+    "bin/axiom-gate-arm64.exe": {
+      "bytes": 34304,
+      "sha256": "04657c55822d54b092c2eaf6e2508226699a6e1cd35176df4c79997f3c641c18"
+    },
+    "bin/axiom-gate.exe": {
+      "bytes": 36864,
+      "sha256": "d2b4aeab3b5b0867cb3183fa5f3fa14baf25590253a1246e0754f91feb49b303"
+    },
+    "bin/axiom-route-arm64.exe": {
+      "bytes": 19968,
+      "sha256": "f8671674965bfab486731cbefe73ee726b4b3cd6d726fc91c13a4391300b632d"
+    },
+    "bin/axiom-route.exe": {
+      "bytes": 24576,
+      "sha256": "27fa3eb7439eea3453bbaf82feb84902e3b90a1ed9431091f682d12fbf277984"
+    }
+  },
+  "bytes": 243491,
+  "files": 51,
+  "format": "axiom-motion-release-v1",
+  "gate_archive_sha256": "b66bcd71ee057b6bfe5ef7ae8f2b7ddc86b030d3d6861be0734d547ce2b9ae30",
+  "manifest_sha256": "f638aaed169fef78dac9307f13a70b1cda3b4a1fb484659a95ed873f8b5e9872",
+  "per_model_assets": {
+    "0123": 4996,
+    "6789": 4996
+  },
+  "sha256": "3a7e7e949fc361f5dd36da3bdef79a0aad8fd79bed6c52ef83f7367591df853f",
+  "uncompressed_bytes": 671416,
+  "view": {
+    "bytes": 117111,
+    "file": "SONAPSE-AXIOM-route.html",
+    "sha256": "62fa5ff5d2dccea84e2a77dbbce28221ae281b1ea23a4f8ea0e1178526694393"
+  }
+}

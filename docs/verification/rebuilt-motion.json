@@ -1,0 +1,54 @@
+{
+  "archive": "SONAPSE-AXIOM-motion-windows.zip",
+  "command": "python verify.py --rebuild both",
+  "console_log_sha256": "d36e96e92cd4a07eac20db6f00f864afbc8720cf405601f2618916bbf9c693d5",
+  "format": "AXN1-rebuilt-commands-v1",
+  "manifest_sha256": "f638aaed169fef78dac9307f13a70b1cda3b4a1fb484659a95ed873f8b5e9872",
+  "programs": {
+    "arm64": {
+      "binaries": {
+        "axiom-gate-arm64.exe": {
+          "byte_identical": true,
+          "bytes": 34304,
+          "sha256": "04657c55822d54b092c2eaf6e2508226699a6e1cd35176df4c79997f3c641c18"
+        },
+        "axiom-route-arm64.exe": {
+          "byte_identical": true,
+          "bytes": 19968,
+          "sha256": "f8671674965bfab486731cbefe73ee726b4b3cd6d726fc91c13a4391300b632d"
+        }
+      },
+      "examples": {
+        "actions": 41954,
+        "assigned": 8,
+        "decisions": 67,
+        "routes": 600,
+        "single_mode_routes": 600
+      }
+    },
+    "x64": {
+      "binaries": {
+        "axiom-gate.exe": {
+          "byte_identical": true,
+          "bytes": 36864,
+          "sha256": "d2b4aeab3b5b0867cb3183fa5f3fa14baf25590253a1246e0754f91feb49b303"
+        },
+        "axiom-route.exe": {
+          "byte_identical": true,
+          "bytes": 24576,
+          "sha256": "27fa3eb7439eea3453bbaf82feb84902e3b90a1ed9431091f682d12fbf277984"
+        }
+      },
+      "examples": {
+        "actions": 41954,
+        "assigned": 8,
+        "decisions": 67,
+        "routes": 600,
+        "single_mode_routes": 600
+      }
+    }
+  },
+  "scope": "Fresh extraction on the Windows ARM64 test machine with x64 emulation. Only rebuilt executables invoked by this verifier. Results use the supplied sample records, including one duplicated packet. Separate PowerShell examples matched 136 output rows per architecture.",
+  "sha256": "3a7e7e949fc361f5dd36da3bdef79a0aad8fd79bed6c52ef83f7367591df853f",
+  "verifier_sha256": "f358e1630b5827f6eb9a827b8ea40e9bc9c49d3579474c24b219e211336ee94b"
+}
