@@ -4,6 +4,10 @@
 
 Principal investigator · Kai William Piper (kai9987kai)
 
+**[Download the CPU kit](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-Motion/resolve/af3394a82a11d0cb2b79bc74cd45cc8e311f3376/SONAPSE-AXIOM-CPU-kit.zip?download=true)** · [Hugging Face models and runtimes](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-Motion) · [Quick start](distribution/START.md) · [Checksums and verification](distribution/README.md)
+
+The 1.79 MB kit brings together all 15 released specialist packages, eight runtime archives and seven offline viewers. It includes the original NANO pilot, Lab and EXG1 weights and the native motion planner. The Windows builds are unsigned. Check the archive digest before running them.
+
 A CPU-first laboratory for a specific question. When does it pay to build a computation into a small model, and when does ordinary software do the same job better? The original synthetic pilot and the follow-up studies are independently runnable. They cover noisy instructions, handwritten digits, speech features, arithmetic and simulated deliveries.
 
 [Sensor and memory results](research/RESULTS.md) · [A0–A11 report](SCIENTIFIC_REPORT.md) · [Reproduction guide](REPRODUCTION_GUIDE.md) · [Implementation status](docs/IMPLEMENTATION_STATUS.md) · [Research dependency graph](research/SOURCES.md) · [Model cards](MODEL_CARD.md) · [Central integration](docs/CENTRAL_INTEGRATION.md)

@@ -1,0 +1,108 @@
+{
+  "browser": "159.0.8154.110",
+  "decision": {
+    "browser": "159.0.8154.110",
+    "case_export": true,
+    "cases": {
+      "count": 20880,
+      "disagreements": 72
+    },
+    "html_sha256": "a2701e5df679b1024f3aff0b5c918aea876e0614583b87b387ab555249a5ef98",
+    "offline": true,
+    "test_sha256": "3e589dac50865691508fb2cdfac015f6feb21e6cad6b084439aaa31c425dda36",
+    "widths": [
+      1440,
+      1200,
+      980,
+      880,
+      820,
+      811,
+      810,
+      768,
+      601,
+      540,
+      500,
+      480,
+      430,
+      393,
+      360,
+      320
+    ]
+  },
+  "delivery": {
+    "browser": "159.0.8154.110",
+    "checker_sha256": "15404661ab7c8ed102b55f9ec91fa6b16a75f419a4c307f10b1597f9a9ac78fb",
+    "duplicate_rejected": true,
+    "errors": 0,
+    "external_requests": 0,
+    "filter_policy_pairs": 40,
+    "format": "axiom-deployment-view-test-v1",
+    "html_sha256": "6d1ecab3dbc6d2d9df9dcfc96f7e74236629fe2f16637cd5c7ae77ffd7dc42fa",
+    "paired_recordings": 3,
+    "utc": "2026-12-20T10:13:01.562725+00:00",
+    "verified_downloads": 4,
+    "widths": [
+      1440,
+      1280,
+      1110,
+      1031,
+      1024,
+      956,
+      881,
+      880,
+      800,
+      635,
+      611,
+      610,
+      512,
+      420,
+      390,
+      375,
+      360,
+      320
+    ]
+  },
+  "files": {
+    "SONAPSE-AXIOM-deliveries.html": "6d1ecab3dbc6d2d9df9dcfc96f7e74236629fe2f16637cd5c7ae77ffd7dc42fa",
+    "SONAPSE-AXIOM-route.html": "62fa5ff5d2dccea84e2a77dbbce28221ae281b1ea23a4f8ea0e1178526694393",
+    "SONAPSE-AXIOM-trip-15598.html": "fbc0992b79eb38767391f863553d5f959625ae7b707a48f0ab4cab7c3e9f0ecd",
+    "SONAPSE-AXIOM-trip-18142.html": "250d94685171d7a4b00c7d93d959d6b3ca5184a822c2df27e9eb7aeb83f06c99",
+    "SONAPSE-AXIOM-trip-49.html": "5bc1b75ee6c238848513f413cc9b0db5baf9bf8f4c7761c33d9825898be65930",
+    "decision-lab.html": "a2701e5df679b1024f3aff0b5c918aea876e0614583b87b387ab555249a5ef98",
+    "recovery-lab.html": "18bf15958ba6717c6a6b757d6e1e7a2a45631a9d4fda23ec76e054236ef6ad5e"
+  },
+  "format": "axiom-downloaded-views-v1",
+  "recovery": {
+    "mismatches": 0,
+    "network_requests": 0,
+    "programs": 18201,
+    "widths": [
+      1420,
+      1170,
+      980,
+      880,
+      831,
+      824,
+      731,
+      680,
+      560,
+      520,
+      460,
+      390,
+      360,
+      320
+    ]
+  },
+  "revision": "af3394a82a11d0cb2b79bc74cd45cc8e311f3376",
+  "route": {
+    "trace_matches": 600,
+    "widths": 18
+  },
+  "scope": "Offline Chromium, public Motion HTML downloads against local project checks and published samples.",
+  "trips": {
+    "SONAPSE-AXIOM-trip-15598.html": 2048,
+    "SONAPSE-AXIOM-trip-18142.html": 2048,
+    "SONAPSE-AXIOM-trip-49.html": 2048
+  },
+  "utc": "2026-12-20T10:13:18.051950+00:00"
+}

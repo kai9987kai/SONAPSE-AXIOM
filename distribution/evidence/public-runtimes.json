@@ -1,0 +1,80 @@
+{
+  "arch": "both",
+  "format": "axiom-kit-commands-v1",
+  "index": {
+    "bytes": 3858631,
+    "files": 75,
+    "index_sha256": "37a3007d050b2e59fd3c0ea0b5d84a6b22e34ad74d83af5dc63498ea15d65531",
+    "pinned": true
+  },
+  "jobs": [
+    {
+      "exit": 0,
+      "name": "courier-windows",
+      "output": "18 verified payloads\r\nx64 40 sample decisions\r\narm64 40 sample decisions",
+      "seconds": 0.6557
+    },
+    {
+      "exit": 0,
+      "name": "faces-windows",
+      "output": "18 verified payloads\r\nx64 24 sample decisions\r\narm64 24 sample decisions",
+      "seconds": 0.5937
+    },
+    {
+      "exit": 0,
+      "name": "gate-numpy",
+      "output": "{\r\n  \"files_verified\": 29,\r\n  \"samples_checked\": 8,\r\n  \"models\": {\r\n    \"0123\": {\r\n      \"alphabet\": [\r\n        0,\r\n        1,\r\n        2,\r\n        3\r\n      ],\r\n      \"asset_bytes\": 4996,\r\n      \"bound\": \"16/5201\",\r\n      \"files\": {\r\n        \"model.axf\": {\r\n          \"bytes\": 4976,\r\n          \"sha256\": \"59a043d0ddd7460672be04f75974f0a6bf2e558b528acf193133e81b79dba48e\"\r\n        },\r\n        \"rank.exg\": {\r\n          \"bytes\": 20,\r\n          \"sha256\": \"51a728d7be60e6ea06413533434ae656361103246023fcc82ac194115f4b16be\"\r\n        }\r\n      },\r\n      \"format\": \"EXG1\",\r\n      \"ok\": true,\r\n      \"program\": \"23232727\",\r\n      \"reset\": 154,\r\n      \"state_bytes\": 1\r\n    },\r\n    \"6789\": {\r\n      \"alphabet\": [\r\n        6,\r\n        7,\r\n        8,\r\n        9\r\n      ],\r\n      \"asset_bytes\": 4996,\r\n      \"bound\": \"16/5201\",\r\n      \"files\": {\r\n        \"model.axf\": {\r\n          \"bytes\": 4976,\r\n          \"sha256\": \"46b18116815dda989638d5823678fdac90bcd049fe9bd1fed37838b32054d5ac\"\r\n        },\r\n        \"rank.exg\": {\r\n          \"bytes\": 20,\r\n          \"sha256\": \"871e32fe5aecd1ea9e00005333bd3d1f842bed8b83391b36b2b156f2e35fff50\"\r\n        }\r\n      },\r\n      \"format\": \"EXG1\",\r\n      \"ok\": true,\r\n      \"program\": \"23232727\",\r\n      \"reset\": 154,\r\n      \"state_bytes\": 1\r\n    }\r\n  },\r\n  \"ok\": true\r\n}",
+      "seconds": 0.389
+    },
+    {
+      "exit": 0,
+      "name": "gate-numpy-0123",
+      "output": "{\"alphabet\": \"0123\", \"trip\": 1, \"predicted\": {\"protocol\": \"EXG1\", \"policy\": \"learned\", \"word\": 214, \"state\": 115, \"stations\": [3, 1, 1, 2], \"incoming\": 154, \"streak\": 0, \"rank\": 0, \"exception\": false, \"frame\": 214, \"mirror\": 217, \"free\": 214, \"strict\": 214, \"frame_score\": \"33901868688008144\", \"mirror_score\": \"33901868688008144\", \"free_score\": \"33901868688008144\", \"program\": \"23232727\", \"event\": 0, \"level\": 0, \"digits\": [\"3\", \"1\", \"1\", \"2\"]}, \"correct_order\": \"3112\", \"returned_on_time_if_correct\": true}\r\n{\"alphabet\": \"0123\", \"trip\": 2, \"predicted\": {\"protocol\": \"EXG1\", \"policy\": \"learned\", \"word\": 176, \"state\": 47, \"stations\": [2, 3, 0, 0], \"incoming\": 115, \"streak\": 0, \"rank\": 0, \"exception\": false, \"frame\": 56, \"mirror\": 176, \"free\": 176, \"strict\": 176, \"frame_score\": \"34386204028486656\", \"mirror_score\": \"1615525362047329920\", \"free_score\": \"1615525362047329920\", \"program\": \"23232727\", \"event\": 0, \"level\": 0, \"digits\": [\"2\", \"3\", \"0\", \"0\"]}, \"correct_order\": \"2300\", \"returned_on_time_if_correct\": true}\r\n{\"alphabet\": \"0123\", \"trip\": 17, \"predicted\": {\"protocol\": \"EXG1\", \"policy\": \"learned\", \"word\": 95, \"state\": 231, \"stations\": [1, 1, 3, 3], \"incoming\": 231, \"streak\": 4, \"rank\": 4, \"exception\": true, \"frame\": 95, \"mirror\": 95, \"free\": 95, \"strict\": 95, \"frame_score\": \"4812164326729259136\", \"mirror_score\": \"4812164326729259136\", \"free_score\": \"4812164326729259136\", \"program\": \"23232727\", \"event\": 2, \"level\": 4, \"digits\": [\"1\", \"1\", \"3\", \"3\"]}, \"correct_order\": \"1133\", \"returned_on_time_if_correct\": true}\r\n{\"alphabet\": \"0123\", \"trip\": 18, \"predicted\": {\"protocol\": \"EXG1\", \"policy\": \"learned\", \"word\": 197, \"state\": 231, \"stations\": [3, 0, 1, 1], \"incoming\": 231, \"streak\": 4, \"rank\": 4, \"exception\": true, \"frame\": 71, \"mirror\": 197, \"free\": 197, \"strict\": 197, \"frame_score\": \"25272052519535808\", \"mirror_score\": \"3466192086695639232\", \"free_score\": \"3466192086695639232\", \"program\": \"23232727\", \"event\": 2, \"level\": 4, \"digits\": [\"3\", \"0\", \"1\", \"1\"]}, \"correct_order\": \"3011\", \"returned_on_time_if_correct\": true}",
+      "seconds": 0.3349
+    },
+    {
+      "exit": 0,
+      "name": "gate-numpy-6789",
+      "output": "{\"alphabet\": \"6789\", \"trip\": 1, \"predicted\": {\"protocol\": \"EXG1\", \"policy\": \"learned\", \"word\": 123, \"state\": 97, \"stations\": [1, 3, 2, 3], \"incoming\": 154, \"streak\": 0, \"rank\": 0, \"exception\": false, \"frame\": 123, \"mirror\": 183, \"free\": 123, \"strict\": 123, \"frame_score\": \"34373792289697280\", \"mirror_score\": \"34373792289697280\", \"free_score\": \"34373792289697280\", \"program\": \"23232727\", \"event\": 0, \"level\": 0, \"digits\": [\"7\", \"9\", \"8\", \"9\"]}, \"correct_order\": \"8979\", \"returned_on_time_if_correct\": true}\r\n{\"alphabet\": \"6789\", \"trip\": 2, \"predicted\": {\"protocol\": \"EXG1\", \"policy\": \"learned\", \"word\": 138, \"state\": 97, \"stations\": [2, 0, 2, 2], \"incoming\": 97, \"streak\": 0, \"rank\": 0, \"exception\": false, \"frame\": 138, \"mirror\": 168, \"free\": 138, \"strict\": 138, \"frame_score\": \"2436194839757478912\", \"mirror_score\": \"2436194839757478912\", \"free_score\": \"2436194839757478912\", \"program\": \"23232727\", \"event\": 0, \"level\": 0, \"digits\": [\"8\", \"6\", \"8\", \"8\"]}, \"correct_order\": \"8886\", \"returned_on_time_if_correct\": true}\r\n{\"alphabet\": \"6789\", \"trip\": 17, \"predicted\": {\"protocol\": \"EXG1\", \"policy\": \"learned\", \"word\": 179, \"state\": 7, \"stations\": [2, 3, 0, 3], \"incoming\": 121, \"streak\": 0, \"rank\": 0, \"exception\": false, \"frame\": 179, \"mirror\": 179, \"free\": 179, \"strict\": 179, \"frame_score\": \"815253545945905152\", \"mirror_score\": \"815253545945905152\", \"free_score\": \"815253545945905152\", \"program\": \"23232727\", \"event\": 0, \"level\": 0, \"digits\": [\"8\", \"9\", \"6\", \"9\"]}, \"correct_order\": \"8969\", \"returned_on_time_if_correct\": true}\r\n{\"alphabet\": \"6789\", \"trip\": 18, \"predicted\": {\"protocol\": \"EXG1\", \"policy\": \"learned\", \"word\": 136, \"state\": 7, \"stations\": [2, 0, 2, 0], \"incoming\": 7, \"streak\": 0, \"rank\": 8, \"exception\": false, \"frame\": 40, \"mirror\": 136, \"free\": 136, \"strict\": 136, \"frame_score\": \"68822967179596800\", \"mirror_score\": \"4812166990624834560\", \"free_score\": \"4812166990624834560\", \"program\": \"23232727\", \"event\": 4, \"level\": 0, \"digits\": [\"8\", \"6\", \"8\", \"6\"]}, \"correct_order\": \"8686\", \"returned_on_time_if_correct\": true}",
+      "seconds": 0.3949
+    },
+    {
+      "exit": 0,
+      "name": "gate-windows",
+      "output": "26 verified payload files\r\nx64 226 sample decisions\r\narm64 226 sample decisions",
+      "seconds": 0.972
+    },
+    {
+      "exit": 0,
+      "name": "glyph-compact-windows",
+      "output": "20 payload files verified\r\nx64 8 sample decisions matched\r\narm64 8 sample decisions matched",
+      "seconds": 0.3829
+    },
+    {
+      "exit": 0,
+      "name": "lab-windows",
+      "output": "73 files match the manifest\r\nx64 36 sample decisions matched\r\narm64 36 sample decisions matched",
+      "seconds": 1.2565
+    },
+    {
+      "exit": 0,
+      "name": "motion-windows",
+      "output": "Verified 50 payload files\r\nx64 {\"actions\": 41954, \"assigned\": 8, \"decisions\": 67, \"routes\": 600, \"single_mode_routes\": 600}\r\narm64 {\"actions\": 41954, \"assigned\": 8, \"decisions\": 67, \"routes\": 600, \"single_mode_routes\": 600}",
+      "seconds": 2.6978
+    },
+    {
+      "exit": 0,
+      "name": "nano-windows-x64",
+      "output": "{\"replayed_tasks\": 160, \"correct\": 160, \"matches_report\": true, \"native_action_mismatches\": 0, \"input_cases_checked\": 8448}",
+      "seconds": 1.0174
+    }
+  ],
+  "kit": {
+    "bytes": 1785249,
+    "sha256": "831bb70e645fd91f2382644807a7e2397c9212762e46b2c0a9c9dfe548fdb495"
+  },
+  "python": "3.12.10",
+  "scope": "Sample replays from pinned runtime archives",
+  "system": "Windows-11-10.0.28120-SP0",
+  "utc": "2026-12-20T10:11:33.939729+00:00"
+}

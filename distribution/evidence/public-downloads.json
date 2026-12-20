@@ -1,0 +1,24 @@
+{
+  "bytes": 97404957,
+  "files": 102,
+  "format": "axiom-release-downloads-v1",
+  "git_commit": "85dc163f4cb1f24a2747cece0e2d432d653a9e35",
+  "index": {
+    "bytes": 16418,
+    "sha256": "15667e584cd3ec175b7f76c7af1d59054d440c42fe6174e0e0b38d5262aa0dfe"
+  },
+  "kit": {
+    "bytes": 3858631,
+    "files": 75,
+    "index_sha256": "37a3007d050b2e59fd3c0ea0b5d84a6b22e34ad74d83af5dc63498ea15d65531",
+    "pinned": true
+  },
+  "repository": "Kai9987kai/SONAPSE-AXIOM-Motion",
+  "revision": "af3394a82a11d0cb2b79bc74cd45cc8e311f3376",
+  "scope": "Anonymous HTTPS GET of every authored file at the specified revision. SHA-256 and length matched the GitHub release index. Hub .gitattributes excluded.",
+  "source": {
+    "members": 1601,
+    "unpacked_bytes": 120208229
+  },
+  "utc": "2026-12-20T10:11:17.291396+00:00"
+}

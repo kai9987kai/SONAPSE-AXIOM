@@ -1,5 +1,7 @@
 # SONAPSE-AXIOM · verification records
 
+The [combined Motion release](../../distribution/README.md) includes the public download checks, replay of all eight runtime archives, offline viewer results and commands to repeat the checks. Its [release index](../../distribution/release-index.json) covers the deployed models, the complete research snapshot and the release evidence.
+
 These checks are separated from the model-building experiments. They do not add independent samples to the published results. For commands and dependency versions see the [reproduction guide](../../REPRODUCTION_GUIDE.md). Start with `python -m scripts.check_navigation` for the latest deployment or `python -m docs.verification.suite` for the earlier sensor suite.
 
 ## From released models to motion

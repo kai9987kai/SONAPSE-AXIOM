@@ -1,0 +1,139 @@
+{
+  "files_checked_twice": 300,
+  "format": "axiom-navigation-check-v1",
+  "git_check": true,
+  "index_sha256": "7b2c7a1471b91890d1f9891979f2976f55d22d05aa3630815af7fd702e1414aa",
+  "jobs": [
+    {
+      "args": [
+        "docs.verification.exchange_preflight",
+        "--git"
+      ],
+      "exit": 0,
+      "log_sha256": "3508fd7779626d482472b092602ceef92644b627278f87cb047426f5e34d9504",
+      "name": "previous release",
+      "seconds": 3.6736650000093505
+    },
+    {
+      "args": [
+        "docs.verification.check_history"
+      ],
+      "exit": 0,
+      "log_sha256": "a67d83865f14c0f20cbd14be9ca51305b4f0e4dc7af4a7c50601f61c2fac5233",
+      "name": "historical sources",
+      "seconds": 0.5210177000117255
+    },
+    {
+      "args": [
+        "scripts.check_motion"
+      ],
+      "exit": 0,
+      "log_sha256": "40d9ebed92e43e7231c67c6bf7902a0472a97a133153aa3022e5657f88d59bcd",
+      "name": "movement monitor",
+      "seconds": 5.664141200002632
+    },
+    {
+      "args": [
+        "scripts.contact_report",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "779e3b53265a37716d3715204c03f30b097bdf2f42bad391c82e4b394c841633",
+      "name": "contact scores",
+      "seconds": 2.18409990001237
+    },
+    {
+      "args": [
+        "scripts.contact_witnesses",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "10f474016f4cf43ce70736fd313dbb7ac840af03fff5f2fce84947ad99338ebd",
+      "name": "recurrence witnesses",
+      "seconds": 11.958169200006523
+    },
+    {
+      "args": [
+        "scripts.route_report",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "ca88ba78a421894f2d8846462eebad9e0409401882242aace8dac06fd6fd0ecb",
+      "name": "deployed scores",
+      "seconds": 4.5399299999990035
+    },
+    {
+      "args": [
+        "scripts.stream_samples",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "a75638e17a3bb30e2a16e17a6f0f6b79942e31083f3d116a71bdc09caa5421a4",
+      "name": "paired examples",
+      "seconds": 10.46036890000687
+    },
+    {
+      "args": [
+        "scripts.deployment_report",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "244b1e8fbdf3f992968afeb509e17f58516f551d725737aa8ca48023cf25d898",
+      "name": "offline report",
+      "seconds": 0.28534690001106355
+    },
+    {
+      "args": [
+        "scripts.package_motion",
+        "--check",
+        "--execute",
+        "both"
+      ],
+      "exit": 0,
+      "log_sha256": "e52523ea23173f1ab257547a103559c1a007f897a98898e4a5e1053af525cc09",
+      "name": "bundle",
+      "seconds": 4.07945990000735
+    },
+    {
+      "args": [
+        "experiments.route_parity",
+        "--arch",
+        "both",
+        "--quick"
+      ],
+      "exit": 0,
+      "log_sha256": "039ed392b435bc0853a7bae6ecbcd00a271ea30fbb0ab95c93a3da4b9e35d670",
+      "name": "native commands",
+      "seconds": 13.994945900005405
+    },
+    {
+      "args": [
+        "docs.verification.check_route_js",
+        "--phase",
+        "assigned",
+        "--preview"
+      ],
+      "exit": 0,
+      "log_sha256": "0c996074e4c1579cbb9b3a1d21a4c229ec92519ec6fc5773322a5eb1ce9de2c4",
+      "name": "assigned solver",
+      "seconds": 8.035093099999358
+    },
+    {
+      "args": [
+        "docs.verification.check_route_js",
+        "--phase",
+        "neural",
+        "--preview"
+      ],
+      "exit": 0,
+      "log_sha256": "8b0d5408de743e935fedec7a5aa3b5749c26832990407506765d4c1cc955180a",
+      "name": "neural solver",
+      "seconds": 10.378130600001896
+    }
+  ],
+  "python": "3.12.10",
+  "seconds": 77.14083889999893,
+  "system": "Windows-11-10.0.28120-SP0",
+  "through": "8713bc040545baa69dd075185431d9ca9dc4789e",
+  "utc": "2026-12-20T09:58:14.211072+00:00"
+}

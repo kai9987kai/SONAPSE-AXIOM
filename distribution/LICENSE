@@ -1,0 +1,66 @@
+SONAPSE-AXIOM Motion and the combined CPU research archive
+Component licences and attribution
+
+Code and specialist design by Kai William Piper (kai9987kai), 2026.
+The MIT licence below applies to the SONAPSE-AXIOM software, the original synthetic
+AXIOM-NANO and the 0-3 AXIOM-GLYPH specialist. The 6-9 optical model and both
+alphabets of AXIOM-PEN, AXIOM-VOICE, AXIOM-SENSORS, AXIOM-COURIER, AXIOM-FACES and AXIOM-GATE
+are distributed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+Retain the individual cards and linked attribution. The same terms apply in the
+downloadable archives. Bundled third-party components retain their own notices.
+
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+The following UCI Machine Learning Repository datasets, adapted features, pen
+supports and derived example inputs use CC BY 4.0. Preserve attribution, link the
+licence and indicate changes on redistribution. The source authors and repository
+have not endorsed these models.
+
+E. Alpaydin and C. Kaynak (1998), Optical Recognition of Handwritten Digits
+https://doi.org/10.24432/C50P49
+Selected block counts, removed duplicates, normalised counts and generated tasks.
+
+E. Alpaydin and F. Alimoglu (1996), Pen-Based Recognition of Handwritten Digits
+https://doi.org/10.24432/C5MG6K
+Selected coordinate sequences, produced raster controls and reversed the split for
+an independent kernel assessment.
+
+Mouldi Bedda and Nacereddine Hammami (2008), Spoken Arabic Digit
+https://doi.org/10.24432/C52C9Q
+Pooled cepstral feature frames into eight relative bins, deduplicated and selected
+classes. No original waveforms are distributed.
+
+Semeion Research Center of Sciences of Communication and Tattile (1998),
+Semeion Handwritten Digit
+https://doi.org/10.24432/C5SC8V
+Regridded the binary scans for transfer controls.
+
+Additional changes include constrained policy learning, control-file binding,
+training, quantisation and joining examples across
+datasets in simulated arithmetic and courier tasks. For a component's full record
+consult its README.md, the dataset inventories in the source snapshot and the
+project at https://github.com/kai9987kai/SONAPSE-AXIOM.
+
+MIT License
+
+Copyright (c) 2026 Kai William Piper
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
