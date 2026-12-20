@@ -1,0 +1,155 @@
+:root{font:15px/1.48 "Segoe UI",system-ui,sans-serif;color:#26233d;background:#f7f7fb;font-variant-numeric:tabular-nums;--ink:#26233d;--dim:#625f79;--line:#dfdfea;--violet:#583eca;--green:#137863;--brick:#af4720;--lilac:#f0ecff;--mint:#ddf6ec}
+*{box-sizing:border-box}
+body,h1,h2,p,hr{margin:0}
+[hidden]{display:none!important}
+a{text-decoration:none;color:var(--violet)}
+button,input,select{color:var(--ink);font:inherit;font-size:.925rem;border:1px solid #d0cfe3;border-radius:8px;min-height:39px;padding:7px 11px;background:white;min-width:0}
+button,select,summary,input[type=range]{cursor:pointer}
+button{font-weight:600;transition:background .14s}
+button:not(:disabled):hover{background:var(--lilac);border-color:#ac9fec}
+button.primary{background:var(--violet);border-color:transparent;color:white}
+button.primary:hover:not(:disabled){background:#432e9f}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #ac95ff;outline-offset:2px}
+header{background:#fff;border-bottom:1px solid var(--line)}
+nav, main{max-width:1276px;margin:auto;padding-inline:30px}
+nav,.brand,.links,.line,.intro,.mission,#stations,.bits,.transport,footer,.toggle,.legend>div,#arrows{display:flex;align-items:center}
+nav{gap:35px;min-height:65px}
+.brand{font-size:.87rem;font-weight:800;color:var(--ink);gap:11px;letter-spacing:.085em;white-space:nowrap}
+.brand span{display:grid;place-content:center;color:#dbceff;background:#2c2545;width:34px;height:34px;border-radius:10px;font-size:1.27rem}
+.links{gap:21px}
+.links a{padding-block:22px 20px;font-size:.92rem;color:#555271;font-weight:500;border-bottom:2px solid transparent}
+.links a:hover,.links a[aria-current]{color:var(--violet);border-color:var(--violet)}
+#status,.badge{font-size:.78rem;font-weight:650;color:#535168;background:#f1f1f6;padding:4px 9px;border-radius:6px;white-space:nowrap}
+#status{margin-left:auto}
+#status.online,.badge.good{background:var(--mint);color:var(--green)}
+#status.online:before{content:"●";font-size:.68rem;margin-right:6px}
+.badge.bad,#error{color:var(--brick);background:#ffefe4}
+#error{padding:12px 15px;border-radius:10px;margin-top:15px}
+.intro{margin:27px 0 20px;align-items:flex-end;justify-content:space-between;gap:16px}
+.tag{font:600 .78rem/1.4 Consolas,monospace;text-transform:uppercase;letter-spacing:.095em;color:var(--violet)}
+h1{font-size:clamp(2.4rem,4.2vw,3.5rem);line-height:1.15;letter-spacing:-.055em;margin:7px 0 10px;font-weight:700}
+h1 em{font-family:Georgia,serif;font-weight:400;color:var(--violet)}
+h1+p{color:var(--dim)}
+#save{padding-inline:16px;white-space:nowrap}
+#save span{margin-left:10px}
+form{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}
+label{display:grid;flex:1;gap:5px;font-size:.85rem;font-weight:600;min-width:115px}
+label:first-child{flex:1.55;min-width:216px}
+label:has(#arm),#pickField,#wireField{flex:1.35;min-width:188px}
+label :is(input,select){font-size:.92rem;font-weight:400;width:100%}
+#numField,#sizeField,#orderField{flex:.7}
+#run{color:var(--violet);border-color:#c9c0f7;padding-inline:18px}
+.line,footer{justify-content:space-between;gap:10px}
+.context{margin:19px 0 12px;flex-wrap:wrap;font-size:.9rem}
+.mission{gap:10px;flex-wrap:wrap}
+.mission span{color:var(--dim)}
+#stations{gap:4px}
+#stations b{background:white;color:var(--violet);border-radius:6px;min-width:25px;display:grid;place-content:center;height:25px;border:1px solid #d7d0f5}
+.toggle{background:#eaeaf3;padding:3px;gap:2px;border-radius:9px;justify-content:space-between}
+.toggle button{font-size:.8rem;border:0;background:none;min-height:27px;padding:4px 11px;color:var(--dim);border-radius:6px}
+.toggle button[aria-pressed=true]{background:white;color:var(--ink);box-shadow:0 1px 3px #21172a1c}
+section,details,.transport{background:white;border:1px solid var(--line);border-radius:16px;box-shadow:0 2px 4px #251e4902}
+.panels{display:grid;grid-template-columns:1fr 1fr .94fr;gap:14px}
+.map,.inspect{padding:18px 20px;min-width:0;display:flex;flex-direction:column}
+h2{font-size:1.19rem;letter-spacing:-.025em;line-height:1.3}
+svg{display:block;width:100%;max-width:344px;aspect-ratio:1;min-width:0;margin:auto;overflow:visible}
+.map svg{padding:11px 2px}
+.foot{font-size:.86rem}
+.foot span,.legend,#scope,.prose,footer,.finding p{color:var(--dim)}
+.inspect{background:#27223f;color:white;border-color:#27223f;font-size:.9rem}
+.inspect .tag{color:#c1adff}
+.inspect .badge{background:#42385e;color:#e0d5ff}
+.inspect .badge.good{background:#1b5249;color:#a6f1d6}
+.inspect h2{font-size:1.48rem;margin:13px 0 7px;letter-spacing:-.02em}
+#why,#event,#signals,.inspect span{color:#d5cfe7}
+#why{min-height:3em}
+#arrows{gap:7px;margin:16px 0 7px}
+#arrows span,.bits span{display:grid;place-items:center;height:37px;flex:1;border-radius:7px;font-weight:700;font-family:"Segoe UI Symbol",system-ui,sans-serif;color:#ebe5ff;background:#443b61;font-size:1.18rem}
+#arrows span.active{background:#c9b8ff;color:#28223c}
+#arrows span.end{background:#9be0c5;color:#15382b}
+#event,#signals{font-size:.8rem;min-height:1.55em}
+.inspect hr{border:none;border-top:1px solid #524964;margin:16px 0}
+.bits{gap:6px;margin:9px 0}
+.bits span{font:600 .95rem Consolas,monospace;height:27px}
+.bits span.on{background:#9be0c5;color:#1d2a38}
+.outcome{margin-top:auto;padding-top:15px;margin-bottom:4px}
+.legend{font-size:.82rem;padding:10px 2px 14px;flex-wrap:wrap}
+.legend>div{gap:5px;flex-wrap:wrap}
+.legend b,.legend span:not(#visibility){margin-left:10px;font-size:1rem}
+.legend span.agent{margin-left:0!important;color:#205cb2}
+.legend span.alternative{margin-left:0;color:var(--green)}
+.goal{color:var(--violet)}
+.gate{color:#d66328}
+.wall{color:#494562}
+.transport{padding:11px 15px;gap:10px}
+.transport button{min-height:34px;padding:5px 12px;font-size:.855rem}
+#play{min-width:83px}
+#previous,#next{font-size:1.2rem;line-height:1.2}
+input[type=range]{padding:0;flex:1;accent-color:var(--violet);min-width:75px;min-height:28px}
+output{font-variant-numeric:tabular-nums;min-width:100px;font-size:.88rem;text-align:center;font-weight:600}
+#scope{font-size:.82rem;margin:11px 2px 18px}
+.study{padding:22px 23px}
+.study h2{margin-top:5px;font-size:1.35rem}
+.comparison{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);margin-top:16px;align-items:center}
+table{border-collapse:collapse;width:100%;font-size:.88rem}
+th,td{text-align:right;padding:9px 11px 9px 0;border-bottom:1px solid #ebeaf4}
+th{color:var(--dim);font-size:.81rem;font-weight:600}
+tr:last-child td{border:none}
+tr.active td{color:var(--violet);font-weight:650}
+th:first-child,td:first-child{text-align:left}
+.finding{border-left:1px solid var(--line);padding:4px 0 4px 24px;margin-left:23px}
+#lift{font-size:1.35rem;color:var(--violet);letter-spacing:-.025em}
+.finding p{font-size:.87rem;margin-top:8px}
+details{margin-top:15px;padding:17px 22px}
+summary{font-weight:650}
+.prose p{margin:12px 0 4px;max-width:89ch;font-size:.92rem}
+footer{font-size:.83rem;margin:16px 0 40px;flex-wrap:wrap}
+@media(max-width:1090px){
+ nav{gap:20px}.links{gap:13px}.panels{gap:10px}.inspect,.map{padding:15px}
+ .inspect{font-size:.84rem}.inspect h2{font-size:1.25rem}h2{font-size:1.05rem}.badge{font-size:.73rem}
+ .map .line{flex-wrap:wrap}#arrows{gap:4px}#arrows span{height:30px}
+ form{gap:9px}label:first-child{min-width:190px}#numField{min-width:112px}#run{padding-inline:11px}
+ label:has(#arm),#pickField,#wireField{min-width:164px}label :is(input,select){padding-inline:7px}
+}
+@media(max-width:930px){
+ nav,main{padding-inline:22px}
+ nav{flex-wrap:wrap;gap:3px;padding-top:12px}.links{order:3;width:100%;gap:20px;overflow:auto}
+ .links a{padding:10px 0} .panels{grid-template-columns:1fr 1fr}.inspect{grid-column:span 2}
+ .inspect h2{margin-top:7px}#why{min-height:0}#arrows{max-width:410px;margin-top:12px}
+ .bits{max-width:272px}.inspect hr{margin:12px 0}.outcome{padding-top:10px}
+ .comparison{grid-template-columns:1fr}.finding{border-left:0;margin:14px 0 0;padding:13px 0 0;border-top:1px solid var(--line)}
+ form{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+ form label,form #run{grid-column:span 2}form #numField,form #sizeField{grid-column:span 1}
+ form label:first-child{grid-column:span 3}form #numField{grid-column:span 3}
+ form #sizeField,form #orderField,form #seedField{grid-column:span 1}
+ form#controls label{min-width:0}#controls:has(#seedField:not([hidden])) #seedField{grid-column:span 2}
+ #controls:has(#seedField:not([hidden])) #source{min-width:0}#controls:has(#seedField:not([hidden])) #orderField{grid-column:span 2}
+ #controls:has(#seedField:not([hidden])) label:first-child{grid-column:span 4}
+ .study>.line{flex-wrap:wrap}
+}
+@media(max-width:625px){
+ nav,main{padding-inline:14px}.links{gap:0 12px;flex-wrap:wrap;justify-content:space-between;overflow:visible}.links a{font-size:.81rem}
+ .intro{align-items:flex-start;flex-wrap:wrap;gap:11px;margin:20px 0 12px}
+ #save{min-height:32px}
+ .context{margin-top:14px}.mission{gap:7px}
+ .map{padding:11px}.map .line{gap:4px}.map h2{font-size:.98rem}
+ .foot{font-size:.8rem}.map svg{padding:9px 0}
+ form{grid-template-columns:repeat(2,minmax(0,1fr))}
+ form#controls label,form#controls label:first-child,form#controls #seedField,form#controls #orderField,form #run{grid-column:span 1!important}
+ form#controls label:first-child{grid-column:span 2!important}
+ form#controls:has(#seedField:not([hidden])) #arm{max-width:100%}
+ #controls:has(#seedField:not([hidden])) #run{grid-column:span 2!important}
+ .transport{flex-wrap:wrap;padding:9px;gap:6px}.transport button{font-size:.8rem;padding-inline:9px}
+ .transport input{flex-basis:40%}#play{min-width:66px}
+ .study{padding:15px}.study h2{font-size:1.15rem}th,td{font-size:.77rem;padding:7px 4px 7px 0}
+ .finding strong#lift{font-size:1.16rem}table{table-layout:auto}
+ th:last-child,td:last-child{display:none}
+}
+@media(max-width:375px){
+ .links{display:grid;grid-template-columns:repeat(3,1fr)}.links a{padding:4px 0;text-align:center}
+ .brand{font-size:.73rem}.brand span{width:28px;height:28px}
+ #status{font-size:.7rem}.map{padding:8px}.panels{gap:7px}
+ .map h2{font-size:.86rem}.map .foot{font-size:.7rem;display:block}.map .foot span{display:block}
+ th,td{font-size:.72rem}.legend>div{font-size:.72rem;gap:3px}.legend b,.legend span:not(#visibility){margin-left:3px}
+}
