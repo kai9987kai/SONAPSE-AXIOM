@@ -2,6 +2,8 @@
 
 ## Monitoring a moving obstruction
 
+The [end-to-end replay](research/ROUTE_RESULTS.md) connects the unchanged EXG1 models to the motion implementations and records the complete action sequences of incorrect orders. The distinction between returning and earning delivery credit is essential to this measurement. It is not presented as a new general method.
+
 Shortest-path search, counting arguments and [recurrence checks](research/LOOP_PROTOCOL.md#why-this-experiment) have prior work. The project-specific claims concern two local interfaces for this simulator. The [movement proof](research/LOOP_PROOF.md) uses six alternating movements along one edge, and the [contact proof](research/CONTACT_PROOF.md) uses equal contact labels with at most two possible hidden phases. One-byte counting ensures eventual completion here. The 96-bit minimum concerns immediate triplicate detection on arbitrary streams of 60 symbols. Neither result establishes a universal minimum for real navigation.
 
 ## EX1 and EXG1

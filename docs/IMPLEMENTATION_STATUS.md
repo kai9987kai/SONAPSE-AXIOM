@@ -2,6 +2,8 @@
 
 ## Navigation follow-ups
 
+The [EXG1 to AXN1 deployment](NATIVE_MOTION.md) adds an optional C99 motion command to the existing native order predictors, with all eight policies, standalone examples, source builds and [full path comparisons](../research/ROUTE_RESULTS.md). The [offline comparison](../exports/SONAPSE-AXIOM-deliveries.html) includes three paired recordings. Use the [stream replay guide](../REPRODUCTION_GUIDE.md#native-motion-and-paired-replay) to rerun the model from reset. This is a single-host test on Windows ARM64 with x64 emulation. The reader supplies pooled features and simulator geometry. Physical perception and real-world robotics are outside the demonstrated capability.
+
 [Motion lab](../research/LOOP_RESULTS.md) and [Contact lab](../research/CONTACT_RESULTS.md) add an exact threshold graph, reversible choice of local policy, eight matching Python/C99 simulation paths in the second study, a recurrence checker, replayable cases and trace exports. The six-movement detector was tested retrospectively on saved neural orders. The contact benchmark isolates assigned orders. The single-gate assumptions exclude arbitrary obstacle schedules and imperfect local sensing. Existing model and planner defaults are unchanged.
 
 ## EXG1 addendum to 0.2

@@ -33,6 +33,8 @@ The model's sensor codebook is artificial. Expected behavior is limited to its i
 
 ## EXG1 specialists
 
+The [optional Windows simulator](docs/NATIVE_MOTION.md) uses the same released files to follow predicted itineraries. [Windows parity and delivery results](research/ROUTE_RESULTS.md) cover the deployed seed only. A sensor error cannot be repaired by the motion policy. This simulator supplies no evidence for physical deployment.
+
 The separately licensed [0–3](exports/AXIOM-GATE-0123/README.md) and [6–9](exports/AXIOM-GATE-6789/README.md) models use two unchanged AXF1 recognisers each and one learned threshold program shared across alphabets. Each folder has a separate binding digest. Use `python -m axiom.gate audit exports/AXIOM-GATE-0123`. The 4,996 bytes of required files exclude the runtime and one-byte stream state. Use 154 for new streams. Do not interchange state with AXF1. These models trade some drift performance for less harm under independent rewiring. See the [full report](research/EXCHANGE_RESULTS.md) and [CC BY 4.0 release](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1).
 
 ## Sensor and memory specialists

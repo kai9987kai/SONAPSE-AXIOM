@@ -1,5 +1,9 @@
 # Integration with SONAPSE-central and SUPERMIX-central
 
+## Optional navigation entry
+
+For SONAPSE-central, index the [two motion studies](../research/CONTACT_RESULTS.md), the [deployment check](../research/ROUTE_RESULTS.md), the [navigation inventory](verification/navigation-index.json) and the [standalone report](https://raw.githubusercontent.com/kai9987kai/SONAPSE-AXIOM/0d2fb47571a64c4240d8093c77201217109d9baa/exports/SONAPSE-AXIOM-deliveries.html). For SUPERMIX-central, link the unchanged EXG1 models, [Windows archive record](../exports/motion-release.json) and [AXN1 input specification](NATIVE_MOTION.md). Register AXN1 as a simulated environment interface. The model identifier remains EXG1. Track the sensor byte, motion memory, executable and stored data separately. A return alone is insufficient for credit. These optional navigation artifacts postdate the two Hub snapshots.
+
 ## Optional EXG1 entry
 
 For SONAPSE-central, link the [EXG1 report](../research/EXCHANGE_RESULTS.md), [69-file index](verification/exchange-index.json), [switch proof](verification/RECOVERY.md) and [runtime contract](GATE.md). For SUPERMIX-central, register the [two CC BY 4.0 specialist packages](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1) with separate model digests and feature schemas from [the export record](../exports/exg-models.json). The gate reads the fixed AXF1 sensor sections without converting checkpoints. EXG1 has a different byte interpretation, reset 154 and its own loader. A text or embedding adapter would need independent evidence. No central repository is modified by this registration guide.

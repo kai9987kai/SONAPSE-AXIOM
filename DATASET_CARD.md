@@ -2,6 +2,8 @@
 
 ## Simulated motion
 
+The [deployment replay](research/ROUTE_RESULTS.md) takes EXG1 seed 211 with its 40,960 simulated missions, applies both recorded wiring schedules and retains wrong requests in the action traces. The 32,768 random-phase assignments run in a separate mode. These records overlap the earlier experiments. The three [paired recordings](exports/route-streams.json) were selected for inspection using the observed outcomes. They must not be used as an independent test set.
+
 The [first set](research/LOOP_PROTOCOL.md) has 32,768 assigned itineraries plus a separate transfer evaluation reusing 40,960 EXG1 missions. The [second set](research/CONTACT_PROTOCOL.md) has 32,768 new assignments with random initial phase. Both use 32 balanced blocks, sides 5 to 20 and four stops per order. No side and seed pair overlaps between the two assigned-order sets. The second study was motivated by errors in the first. Neither set supplies new human data. All maps are generated locally. [First index](reports/loop-v1/receipt.json) · [Second index](reports/contact-v1/receipt.json)
 
 ## EX1 and EXG1 reuse of UCI data

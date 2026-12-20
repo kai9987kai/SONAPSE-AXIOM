@@ -2,6 +2,8 @@
 
 ## Motion detectors
 
+* In the [full native replay](research/ROUTE_RESULTS.md), the packed bank recovered 661 correct deliveries over the original. Waiting recovered 662 and used 23,908 fewer actions. The bank returned 22,996 incorrect orders. A return-only metric would give these two methods an exact tie. Only seven correct predictions with the bank missed the deadline in this data, leaving little room for further motion improvements on the same inputs.
+
 * A [five-bit detector](research/LOOP_RESULTS.md) missed 94 longer cycles in the first study. A shorter trigger could disrupt successful paths. The compiled monitor had no measured speed advantage over ordinary updates.
 * [First contact](research/CONTACT_RESULTS.md) gained 96 returns and lost 88 against six moves on randomly phased gates. The paired lower endpoint missed the target. Guaranteed eventual detection by counting contacts helped little with deadlines. The packed bank triggered on 971 recurring paths but three recoveries finished late. Always waiting completed two more missions than the bank, while losing one previously successful trip. No trained model or controller default changed.
 

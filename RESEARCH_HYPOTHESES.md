@@ -2,6 +2,8 @@
 
 ## Motion studies
 
+The [native validation plan](research/ROUTE_VALIDATION.md) required exact agreement, retaining incorrect orders and reconciling three motion policies with earlier scores. Both Windows targets passed. The [return disagreements](research/ROUTE_RESULTS.md) were identified retrospectively. This deployment test did not select a controller.
+
 The [first plan](research/LOOP_PROTOCOL.md) required a positive lower 95% endpoint against the original planner and no original successes lost. Six alternating movements passed. Its errors motivated the [second plan](research/CONTACT_PROTOCOL.md), which used new maps and random initial phases. First contact failed the lower endpoint criterion against six moves. The [packed bank](research/CONTACT_RESULTS.md) was a secondary comparison. Post-hoc full-state checks do not change the decisions.
 
 ## Additional tests of adaptive trust

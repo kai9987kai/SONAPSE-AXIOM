@@ -12,6 +12,59 @@ python -m axiom serve --port 8788
 
 Open `http://127.0.0.1:8788`. The dashboard runs on loopback and uses local files. No installation is needed on a machine with the listed dependencies already available.
 
+## Native motion and paired replay
+
+For the latest motion work use a checkout of `codex/outcome-learning`. The Hub snapshots contain the earlier model experiments. No new model is needed. Save the [offline comparison](https://raw.githubusercontent.com/kai9987kai/SONAPSE-AXIOM/0d2fb47571a64c4240d8093c77201217109d9baa/exports/SONAPSE-AXIOM-deliveries.html) as `SONAPSE-AXIOM-deliveries.html` and open the saved file. It includes the full CSV and three 128-trip recordings under both schedules. No server is required. For native inference, [download the Windows package](https://raw.githubusercontent.com/kai9987kai/SONAPSE-AXIOM/64a0dd689f5dc961276d24058b19ce3343ad4e6e/exports/SONAPSE-AXIOM-motion-windows.zip), compare its SHA-256 with `3a7e7e949fc361f5dd36da3bdef79a0aad8fd79bed6c52ef83f7367591df853f` and follow the [packet and map examples](docs/NATIVE_MOTION.md). The programs are unsigned.
+
+### Recalculate a pair of streams
+
+Use Python with NumPy in the source tree. Each output directory must be new. The following commands open at the positions of the two return disagreements, plus the first illustrated rescue.
+
+```powershell
+python -m scripts.route_stream 142 --digits 6789 --trip 94 --output build/trip-18142
+python -m scripts.route_stream 122 --digits 6789 --trip 110 --schedule independent --output build/trip-15598
+python -m scripts.route_stream 1 --digits 0123 --trip 49 --output build/trip-49
+```
+
+Open `replay.html` in any of the three directories. Choose a wiring schedule, motion policy and trip. Use 1–160 for the stream and 1–128 for the starting position. The global trip number is `128 × (stream − 1) + position`. Both schedules use the same requests and boards. The Python runner regenerates all 256 predictions sequentially, resetting each schedule to 154. It checks all 2,048 paths against the archive. The HTML file uses recorded predictions and repeats motion in JavaScript.
+
+`stream.json` includes the scores, requested words and SHA-256 digests. `drift.txt` and `independent.txt` contain the feature packets. `boards.axn` contains the shared boards. Compare native output with the corresponding `.predictions` and `.routes` files after normalising line endings. For the first command above use the following example from the checkout, with the extracted Windows bundle in `build/motion`. Review the executables before opting in. Check the exit status of each command. Replace the two executable names with the `-arm64.exe` versions on ARM64.
+
+```powershell
+$run = "build/trip-18142"
+$model = "build/motion/models/AXIOM-GATE-6789"
+$orders = Get-Content "$run/drift.txt" | & "build/motion/bin/axiom-gate.exe" "$model/model.axf" "$model/rank.exg" 154 128
+if ($LASTEXITCODE -ne 0) { throw "Prediction failed" }
+$paths = $orders | & "build/motion/bin/axiom-route.exe" all "$run/boards.axn"
+if ($LASTEXITCODE -ne 0) { throw "Motion failed" }
+if (($orders -join "`n") -cne ((Get-Content "$run/drift.predictions") -join "`n")) { throw "Different orders" }
+if (($paths -join "`n") -cne ((Get-Content "$run/drift.routes") -join "`n")) { throw "Different paths" }
+```
+
+### Verify the study
+
+The first command below checks study membership, earlier sources, both motion recounts, contact witnesses, [all deployment rows](reports/route-results-v1/streams.csv), the paired HTML files and the native ZIP. It runs no Windows programs. Add `--git` from a full clone to reconstruct the inventory from the recorded revision. The default verifies recorded JavaScript and Windows results. The corresponding live reruns are opt-in.
+
+```powershell
+python -m scripts.check_navigation
+python -m scripts.check_navigation --arch both --js --record ../navigation-check.json
+python -m scripts.check_navigation --full --cc gcc --tests --arch both --js --list
+```
+
+`--arch` runs the packaged native examples and an end-to-end sample, with `x64`, `arm64` or `both`. The last option needs Windows ARM64 with x64 support. `--js` requires Node and checks a batch of 1,024 missions per input mode. Remove `--list` on the final line to regenerate all Python trajectories, compare to freshly built C99, run the tests, exercise every deployed Windows path and run the full JavaScript solver. This can take hours on a laptop. Omit optional dependencies and their flags as needed. The evidence files are read-only. Supply a fresh name for each `--record` output.
+
+To run individual checks, use `python -m scripts.route_report --check`, `python -m scripts.stream_samples --check`, `python -m scripts.deployment_report --check`, `python -m scripts.package_motion --check` and `python -m experiments.route_parity --arch both --check`. The last one executes both native programs on both targets. The JavaScript checks are `python -m docs.verification.check_route_js --phase assigned` and `python -m docs.verification.check_route_js --phase neural`. The phase names identify where the orders came from. Node does not run the neural networks.
+
+### Verify the interfaces
+
+With Git, the training and test extras, Playwright and installed Chrome, run the commands below from a trusted checkout. The first checks the current commit in a temporary Git archive, launches a separate loopback server on an OS-assigned port, exercises all seven workbenches, runs one bounded smoke training and verifies byte preservation. The second checks the self-contained deployment report including its four downloads and rejection of a duplicate stream. Supply local browser paths as appropriate.
+
+```powershell
+$chrome = "C:/Program Files/Google/Chrome/Application/chrome.exe"
+python -m docs.verification.check_workbenches --browser $chrome --tests --train --record ../workbenches.json
+python -m docs.verification.check_delivery_ui --browser $chrome
+```
+
 ## Contact lab
 
 Use the current GitHub branch. The [second navigation study](research/CONTACT_RESULTS.md) postdates the EXG1 model archive. Python and NumPy suffice for the reports and server. The syntax below is for a C99 compiler named `gcc` on PATH. Omit both `--cc gcc` pairs for Python-only replay. All check commands are read-only on existing records.

@@ -2,6 +2,21 @@
 
 These checks are separated from the model-building experiments. They do not add independent samples to the published results. For commands and dependency versions see the [reproduction guide](../../REPRODUCTION_GUIDE.md). Use `python -m docs.verification.suite` at the project root to start.
 
+## From released models to motion
+
+[Windows x64 and ARM64 package](https://raw.githubusercontent.com/kai9987kai/SONAPSE-AXIOM/64a0dd689f5dc961276d24058b19ce3343ad4e6e/exports/SONAPSE-AXIOM-motion-windows.zip) · [One-file interactive results](https://raw.githubusercontent.com/kai9987kai/SONAPSE-AXIOM/0d2fb47571a64c4240d8093c77201217109d9baa/exports/SONAPSE-AXIOM-deliveries.html) · [Study report](../../research/ROUTE_RESULTS.md) · [Run the checks](../../REPRODUCTION_GUIDE.md#native-motion-and-paired-replay)
+
+| Record | Scope |
+|---|---|
+| [Public model identity](hub-to-motion.json) | An anonymous check confirmed the three revision IDs, then compared all 42 model assets, cards and associated files in the two new model directories plus the EXG1 Windows and NumPy ZIPs. All 340,368 bytes matched. The original pilot was checked by revision. Both gate binaries and all six model files including the cards matched their counterparts in the motion package. |
+| [Windows package download](motion-public.json) | All 20 selected files at [64a0dd6](https://github.com/kai9987kai/SONAPSE-AXIOM/tree/64a0dd689f5dc961276d24058b19ce3343ad4e6e) matched after anonymous download, including the complete ZIP, route viewer, source and build record. |
+| [Source rebuild](rebuilt-motion.json) | Compiling only the supplied sources reproduced all four binaries byte for byte with the recorded toolchain. Both rebuilt command pairs matched all 600 sample routes with 41,954 actions. |
+| [End-to-end records](../../reports/route-parity-v1/receipt.json) | For each of the two architectures, 655,360 paths from the sensor model and 262,144 paths from assigned orders matched completely. Wrong orders remain in the [score table](../../reports/route-results-v1/streams.csv). |
+| [Workbench verification](workbench-replay.json) | A clean archive of [14d24d1](https://github.com/kai9987kai/SONAPSE-AXIOM/tree/14d24d1afb10fe7e62ec04216d324ae306d7a3c5) passed 200 tests and all 15 jobs in 208.50 s. The checks included all seven local workbenches, a CPU smoke run, a checkpoint round trip and standalone recording checks. All 1,584 source and evidence files were unchanged. |
+| [Delivery explorer](delivery-ui.json) | A later offline Chrome run checked all 40 group and policy selections against the saved counts, 18 viewport widths, all three embedded recordings and four exact downloads. A deliberately duplicated stream was rejected. No network requests were observed. |
+
+Use `python -m docs.verification.published_models` to check the archived hashes and bundle identities locally. Passing `--public` additionally checks the live public revisions and downloads the bounded subset above. A later release tip will require review even if the old pinned files remain intact. This optional command uses no credentials and does not execute the downloaded contents.
+
 ## Motion checks
 
 * The [first clean replay](motion-replay.json) used [6441bd2](https://github.com/kai9987kai/SONAPSE-AXIOM/tree/6441bd2172857aacbbbeada487976e9abff14780). Six jobs passed in 880.35 s, including 180 tests and Python/C99 checks of 32,768 assigned and 40,960 transfer missions. All 1,401 extracted files still matched.

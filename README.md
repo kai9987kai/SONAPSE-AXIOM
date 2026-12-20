@@ -8,6 +8,20 @@ A CPU-first laboratory for a specific question. When does it pay to build a comp
 
 [Sensor and memory results](research/RESULTS.md) · [A0–A11 report](SCIENTIFIC_REPORT.md) · [Reproduction guide](REPRODUCTION_GUIDE.md) · [Implementation status](docs/IMPLEMENTATION_STATUS.md) · [Research dependency graph](research/SOURCES.md) · [Model cards](MODEL_CARD.md) · [Central integration](docs/CENTRAL_INTEGRATION.md)
 
+## Did the right order arrive?
+
+[Download the interactive report](https://raw.githubusercontent.com/kai9987kai/SONAPSE-AXIOM/0d2fb47571a64c4240d8093c77201217109d9baa/exports/SONAPSE-AXIOM-deliveries.html) · [Download the Windows x64 and ARM64 bundle](https://raw.githubusercontent.com/kai9987kai/SONAPSE-AXIOM/64a0dd689f5dc961276d24058b19ce3343ad4e6e/exports/SONAPSE-AXIOM-motion-windows.zip) · [Start with a sensor packet](docs/NATIVE_MOTION.md) · [Read the full comparison](research/ROUTE_RESULTS.md)
+
+Save the report as an HTML file and open it locally. It contains all 5,120 stream scores and three interactive replays. Start with **trip 18,142**, then **trip 15,598**. The packed counter bank and ordinary waiting returned equally often, yet waiting delivered one more correct order. The two trips explain why. Everything in this report runs offline.
+
+On 81,920 simulated trips with the two deployed EXG1 models, the bank recovered **661 correct deliveries** over the original planner and lost none. Waiting recovered 662. The model misread 22,997 requests. No route correction can repair those recognition errors. This is a deployment replay of previously evaluated data at one seed. [Compare 20 model fits](research/EXCHANGE_RESULTS.md) for the separate memory study.
+
+The Windows ZIP includes both 4,996-byte models, four unsigned C99 executables, sources, recorded examples and an offline route inspector. Both processor builds matched the reference on 917,504 routes and 59,432,016 actions each. [ZIP digest and sizes](exports/motion-release.json) · [Report digest and sources](exports/deliveries.json) · [Verification records](docs/verification/README.md)
+
+Run `python -m scripts.check_navigation` from the checkout to check the records without invoking either binary. The [replay guide](REPRODUCTION_GUIDE.md#native-motion-and-paired-replay) covers the optional full experiments.
+
+![The offline route viewer shows the recorded motion, partial map and eight policy comparisons](docs/images/native-motion.png)
+
 ## When is a repeated obstruction enough evidence to change course?
 
 **[Contact lab](research/CONTACT_RESULTS.md)** tests five new memory rules against three controls on 32,768 additional simulated missions with random initial gate phases. The one-byte primary candidate **missed its target**. A 3–12 byte counter bank detected all 971 recurring failures in this sample and completed 32,763 missions. Simply waiting completed 32,765, but changed one original success into a miss. [Read the bounded proof](research/CONTACT_PROOF.md) · [Inspect every failure](reports/contact-results-v1/misses.csv)

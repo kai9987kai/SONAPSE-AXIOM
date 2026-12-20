@@ -1,5 +1,9 @@
 # SONAPSE-AXIOM scientific report
 
+## Deployed models and action parity
+
+Both Windows architectures matched the [recorded reference](research/ROUTE_RESULTS.md) on 917,504 full routes apiece. Of 81,920 requests at the fixed deployment seed, the sensors predicted 58,923 correctly. The original planner delivered 58,255, the packed bank 58,916 and ordinary waiting 58,917. Both alternatives returned on time in 81,912 instances. Counting deliveries exposed the additional wrong order returned by the bank. These descriptive totals reuse 40,960 missions across schedules and a single pair of deployed models. [Explore all four groups](https://raw.githubusercontent.com/kai9987kai/SONAPSE-AXIOM/0d2fb47571a64c4240d8093c77201217109d9baa/exports/SONAPSE-AXIOM-deliveries.html) · [Counts and uncertainty](reports/route-results-v1/receipt.json)
+
 ## Motion under a hidden clock
 
 The [random-phase follow-up](research/CONTACT_RESULTS.md) tested a different observation on 32,768 additional simulated missions. The first-contact rule missed the target against monitoring six moves, with a difference of +0.024 points [−0.069, +0.117]. A packed bank descriptively gained 0.342 points [0.264, 0.419] over six moves, while waiting from the start had the highest average completion. All five new detectors preserved the original planner’s successful trajectories. Their [conditional proof](research/CONTACT_PROOF.md) depends on a single deterministic gate. The [full-state audit](reports/contact-witnesses-v1/receipt.json) used the simulator phase after the decisions were made.

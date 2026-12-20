@@ -1,5 +1,9 @@
 # Future research
 
+## After the deployment check
+
+The [deployed seed](research/ROUTE_RESULTS.md) made 22,997 order errors. With the packed bank, seven correct requests missed the deadline. A productive next comparison would test whether the same storage could support a better order selector on new people, with equal access to uncertain sensor readings and a prespecified intervention cost. Keep the motion policy fixed. Count wrong orders that reached the depot as failures. Separate environment extensions should test gates that pause or share cells. Either change can invalidate the recurrence assumptions.
+
 ## After the trust experiments
 
 The [switch study](docs/verification/RECOVERY.md) addresses bursts and biased swaps retrospectively. New tests should distinguish first-trip risk from average performance and match the transfer budget to the fixed controller. A useful next comparison would separately constrain post-switch recovery time and stationary exposure, then use an independent sensor population and a variable-horizon task. The deployment cap covers expected order loss under symmetry. Extending it to route deadlines requires explicit assumptions on navigation or decision costs.

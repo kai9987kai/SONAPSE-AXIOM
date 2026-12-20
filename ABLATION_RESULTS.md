@@ -2,6 +2,8 @@
 
 ## Motion memory
 
+With the [deployed EXG1 models](research/ROUTE_RESULTS.md), switching from the original planner to six moves, the packed bank or always waiting added 534, 661 or 662 correct deliveries respectively. All three preserved every original successful delivery on these previously evaluated 81,920 packet instances. Only the monitored policies have the corresponding conditional preservation argument for this simulator. The counts are descriptive at the deployed seed.
+
 The [first study](research/LOOP_RESULTS.md) varied movement run length, removed the detector and always waited on a blocked preferred step. The [second study](research/CONTACT_RESULTS.md) used eight matched paths per mission. Tracking just the first obstruction could miss a later recurring obstruction. The [per-mission table](reports/contact-results-v1/misses.csv) lists returns and switch ticks for every original miss. Only a subset of detectors was evaluated on neural predictions in the first study.
 
 ## Trust in changing connections

@@ -1,5 +1,11 @@
 # Resource accounting
 
+## Native packet-to-path distribution
+
+The [Windows bundle](exports/motion-release.json) is **243,491 bytes compressed**, 671,416 bytes across 51 unpacked files, with both 4,996-byte model pairs and C99 sources. The gate and route executables occupy 36,864 + 24,576 bytes on x64 or 34,304 + 19,968 on ARM64. The archive includes the 117,111-byte route viewer. The later [offline delivery report](exports/deliveries.json) is a separate 1,284,586-byte research artifact with its own copies of the CSV and three interactive recordings.
+
+The [deployment evidence](reports/route-parity-v1/receipt.json) occupies 4,755,834 bytes including 80 compressed arrays, runtime record and index. The [derived table and summary](reports/route-results-v1/receipt.json) add 306,125 bytes. Neither set is needed for native inference. The 1,652.61-second validation time covers both architectures, Python trajectories and I/O. It is not per-trip latency. The two Windows targets ran on one ARM64 computer.
+
 ## Optional motion policies
 
 The [movement comparison](research/LOOP_RESULTS.md) counts five bits of logical detection state. The [contact comparison](research/CONTACT_RESULTS.md#resource-accounting) uses one byte per scalar detector or 3–12 bytes in a packed bank. Shared C99 code reserves 12 bytes of counter workspace. The contact library measured 18,432 bytes in the x64 build. The armed detector can require two path searches per tick on a blocked step. Maps, routes, program text, Python objects, instrumentation and model assets are separate. The 32 new contact archives occupy 1,952,722 bytes compressed. Both studies retain earlier model packages intact.

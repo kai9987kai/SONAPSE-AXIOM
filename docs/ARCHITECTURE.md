@@ -1,5 +1,11 @@
 # Architecture and contracts
 
+## From EXG1 to AXN1
+
+The optional [native simulator](NATIVE_MOTION.md) accepts EXG1 outputs in packet order or one assigned word per map. It uses the first field as an itinerary. Maps enter a separate simulator input. They never enter the sensor network. The local controller observes adjacent walls and a moving gate. Its map grows after observations. The [movement monitor](../research/LOOP_PROOF.md) reads actions and resets, while [contact monitors](../research/CONTACT_PROOF.md) read repeated obstructions of a preferred step. The switch to waiting lasts until the end of the mission. Ground-truth orders enter only the scorer.
+
+Sensor state persists within one stream. Motion state resets on every board. The [paired replay](../scripts/route_stream.py) begins both wiring schedules at sensor state 154 and reconstructs each subsequent state from the preceding output. A returned itinerary and an exact request match are separate indicators. The offline views consume the predicted orders and check the paths using a third implementation. No model state is updated by an HTML viewer.
+
 ## Sensor and memory paths
 
 These paths are additional specialists. They use the original project's CPU execution and audit interfaces. The exact graph pilot, its weights, and its command-line modes are still available.
