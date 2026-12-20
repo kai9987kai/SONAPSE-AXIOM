@@ -1,0 +1,213 @@
+{
+  "native": {
+    "bytes": 18432,
+    "cc": "gcc.exe (Rev8, Built by MSYS2 project) 15.2.0",
+    "flags": [
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-O2",
+      "-shared",
+      "-s",
+      "-Wl,--no-insert-timestamp",
+      "-Wl,--image-base,0x189000000"
+    ],
+    "sha256": "6f02abfee8c100194e7d9e187917d1aaa3d39c7c69adedfb6730ccdaea32f65e"
+  },
+  "results": {
+    "protocol": "contact-encoding-v1",
+    "rows": [
+      {
+        "adjacent_actor_phases": 680,
+        "bank_per_byte": 7322,
+        "minimum_bits": 24,
+        "packed_bytes": 3,
+        "reserved": 906,
+        "scalar": 5024,
+        "side": 5,
+        "unrestricted_count_states": "14348908"
+      },
+      {
+        "adjacent_actor_phases": 1480,
+        "bank_per_byte": 7490,
+        "minimum_bits": 29,
+        "packed_bytes": 4,
+        "reserved": 1105,
+        "scalar": 7106,
+        "side": 6,
+        "unrestricted_count_states": "387420490"
+      },
+      {
+        "adjacent_actor_phases": 2828,
+        "bank_per_byte": 9770,
+        "minimum_bits": 34,
+        "packed_bytes": 5,
+        "reserved": 1112,
+        "scalar": 9548,
+        "side": 7,
+        "unrestricted_count_states": "10460353204"
+      },
+      {
+        "adjacent_actor_phases": 4928,
+        "bank_per_byte": 10418,
+        "minimum_bits": 39,
+        "packed_bytes": 5,
+        "reserved": 1004,
+        "scalar": 12350,
+        "side": 8,
+        "unrestricted_count_states": "282429536482"
+      },
+      {
+        "adjacent_actor_phases": 8016,
+        "bank_per_byte": 12242,
+        "minimum_bits": 43,
+        "packed_bytes": 6,
+        "reserved": 1059,
+        "scalar": 15512,
+        "side": 9,
+        "unrestricted_count_states": "7625597484988"
+      },
+      {
+        "adjacent_actor_phases": 12360,
+        "bank_per_byte": 14642,
+        "minimum_bits": 48,
+        "packed_bytes": 6,
+        "reserved": 795,
+        "scalar": 19034,
+        "side": 10,
+        "unrestricted_count_states": "205891132094650"
+      },
+      {
+        "adjacent_actor_phases": 18260,
+        "bank_per_byte": 14810,
+        "minimum_bits": 53,
+        "packed_bytes": 7,
+        "reserved": 994,
+        "scalar": 22916,
+        "side": 11,
+        "unrestricted_count_states": "5559060566555524"
+      },
+      {
+        "adjacent_actor_phases": 26048,
+        "bank_per_byte": 17090,
+        "minimum_bits": 58,
+        "packed_bytes": 8,
+        "reserved": 1001,
+        "scalar": 27158,
+        "side": 12,
+        "unrestricted_count_states": "150094635296999122"
+      },
+      {
+        "adjacent_actor_phases": 36088,
+        "bank_per_byte": 17738,
+        "minimum_bits": 62,
+        "packed_bytes": 8,
+        "reserved": 893,
+        "scalar": 31760,
+        "side": 13,
+        "unrestricted_count_states": "4052555153018976268"
+      },
+      {
+        "adjacent_actor_phases": 48776,
+        "bank_per_byte": 19562,
+        "minimum_bits": 67,
+        "packed_bytes": 9,
+        "reserved": 948,
+        "scalar": 36722,
+        "side": 14,
+        "unrestricted_count_states": "109418989131512359210"
+      },
+      {
+        "adjacent_actor_phases": 64540,
+        "bank_per_byte": 21962,
+        "minimum_bits": 72,
+        "packed_bytes": 9,
+        "reserved": 684,
+        "scalar": 42044,
+        "side": 15,
+        "unrestricted_count_states": "2954312706550833698644"
+      },
+      {
+        "adjacent_actor_phases": 83840,
+        "bank_per_byte": 22130,
+        "minimum_bits": 77,
+        "packed_bytes": 10,
+        "reserved": 883,
+        "scalar": 47726,
+        "side": 16,
+        "unrestricted_count_states": "79766443076872509863362"
+      },
+      {
+        "adjacent_actor_phases": 107168,
+        "bank_per_byte": 24410,
+        "minimum_bits": 81,
+        "packed_bytes": 11,
+        "reserved": 890,
+        "scalar": 53768,
+        "side": 17,
+        "unrestricted_count_states": "2153693963075557766310748"
+      },
+      {
+        "adjacent_actor_phases": 135048,
+        "bank_per_byte": 25058,
+        "minimum_bits": 86,
+        "packed_bytes": 11,
+        "reserved": 782,
+        "scalar": 60170,
+        "side": 18,
+        "unrestricted_count_states": "58149737003040059690390170"
+      },
+      {
+        "adjacent_actor_phases": 168036,
+        "bank_per_byte": 26882,
+        "minimum_bits": 91,
+        "packed_bytes": 12,
+        "reserved": 837,
+        "scalar": 66932,
+        "side": 19,
+        "unrestricted_count_states": "1570042899082081611640534564"
+      },
+      {
+        "adjacent_actor_phases": 206720,
+        "bank_per_byte": 29282,
+        "minimum_bits": 96,
+        "packed_bytes": 12,
+        "reserved": 573,
+        "scalar": 74054,
+        "side": 20,
+        "unrestricted_count_states": "42391158275216203514294433202"
+      }
+    ],
+    "scope": "All scalar transitions. Ternary transitions per byte with fixed other bytes. All vertical tracks and adjacent contacts on sizes 5 through 20.",
+    "totals": {
+      "adjacent_actor_phases": 924816,
+      "bank_per_byte": 280808,
+      "reserved": 14466,
+      "scalar": 531824
+    }
+  },
+  "source": {
+    "logical_cpu": 8,
+    "machine": "AMD64",
+    "numpy": "2.4.3",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "revision": "373b1823aed75184f8d099c47808d817b45a61ba",
+    "source_sha256": {
+      "axiom/memory/contacts.py": "bf04118084b6634581745894693dc646e7739029170de58d9e50c7c65ea76d98",
+      "experiments/contact_checks.py": "3e8e56f8574088353ce527c5f1700121955c8333c749f1e9be5d50128134b68a",
+      "experiments/contact_native.py": "87af4496a157b19185b111d3ba3d81a8e2910e1299b8e2087f19d642dafd7ae0",
+      "experiments/loop_checks.py": "53e1ffab0d00b9d06eb4dba2c1ea549e4af850e8a83d5a3f2d8d778e841be781",
+      "experiments/loop_native.py": "3cc2c1c4dfae2544b280ca3dec0f36ea4fb6daffc1c2f874b13b271d6f7a809d",
+      "native/c99/contact.c": "4e2719dd06682c70c6ac1980b7dccaf139f8bf56e4ee22049e8e7d3ae3f12a29",
+      "native/c99/loop.c": "b18d746f5afff70f9af6375d7cd3b20359eab942cd728f811c55096bf565c5f6"
+    },
+    "system": "Windows-11-10.0.28120-SP0",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  }
+}

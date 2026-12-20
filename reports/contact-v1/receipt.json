@@ -1,0 +1,280 @@
+{
+  "arms": [
+    "local",
+    "six",
+    "wait",
+    "first",
+    "streak",
+    "count",
+    "hybrid",
+    "bank"
+  ],
+  "fields": [
+    "returned",
+    "ticks",
+    "moves",
+    "cargo",
+    "walls",
+    "trigger",
+    "searches",
+    "senses"
+  ],
+  "input": [
+    "block",
+    "side",
+    "seed",
+    "a",
+    "b",
+    "c",
+    "d",
+    "phase",
+    "period",
+    "static_distance"
+  ],
+  "memory_by_side": {
+    "10": {
+      "bank": 6,
+      "count": 1,
+      "first": 1,
+      "hybrid": 1,
+      "streak": 1
+    },
+    "11": {
+      "bank": 7,
+      "count": 1,
+      "first": 1,
+      "hybrid": 1,
+      "streak": 1
+    },
+    "12": {
+      "bank": 8,
+      "count": 1,
+      "first": 1,
+      "hybrid": 1,
+      "streak": 1
+    },
+    "13": {
+      "bank": 8,
+      "count": 1,
+      "first": 1,
+      "hybrid": 1,
+      "streak": 1
+    },
+    "14": {
+      "bank": 9,
+      "count": 1,
+      "first": 1,
+      "hybrid": 1,
+      "streak": 1
+    },
+    "15": {
+      "bank": 9,
+      "count": 1,
+      "first": 1,
+      "hybrid": 1,
+      "streak": 1
+    },
+    "16": {
+      "bank": 10,
+      "count": 1,
+      "first": 1,
+      "hybrid": 1,
+      "streak": 1
+    },
+    "17": {
+      "bank": 11,
+      "count": 1,
+      "first": 1,
+      "hybrid": 1,
+      "streak": 1
+    },
+    "18": {
+      "bank": 11,
+      "count": 1,
+      "first": 1,
+      "hybrid": 1,
+      "streak": 1
+    },
+    "19": {
+      "bank": 12,
+      "count": 1,
+      "first": 1,
+      "hybrid": 1,
+      "streak": 1
+    },
+    "20": {
+      "bank": 12,
+      "count": 1,
+      "first": 1,
+      "hybrid": 1,
+      "streak": 1
+    },
+    "5": {
+      "bank": 3,
+      "count": 1,
+      "first": 1,
+      "hybrid": 1,
+      "streak": 1
+    },
+    "6": {
+      "bank": 4,
+      "count": 1,
+      "first": 1,
+      "hybrid": 1,
+      "streak": 1
+    },
+    "7": {
+      "bank": 5,
+      "count": 1,
+      "first": 1,
+      "hybrid": 1,
+      "streak": 1
+    },
+    "8": {
+      "bank": 5,
+      "count": 1,
+      "first": 1,
+      "hybrid": 1,
+      "streak": 1
+    },
+    "9": {
+      "bank": 6,
+      "count": 1,
+      "first": 1,
+      "hybrid": 1,
+      "streak": 1
+    }
+  },
+  "protocol": "axiom-contact-v1",
+  "seed": 1824079117,
+  "shards": {
+    "contact-00.npz": {
+      "bytes": 60892,
+      "sha256": "f900576dec3e2522ae20d81f600c1b0466f0bedec90b9419a127bf587b18ce6e"
+    },
+    "contact-01.npz": {
+      "bytes": 61779,
+      "sha256": "20ac9e9b7e082d2ade0ab1e2363536f721d9b828ad438006d2adf10572ef9d9d"
+    },
+    "contact-02.npz": {
+      "bytes": 62013,
+      "sha256": "49da5fe9b7bb8eca12b00d8b6dbfb0b5ad727ff7cdec7cd03e1c9ecd35f8777e"
+    },
+    "contact-03.npz": {
+      "bytes": 61552,
+      "sha256": "5e891fdd25da227b46df345e637e6b985fb4df1961551004cee81e398b4dd0a4"
+    },
+    "contact-04.npz": {
+      "bytes": 60883,
+      "sha256": "b01a90513b5ef75b4593cd8e6969e750638681d4324d3d2b46f62e69ffbd43e3"
+    },
+    "contact-05.npz": {
+      "bytes": 61069,
+      "sha256": "eb9390efc08abb0108c5e82e7d1b696f4fbb39f6d50e09493e5d6643f28c8541"
+    },
+    "contact-06.npz": {
+      "bytes": 61500,
+      "sha256": "64b570964e11ade51b7cff3fea384a25a0a8bb987f2b2507ce996a72b1fe871a"
+    },
+    "contact-07.npz": {
+      "bytes": 60468,
+      "sha256": "39f62715acab8298cc31642cd2df27ee3b39733f92984ddc2a714a3467e5ad0a"
+    },
+    "contact-08.npz": {
+      "bytes": 61463,
+      "sha256": "67a198721216b6654a6cedc44679fe212cea18d740a32e91f677bcc6d0b401dc"
+    },
+    "contact-09.npz": {
+      "bytes": 60470,
+      "sha256": "7476b41231a24e465130f316f32912efa4b5da29ad22326d4f21e2ff34b178a8"
+    },
+    "contact-10.npz": {
+      "bytes": 61348,
+      "sha256": "bdb06cbdab9bf5d6a7b5d78de4c24977e780ee709bda59e74b478c43da98ca02"
+    },
+    "contact-11.npz": {
+      "bytes": 60275,
+      "sha256": "84e6de8fc9a149fd9db024c5e3c2513d28a7c41f427b6a420fa9367f73ab3d23"
+    },
+    "contact-12.npz": {
+      "bytes": 61549,
+      "sha256": "be52e41769ecef75f7c6f07298094c860998c6a2fc3aead1477ef8dadc7246e8"
+    },
+    "contact-13.npz": {
+      "bytes": 61581,
+      "sha256": "d40df85f7ce888bde595fbbe49fb15f1f502120bf3c47d8da587aeda3baa5d57"
+    },
+    "contact-14.npz": {
+      "bytes": 61255,
+      "sha256": "7ab96a3a190f5d7fc62506cc105b280c5ff06c490a2b8857a0e7c4bc11bdfd84"
+    },
+    "contact-15.npz": {
+      "bytes": 60706,
+      "sha256": "9b0d1cbf041b6a680fbe4d8b13eebb1dd809fb5a8d58afaaab83d09d558b651e"
+    },
+    "contact-16.npz": {
+      "bytes": 62053,
+      "sha256": "7bf22d63377ba0fd21d4cb480d4eb5a281892473aa3789087632698f3fe937d7"
+    },
+    "contact-17.npz": {
+      "bytes": 60632,
+      "sha256": "bea99d8430da97339baab337962c5d4d8f6f82d8370eb346951fc90a93b2a976"
+    },
+    "contact-18.npz": {
+      "bytes": 61519,
+      "sha256": "a7e50926e7d4f18e8fcdadf32bbecee33109a2c32391294c6097d037352be5ab"
+    },
+    "contact-19.npz": {
+      "bytes": 60655,
+      "sha256": "809620298cb934bc9aa1463efde098245b452f03dc5f73359be2349deeee1fcd"
+    },
+    "contact-20.npz": {
+      "bytes": 60395,
+      "sha256": "ef0dc62ad313c967d13b3ea9926e999a924678c103d16affc72fdfdfe3fbe381"
+    },
+    "contact-21.npz": {
+      "bytes": 60640,
+      "sha256": "3081d85af90e1fd106dceeaacd00926d714bd0a6ee89679a311f2bf0e94ff9b5"
+    },
+    "contact-22.npz": {
+      "bytes": 61263,
+      "sha256": "96c8078b4af490ee6db934a2a16ba4599d9b0227b09f61f40609865c774c20e8"
+    },
+    "contact-23.npz": {
+      "bytes": 60550,
+      "sha256": "8e23101c8657cfea3b89f867063f7478f13f8afbd0d192334463add06efa4cee"
+    },
+    "contact-24.npz": {
+      "bytes": 60994,
+      "sha256": "95dcbd14e48e34afaf03fd56fc69548bfc7ac16394547ce40bd1006dbd12000d"
+    },
+    "contact-25.npz": {
+      "bytes": 60481,
+      "sha256": "f637630ff6498d41d41437e7d064ac2886f4c63e27f4209220739e1edf417b0f"
+    },
+    "contact-26.npz": {
+      "bytes": 60283,
+      "sha256": "f04eda02bc3b7e3aa56a2c82c6e610240b3450b8f43b47dcfcdaeb4ce3042d0a"
+    },
+    "contact-27.npz": {
+      "bytes": 61374,
+      "sha256": "f0d2d9ac8a4207b118889fd1c785742beeb12ed05c882099105ff9c4169ba7ad"
+    },
+    "contact-28.npz": {
+      "bytes": 60585,
+      "sha256": "47e847bb69cb4ecf7a64f9c21d4dfbf65282164884be29d3aa225d4185e6ab61"
+    },
+    "contact-29.npz": {
+      "bytes": 60626,
+      "sha256": "e1a615d474922ea09b35947bbfbfc6e1fbbf992c277310b484915f0e45ea83d2"
+    },
+    "contact-30.npz": {
+      "bytes": 61326,
+      "sha256": "c93eabee5e500e40e12933990b07cfd0bf3bfb27de5b6893e1271176f892089f"
+    },
+    "contact-31.npz": {
+      "bytes": 60543,
+      "sha256": "488de1cdf0cfb5564cff6d843cddd1928ee0989861ee68bbe57b9934d8d6867f"
+    }
+  }
+}
