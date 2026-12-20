@@ -1,0 +1,22 @@
+{
+  "archive": "SONAPSE-AXIOM-courier-windows.zip",
+  "bytes": 87231,
+  "executables": {
+    "bin/axiom-courier-arm64.exe": {
+      "bytes": 29184,
+      "sha256": "36e3e25e7d890a4f6cc1f46e2e94c7cbe0d65f0c3580549218e902ce0a04037c"
+    },
+    "bin/axiom-courier.exe": {
+      "bytes": 30720,
+      "sha256": "272864cc12c42ba733358dfd5125bb832f771904ea60246cf90581b10ce598a9"
+    }
+  },
+  "files": 19,
+  "manifest_sha256": "fc049525ef0f66c0f06db7b33f26a123aecbfe6cbf979c5533882e902b60e069",
+  "model_asset_bytes": {
+    "AXIOM-COURIER-0123": 4976,
+    "AXIOM-COURIER-6789": 4976
+  },
+  "sha256": "dfc3c11bfc87b6d7700da9066b5a9bf938f11b2b3d0ecb99e8dc4768789fd793",
+  "uncompressed_bytes": 185611
+}
