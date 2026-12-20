@@ -1,0 +1,509 @@
+{
+  "failures": [],
+  "finished_utc": "2026-12-20T05:01:30.090676+00:00",
+  "index_sha256": "d85d6d52f57b3d8b8368c1fd942b298c4591fc2bc7d11c8827184ef4252a1394",
+  "jobs": [
+    {
+      "argv": [
+        "scripts.check_receipts",
+        "reports/pilot",
+        "reports/full",
+        "reports/workbench-90013b34b6",
+        "reports/workbench-c24781f4b4",
+        "--retrain"
+      ],
+      "exit_code": 0,
+      "log_sha256": "a8500e29a6509ceea50602157585bd98395d6d732bb4a5c8d48f734e9203b9c6",
+      "name": "legacy",
+      "seconds": 239.94436239999777
+    },
+    {
+      "argv": [
+        "scripts.package_lab",
+        "--check",
+        "--execute",
+        "both"
+      ],
+      "exit_code": 0,
+      "log_sha256": "be2d7b9d09411fd2ff0c443614a8535c51deb4ad9531af2a5ee5fde3811e0ed3",
+      "name": "package_lab",
+      "seconds": 4.26492419999704
+    },
+    {
+      "argv": [
+        "scripts.package_courier",
+        "--check",
+        "--execute",
+        "both"
+      ],
+      "exit_code": 0,
+      "log_sha256": "4153dc45726fff0dd6f183f8b4bdb9b2ce060336a3a2de54bb07f30750cc9dc1",
+      "name": "package_courier",
+      "seconds": 2.6636447999990196
+    },
+    {
+      "argv": [
+        "scripts.package_faces",
+        "--check",
+        "--execute",
+        "both"
+      ],
+      "exit_code": 0,
+      "log_sha256": "6fdde1a77c46cd2277b5c492011c7ba003f0307c299c27041cfd04127cb627b8",
+      "name": "package_faces",
+      "seconds": 3.338084999995772
+    },
+    {
+      "argv": [
+        "scripts.check_outcomes",
+        "reports/outcomes-v1",
+        "--retrain"
+      ],
+      "exit_code": 0,
+      "log_sha256": "6b350f9092f971f69c0054dc1ea144137a53323e8136b19ae321bc40aa515545",
+      "name": "outcomes",
+      "seconds": 72.15875290000258
+    },
+    {
+      "argv": [
+        "scripts.check_research",
+        "--proof-only"
+      ],
+      "exit_code": 0,
+      "log_sha256": "f3e56b60851ae4138b46847c0e17806bcdcb2a4cc664c79f599875e95dccfc24",
+      "name": "proof",
+      "seconds": 24.535894200002076
+    },
+    {
+      "argv": [
+        "experiments.remap",
+        "--output",
+        "reports/remap-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e02e5b1accdfc14df3a77be9735925559d8dfb02031b29244af2cbdd7370bb1d",
+      "name": "remap",
+      "seconds": 21.295677000001888
+    },
+    {
+      "argv": [
+        "experiments.transfer",
+        "--output",
+        "reports/transfer-v1a",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b76a586e6bda85ceb1fa76854c97a250d66cdc4137094fd2da1fabd92cd35fe6",
+      "name": "transfer",
+      "seconds": 108.65651639999851
+    },
+    {
+      "argv": [
+        "experiments.width",
+        "--output",
+        "reports/width-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "640e49dbc0680c14918fb27dfae0e903988f7d9d566879f1ed41c44b2c07285d",
+      "name": "width",
+      "seconds": 10.102547000002232
+    },
+    {
+      "argv": [
+        "experiments.bit_budget",
+        "--output",
+        "reports/bit-budget-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "37185ead2ddbb76b91159e73f0f3861188829da1213881b2e615df782a4da197",
+      "name": "bit_budget",
+      "seconds": 76.40555939999467
+    },
+    {
+      "argv": [
+        "experiments.predictive",
+        "--output",
+        "reports/predictive-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "3f8a67d4301b56956470d01cbab2858bece6a40081148c6f835f67f7516d0854",
+      "name": "predictive",
+      "seconds": 50.283334400002786
+    },
+    {
+      "argv": [
+        "experiments.sensors",
+        "--output",
+        "reports/context-bank-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "0c27bfdcdf88df381feaff8151b217183c8d42a5cf46d00c0af44d7ca9782392",
+      "name": "sensors",
+      "seconds": 24.682811999999103
+    },
+    {
+      "argv": [
+        "experiments.streams",
+        "--output",
+        "reports/streams-v1.json",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "24d9220c5b6449e2e155329ed38d64b7a490c8e4b6b2ea97e200e67df2b75af7",
+      "name": "streams",
+      "seconds": 20.041590299995732
+    },
+    {
+      "argv": [
+        "experiments.switching",
+        "--output",
+        "reports/switching-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "624603e5b5c66a26fc4a236ffa1046c448adf3ea6033a71d2d3f3392d8dd2255",
+      "name": "switching",
+      "seconds": 131.14592640000046
+    },
+    {
+      "argv": [
+        "experiments.external",
+        "--output",
+        "reports/external-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "68a9c2f93be88fdc8c64716c15f59ef809a442ed9373d94d7e2b705b241d53df",
+      "name": "external",
+      "seconds": 44.91906889999518
+    },
+    {
+      "argv": [
+        "experiments.rate",
+        "--output",
+        "reports/rate-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "6ce74e87ace53b341bc611f958454dc555b1ea9a79516d2e801c1e4dc8f2fc74",
+      "name": "rate",
+      "seconds": 3.460644200000388
+    },
+    {
+      "argv": [
+        "experiments.channels",
+        "--output",
+        "reports/channels-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "a78d70f514647d5464dd621f1df9d68b2479f3fd2a4eded21411df3dbf4a49c3",
+      "name": "channels",
+      "seconds": 39.1715566999992
+    },
+    {
+      "argv": [
+        "experiments.annotation",
+        "--output",
+        "reports/annotation-v1",
+        "--check",
+        "--export-root",
+        "exports"
+      ],
+      "exit_code": 0,
+      "log_sha256": "0cb1cecdf452c2cb9a0d0fdeb003e4632ba3dd12a5058af9ac0732c52619bf8a",
+      "name": "annotation",
+      "seconds": 10.592956200001936
+    },
+    {
+      "argv": [
+        "experiments.speech",
+        "--output",
+        "reports/speech-v1",
+        "--check",
+        "--export-root",
+        "exports",
+        "--retrain"
+      ],
+      "exit_code": 0,
+      "log_sha256": "6b526fb8f92f3d7fd2dcc0a71d5fc2d3984aed125a9f35a7191051706c456592",
+      "name": "speech",
+      "seconds": 117.01860440000019
+    },
+    {
+      "argv": [
+        "experiments.binding",
+        "--output",
+        "reports/binding-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "fcc10a065c4e15d5f7f8d7dd5cdb65b6f2feb4a6818444eb16654f4dd4477a69",
+      "name": "binding",
+      "seconds": 110.5411624000044
+    },
+    {
+      "argv": [
+        "experiments.alignment",
+        "--output",
+        "reports/alignment-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "776a6d1b36ab4deeab327649eea528f05b0dcffda3071d19436f5fa02a2d9d10",
+      "name": "alignment",
+      "seconds": 34.62692330000573
+    },
+    {
+      "argv": [
+        "experiments.acquisition",
+        "--output",
+        "reports/acquisition-v1a",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "bdea9cc3920479f15d38858efe26a0371fee8ef1937e5511d4d6a8f0f8076aec",
+      "name": "acquisition",
+      "seconds": 45.73707999999897
+    },
+    {
+      "argv": [
+        "experiments.joint",
+        "--output",
+        "reports/joint-v1a",
+        "--check",
+        "--export-root",
+        "exports"
+      ],
+      "exit_code": 0,
+      "log_sha256": "8de468c014553492e735f945689f53f45fde7ad3589d2451a83a79f8b71613f8",
+      "name": "joint",
+      "seconds": 54.3782898999998
+    },
+    {
+      "argv": [
+        "experiments.deferred",
+        "--output",
+        "reports/deferred-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "a8ea6e16a599ee1950cee46e3e04320b54d235d05e4b4f69d15a144076405b99",
+      "name": "deferred",
+      "seconds": 435.381612600002
+    },
+    {
+      "argv": [
+        "scripts.check_wiring",
+        "--output",
+        "reports/wiring-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "a6c3818789e08372c827e9a137b8521fddaada197e4f672dc704e8ffb0ee24ee",
+      "name": "wiring",
+      "seconds": 26.568841899999825
+    },
+    {
+      "argv": [
+        "experiments.courier",
+        "--output",
+        "reports/courier-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "613b2723ea0ebe57efcd853a04c4776c40f6d2a17719c9e7c7f4f4bb16812145",
+      "name": "courier",
+      "seconds": 82.32250519999798
+    },
+    {
+      "argv": [
+        "experiments.posterior",
+        "--output",
+        "reports/posterior-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "fb7c736795ae37fb6c719d5749eb50f9b67b541e658af3f04276bf4c92642d21",
+      "name": "posterior",
+      "seconds": 151.75770860000193
+    },
+    {
+      "argv": [
+        "experiments.faces",
+        "--output",
+        "reports/faces-v1a",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "8205a3e49557b4a82f2bb6671ae9ef09a1b427e4e9ff15551ef8684e81110b18",
+      "name": "faces",
+      "seconds": 459.0368429000009
+    },
+    {
+      "argv": [
+        "experiments.ties",
+        "--output",
+        "reports/ties-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "a8bb80e4089c6c768a12552e0d45bad4b8a050744991a82609560b4d5879364a",
+      "name": "ties",
+      "seconds": 442.68906880000577
+    },
+    {
+      "argv": [
+        "experiments.fixed_faces",
+        "--output",
+        "reports/fixed-faces-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b801787caa5b3efe02b675c9fc66bfc3996354e3e9a0476a394d646b5e154c02",
+      "name": "fixed_faces",
+      "seconds": 77.83524920000491
+    },
+    {
+      "argv": [
+        "experiments.observability",
+        "--output",
+        "reports/observability-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "12e6544210d3815206e3c5aa8c4a3012742094183d037ec9de6ec80e0714cc46",
+      "name": "observability",
+      "seconds": 48.06118340000103
+    },
+    {
+      "argv": [
+        "scripts.check_release"
+      ],
+      "exit_code": 0,
+      "log_sha256": "5e3f56356b4ef3208f9d593dff948b9e3b8be82e762bf9ff3e4e5635618e548b",
+      "name": "nano",
+      "seconds": 2.0214377000011154
+    },
+    {
+      "argv": [
+        "scripts.check_research",
+        "--glyph-only"
+      ],
+      "exit_code": 0,
+      "log_sha256": "dd6130530acd2b54a8a54c2e2778ba60c5e0c31264ce84850e4785fab4b6677b",
+      "name": "glyph",
+      "seconds": 4.075368999998318
+    },
+    {
+      "argv": [
+        "experiments.certification",
+        "--output",
+        "reports/certification-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "ea02cf0d316688421b00f5486fb2665265fa40a19d0e6e44b8a1596200437a4f",
+      "name": "certification",
+      "seconds": 44.27199649999966
+    },
+    {
+      "argv": [
+        "experiments.parallel",
+        "--output",
+        "reports/parallel-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "9f07e067f473680a8e62e6db99c113c936f0d31c4550f794a995dd10b3782a1d",
+      "name": "parallel",
+      "seconds": 11.01853509999637
+    },
+    {
+      "argv": [
+        "experiments.skip",
+        "--output",
+        "reports/skip-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "c57afcc25be9cad7499e75a8805e1c4dde0d196269e99258395a2f3a5155b5d8",
+      "name": "skip",
+      "seconds": 15.420819999999367
+    },
+    {
+      "argv": [
+        "experiments.lab_native",
+        "--output",
+        "reports/lab-native-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "6df665d1cb591739903e905bac52393faa08e22cbe4b5390fa30e077633baf63",
+      "name": "lab_native",
+      "seconds": 15.379556199994113
+    },
+    {
+      "argv": [
+        "experiments.sensors_native",
+        "--output",
+        "reports/sensors-native-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "03113424b9114fe3ed42e3128b1474b197e22acdc13563e1a0eaf47991cc0cc7",
+      "name": "sensors_native",
+      "seconds": 51.86603910000122
+    },
+    {
+      "argv": [
+        "experiments.joint_native",
+        "--output",
+        "reports/joint-native-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "a6b5637cce1104686bae7bf7fe82cb854c083ac8369ec9c2bb0c2d915bc489ac",
+      "name": "joint_native",
+      "seconds": 40.489691499999026
+    },
+    {
+      "argv": [
+        "experiments.courier_native",
+        "--output",
+        "reports/courier-native-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "1e6044e38f63b0c57b6fdb71f1356b3d616aac2df8282dd33c1f75302a528bf4",
+      "name": "courier_native",
+      "seconds": 21.991921799999545
+    },
+    {
+      "argv": [
+        "experiments.fixed_native",
+        "--output",
+        "reports/fixed-native-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "0f1f2f3a9866365cb7b9464540b09db4fa9a8fc17c6b150e088c7db9920f9f02",
+      "name": "fixed_native",
+      "seconds": 108.15828760000295
+    }
+  ],
+  "platform": "Windows-11-10.0.28120-SP0",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "source_revision": "701f1cfcc35a4864257c597676d8213c5edcc959",
+  "threads": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "total_seconds": 3288.324381600003
+}

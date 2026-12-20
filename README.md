@@ -52,6 +52,8 @@ Run from the checkout. All pages work without network access or paid services.
 
 Run `python -m docs.verification.suite` for the eight offline checks, or `python -m docs.verification.suite --full --retrain` for the portable campaigns and CPU retraining. [Reproduction guide](REPRODUCTION_GUIDE.md) · [Verification records](docs/verification/README.md)
 
+On Windows 11 ARM64 with x64 compatibility, all [41 core checks](docs/verification/core-replay.json) passed from a clean archive, including retraining and native replay. A separate pass on the same machine completed the [five supplemental checks](docs/verification/supplement-checks.json).
+
 The original index reports one missing Git snapshot. The last check resolves it against the [recovered source archive](docs/verification/historical-sources.zip). It checks all 589 source references, including earlier versions retained separately from the live code.
 
 ```powershell

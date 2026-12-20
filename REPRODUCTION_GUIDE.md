@@ -25,6 +25,8 @@ Use `python -m docs.verification.suite --full --native --retrain --list` to revi
 
 ### Core suite and frozen measurements
 
+The [two recorded passes](docs/verification/README.md#relating-the-runs-to-the-release) cover all 46 checks on one machine. They preserve the individual commands, return codes, output digests and timings. The core pass took about 55 minutes. Repeating it verifies the same data and protocols. It does not add independent training seeds or test subjects.
+
 Keep the full directory tree, including `reports`, `datasets` and `exports`. An installed wheel by itself lacks those resources. The replay uses no network. The tested environment used Python 3.12.10 x64 on Windows 11 ARM64, NumPy 2.4.3, PyTorch 2.11.0 CPU, pytest 8.4.2 and Playwright 1.65.2. BLAS, OpenMP and MKL thread counts are set to one inside the replay. Exact rounding and byte-identical retraining on different stacks remain open.
 
 ```powershell
