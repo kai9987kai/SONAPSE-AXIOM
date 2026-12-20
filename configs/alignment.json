@@ -1,0 +1,8 @@
+{
+  "protocol":"axiom-alignment-v1",
+  "seed":1000993,
+  "cases":2048,
+  "layout":[0,1,2,3,0,1,2,3],
+  "regimes":["aligned","rotation","permutation","unrelated"],
+  "prior":[0.25,0.25,0.25,0.25]
+}
