@@ -1,0 +1,1 @@
+{"coefficients":"INT8 with four FP32 column scales","digits":[6,7,8,9],"format":"AXK1","input":"8 successive integer (x,y) in 0..100, y increases upwards","kernel":"exp(-sum((x-support)^2)/20000)","output":"argmax of four scores, first index breaks ties, add first digit","source":"PenDigits, Alpaydin & Alimoglu (1996), doi:10.24432/C5MG6K, CC BY 4.0, selected rows","support":95}
