@@ -1,0 +1,1063 @@
+{
+  "archive_sha256": "63c7ba2cc6b299cc842c4cdb5711c606cbef61820b9980e1b7b0326b71fbfaa0",
+  "binding_sha256": "7fa288629865064e514f77ccb55bbbc3d2117a530eb907fadec1e1284c3c2ae9",
+  "cases": {
+    "adaptive_and_exact_mismatches": 0,
+    "bits": {
+      "16": 2438,
+      "4": 713695,
+      "8": 21147
+    },
+    "differences_vs_integer_reference": {
+      "coarse4": 405,
+      "coarse8": 114,
+      "float": 3,
+      "hard": 733
+    },
+    "full_input_weight_bytes": 32,
+    "maximum_worlds": 189,
+    "maximum_worlds_exact": 175,
+    "mean_logical_prefix_bytes": 8.308821614583334,
+    "mean_worlds": 1.269540744357639,
+    "mean_worlds_exact": 1.1851725260416666,
+    "n": 737280,
+    "radii": [
+      729835,
+      6497,
+      921,
+      27,
+      0
+    ]
+  },
+  "fields": [
+    "answer",
+    "bits",
+    "radius",
+    "visited",
+    "exact_visited",
+    "float",
+    "hard",
+    "coarse4",
+    "coarse8"
+  ],
+  "groups": {
+    "0123-adjacent": {
+      "fused": {
+        "adaptive_and_exact_mismatches": 0,
+        "bits": {
+          "16": 86,
+          "4": 40091,
+          "8": 783
+        },
+        "differences_vs_integer_reference": {
+          "coarse4": 20,
+          "coarse8": 13,
+          "float": 0,
+          "hard": 25
+        },
+        "full_input_weight_bytes": 32,
+        "maximum_worlds": 81,
+        "maximum_worlds_exact": 67,
+        "mean_logical_prefix_bytes": 8.2033203125,
+        "mean_worlds": 1.1216064453125,
+        "mean_worlds_by_seed": {
+          "ci95": [
+            1.081804435133115,
+            1.161408455491885
+          ],
+          "mean": 1.1216064453125,
+          "n": 20,
+          "sd": 0.08504441459079644
+        },
+        "mean_worlds_exact": 1.055810546875,
+        "n": 40960,
+        "radii": [
+          40733,
+          222,
+          5,
+          0,
+          0
+        ],
+        "seed_accuracy": {
+          "ci95": [
+            0.9952305922291911,
+            0.9967615952708089
+          ],
+          "mean": 0.99599609375,
+          "n": 20,
+          "sd": 0.001635636703074647
+        }
+      },
+      "visual": {
+        "adaptive_and_exact_mismatches": 0,
+        "bits": {
+          "16": 114,
+          "4": 39538,
+          "8": 1308
+        },
+        "differences_vs_integer_reference": {
+          "coarse4": 19,
+          "coarse8": 4,
+          "float": 0,
+          "hard": 44
+        },
+        "full_input_weight_bytes": 32,
+        "maximum_worlds": 189,
+        "maximum_worlds_exact": 175,
+        "mean_logical_prefix_bytes": 8.322265625,
+        "mean_worlds": 1.31611328125,
+        "mean_worlds_by_seed": {
+          "ci95": [
+            1.2448366759721325,
+            1.3873898865278675
+          ],
+          "mean": 1.31611328125,
+          "n": 20,
+          "sd": 0.15229575447460916
+        },
+        "mean_worlds_exact": 1.23994140625,
+        "n": 40960,
+        "radii": [
+          40438,
+          456,
+          64,
+          2,
+          0
+        ],
+        "seed_accuracy": {
+          "ci95": [
+            0.9456825312483834,
+            0.9544151250016166
+          ],
+          "mean": 0.950048828125,
+          "n": 20,
+          "sd": 0.00932940723666796
+        }
+      },
+      "voice": {
+        "adaptive_and_exact_mismatches": 0,
+        "bits": {
+          "16": 127,
+          "4": 39512,
+          "8": 1321
+        },
+        "differences_vs_integer_reference": {
+          "coarse4": 22,
+          "coarse8": 3,
+          "float": 0,
+          "hard": 40
+        },
+        "full_input_weight_bytes": 32,
+        "maximum_worlds": 81,
+        "maximum_worlds_exact": 67,
+        "mean_logical_prefix_bytes": 8.332421875,
+        "mean_worlds": 1.3135498046875,
+        "mean_worlds_by_seed": {
+          "ci95": [
+            1.2221827808477979,
+            1.4049168285272022
+          ],
+          "mean": 1.3135498046875,
+          "n": 20,
+          "sd": 0.19522267896346907
+        },
+        "mean_worlds_exact": 1.23525390625,
+        "n": 40960,
+        "radii": [
+          40418,
+          482,
+          60,
+          0,
+          0
+        ],
+        "seed_accuracy": {
+          "ci95": [
+            0.9600648444394256,
+            0.9663023430605743
+          ],
+          "mean": 0.96318359375,
+          "n": 20,
+          "sd": 0.006663789295511933
+        }
+      }
+    },
+    "0123-crossed": {
+      "fused": {
+        "adaptive_and_exact_mismatches": 0,
+        "bits": {
+          "16": 116,
+          "4": 40198,
+          "8": 646
+        },
+        "differences_vs_integer_reference": {
+          "coarse4": 35,
+          "coarse8": 11,
+          "float": 0,
+          "hard": 33
+        },
+        "full_input_weight_bytes": 32,
+        "maximum_worlds": 81,
+        "maximum_worlds_exact": 67,
+        "mean_logical_prefix_bytes": 8.194140625,
+        "mean_worlds": 1.104345703125,
+        "mean_worlds_by_seed": {
+          "ci95": [
+            1.068537612195974,
+            1.1401537940540258
+          ],
+          "mean": 1.104345703125,
+          "n": 20,
+          "sd": 0.0765106615708141
+        },
+        "mean_worlds_exact": 1.0369140625,
+        "n": 40960,
+        "radii": [
+          40802,
+          156,
+          2,
+          0,
+          0
+        ],
+        "seed_accuracy": {
+          "ci95": [
+            0.9929941705310033,
+            0.9953847357189967
+          ],
+          "mean": 0.994189453125,
+          "n": 20,
+          "sd": 0.0025539440852078202
+        }
+      },
+      "visual": {
+        "adaptive_and_exact_mismatches": 0,
+        "bits": {
+          "16": 78,
+          "4": 39698,
+          "8": 1184
+        },
+        "differences_vs_integer_reference": {
+          "coarse4": 19,
+          "coarse8": 1,
+          "float": 0,
+          "hard": 44
+        },
+        "full_input_weight_bytes": 32,
+        "maximum_worlds": 189,
+        "maximum_worlds_exact": 175,
+        "mean_logical_prefix_bytes": 8.276953125,
+        "mean_worlds": 1.232080078125,
+        "mean_worlds_by_seed": {
+          "ci95": [
+            1.1824287565302698,
+            1.2817313997197304
+          ],
+          "mean": 1.232080078125,
+          "n": 20,
+          "sd": 0.10608930452638868
+        },
+        "mean_worlds_exact": 1.170654296875,
+        "n": 40960,
+        "radii": [
+          40515,
+          412,
+          32,
+          1,
+          0
+        ],
+        "seed_accuracy": {
+          "ci95": [
+            0.9528187408740209,
+            0.9590464935009791
+          ],
+          "mean": 0.9559326171875,
+          "n": 20,
+          "sd": 0.006653377228799859
+        }
+      },
+      "voice": {
+        "adaptive_and_exact_mismatches": 0,
+        "bits": {
+          "16": 123,
+          "4": 39596,
+          "8": 1241
+        },
+        "differences_vs_integer_reference": {
+          "coarse4": 24,
+          "coarse8": 3,
+          "float": 0,
+          "hard": 51
+        },
+        "full_input_weight_bytes": 32,
+        "maximum_worlds": 189,
+        "maximum_worlds_exact": 175,
+        "mean_logical_prefix_bytes": 8.314453125,
+        "mean_worlds": 1.3105224609375,
+        "mean_worlds_by_seed": {
+          "ci95": [
+            1.2248455524694033,
+            1.3961993694055965
+          ],
+          "mean": 1.3105224609375,
+          "n": 20,
+          "sd": 0.18306468672761658
+        },
+        "mean_worlds_exact": 1.23525390625,
+        "n": 40960,
+        "radii": [
+          40480,
+          414,
+          62,
+          4,
+          0
+        ],
+        "seed_accuracy": {
+          "ci95": [
+            0.950421189123049,
+            0.9591491233769511
+          ],
+          "mean": 0.95478515625,
+          "n": 20,
+          "sd": 0.009324429292198294
+        }
+      }
+    },
+    "0123-nested": {
+      "fused": {
+        "adaptive_and_exact_mismatches": 0,
+        "bits": {
+          "16": 147,
+          "4": 40113,
+          "8": 700
+        },
+        "differences_vs_integer_reference": {
+          "coarse4": 24,
+          "coarse8": 9,
+          "float": 0,
+          "hard": 41
+        },
+        "full_input_weight_bytes": 32,
+        "maximum_worlds": 81,
+        "maximum_worlds_exact": 67,
+        "mean_logical_prefix_bytes": 8.2228515625,
+        "mean_worlds": 1.1697265625,
+        "mean_worlds_by_seed": {
+          "ci95": [
+            1.111303587102356,
+            1.228149537897644
+          ],
+          "mean": 1.1697265625,
+          "n": 20,
+          "sd": 0.12483157807739376
+        },
+        "mean_worlds_exact": 1.091259765625,
+        "n": 40960,
+        "radii": [
+          40723,
+          212,
+          25,
+          0,
+          0
+        ],
+        "seed_accuracy": {
+          "ci95": [
+            0.9940675461269607,
+            0.9966551101230393
+          ],
+          "mean": 0.995361328125,
+          "n": 20,
+          "sd": 0.002764406424084292
+        }
+      },
+      "visual": {
+        "adaptive_and_exact_mismatches": 0,
+        "bits": {
+          "16": 122,
+          "4": 39705,
+          "8": 1133
+        },
+        "differences_vs_integer_reference": {
+          "coarse4": 35,
+          "coarse8": 3,
+          "float": 0,
+          "hard": 53
+        },
+        "full_input_weight_bytes": 32,
+        "maximum_worlds": 189,
+        "maximum_worlds_exact": 175,
+        "mean_logical_prefix_bytes": 8.2927734375,
+        "mean_worlds": 1.3230712890625,
+        "mean_worlds_by_seed": {
+          "ci95": [
+            1.2479209849879778,
+            1.3982215931370223
+          ],
+          "mean": 1.3230712890625,
+          "n": 20,
+          "sd": 0.160572634083901
+        },
+        "mean_worlds_exact": 1.24931640625,
+        "n": 40960,
+        "radii": [
+          40472,
+          412,
+          72,
+          4,
+          0
+        ],
+        "seed_accuracy": {
+          "ci95": [
+            0.9515248187812527,
+            0.9578501812187473
+          ],
+          "mean": 0.9546875,
+          "n": 20,
+          "sd": 0.0067576580070566735
+        }
+      },
+      "voice": {
+        "adaptive_and_exact_mismatches": 0,
+        "bits": {
+          "16": 129,
+          "4": 39613,
+          "8": 1218
+        },
+        "differences_vs_integer_reference": {
+          "coarse4": 24,
+          "coarse8": 1,
+          "float": 0,
+          "hard": 38
+        },
+        "full_input_weight_bytes": 32,
+        "maximum_worlds": 189,
+        "maximum_worlds_exact": 175,
+        "mean_logical_prefix_bytes": 8.3134765625,
+        "mean_worlds": 1.286669921875,
+        "mean_worlds_by_seed": {
+          "ci95": [
+            1.194128422170285,
+            1.3792114215797149
+          ],
+          "mean": 1.286669921875,
+          "n": 20,
+          "sd": 0.19773216559343756
+        },
+        "mean_worlds_exact": 1.211962890625,
+        "n": 40960,
+        "radii": [
+          40481,
+          426,
+          52,
+          1,
+          0
+        ],
+        "seed_accuracy": {
+          "ci95": [
+            0.954745249032294,
+            0.9612215478427061
+          ],
+          "mean": 0.9579833984375,
+          "n": 20,
+          "sd": 0.006918909856113651
+        }
+      }
+    },
+    "6789-adjacent": {
+      "fused": {
+        "adaptive_and_exact_mismatches": 0,
+        "bits": {
+          "16": 137,
+          "4": 40112,
+          "8": 711
+        },
+        "differences_vs_integer_reference": {
+          "coarse4": 20,
+          "coarse8": 13,
+          "float": 1,
+          "hard": 30
+        },
+        "full_input_weight_bytes": 32,
+        "maximum_worlds": 81,
+        "maximum_worlds_exact": 67,
+        "mean_logical_prefix_bytes": 8.219140625,
+        "mean_worlds": 1.1544189453125,
+        "mean_worlds_by_seed": {
+          "ci95": [
+            1.0656152199969853,
+            1.2432226706280147
+          ],
+          "mean": 1.1544189453125,
+          "n": 20,
+          "sd": 0.18974571381953576
+        },
+        "mean_worlds_exact": 1.08583984375,
+        "n": 40960,
+        "radii": [
+          40778,
+          154,
+          28,
+          0,
+          0
+        ],
+        "seed_accuracy": {
+          "ci95": [
+            0.9944413941141662,
+            0.9969648558858338
+          ],
+          "mean": 0.995703125,
+          "n": 20,
+          "sd": 0.002695923247927712
+        }
+      },
+      "visual": {
+        "adaptive_and_exact_mismatches": 0,
+        "bits": {
+          "16": 192,
+          "4": 38594,
+          "8": 2174
+        },
+        "differences_vs_integer_reference": {
+          "coarse4": 19,
+          "coarse8": 1,
+          "float": 0,
+          "hard": 61
+        },
+        "full_input_weight_bytes": 32,
+        "maximum_worlds": 189,
+        "maximum_worlds_exact": 175,
+        "mean_logical_prefix_bytes": 8.537109375,
+        "mean_worlds": 1.479052734375,
+        "mean_worlds_by_seed": {
+          "ci95": [
+            1.3652220607116718,
+            1.592883408038328
+          ],
+          "mean": 1.479052734375,
+          "n": 20,
+          "sd": 0.2432204544580443
+        },
+        "mean_worlds_exact": 1.3474609375,
+        "n": 40960,
+        "radii": [
+          40198,
+          672,
+          83,
+          7,
+          0
+        ],
+        "seed_accuracy": {
+          "ci95": [
+            0.903046058421664,
+            0.911455894703336
+          ],
+          "mean": 0.9072509765625,
+          "n": 20,
+          "sd": 0.008984591483643996
+        }
+      },
+      "voice": {
+        "adaptive_and_exact_mismatches": 0,
+        "bits": {
+          "16": 111,
+          "4": 39777,
+          "8": 1072
+        },
+        "differences_vs_integer_reference": {
+          "coarse4": 13,
+          "coarse8": 6,
+          "float": 0,
+          "hard": 32
+        },
+        "full_input_weight_bytes": 32,
+        "maximum_worlds": 189,
+        "maximum_worlds_exact": 175,
+        "mean_logical_prefix_bytes": 8.2744140625,
+        "mean_worlds": 1.23857421875,
+        "mean_worlds_by_seed": {
+          "ci95": [
+            1.1746860440101776,
+            1.3024623934898223
+          ],
+          "mean": 1.23857421875,
+          "n": 20,
+          "sd": 0.13650899528780144
+        },
+        "mean_worlds_exact": 1.164208984375,
+        "n": 40960,
+        "radii": [
+          40612,
+          295,
+          52,
+          1,
+          0
+        ],
+        "seed_accuracy": {
+          "ci95": [
+            0.952149424060863,
+            0.963817372814137
+          ],
+          "mean": 0.9579833984375,
+          "n": 20,
+          "sd": 0.01246537381812366
+        }
+      }
+    },
+    "6789-crossed": {
+      "fused": {
+        "adaptive_and_exact_mismatches": 0,
+        "bits": {
+          "16": 152,
+          "4": 40050,
+          "8": 758
+        },
+        "differences_vs_integer_reference": {
+          "coarse4": 23,
+          "coarse8": 15,
+          "float": 2,
+          "hard": 33
+        },
+        "full_input_weight_bytes": 32,
+        "maximum_worlds": 189,
+        "maximum_worlds_exact": 175,
+        "mean_logical_prefix_bytes": 8.237109375,
+        "mean_worlds": 1.195703125,
+        "mean_worlds_by_seed": {
+          "ci95": [
+            1.0964268574826601,
+            1.29497939251734
+          ],
+          "mean": 1.195703125,
+          "n": 20,
+          "sd": 0.212122252512371
+        },
+        "mean_worlds_exact": 1.108544921875,
+        "n": 40960,
+        "radii": [
+          40690,
+          237,
+          32,
+          1,
+          0
+        ],
+        "seed_accuracy": {
+          "ci95": [
+            0.9931062224947743,
+            0.9955168243802256
+          ],
+          "mean": 0.9943115234375,
+          "n": 20,
+          "sd": 0.0025753501548755296
+        }
+      },
+      "visual": {
+        "adaptive_and_exact_mismatches": 0,
+        "bits": {
+          "16": 221,
+          "4": 38817,
+          "8": 1922
+        },
+        "differences_vs_integer_reference": {
+          "coarse4": 34,
+          "coarse8": 3,
+          "float": 0,
+          "hard": 62
+        },
+        "full_input_weight_bytes": 32,
+        "maximum_worlds": 189,
+        "maximum_worlds_exact": 175,
+        "mean_logical_prefix_bytes": 8.5048828125,
+        "mean_worlds": 1.48134765625,
+        "mean_worlds_by_seed": {
+          "ci95": [
+            1.3699082726350598,
+            1.5927870398649404
+          ],
+          "mean": 1.48134765625,
+          "n": 20,
+          "sd": 0.23811101748826832
+        },
+        "mean_worlds_exact": 1.34423828125,
+        "n": 40960,
+        "radii": [
+          40293,
+          547,
+          118,
+          2,
+          0
+        ],
+        "seed_accuracy": {
+          "ci95": [
+            0.9047558405839585,
+            0.9143847844160414
+          ],
+          "mean": 0.9095703125,
+          "n": 20,
+          "sd": 0.01028701675664728
+        }
+      },
+      "voice": {
+        "adaptive_and_exact_mismatches": 0,
+        "bits": {
+          "16": 111,
+          "4": 39750,
+          "8": 1099
+        },
+        "differences_vs_integer_reference": {
+          "coarse4": 20,
+          "coarse8": 2,
+          "float": 0,
+          "hard": 35
+        },
+        "full_input_weight_bytes": 32,
+        "maximum_worlds": 189,
+        "maximum_worlds_exact": 175,
+        "mean_logical_prefix_bytes": 8.2796875,
+        "mean_worlds": 1.2405517578125,
+        "mean_worlds_by_seed": {
+          "ci95": [
+            1.179837697077098,
+            1.301265818547902
+          ],
+          "mean": 1.2405517578125,
+          "n": 20,
+          "sd": 0.12972690900286807
+        },
+        "mean_worlds_exact": 1.1658203125,
+        "n": 40960,
+        "radii": [
+          40621,
+          285,
+          52,
+          2,
+          0
+        ],
+        "seed_accuracy": {
+          "ci95": [
+            0.9525367524349965,
+            0.9645042631900035
+          ],
+          "mean": 0.9585205078125,
+          "n": 20,
+          "sd": 0.012785408848467808
+        }
+      }
+    },
+    "6789-nested": {
+      "fused": {
+        "adaptive_and_exact_mismatches": 0,
+        "bits": {
+          "16": 138,
+          "4": 40186,
+          "8": 636
+        },
+        "differences_vs_integer_reference": {
+          "coarse4": 20,
+          "coarse8": 22,
+          "float": 0,
+          "hard": 18
+        },
+        "full_input_weight_bytes": 32,
+        "maximum_worlds": 81,
+        "maximum_worlds_exact": 67,
+        "mean_logical_prefix_bytes": 8.205078125,
+        "mean_worlds": 1.136962890625,
+        "mean_worlds_by_seed": {
+          "ci95": [
+            1.0608593210763377,
+            1.2130664601736623
+          ],
+          "mean": 1.136962890625,
+          "n": 20,
+          "sd": 0.16260946347599614
+        },
+        "mean_worlds_exact": 1.061083984375,
+        "n": 40960,
+        "radii": [
+          40765,
+          182,
+          13,
+          0,
+          0
+        ],
+        "seed_accuracy": {
+          "ci95": [
+            0.9941419946530671,
+            0.9960923803469329
+          ],
+          "mean": 0.9951171875,
+          "n": 20,
+          "sd": 0.0020836813117418264
+        }
+      },
+      "visual": {
+        "adaptive_and_exact_mismatches": 0,
+        "bits": {
+          "16": 218,
+          "4": 38639,
+          "8": 2103
+        },
+        "differences_vs_integer_reference": {
+          "coarse4": 22,
+          "coarse8": 2,
+          "float": 0,
+          "hard": 69
+        },
+        "full_input_weight_bytes": 32,
+        "maximum_worlds": 189,
+        "maximum_worlds_exact": 175,
+        "mean_logical_prefix_bytes": 8.5384765625,
+        "mean_worlds": 1.4963134765625,
+        "mean_worlds_by_seed": {
+          "ci95": [
+            1.3674325331734698,
+            1.62519441995153
+          ],
+          "mean": 1.4963134765625,
+          "n": 20,
+          "sd": 0.2753781613800637
+        },
+        "mean_worlds_exact": 1.354638671875,
+        "n": 40960,
+        "radii": [
+          40231,
+          614,
+          113,
+          2,
+          0
+        ],
+        "seed_accuracy": {
+          "ci95": [
+            0.9075959798803761,
+            0.9168669107446239
+          ],
+          "mean": 0.9122314453125,
+          "n": 20,
+          "sd": 0.009904536033585399
+        }
+      },
+      "voice": {
+        "adaptive_and_exact_mismatches": 0,
+        "bits": {
+          "16": 116,
+          "4": 39706,
+          "8": 1138
+        },
+        "differences_vs_integer_reference": {
+          "coarse4": 12,
+          "coarse8": 2,
+          "float": 0,
+          "hard": 24
+        },
+        "full_input_weight_bytes": 32,
+        "maximum_worlds": 81,
+        "maximum_worlds_exact": 67,
+        "mean_logical_prefix_bytes": 8.290234375,
+        "mean_worlds": 1.251123046875,
+        "mean_worlds_by_seed": {
+          "ci95": [
+            1.1659100714865438,
+            1.3363360222634564
+          ],
+          "mean": 1.251123046875,
+          "n": 20,
+          "sd": 0.18207340721712215
+        },
+        "mean_worlds_exact": 1.17490234375,
+        "n": 40960,
+        "radii": [
+          40585,
+          319,
+          56,
+          0,
+          0
+        ],
+        "seed_accuracy": {
+          "ci95": [
+            0.9515186017470983,
+            0.9647899920029016
+          ],
+          "mean": 0.958154296875,
+          "n": 20,
+          "sd": 0.014178399659012169
+        }
+      }
+    }
+  },
+  "protocol": "axiom-binding-certification-v1",
+  "sensor_order": [
+    "voice",
+    "visual",
+    "fused"
+  ],
+  "sensors": {
+    "fused": {
+      "adaptive_and_exact_mismatches": 0,
+      "bits": {
+        "16": 776,
+        "4": 240750,
+        "8": 4234
+      },
+      "differences_vs_integer_reference": {
+        "coarse4": 142,
+        "coarse8": 83,
+        "float": 3,
+        "hard": 180
+      },
+      "full_input_weight_bytes": 32,
+      "maximum_worlds": 189,
+      "maximum_worlds_exact": 175,
+      "mean_logical_prefix_bytes": 8.213606770833334,
+      "mean_worlds": 1.1471272786458333,
+      "mean_worlds_exact": 1.0732421875,
+      "n": 245760,
+      "radii": [
+        244491,
+        1163,
+        105,
+        1,
+        0
+      ]
+    },
+    "visual": {
+      "adaptive_and_exact_mismatches": 0,
+      "bits": {
+        "16": 945,
+        "4": 234991,
+        "8": 9824
+      },
+      "differences_vs_integer_reference": {
+        "coarse4": 148,
+        "coarse8": 14,
+        "float": 0,
+        "hard": 333
+      },
+      "full_input_weight_bytes": 32,
+      "maximum_worlds": 189,
+      "maximum_worlds_exact": 175,
+      "mean_logical_prefix_bytes": 8.412076822916667,
+      "mean_worlds": 1.3879964192708334,
+      "mean_worlds_exact": 1.284375,
+      "n": 245760,
+      "radii": [
+        242147,
+        3113,
+        482,
+        18,
+        0
+      ]
+    },
+    "voice": {
+      "adaptive_and_exact_mismatches": 0,
+      "bits": {
+        "16": 717,
+        "4": 237954,
+        "8": 7089
+      },
+      "differences_vs_integer_reference": {
+        "coarse4": 115,
+        "coarse8": 17,
+        "float": 0,
+        "hard": 220
+      },
+      "full_input_weight_bytes": 32,
+      "maximum_worlds": 189,
+      "maximum_worlds_exact": 175,
+      "mean_logical_prefix_bytes": 8.30078125,
+      "mean_worlds": 1.27349853515625,
+      "mean_worlds_exact": 1.197900390625,
+      "n": 245760,
+      "radii": [
+        243197,
+        2221,
+        334,
+        8,
+        0
+      ]
+    }
+  },
+  "stress": {
+    "broad": {
+      "adaptive_and_exact_mismatches": 0,
+      "bits": {
+        "16": 2038,
+        "4": 0,
+        "8": 10
+      },
+      "differences_vs_integer_reference": {
+        "coarse4": 94,
+        "coarse8": 2,
+        "float": 0,
+        "hard": 927
+      },
+      "full_input_weight_bytes": 32,
+      "maximum_worlds": 270,
+      "maximum_worlds_exact": 256,
+      "mean_logical_prefix_bytes": 31.921875,
+      "mean_worlds": 184.48046875,
+      "mean_worlds_exact": 170.5439453125,
+      "n": 2048,
+      "radii": [
+        0,
+        12,
+        437,
+        1105,
+        494
+      ]
+    },
+    "sharp": {
+      "adaptive_and_exact_mismatches": 0,
+      "bits": {
+        "16": 150,
+        "4": 1291,
+        "8": 607
+      },
+      "differences_vs_integer_reference": {
+        "coarse4": 13,
+        "coarse8": 0,
+        "float": 0,
+        "hard": 59
+      },
+      "full_input_weight_bytes": 32,
+      "maximum_worlds": 270,
+      "maximum_worlds_exact": 256,
+      "mean_logical_prefix_bytes": 12.12890625,
+      "mean_worlds": 9.4013671875,
+      "mean_worlds_exact": 7.98583984375,
+      "n": 2048,
+      "radii": [
+        1607,
+        306,
+        118,
+        16,
+        1
+      ]
+    },
+    "uniform": {
+      "adaptive_and_exact_mismatches": 0,
+      "bits": {
+        "16": 2048,
+        "4": 0,
+        "8": 0
+      },
+      "differences_vs_integer_reference": {
+        "coarse4": 19,
+        "coarse8": 0,
+        "float": 0,
+        "hard": 1780
+      },
+      "full_input_weight_bytes": 32,
+      "maximum_worlds": 270,
+      "maximum_worlds_exact": 256,
+      "mean_logical_prefix_bytes": 32.0,
+      "mean_worlds": 269.9208984375,
+      "mean_worlds_exact": 255.9208984375,
+      "n": 2048,
+      "radii": [
+        0,
+        0,
+        0,
+        2,
+        2046
+      ]
+    }
+  }
+}
