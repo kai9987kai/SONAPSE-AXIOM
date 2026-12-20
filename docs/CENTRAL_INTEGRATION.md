@@ -1,5 +1,9 @@
 # Integration with SONAPSE-central and SUPERMIX-central
 
+## Optional EXG1 entry
+
+For SONAPSE-central, link the [EXG1 report](../research/EXCHANGE_RESULTS.md), [69-file index](verification/exchange-index.json), [switch proof](verification/RECOVERY.md) and [runtime contract](GATE.md). For SUPERMIX-central, register the [two CC BY 4.0 specialist packages](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1) with separate model digests and feature schemas from [the export record](../exports/exg-models.json). The gate reads the fixed AXF1 sensor sections without converting checkpoints. EXG1 has a different byte interpretation, reset 154 and its own loader. A text or embedding adapter would need independent evidence. No central repository is modified by this registration guide.
+
 This repository is an independent leaf experiment. Submit a link and a pinned evidence manifest to each central index using its normal review process. Keep the existing index entries and historical receipts.
 
 ## Sensor and memory entry

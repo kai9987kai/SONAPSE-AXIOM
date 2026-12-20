@@ -1,5 +1,9 @@
 # Future research
 
+## After the trust experiments
+
+The [switch study](docs/verification/RECOVERY.md) addresses bursts and biased swaps retrospectively. New tests should distinguish first-trip risk from average performance and match the transfer budget to the fixed controller. A useful next comparison would separately constrain post-switch recovery time and stationary exposure, then use an independent sensor population and a variable-horizon task. The deployment cap covers expected order loss under symmetry. Extending it to route deadlines requires explicit assumptions on navigation or decision costs.
+
 ## Tests that could overturn the follow-up findings
 
 1. Freeze the one-byte support rule, an equally sized learned controller and a separately tuned conventional codebook. Sample new writers, speakers and layouts. Measure the model, lookup tables, common runtime, working set and state separately. A gain over one hand-built point estimate does not settle optimality.

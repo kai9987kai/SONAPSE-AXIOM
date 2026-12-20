@@ -1,5 +1,9 @@
 # Novelty assessment
 
+## EX1 and EXG1
+
+Permutation ranks, finite controllers, averaging over groups and monotone Markov kernels are established. The [study](research/EXCHANGE_RESULTS.md#research-lineage) combines an explicit two-order decision restriction with a one-byte codebook, constrained learning of four threshold bytes and a matched search control. The [recovery proof](docs/verification/RECOVERY.md) classifies the boundary within this finite family. Claims are limited to the stated model and bounded evidence. The work is not an independent priority assessment.
+
 ## Sensor and memory contributions
 
 The [source table and dependency graph](research/SOURCES.md) separate the foundational mechanisms from the project-specific experiments. Marginalisation, repeated-variable constraints, posterior inference, acquisition by variance reduction, finite-state minimisation, matching geometry and quantised arithmetic all have prior work.

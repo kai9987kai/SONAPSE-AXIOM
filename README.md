@@ -8,7 +8,27 @@ A CPU-first laboratory for a specific question. When does it pay to build a comp
 
 [Sensor and memory results](research/RESULTS.md) · [A0–A11 report](SCIENTIFIC_REPORT.md) · [Reproduction guide](REPRODUCTION_GUIDE.md) · [Implementation status](docs/IMPLEMENTATION_STATUS.md) · [Research dependency graph](research/SOURCES.md) · [Model cards](MODEL_CARD.md) · [Central integration](docs/CENTRAL_INTEGRATION.md)
 
+## When should the agent trust its memory?
+
+**Try the new [EXG1 models](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1).** Each combines two trained sensors with a four-byte learned rule about when to use history. With format and checksums the two inference files total **4,996 bytes per alphabet**. The agent carries one additional byte per stream. The runtime and working memory are larger.
+
+In a new test of 20 paired fits across 160 simulated streams per digit group, EXG1 gained **1.46 and 1.60 percentage points** over the original AXF1 when cameras were rewired independently on every trip. Under gradual drift it lost **0.94 and 1.38 points** to AXF1, while beating a fixed gate by **0.30 and 0.44 points**. The known environment matters. We retain the existing models and default commands.
+
+```powershell
+python -m axiom.gate serve --port 8804
+```
+
+Open [Memory lab](http://127.0.0.1:8804/gate) with Python and NumPy installed. Start at trip 18. **Mirror** exchanges the two unheard stops while the observed packet and decision stay fixed. Compare with **Memory off**, scrub through changes in confidence or export the exact packet for a C99 replay. The same server also provides all four earlier dashboard pages.
+
+[Study, negative results and intervals](research/EXCHANGE_RESULTS.md) · [Installation and replay](docs/GATE.md) · [Windows bundle](exports/SONAPSE-AXIOM-gate-windows.zip) · [Archive digest](exports/gate-release.json) · [All paired comparisons](docs/verification/exchange-comparisons.csv)
+
+![EXG1 memory lab with live sensor scores, decision history and measured controls](docs/images/gate.png)
+
+**A limit on how long confidence can persist.** The probability bound under independent rewiring applies from reset. Starting from a previously trusted state, the released rule needs 13 fresh updates to restore that bound using the conservative comparison process. Of 2,373 qualifying rules, 19 approach it only asymptotically. [Read the proof](docs/verification/RECOVERY.md) or download the [offline interactive calculation](docs/verification/recovery-lab.html) and open it in a browser.
+
 ## New in the sensor and memory studies
+
+The following section covers the preserved 0.2 experiments.
 
 **One byte of memory can be more useful when it stores a set of plausible connections.** A courier hears two of four destinations. A second sensor sees all four in an unknown order. On 40 simulated streams with occasional rewiring, retaining a group of plausible connections improved deliveries by **3.91 and 4.26 percentage points** over storing the best wiring and its confidence in the same byte. Both used the same trained classifiers. A 192-byte probability filter did better, and prior experience could hurt when connections changed every trip.
 
@@ -69,6 +89,10 @@ Across ten seeds, the learned decoder and compiled graph reached **99.82%** on u
 Calibration and associative retrieval helped during sensor shift. The ten-seed adaptive software control still led the complete hybrid, **70.74% to 68.54%**. The additional prototype fallback hurt the hybrid on both campaigns. The grid controller's memory for local obstacles helped, and the conventional controller with the same map matched completion.
 
 ## Release artifacts
+
+The EXG1 addendum has its own [model repository](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1), [card for 0–3](exports/AXIOM-GATE-0123/README.md), [card for 6–9](exports/AXIOM-GATE-6789/README.md) and [additional integrity index](docs/verification/exchange-index.json).
+
+### Preserved 0.2 release
 
 **[Download the complete source and evidence archive](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-Lab/resolve/dde6470cd7c414b8c7ab50fe11a7597e14591a79/source/SONAPSE-AXIOM-882cb07606d9.zip)** (62.88 MB). [Checksums, clean-install results and public download checks](docs/verification/README.md#published-release-02) · [Pinned model files](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-Lab/tree/dde6470cd7c414b8c7ab50fe11a7597e14591a79/models)
 

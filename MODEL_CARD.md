@@ -31,6 +31,10 @@ Training used deterministic CPU PyTorch on synthetic instruction symbols with a 
 
 The model's sensor codebook is artificial. Expected behavior is limited to its input and output contracts. No general language, semantic, agent safety or biological validity claims follow from these evaluations.
 
+## EXG1 specialists
+
+The separately licensed [0–3](exports/AXIOM-GATE-0123/README.md) and [6–9](exports/AXIOM-GATE-6789/README.md) models use two unchanged AXF1 recognisers each and one learned threshold program shared across alphabets. Each folder has a separate binding digest. Use `python -m axiom.gate audit exports/AXIOM-GATE-0123`. The 4,996 bytes of required files exclude the runtime and one-byte stream state. Use 154 for new streams. Do not interchange state with AXF1. These models trade some drift performance for less harm under independent rewiring. See the [full report](research/EXCHANGE_RESULTS.md) and [CC BY 4.0 release](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1).
+
 ## Sensor and memory specialists
 
 The following cards cover the additional **twelve deployment packages**. Columns select one of two disjoint four-class alphabets. All use the preselected deployment seed 211. A joint file contains the same speech and optical sections for that alphabet plus its own decision contract. AXF1 here denotes a family of matching sets in a graph. It does not process photographs of people.

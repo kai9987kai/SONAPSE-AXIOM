@@ -1,5 +1,9 @@
 # Resource accounting
 
+## EXG1 readout
+
+Each [EXG1 deployment](exports/gate-release.json) contains 4,976 AXF1 bytes and 20 additional bytes for format, four learned bytes and the binding digest. A stream retains one byte. The generated C tables occupy 10,956 bytes and the scratch structure 2,760 bytes. Peak RAM also depends on input buffers, stack, process, feature extraction and planner. The Windows x64 and ARM64 commands are 36,864 and 34,304 bytes respectively. The two search families each score 485,990,400 candidate transitions in addition to shared feature generation and certification. [Raw timings and costs](research/EXCHANGE_RESULTS.md#compute-and-portability) distinguish combined fitting time, simulation and native microbenchmarks.
+
 ## Sensor and memory packages
 
 The totals below count required model files, contracts, scales, biases, statistics and integrity data. Separate model cards, training banks, sample inputs, executables and state are excluded. Each entry is a complete specialist within its declared runtime. The tiny models share code and reuse weights across tasks. Summing the packages double-counts sensors. None supplies a self-contained autonomous vehicle.

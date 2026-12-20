@@ -1,5 +1,12 @@
 # Negative and inconclusive results
 
+## EX1 failures and EXG1 trade-offs
+
+* Both EX1 independent-delivery lower bounds missed the −1.5 point margin. The 6–9 drift comparison against AXF1 missed −2. [Original evidence](reports/exchange-v1/receipt.json)
+* EXG1 cleared the larger test's margins but **lost** 0.940 and 1.379 delivery points to AXF1 in gradual drift. Repetition, equal-budget search without the cap and the larger Bayesian filter also beat it there. The independent result tied the fixed rule. A tighter interval alone can change a threshold decision. [Full comparisons](research/EXCHANGE_RESULTS.md)
+* Learned inference was slower than AXF1 in both drift timing cells. The byte measures persistent state, excluding runtime memory.
+* The bound assumes independent wiring from reset. Trust remained high immediately after an unannounced change. The biased-swap gain against fixed rank reversed for one digit group in a [retrospective analysis](docs/verification/RECOVERY.md). No model was silently promoted.
+
 ## Sensor and memory studies
 
 | Hypothesis at risk | Observation and consequence |

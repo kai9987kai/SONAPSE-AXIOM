@@ -12,6 +12,32 @@ python -m axiom serve --port 8788
 
 Open `http://127.0.0.1:8788`. The dashboard runs on loopback and uses local files. No installation is needed on a machine with the listed dependencies already available.
 
+## Reproduce the EXG1 addendum
+
+Use this branch or the [EXG1 release](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1). Its Python packaging base remains 0.2.0. Run from source so relative paths resolve to the bundled datasets and evidence. The original 0.2 snapshot predates the new commands. Use the exact Python 3.12.10 and NumPy 2.4.3 environment for the recorded numeric comparisons. No remote API or further data download is required once the dependencies and archive are local.
+
+```powershell
+python -m scripts.check_exchange
+python -m docs.verification.exchange_tables --check
+python -m docs.verification.recovery --check
+python -m axiom.gate serve --port 8804
+```
+
+The first command verifies the original index, historical source recovery and [69 new files](docs/verification/exchange-index.json), repeats the finite checks, independently recounts all 11 policies, and reconstructs both model and ZIP payloads. The next two check the CSV exports and retrospective switch analysis. The last command starts [Memory lab](http://127.0.0.1:8804/gate). For one packet see the [model README](exports/AXIOM-GATE-0123/README.md) and [native instructions](docs/GATE.md). The risk explorer is a [single offline HTML file](docs/verification/recovery-lab.html). Browser regression commands are `python scripts/check_gate.py` with the server running and `python -m docs.verification.check_recovery_ui`. Both accept `--browser` with an installed Chromium path.
+
+### Retrain the rules and replay all new tests
+
+```powershell
+python -m scripts.check_exchange --full --tests --legacy --list
+python -m scripts.check_exchange --full --tests --legacy --record ../exchange-replay.json
+```
+
+Choose a new record name for each run. Add `--native` only for a trusted Windows ARM64 distribution with x64 support. This exercises the shipped binaries for both architectures, including the earlier native suites with `--legacy`. The test option requires the training and test extras. Put GCC on PATH for the six optional compilation tests. The replay takes tens of minutes on the publication machine. The runner sets the three numerical thread counts to one. It reports before and after evidence integrity and preserves any failed jobs.
+
+`--full` here regenerates the EX1 experiment, fits both families of rules on frozen recognisers and recreates the EXG1 worlds, actions, histories, outcomes and statistics. Use `python -m docs.verification.suite --full --native --retrain` separately to cover training of the original recognisers and earlier experiments. The historical index initially reports a missing historical server source. The [separate recovery check](docs/verification/check_history.py) verifies those exact bytes from the archived snapshot without importing it.
+
+To rebuild just the Windows commands, use `python -m experiments.exg_native --output build/new-exg-native --arm64` in a new directory with GCC and Zig available. This builds and measures against the frozen predictions. The [compiler record](reports/exg-native-v1/build.json) pins flags and source digests. Rebuilding can change executable bytes with a different toolchain. To check the original unmodified distribution, use `python -m scripts.package_gate --check --execute both`. No native executable is needed for the default Python verifier.
+
 ## Verify a complete checkout or source archive
 
 For the exact 0.2 distribution, [check the source ZIP or the complete Hub snapshot](docs/verification/README.md#published-release-02) first. Extract into a new directory and run the commands below in its `SONAPSE-AXIOM` folder. The [distribution record](docs/verification/distribution-check.json) covers the ZIP, offline suite, 153 tests and browser checks on the publication machine.

@@ -1,5 +1,9 @@
 # Ablation results
 
+## Trust in changing connections
+
+[Eleven matched-sensor readouts](research/EXCHANGE_RESULTS.md) include memory off, two support families, restricted and unrestricted use, repetition, fixed rank, a two-byte variant, a 192-byte Bayesian estimate, and two equal-size searches. Under gradual drift, the learned gate gained 0.935 and 1.226 points over always restricting the answer, yet lost 0.194 and 0.340 points versus counting repetitions. The rank gate tied learned independent delivery. The [paired CSV](docs/verification/exchange-comparisons.csv) gives effects for both delivery and exact order. The [level-clearing intervention](docs/verification/RECOVERY.md) illustrates the cost of carried trust when a shift is signalled by the evaluator.
+
 ## Sensor and memory follow-up
 
 Paired contrasts below are absolute percentage points. Columns show mean differences and working 95% intervals for the 0–3 and 6–9 problems. Each comparison holds the test cases fixed. The first two use training-seed contrasts. The delivery rows use crossed variation over models and streams, with 20 trained sensor pairs and 40 separate 128-trip streams per group. See [estimators and limits](research/RESULTS.md#design-and-sources-of-uncertainty).

@@ -1,5 +1,11 @@
 # Dataset card
 
+## EX1 and EXG1 reuse of UCI data
+
+The [EXG1 training record](reports/learn-exchange-v1/receipt.json) identifies pooled speech and image features by SHA-256. Training uses 2,614 speech and 1,534 image rows for 0–3, and 2,590 and 1,526 rows for 6–9. The [test record](reports/exg-test-v1/receipt.json) records 869 and 720 rows for 0–3, 866 and 714 for 6–9. Source attribution, preprocessing and licensing follow the sensor sections below. EXG1 adds synthetic pairing, erasure, permutation, simulated orders, constrained program fitting and alternative hidden labels. The old and new test suites reuse these human examples. Fresh generator seeds isolate the new missions, with no claim of previously unseen human cohorts.
+
+The [EX1 plan](research/EXCHANGE_PROTOCOL.md) fixes 40 streams and four change schedules. The [EXG1 plan](research/LEARN_EXCHANGE_PROTOCOL.md) uses 40 training streams per seed per alphabet and 160 separate test streams per alphabet, 128 decisions each. The test draws are shared by all 20 sensor seeds and schedules. The mirror exchanges two unobserved positions without adding new examples. The [switch analysis](docs/verification/RECOVERY.md) is a reanalysis of EX1. No data from it were used to refit the rule.
+
 ## Sensor data in version 0.2
 
 Each source below is distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The linked inventories give attribution, transformations, original files and their hashes. The [research index](reports/research-index.json) also covers the archived forms. Data creators and UCI have not endorsed this work.

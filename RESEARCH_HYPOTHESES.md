@@ -1,5 +1,9 @@
 # Research hypotheses
 
+## Additional tests of adaptive trust
+
+The [EX1 protocol](research/EXCHANGE_PROTOCOL.md) and the subsequent [EXG1 protocol](research/LEARN_EXCHANGE_PROTOCOL.md) record separate decisions made before their respective runs. EX1 failed its overall criteria. EXG1 met its own tolerances and improved on fixed rank under drift. The [secondary recovery plan](docs/verification/RECOVERY_PLAN.md) uses known trials to characterise carry-over, without changing either outcome. These are internal versioned plans. [Read results](research/EXCHANGE_RESULTS.md).
+
 ## Sensor and memory tests
 
 | Question | Prior decision rule or diagnostic | Disposition |

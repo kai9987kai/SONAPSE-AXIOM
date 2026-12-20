@@ -1,5 +1,9 @@
 # SONAPSE-AXIOM scientific report
 
+## Follow-up on the cost of trusting history
+
+The [EX1 and EXG1 study](research/EXCHANGE_RESULTS.md) evaluates a failure of AXF1 under independent rewiring. The initial fixed gate missed its delivery tolerance. The separately specified follow-up learned four bytes of threshold instructions on frozen sensors, repeated the trial on larger new streams and cleared its four criteria. The improvement over the fixed gate appeared during gradual drift. The two tied on independent delivery, and both lost to unrestricted approaches during drift. [Evidence by seed](docs/verification/exchange-seeds.csv) · [Uncertainty and controls](docs/verification/exchange-comparisons.csv) · [Recovery after unannounced changes](docs/verification/RECOVERY.md)
+
 ## Follow-up on real sensor features and persistent memory
 
 The [complete comparative study](research/RESULTS.md) reports the progression from terminal-answer learning to uncertain correspondence, exact search and constrained memory. Its strongest empirical result concerns the allocation of **one byte of persistent state**. With an 8% chance of redrawing the wiring on each simulated trip, the released AXF1 order selector plus the same planner improved delivery over a one-byte point estimate with confidence by **3.903** [2.879, 4.927] and **4.210** [3.210, 5.210] percentage points. These are paired working intervals across 20 sensor models and 40 streams in each digit group. A 192-byte Bayesian reference did better. Independent redraws removed the practical advantage over the no-history control.
