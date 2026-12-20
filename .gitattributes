@@ -19,3 +19,4 @@ datasets/optdigits/optdigits.* -text
 *.axr binary
 *.axj binary
 *.axw binary
+*.axf binary
