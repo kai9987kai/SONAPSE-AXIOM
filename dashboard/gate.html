@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Memory lab · SONAPSE-AXIOM</title>
+<link rel="stylesheet" href="/gate.css">
+<script defer src="/gate.js"></script>
+</head>
+<body>
+<header>
+ <nav aria-label="Research areas">
+  <a class="brand" href="/"><span aria-hidden="true">✳</span> SONAPSE · AXIOM</a>
+  <div class="links"><a href="/">Workbench</a><a href="/lab">Calibration</a><a href="/studio">Sensors</a><a href="/courier">Courier</a><a aria-current="page" href="/gate">Memory lab</a></div>
+  <div id="status" role="status">Loading</div>
+ </nav>
+</header>
+<main>
+ <div class="intro">
+  <div><p class="eyebrow">EXG1 &nbsp; / &nbsp; One-byte controller</p>
+   <h1>Memory under <em>change</em></h1>
+   <p>Two stops are unheard. Four cameras are out of order. When should the courier trust its previous trips?</p>
+  </div>
+  <button id="export" class="primary" disabled>Save trace <span aria-hidden="true">↓</span></button>
+ </div>
+ <p id="error" role="alert" hidden></p>
+ <section aria-label="Replay controls" id="controls">
+  <label>Digits<select id="key"><option value="0123">0 · 1 · 2 · 3</option><option value="6789">6 · 7 · 8 · 9</option></select></label>
+  <label>Camera wiring<select id="schedule"><option value="drift">8% redraw</option><option value="independent">Redraw every trip</option></select></label>
+  <label>Stream of 160<input id="stream" type="number" min="1" max="160" value="1"></label>
+  <label>Decision rule<select id="policy">
+    <option value="constrained">Learned gate</option><option value="rank">Fixed rank gate</option>
+    <option value="strict155">Only swap unheard</option><option value="free155">Unrestricted</option>
+    <option value="axf">Original AXF1</option><option value="frame">Memory off</option>
+  </select></label>
+  <label>Find a trip<select id="find"><option value="">Choose an event…</option>
+   <option value="helps">Memory helps</option><option value="hurts">Memory hurts</option>
+   <option value="allowed">Gate opens</option><option value="outside">Leaves the pair</option>
+   <option value="differs">Learned vs fixed</option><option value="late">Missed deadline</option>
+  </select></label>
+ </section>
+ <section class="track panel" id="track">
+  <div class="row">
+   <div class="steps"><button id="prev" aria-label="Previous trip">‹</button>
+   <label for="trip">Trip</label><input id="trip" min="1" max="128" type="number" value="1"><span>/ 128</span>
+   <button id="next" aria-label="Next trip">›</button></div>
+   <div class="guide"><span id="opening"></span><span class="key"><i></i>0</span><span class="key"><i></i>1–3</span><span class="key"><i></i>4 · open</span></div>
+  </div>
+  <div class="scrub">
+   <canvas id="history" height="39" aria-hidden="true"></canvas>
+   <input aria-label="Scrub through the stream" type="range" id="slider" min="1" max="128" value="1">
+  </div>
+  <p id="notice" role="status" hidden></p>
+ </section>
+ <div id="work" aria-busy="true">
+  <div class="pair">
+   <section class="panel evidence">
+    <div class="row"><h2>What the agent sees</h2><span class="tag">UCI samples</span></div>
+    <p class="sub">Camera order <span>·</span> handwritten digits</p>
+    <div id="images" class="quartet"></div>
+    <p class="sub">Speech order <span>·</span> two observed positions</p>
+    <div id="voices" class="quartet"></div>
+    <p class="hint">Labels show the strongest class and its normalised model score. The courier receives the underlying features.</p>
+   </section>
+   <section class="panel route">
+    <div class="row"><h2 id="routeTitle">Chosen order</h2><span class="tag" id="result">Waiting</span></div>
+    <p class="sub" id="choiceLabel">Learned gate</p>
+    <div id="predicted" class="quartet numbers"></div>
+    <div class="row truth"><p class="sub">True order</p><div class="toggle" role="group" aria-label="Hidden world">
+     <button id="actual" aria-pressed="true">Recorded</button><button id="mirror" aria-pressed="false">Mirror</button>
+    </div></div>
+    <div id="target" class="quartet numbers"></div>
+    <p id="counter" class="hint"></p>
+    <div class="ruleline"><span>Without memory</span><strong id="zero"></strong></div>
+    <div class="ruleline"><span>Swap unheard stops</span><strong id="swap"></strong></div>
+   </section>
+   <section class="panel memory">
+    <div class="row"><h2>Inside one byte</h2><span class="tag" id="gate">EXG1</span></div>
+    <p class="sub">Learned gate <span>·</span> before the reading</p>
+    <div class="row encoded"><div id="bits" aria-hidden="true"></div><strong id="state"></strong></div>
+    <p id="assignments"></p>
+    <div id="levels" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="row"><span id="level"></span><span id="nextLevel"></span></div>
+    <p id="reason"></p>
+    <p class="hint" id="old"></p>
+   </section>
+  </div>
+  <section class="panel comparison">
+   <div class="row"><div><p class="eyebrow">Held-out experiment</p><h2>Delivery rates</h2></div><span class="tag">Historical</span></div>
+   <div class="below">
+    <div id="bars"></div>
+    <div class="explain">
+     <h3 id="difference">Paired difference</h3>
+     <p id="interval"></p>
+     <p id="counts"></p>
+     <p id="secondary"></p>
+     <p class="hint">Real speech features and digit images are paired in simulated missions. The same human examples recur across streams.</p>
+    </div>
+   </div>
+  </section>
+  <details class="panel audit">
+   <summary>Inspect the model, packet and exact scores</summary>
+   <div class="auditgrid"><div><h3>Model and trace</h3><dl id="audit"></dl></div>
+    <div><h3>Integer order scores</h3><dl id="scores"></dl><p class="hint">Scores use the projected wiring before this trip. They rank orders and are not calibrated probabilities.</p></div></div>
+   <p id="risk"></p>
+  </details>
+ </div>
+ <footer><span id="runtime"></span><a href="/courier">Inspect routes in Courier →</a></footer>
+</main>
+</body>
+</html>
