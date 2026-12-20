@@ -1,0 +1,188 @@
+{
+  "command": "python -u -m scripts.check_exchange --tests --full --native --legacy --record ../exchange-run.json",
+  "nested_previous_release_checks": 19,
+  "original_archive_members_unchanged": 1276,
+  "protocol": "exg-clean-replay-v1",
+  "scope": "Clean Git archive on the same Windows ARM64 host. A second invocation in the same extraction with GCC on PATH exercised all six optional compiler checks. Nested previous-release verification included native builds and source recovery. No external reproduction claim.",
+  "source": {
+    "archive_bytes": 79210047,
+    "commit": "e3f62c66ec1d56a9307ffe8b7f8bf0b104158a33",
+    "files": 1276,
+    "sha256": "c24dff97d05253ab6338cfbce8e6e36a566a8e221db1877b3de7539829bd005d"
+  },
+  "tests": {
+    "default_path": {
+      "passed": 165,
+      "seconds": 40.18,
+      "skipped": 6
+    },
+    "with_gcc": {
+      "command": "python -m pytest -ra -q --disable-warnings",
+      "log_sha256": "51af042f358728fb58d6273e9f38dc352631dda1959cc385b79e238f86eff909",
+      "passed": 171,
+      "seconds": 52.69,
+      "skipped": 0
+    }
+  },
+  "verification": {
+    "core_index_sha256": "d85d6d52f57b3d8b8368c1fd942b298c4591fc2bc7d11c8827184ef4252a1394",
+    "failures": [],
+    "format": "sonapse-axiom-exchange-checks-v1",
+    "index_sha256": "236ced2d333019f8d2eaaf7db20909547cd886ad8cb5127333df468e5a708454",
+    "jobs": [
+      {
+        "argv": [
+          "-m",
+          "docs.verification.suite",
+          "--native"
+        ],
+        "exit_code": 0,
+        "log_sha256": "18818240dc5621be10d42d2cea5df52663c7c9016ecfcfbd97e3896ac81fec42",
+        "name": "previous_release",
+        "seconds": 415.6030477000022
+      },
+      {
+        "argv": [
+          "-m",
+          "pytest",
+          "-q",
+          "--disable-warnings"
+        ],
+        "exit_code": 0,
+        "log_sha256": "9cee54ac8e85b5fd9f4b0e278c18944a3e9ae43274445c24e34bdb7f44458335",
+        "name": "tests",
+        "seconds": 45.4365420000031
+      },
+      {
+        "argv": [
+          "-m",
+          "experiments.exchange_checks"
+        ],
+        "exit_code": 0,
+        "log_sha256": "b27eef42b6d801420b02921ee3e9abd02812fe1fd991a73441a9caf2c11dfddc",
+        "name": "symmetry",
+        "seconds": 0.9631213000029675
+      },
+      {
+        "argv": [
+          "-m",
+          "experiments.exg_bounds"
+        ],
+        "exit_code": 0,
+        "log_sha256": "afda039e422e1c2b7b220886a6968679d10719b18430c5c345762ab279647dfe",
+        "name": "program_bounds",
+        "seconds": 7.981223599999794
+      },
+      {
+        "argv": [
+          "scripts/check_gate_scores.py"
+        ],
+        "exit_code": 0,
+        "log_sha256": "6d00ff97daf55b60fbca31df6b3ea5bb9cef405749c69a3fd33e377726f45c52",
+        "name": "recount",
+        "seconds": 3.1674569999959203
+      },
+      {
+        "argv": [
+          "-m",
+          "scripts.export_ranked",
+          "--check"
+        ],
+        "exit_code": 0,
+        "log_sha256": "ac615b643c10eb891079c9ac07e92e08d89dfcef059a3b43a383dc4efd4cd502",
+        "name": "deployment",
+        "seconds": 0.75188309999794
+      },
+      {
+        "argv": [
+          "-m",
+          "scripts.package_gate",
+          "--check",
+          "--execute",
+          "both"
+        ],
+        "exit_code": 0,
+        "log_sha256": "9da69c4bfc7ed0f29f84b69dbddf983b01681f7b8897a3f9309dd7ffda2c416e",
+        "name": "bundle",
+        "seconds": 3.4877665000021807
+      },
+      {
+        "argv": [
+          "-m",
+          "experiments.exchange",
+          "--output",
+          "reports/exchange-v1",
+          "--check"
+        ],
+        "exit_code": 0,
+        "log_sha256": "fa7d36206995a9058f360f3c9e77e3596e1c80e55308609717b205da6c22886e",
+        "name": "exchange",
+        "seconds": 438.8092045999947
+      },
+      {
+        "argv": [
+          "-m",
+          "experiments.learn_exchange",
+          "--output",
+          "reports/learn-exchange-v1",
+          "--check"
+        ],
+        "exit_code": 0,
+        "log_sha256": "c8e8316e43e600512ccf050594312270795bb98629f61a9c68f62681f9fb0779",
+        "name": "learn_exchange",
+        "seconds": 76.94779809999454
+      },
+      {
+        "argv": [
+          "-m",
+          "experiments.evaluate_exchange",
+          "--output",
+          "reports/exg-test-v1",
+          "--check"
+        ],
+        "exit_code": 0,
+        "log_sha256": "1e42d18c80540c52ed06c8faffef9306db631d187a204be17faf92139a37d19b",
+        "name": "evaluate_exchange",
+        "seconds": 1300.4764703000037
+      },
+      {
+        "argv": [
+          "-m",
+          "experiments.exchange_native",
+          "--output",
+          "reports/exchange-native-v1a",
+          "--arm64",
+          "--check"
+        ],
+        "exit_code": 0,
+        "log_sha256": "3d28757b8a97ce311ae3dde4b1ec08de92d3da8c772178fd9ef9248cb30a10ac",
+        "name": "exchange_native",
+        "seconds": 248.2436283000061
+      },
+      {
+        "argv": [
+          "-m",
+          "experiments.exg_native",
+          "--output",
+          "reports/exg-native-v1",
+          "--arm64",
+          "--check"
+        ],
+        "exit_code": 0,
+        "log_sha256": "34427992357b33eda4103100afdd0a3be9f0cdfbdfaf7c0db937f02b176c025c",
+        "name": "exg_native",
+        "seconds": 65.33757670000341
+      }
+    ],
+    "platform": "Windows-11-10.0.28120-SP0",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "seconds": 2623.8801819,
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "utc": "2026-12-20T06:50:43.275030+00:00"
+  }
+}

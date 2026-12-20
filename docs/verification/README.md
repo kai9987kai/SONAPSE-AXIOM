@@ -4,6 +4,8 @@ These checks are separated from the model-building experiments. They do not add 
 
 ## EXG1 checks
 
+The [clean replay](exchange-replay.json) ran from [e3f62c6](https://github.com/kai9987kai/SONAPSE-AXIOM/tree/e3f62c66ec1d56a9307ffe8b7f8bf0b104158a33). Its 12 jobs passed in 2,623.88 seconds. They included 19 earlier checks, both gate searches, the full test set, native replay and the two integer studies. All 1,276 original archive members matched after the run. The first test invocation skipped six optional compiler tests. With GCC on PATH, 171 passed with no skips. Later executable additions have separate checks, including the isolated Python ZIP and the C99 source rebuild.
+
 The [study](../../research/EXCHANGE_RESULTS.md) distinguishes the original fixed gate, its learned successor and controls. The **two trained model pairs** in this release are the prespecified seed 211. The larger test used 20 seeds and reused the same simulated missions across policies. [Individual measurements](exchange-seeds.csv) · [Paired comparisons](exchange-comparisons.csv) · [Checks for numerical summaries](exchange_tables.py)
 
 | Evidence | How to interpret it |
