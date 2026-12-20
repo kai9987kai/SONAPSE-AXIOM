@@ -1,0 +1,30 @@
+{
+  "seconds": 68.6689821,
+  "source": {
+    "logical_cpu": 8,
+    "machine": "AMD64",
+    "numpy": "2.4.3",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "revision": "ea9a2e2069c4d3cf74a792edafc98a097c2db448",
+    "source_sha256": {
+      "axiom/compiler/active.py": "72d32b1ca52d8ee1dab030372bfe2f81a137001423e2a3bdd934076dd9cf0ba1",
+      "axiom/compiler/width.py": "abc6a70b17f1be58609b38d7da711d65b9cd93a07bd0b4b2c597ef3df331036e",
+      "axiom/router/calibration.py": "3c60c95a6cbd2b874c4a6e603cb5cdd8396a09446048339c674217bb609cf6f3",
+      "axiom/router/mapping.py": "7d44a410410530b905b984a4f5137a37a6ef1eac6be6dff54226bd136b1b5fb3",
+      "axiom/router/precision.py": "5d6829f48cddecfc12fdcb2b6acea9f42512d530b812fbbc5c29b094a2652d7c",
+      "configs/bit-budget.json": "825e8c4f65932d66f34d1ab5b09a006a6176f9306c4cd044c7901102f6f46e31",
+      "experiments/bit_budget.py": "66e77a146d606ad0322de5ff113dcbbda362ba9318e27d8c9c6486790bfc1e4c",
+      "experiments/evidence.py": "ac8213fcaac80f7b31b214058f341d5ac6e6f6864a67c53cc2d1916c21ea5395",
+      "experiments/glyph_native.py": "366b1c39a6864f5698b05507d432268339dd6ebf944fc5c16c3567b25df66dba",
+      "experiments/remap.py": "2469cce88987a363537d0e4457a4f02cb5d2499e1802c379eb77e5c343f6da28",
+      "research/BIT_BUDGET_PROTOCOL.md": "a5e16169f78ece9740b70b59387214ab3b4be2d2f3b6c1f0b3aa225432f67f68"
+    },
+    "system": "Windows-11-10.0.28120-SP0",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  }
+}
