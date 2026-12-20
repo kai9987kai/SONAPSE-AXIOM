@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'">
+<title>After the switch · SONAPSE-AXIOM</title>
+<style>
+:root{font:16px/1.52 system-ui,sans-serif;color:#25223b;background:#f5f5fa;--green:#116c58;--ink:#282340;--plum:#6147c6;--line:#dfdfeb;--muted:#646579;font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}
+body,h1,h2,p,figure{margin:0}
+main,header{max-width:1140px;margin:auto;padding:0 24px}
+header,.line,.headline,.key,.choices{display:flex;align-items:center;gap:12px}
+header{padding-block:22px;justify-content:space-between}
+header b,.eyebrow{font-weight:750;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase}
+header b span{display:inline-grid;place-items:center;color:#e0d9ff;background:var(--ink);width:30px;height:30px;border-radius:9px;margin-right:9px;font-size:1.12rem}
+header small{color:var(--green);font-size:.76rem;font-weight:650}
+.intro{border-top:1px solid var(--line);padding:26px 0}
+h1{font-size:clamp(2.5rem,5.3vw,4.3rem);line-height:1.05;letter-spacing:-.055em;font-weight:680}
+h1 i{font-family:Georgia,serif;color:var(--plum);font-weight:400}
+.intro p{margin-top:14px;max-width:810px;color:#545369}
+.choices{gap:18px;flex-wrap:wrap;align-items:end}
+.choices label{flex:1 1 172px;color:#555469;font-size:.8rem;font-weight:650;min-width:0}
+.choices label:first-child{flex:2 1 286px}
+select,input,button{display:block;width:100%;min-width:0;margin-top:5px;padding:10px 12px;border:1px solid #cfcfe1;border-radius:9px;font:inherit;background:white;color:var(--ink)}
+select,button{cursor:pointer}
+input:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #b0a3ee;outline-offset:2px}
+#program,code{font-family:Consolas,monospace;letter-spacing:.07em}
+#program{font-size:.96rem}
+button{width:auto;background:var(--ink);color:white;font-size:.86rem;font-weight:650;padding-inline:22px}
+button:hover{background:var(--plum)}
+#feedback{margin-top:10px;color:#963828}
+.panel{padding:23px;border-radius:16px;border:1px solid var(--line);background:white}
+.grid{display:grid;grid-template-columns:minmax(0,2.18fr) minmax(246px,1fr);gap:16px;margin-top:18px}
+.eyebrow{color:var(--plum);font-size:.68rem}
+h2{font-size:1.23rem;font-weight:680;letter-spacing:-.035em}
+.headline{justify-content:space-between;flex-wrap:wrap;gap:7px;margin-top:2px}
+.status{font-weight:650;font-size:.76rem;border-radius:7px;padding:4px 9px;background:#dff7ed;color:var(--green)}
+.status.warn{background:#fff1e9;color:#99491e}
+.plot{position:relative;margin:17px 0 6px;height:266px}
+svg{width:100%;height:100%;overflow:visible;font-size:11px;font-family:system-ui,sans-serif}
+.line{justify-content:space-between;flex-wrap:wrap;color:var(--muted);font-size:.8rem}
+.key{gap:7px;font-size:.76rem;flex-wrap:wrap;justify-content:center;margin:5px 0 16px}
+.key span{width:18px;border-top:3px solid var(--plum)}
+.key .bound{border-top:2px dashed #a34c2d;margin-left:13px}
+.key .stationary{border-top:2px dotted var(--green);margin-left:13px}
+#step{padding:0;margin:9px 0 6px;accent-color:var(--plum);cursor:pointer}
+#amount{font-weight:700;color:var(--ink)}
+.summary{color:#f6f4ff;background:var(--ink);border-color:var(--ink)}
+.summary .eyebrow{color:#beb0ff}
+#passage{margin-top:8px;line-height:1.15;font-size:clamp(1.8rem,3.5vw,2.7rem);letter-spacing:-.05em}
+#story{font-size:.89rem;color:#d5d1ea;margin-top:14px}
+.metric{border-top:1px solid #524c6c;padding-top:14px;margin-top:18px}
+.metric p{color:#cec9e1;font-size:.79rem}
+.metric strong{font-size:1.56rem;font-weight:620;letter-spacing:-.035em;display:block;margin-block:3px;color:#b1f1d6}
+.metric code{font-size:.8rem;overflow-wrap:anywhere;color:#dbd5ee}
+.lower{grid-template-columns:1fr 1fr}
+.lower p:not(.eyebrow),details p,footer{margin-top:13px;font-size:.88rem;color:var(--muted)}
+.lower h2{margin-top:5px}
+.mini{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:8px;border-top:1px solid #ecebf5;padding:8px 0;font-size:.8rem;align-items:center;text-align:center}
+.mini:first-of-type{margin-top:14px;border-top:none;color:var(--muted);font-weight:650}
+.mini span:first-child{text-align:left}
+.mini em{font-style:normal;color:var(--plum);font-weight:680}
+details{margin:17px 0}
+summary{font-weight:650;cursor:pointer}
+footer{padding:0 0 28px}
+@media(max-width:830px){.grid{grid-template-columns:1fr}.panel{padding:18px}.summary{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}.summary>div:first-child{grid-column:1/-1}#passage{font-size:2.3rem}.metric{min-width:0}.key{font-size:.72rem}}
+@media(max-width:520px){main,header{padding-inline:12px}header{flex-wrap:wrap;gap:7px;padding-block:15px}.intro{padding-block:18px}.intro p{font-size:.92rem}.plot{height:218px}.panel{padding:14px}.choices{gap:8px}.choices label{flex-basis:140px}.key{justify-content:start;gap:5px}.key .bound,.key .stationary{margin-left:6px}.metric strong{font-size:1.16rem}.metric code{letter-spacing:0}button{padding-inline:15px}.mini{gap:5px;font-size:.74rem}.lower p{overflow-wrap:anywhere}}
+</style>
+</head>
+<body>
+<header><b><span>✳</span>SONAPSE · AXIOM</b><small>Offline · EXG1 proof explorer</small></header>
+<main>
+<section class="intro"><h1>After the <i>switch</i></h1>
+<p>The courier trusts its previous trips. Suddenly the cameras are rewired at random before every trip. How many new readings does it take to bound the chance that memory still has permission to change the full answer?</p></section>
+<form class="choices" id="settings">
+<label>Controller<select id="preset">
+<option value="23232727">Released gate · seed 211</option>
+<option value="33333333">Fixed gate · four passes</option>
+<option value="13233729">Slow recovery · 36 readings</option>
+<option value="19191919">Boundary case · exact limit</option>
+<option value="69696969">Over budget · rejected</option>
+<option value="">Custom instructions</option>
+</select></label>
+<label>Four hexadecimal bytes<input id="program" value="23 23 27 27" maxlength="20" spellcheck="false" autocomplete="off"></label>
+<button>Check rule</button>
+</form>
+<p role="alert" id="feedback" hidden></p>
+<div id="result">
+<div class="grid">
+<section class="panel">
+ <p class="eyebrow">Exact calculation · comparison process</p>
+ <div class="headline"><h2>Permission after a change</h2><span class="status" id="valid"></span></div>
+ <figure><div class="plot"><svg id="chart" role="img" aria-label="Upper bound on permission by number of new readings, logarithmic percentage scale"></svg></div>
+ <figcaption class="key"><span></span>From level 4<span class="bound"></span>1/256 cap<span class="stationary"></span>From reset</figcaption></figure>
+ <div class="line"><label for="step">Fresh readings before the next decision</label><output id="amount" for="step"></output></div>
+ <input type="range" min="0" max="40" value="13" id="step">
+</section>
+<section class="panel summary" aria-live="polite">
+ <div><p class="eyebrow">First certified point</p><h2 id="passage"></h2><p id="story"></p></div>
+ <div class="metric"><p id="at">At this reading</p><strong id="current"></strong><code id="ratio"></code></div>
+ <div class="metric"><p>Bound from reset</p><strong id="steady"></strong><code id="fraction"></code></div>
+</section>
+</div>
+<div class="grid lower">
+<section class="panel"><p class="eyebrow">Selected program</p>
+<h2>How a level changes</h2>
+<div class="mini"><span>Level</span><span>Advance</span><span>Stay</span><span>Reset</span></div>
+<div id="states"></div>
+<p>For a persistent single wiring estimate, divide its inclusive likelihood rank among 24 permutations by two. Using any other support resets the confidence level. An incoming level of four permits the full decision before this reading updates it.</p>
+</section>
+<section class="panel"><p class="eyebrow">Recorded experiment · all 20 learned fits</p>
+<h2>What happened in the switching test</h2>
+<div class="mini"><span>Digits</span><span>Open</span><span>Changed</span><span>Cleared</span></div>
+<div id="recorded"></div>
+<p>On the first fresh trip, the controller could still leave its two-order set. Each group contains 1,600 decisions from 40 simulated streams, two switches and 20 models. Clearing the level at the known switch removed those departures. This comparison uses a change signal the deployed model lacks.</p>
+<p>These historical counts stay fixed as you change the program. They are different from the mathematical bounds above.</p>
+</section>
+</div>
+</div>
+<details class="panel"><summary>Conditions, interpretation and reproducibility</summary>
+<p>On each fresh observation, every camera permutation is equally likely, independently of all earlier assignments. Under this assumption the rank evidence is no stronger than a uniform draw on 1–12. The comparison process advances, holds or resets using that uniform draw. Starting at the top level bounds permission from any earlier history. Starting with level zero is dominated by its stationary distribution, which gives the horizontal green bound.</p>
+<p>The curve shows the probability of permission in this comparison process. It is an upper bound on the actual controller at each fixed trip. The required cap is 1/256, or 0.390625%. A rule can satisfy this limit at reset while its worst initial state takes many updates to approach it. The comparison process may take longer than the measured sensors.</p>
+<p>With exchangeability of the two unheard destinations, permission also bounds worst-case expected order loss relative to no memory. It does not ensure timely return, guarantee any individual choice, bound the chance of any error across a lifetime or identify a real switch.</p>
+<p>Each high nibble specifies a promotion cutoff for levels 0–3. The low nibbles give nondecreasing retention cutoffs for levels 1–4. Integer arithmetic determines passage. The plotting scale alone uses floating point. The editor accepts all 18,201 legal rules, including 15,828 that the deployed reader rejects. This page runs no models and modifies no files.</p>
+<p>Reproduce from the SONAPSE-AXIOM source with <code>python -m docs.verification.recovery --check</code>. See <code>docs/verification/RECOVERY.md</code> for the proof and <code>recovery.json</code> for the measures.</p>
+</details>
+<footer>Kai William Piper · SONAPSE-AXIOM · Project-authored sensitivity analysis of simulated courier traces. Uses no network connection.</footer>
+</main>
+<script>
+"use strict";
+const $ = name => document.getElementById(name);
+const slug = value => value.replace(/\s/g,"").toLowerCase();
+const pct = x => (x*100).toFixed(6)+"%";
+function ratio(pair) {
+  let [a,b]=pair, c=a, d=b;
+  while (d) [c,d]=[d,c%d];
+  return String(a/c)+"/"+String(b/c);
+}
+const toNumber = pair => Number(pair[0])/Number(pair[1]);
+function controller(code) {
+  if (!/^[0-9a-f]{8}$/.test(code)) throw Error("Enter four hexadecimal bytes.");
+  const p=code.match(/../g).map(v=>parseInt(v,16));
+  const up=[...p.map(b=>b>>4),0], stay=[up[0],...p.map(b=>b&15)];
+  if (up.slice(0,4).some(v=>v<1||v>6) || stay.slice(1).some((v,i)=>
+    ![3,5,7,9].includes(v)||v<stay[i]) || up.some((v,i)=>v>stay[i])) {
+    throw Error("Use advances of 1–6 and ordered hold limits of 3, 5, 7 or 9. No advance may exceed the current hold limit.");
+  }
+  const weights = up.map((_,i)=>{
+    let value=1n;
+    for (let j=0;j<i;j++) value*=BigInt(up[j]);
+    for (let j=i+1;j<=4;j++) value*=BigInt(12-stay[j]+up[j]);
+    return value;
+  });
+  const bound=[weights[4],weights.reduce((a,b)=>a+b)];
+  const rows = up.map((v,i)=>{
+    const next=[0n,0n,0n,0n,0n];
+    for (let r=1;r<=12;r++) next[r<=v ? i+1 : r<=stay[i] ? i : 0]++;
+    return next;
+  });
+  const allowed=256n*bound[0]<=bound[1];
+  const asymptotic=256n*bound[0]===bound[1]&&stay.slice(1).some((v,i)=>v>up[i]);
+  const curve=[];
+  let num=[0n,0n,0n,0n,1n], den=1n, start=-1;
+  for(let tick=0;tick<=40;tick++){
+    curve.push([num[4],den]);
+    if(start<0 && 256n*num[4]<=den) start=tick;
+    const next=[0n,0n,0n,0n,0n];
+    for(let i=0;i<5;i++) for(let j=0;j<5;j++) next[j]+=num[i]*rows[i][j];
+    num=next; den*=12n;
+  }
+  if(start<0 && allowed && !asymptotic) throw Error("The finite search did not resolve this rule.");
+  return {up,stay,bound,allowed,asymptotic,curve,start};
+}
+let selected;
+function shape(tag,attrs,label) {
+  const node=document.createElementNS("http://www.w3.org/2000/svg",tag);
+  for(const [key,value] of Object.entries(attrs)) node.setAttribute(key,String(value));
+  if(label!==undefined) node.textContent=label;
+  $("chart").append(node);
+}
+function draw() {
+  if(!selected || $("result").hidden) return;
+  const tick=Number($("step").value), pair=selected.curve[tick];
+  $("current").textContent=pct(toNumber(pair)); $("ratio").textContent=ratio(pair);
+  $("at").textContent="Upper bound after "+tick+" reading"+(tick===1?"":"s");
+  $("amount").textContent=tick+" / 40";
+  const svg=$("chart"), w=svg.clientWidth, h=svg.clientHeight;
+  svg.replaceChildren();
+  const tiny=Math.min(-3,Math.floor(Math.log10(toNumber(selected.bound))));
+  const X=i=>51+(w-65)*i/40, Y=v=>9+Math.log10(v)*(h-31)/tiny;
+  for(let i=0;i>=tiny;i--){
+    const y=Y(10**i);
+    shape("line",{x1:50,x2:w-12,y1:y,y2:y,stroke:"#e5e3ef"});
+    shape("text",{x:43,y:y+4,fill:"#68677d","text-anchor":"end"},Number((100*10**i).toPrecision(2))+"%");
+  }
+  for(let i=0;i<=40;i+=w<400?10:5) shape("text",{x:X(i),y:h-3,fill:"#68677d","text-anchor":"middle"},i);
+  for(const [v,stroke,style] of [[1/256,"#a34c2d","6 4"],[toNumber(selected.bound),"#116c58","2 4"]]){
+    shape("line",{x1:X(0),x2:X(40),y1:Y(v),y2:Y(v),stroke,"stroke-width":1.7,"stroke-dasharray":style});
+  }
+  shape("polyline",{points:selected.curve.map((p,i)=>X(i)+","+Y(toNumber(p))).join(" "),stroke:"#6147c6","stroke-width":2.5,fill:"none"});
+  const t=X(tick);
+  shape("line",{x1:t,x2:t,y1:4,y2:h-20,stroke:"#342952","stroke-dasharray":"3 3"});
+  shape("circle",{cx:t,cy:Y(toNumber(pair)),r:5,fill:"#6147c6",stroke:"#fff","stroke-width":2});
+}
+function band(a,b) { return a>b?"—":a===b?String(a):a+"–"+b; }
+function row(id, values) {
+  const box=document.createElement("div");box.className="mini";
+  values.forEach((s,i)=>{const x=document.createElement(i===1?"em":"span");x.textContent=s;box.append(x);});
+  $(id).append(box);
+}
+function change(){
+  try {
+    const rule=slug($("program").value);
+    selected=controller(rule);
+    $("feedback").hidden=true; $("result").hidden=false;
+    $("program").value=rule.match(/../g).join(" ");
+    $("preset").value=[...$("preset").options].some(o=>o.value===rule)?rule:"";
+    const {allowed,asymptotic,bound,start,up,stay}=selected;
+    $("passage").textContent=start>=0?start+" readings":asymptotic?"Limit only":"Above cap";
+    $("story").textContent=start>=0?"From the most trusted state, the next decision meets the comparison bound after "+start+" fresh readings. The real gate can close sooner.":asymptotic?"The bound from reset equals the cap. Starting open, the upper curve stays strictly above it for every finite number of updates.":"The stationary bound already exceeds 1/256. The EXG1 validator rejects this program.";
+    $("valid").textContent=allowed?"Valid from reset":"Rule rejected";
+    $("valid").className="status"+(allowed?"":" warn");
+    $("steady").textContent=pct(toNumber(bound)); $("fraction").textContent=ratio(bound);
+    $("step").value=start>=0?start:16;
+    $("states").replaceChildren();
+    for(let i=0;i<5;i++) row("states",[i,band(1,up[i]),band(up[i]+1,stay[i]),band(stay[i]+1,12)]);
+    draw();
+  } catch(e) {
+    $("feedback").textContent=e.message; $("feedback").hidden=false; $("result").hidden=true;
+  }
+}
+$("settings").onsubmit=event=>{event.preventDefault(); change();};
+$("preset").onchange=e=>{if(e.target.value){$("program").value=e.target.value;change();}else $("program").focus();};
+$("step").oninput=draw;
+$("program").oninput=()=>{$("preset").value="";$("result").hidden=true;$("feedback").hidden=true;};
+row("recorded",["0–3",689,43,0]);
+row("recorded",["6–9",659,43,0]);
+window.addEventListener("resize",draw);
+change();
+</script>
+</body>
+</html>
