@@ -1,6 +1,21 @@
 # Implementation status
 
-The working release implements the smallest falsifiable hybrid, with extended controls around it. The current model specialises in noisy discrete instructions and a procedural grid task. Broader conclusions are tied to actual experiments.
+## Version 0.2 · additional tested capabilities
+
+| Area | Implemented and measured | Limits |
+|---|---|---|
+| Learning | 960 optical networks with centroid controls, 400 speech networks and 1,200 speech kernels. Independent pen trajectory kernels and controlled transfer. | Four-class groups and terminal supervision from simulated programs. No general multimodal foundation model. |
+| Compiler and routing | A marginal accumulator, shared-variable execution, mixture over assignment regimes, exact finite probe search, sensor acquisition and deferred access. | Rules rely on specified arithmetic, priors and input schemas. The decision to defer can require later access. |
+| Adaptive connection memory | Hazard posterior, ranked edge memory, group projection, 251-state AXF1 and full Bayesian controls. Closed-loop courier missions, hazards and local planning. | Real UCI features are paired in a simulated world. The controllers do not model biological synapse dynamics. |
+| Native and model deployment | Twelve packages with binary contracts and their own model cards. Three Windows bundles include C99 and standalone x64 and ARM64 commands. | The native courier commands return an order. Map exploration and planning run in Python. |
+| Verification | Finite certificates for feedback, hard assignment and forecast sufficiency. Cross-runtime fixtures, malformed file controls, regression suite and a clean-archive replay entry point. | Bounded checks, sampled evaluations and project-authored proofs have different scopes. Outside reproduction remains open. |
+| Browser | Original workbench, calibration lab, sensor studio, and ten courier controllers with case replays, interventions, strict bounds and historical comparisons. | Synthetic worlds and locally recomputed examples are explicitly distinct from stored study results. |
+
+[Study map](../research/RESULTS.md) · [Model selection](../MODEL_CARD.md) · [Replay](../REPRODUCTION_GUIDE.md) · [Open problems](../FUTURE_RESEARCH.md)
+
+## Original pilot
+
+The pilot hybrid specialises in noisy discrete instructions and a procedural grid task. Its retained interfaces and scope are summarised below.
 
 | Deliverable | Evidence and scope |
 |---|---|
@@ -14,4 +29,4 @@ The working release implements the smallest falsifiable hybrid, with extended co
 | Auditor | Asset/contract verification, exact finite certificate, graph and weight inspection, trace validation and benign-anomaly tests. |
 | Workbench | Live task trials, checkpoints, grid playback, memory and activation inspection, module interventions, quantisation, history, package import/export and bounded CPU smoke training. |
 | Dataset and upstream integration | Versioned synthetic splits, licensed SUPERMIX WordNet diagnostic and trained spelling control, verified PICO-1 and PICO-ASCENT replay, and pinned C. elegans topology projection. A model-specific SUPERMIX latent adapter and general-purpose language training remain open. |
-| Scientific evidence and release | Local Git repository, five-seed matched operation assay, seeded uncertainty and per-seed receipts, independent retraining check, Hugging Face-ready model files, Windows archive and integration docs. Wider independent reproduction and public publication remain open. |
+| Scientific evidence and release | Five-seed matched operation assay, ten-seed comparison, seeded uncertainty and per-seed receipts, retraining check, [original public model release](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM), Windows archive and integration docs. Wider independent reproduction remains open. |

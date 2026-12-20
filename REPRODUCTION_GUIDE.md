@@ -12,6 +12,34 @@ python -m axiom serve --port 8788
 
 Open `http://127.0.0.1:8788`. The dashboard runs on loopback and uses local files. No installation is needed on a machine with the listed dependencies already available.
 
+## Verify a complete checkout or source archive
+
+Keep the full directory tree, including `reports`, `datasets` and `exports`. An installed wheel by itself lacks those resources. The replay uses no network. The tested environment used Python 3.12.10 x64 on Windows 11 ARM64, NumPy 2.4.3, PyTorch 2.11.0 CPU, pytest 8.4.2 and Playwright 1.65.2. BLAS, OpenMP and MKL thread counts are set to one inside the replay. Exact rounding and byte-identical retraining on different stacks remain open.
+
+```powershell
+python -m scripts.check_research --list --full --native --retrain
+python -m scripts.check_research
+python -m scripts.check_research --full --retrain --record ../portable-check.json
+```
+
+The quick command verifies the [index](reports/research-index.json), the pilot and full archives, two original workbench runs and the three sensor bundles. The longer command adds the finite checks and recomputes the portable study results. `--retrain` regenerates 17 original packed decoders, 20 selected optical INT8 decoders and all 400 speech networks. Other optical models are evaluated from stored weights. No command claims to repeat upstream downloads, repeat the timing samples or independently reproduce the project outside the authors' environment.
+
+For the complete 41-part suite, **only on a trusted distribution and a compatible Windows ARM64 host with x64 support**, run the following command. This executes bundled native code. On a Windows x64 machine use the portable command and check the x64 ZIP examples individually, as described in [Lab](docs/SENSORS.md), [Courier](docs/COURIER.md) and [Faces](docs/FACES.md). The file `docs/LAB_RELEASE.md` is the template for the lab ZIP's top-level README. Its internal links resolve from the extracted ZIP root.
+
+```powershell
+python -m scripts.check_research --full --native --retrain --record ../full-check.json
+```
+
+Each subprocess has a 5,400-second limit. Allow at least 150 MB free beyond the extracted files. Use a fresh record filename. The output records command arguments, exit codes, elapsed times, a log hash per job and the index digest. To narrow the replay, append `--only faces fixed_faces observability` to the full portable command and use a new record path. To rerun just the sensor bank, use `python -m scripts.check_research --retrain --only speech`.
+
+### What the hashes establish
+
+* The index checks 1,145 files against a committed snapshot. It does not cover its own bytes, local sessions or subsequent publication notes. Its presence alone cannot authenticate a download. Compare its digest to the pinned release. Eleven early JSON reports had LF endings committed and CRLF in the original working copy. The exact two byte sequences are pinned for those files only.
+* Twenty recorder entries reference earlier source content. Nineteen have matching revisions in Git. The hash for `axiom/server.py` in `reports/pilot/receipt.json` has no matching snapshot in the available history. The pilot's exact web source at recording time cannot be reconstructed. The current checkout still permits numerical replay and packed weight checks. Consult `historical_source_differences` for individual entries.
+* The original campaigns and their receipts remain frozen. A later entry point or a different source hash is a reason to inspect the recorded code, even when computations reproduce. Use `--check` for experiments with an existing folder. Never train into a historical results directory.
+
+The [study map](research/RESULTS.md) links the individual protocols and evidence. Open `/lab`, `/studio` and `/courier` on the same server for the new pages. The default dashboard stays at `/`.
+
 ## CPU campaign
 
 ```powershell

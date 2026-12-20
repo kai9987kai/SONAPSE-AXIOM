@@ -1,0 +1,144 @@
+{
+  "source": "d7871c3f3e09b36dc754ea30a78c18418f8649b2",
+  "command": "python -m axiom audit exports/<model> and isolated Python execution of all model card Python blocks",
+  "audits": [
+    {
+      "model": "AXIOM-COURIER-0123",
+      "audit": true,
+      "readme_sha256": "a3cf391aba51183947983439d3f565bab63a36c0a38de2f070a92b559e59b18d",
+      "examples": [
+        {
+          "source_sha256": "0f8feb1da7bbaf6acfa94c68f07de3313e479ca8c834654c22b7cc4619ccd39d",
+          "stdout_sha256": "28a1ca26d8103996def4d5790f5aa433507a85bf4eb7d290132de82c1879aac0"
+        }
+      ]
+    },
+    {
+      "model": "AXIOM-COURIER-6789",
+      "audit": true,
+      "readme_sha256": "0d57f7348448e9903f1819e5ff58cdacd997527cb3fd4788c35027f0235544ef",
+      "examples": [
+        {
+          "source_sha256": "a52c3eea48800233cc6004445983731ab94c02b266447746b630e60a01d85c1b",
+          "stdout_sha256": "37c773b5896855e35bf6127f23b47a7e9a4419859bc7e07fcdca73ffc69809c9"
+        }
+      ]
+    },
+    {
+      "model": "AXIOM-FACES-0123",
+      "audit": true,
+      "readme_sha256": "633edef07edab21c1adfb7c58aa7d42e89e1faf14e743f77f26ce1f0018978c5",
+      "examples": [
+        {
+          "source_sha256": "ad76ef0b35d57e0f387e43db7ecadf305d9c7f626018a53122095d70a66db7c5",
+          "stdout_sha256": "09313773e4d6bb76ecd1628e4e562375c41c82c6cd7966c226a31cd3724b0025"
+        }
+      ]
+    },
+    {
+      "model": "AXIOM-FACES-6789",
+      "audit": true,
+      "readme_sha256": "58c550cb790599e29dde6bdb12120e7c96870d8e4ef6ad85f218c233a81a481e",
+      "examples": [
+        {
+          "source_sha256": "bf855e03df13144150a0f8a90972f80ce7ec1b3a562483456f4eb33a05727c57",
+          "stdout_sha256": "801a926f1c7d4048ea8211c7277db12aa287f3457bf92f5bb103808eaac3f61a"
+        }
+      ]
+    },
+    {
+      "model": "AXIOM-GLYPH",
+      "audit": true,
+      "readme_sha256": "f1cba1836e0d2032afee272681a20fe2112f2fb3537952fd683e9e53e09259fd",
+      "examples": [
+        {
+          "source_sha256": "cf9c2651c31c38281a1354197809a0bcf80d48955b72143c987a370dd1ed8f1a",
+          "stdout_sha256": "2e94af4aaa88af2d857d5978051eb91187bdc30e1fbb82d40e8796da9fef373c"
+        }
+      ]
+    },
+    {
+      "model": "AXIOM-GLYPH-6789",
+      "audit": true,
+      "readme_sha256": "b41271adedf412cad5ec9998989d3dc192e9a0a1d0a7bf48edc396b544294299",
+      "examples": [
+        {
+          "source_sha256": "ee3d431421aedd1a09c4416caeef3c4347552d6655d805593637395bb2f35eb5",
+          "stdout_sha256": "ae69f5b06697f3bf744da75ca394ff74e34f3d4e35303b5c2d9326cbe1ac1c19"
+        }
+      ]
+    },
+    {
+      "model": "AXIOM-NANO",
+      "audit": true,
+      "readme_sha256": "40b5edc5ee35cec56ed972a13acd0cc8e1effb602ed0cbe934537f5fef655b42",
+      "examples": []
+    },
+    {
+      "model": "AXIOM-PEN-0123",
+      "audit": true,
+      "readme_sha256": "fea6e30d0a79c22b5ae490278081ab9272e5d793687d953c5f97cbde28339501",
+      "examples": [
+        {
+          "source_sha256": "99e7a87d01096bc9e51edf14c9568fee959b9e1ae39be3bd03a3006b215aedde",
+          "stdout_sha256": "c97928a4598c6ddff81ab972cefdb4ea38ca751ccbcf96273bce2820b71d699d"
+        }
+      ]
+    },
+    {
+      "model": "AXIOM-PEN-6789",
+      "audit": true,
+      "readme_sha256": "d2a5a1b4b2796dc357b25ebfbef90f55c5aa52f75fa3a6ba6b4484fc7eb29b94",
+      "examples": [
+        {
+          "source_sha256": "d7d845d571c8011c77cfd5df018e9c0c8557a393af5b43a2173c5acf3504e6ea",
+          "stdout_sha256": "ca6ce6d88d58e078f7c61501513e1dda40479b888512630b644be65698e1a08c"
+        }
+      ]
+    },
+    {
+      "model": "AXIOM-SENSORS-0123",
+      "audit": true,
+      "readme_sha256": "6b85ec241414b447fbe19004d5f6417f61530ce6accb8006e54c15edfb0a3dcb",
+      "examples": [
+        {
+          "source_sha256": "8d4cdf565b4379c493553a2e9d26e70f2e948f839b97f87d28773743eb6a5374",
+          "stdout_sha256": "38ce7bb2212934b78ce4be7441d541657fde1bfb181feca70d6f964581a23de2"
+        }
+      ]
+    },
+    {
+      "model": "AXIOM-SENSORS-6789",
+      "audit": true,
+      "readme_sha256": "2c0d59a3b99a26bf8470659dc9e7fbda4dd4f7bd1a4c3056667636c53b9ced95",
+      "examples": [
+        {
+          "source_sha256": "8de3f0f92012f34c57de245c94283ad1401c42f7d51eb3a3409b2af64349ba2f",
+          "stdout_sha256": "47992bb5ccedab2710c1cd5a94e149f5b7c8ba1db75556b4045b159c5744822d"
+        }
+      ]
+    },
+    {
+      "model": "AXIOM-VOICE-0123",
+      "audit": true,
+      "readme_sha256": "9d986e305ff67fad1738e44d533ae70f8bcbe1ad28a22b1ce13e889345d843aa",
+      "examples": [
+        {
+          "source_sha256": "1e215aacb4982315f6247a5d318856f97237786fb855c259e6843ae05203cb83",
+          "stdout_sha256": "8118ad8f65f9ba69d9de9efaa16218195275b18dfd45b6453c3903294e82a77e"
+        }
+      ]
+    },
+    {
+      "model": "AXIOM-VOICE-6789",
+      "audit": true,
+      "readme_sha256": "e13db8d5ba7616e331abd216e116f234b153d32d329f63de48fd539f7709c301",
+      "examples": [
+        {
+          "source_sha256": "7676c13edae886f16b75a0dc66412581e3b09535a2bbc1dcf6ef13531d017f6a",
+          "stdout_sha256": "46e0fb53379bb3c72a62f6446cfa1509667a83b340e070d865463c9bf412711c"
+        }
+      ]
+    }
+  ]
+}

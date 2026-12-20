@@ -1,5 +1,22 @@
 # Negative and inconclusive results
 
+## Sensor and memory studies
+
+| Hypothesis at risk | Observation and consequence |
+|---|---|
+| Better questions improve optical training | At 128 answers the primary credit rule lost 0.208 percentage points to random operands. The 512-answer export follows the original choice of seed and condition. [Outcome study](reports/outcomes-v1/receipt.json) |
+| Wider replies always save labelling effort | At a matched number of interactions wider answers helped speech. At equal raw reply bits direct labels remained competitive or better. AXR1 adds framing. The pen result failed the joint criterion. [Speech](reports/speech-v1/receipt.json) · [Pen](reports/annotation-v1/receipt.json) |
+| More sensors are necessarily useful | Mispaired inputs cut accuracy almost in half. The uncertain-wiring mixture still lost to speech alone on unrelated examples. [Binding](reports/binding-v1/receipt.json) · [Mixture](reports/alignment-v1/receipt.json) |
+| Skipping computation always accelerates inference | The native early-exit method slowed diffuse cases to 0.914×. Causal deferral saved reads at the cost of buffering and extra Python time. Discard changed 379 later decisions. [Early exit](reports/skip-v1/runtime.json) · [Delayed use](reports/deferred-v1/receipt.json) |
+| One byte preserves the numeric Bayesian result to two points | The second alphabet's lower bound reached −2.510 points. Two-byte graph memory also missed its stricter comparison. The integer release trailed the numeric reference by 1.029 and 1.793 points. [Floating](reports/faces-v1a/receipt.json) · [Integer](reports/fixed-faces-v1/receipt.json) |
+| A stable state implies a stable action | Reshaping the batch changed 82 floating orders despite identical 251-state codes. The new integer contract changed additional orders. Both studies remain available. [Tie analysis](reports/ties-v1/receipt.json) |
+| A certified winner is necessarily right | AXF1's strict bound certified 4,996 and 9,290 **wrong orders** on the drift trials. It only proves the search result for the supplied scores. Independent rewiring made using prior state harmful. [AXF1 evidence](reports/fixed-faces-v1/receipt.json) |
+| Prediction identifies every useful action distinction | One-packet forecasts lose a degree of freedom in the unrestricted family. The endpoint sensitivity test found changed choices and both wins and losses. Its net accuracy intervals all included zero. [Assumptions](research/OBSERVABILITY.md) |
+
+These studies revisited benchmark examples. They share sensors and topology assumptions. Their failure cases should be retained when choosing subsequent independent tests. See [results and primary criteria](research/RESULTS.md).
+
+## Original instruction pilot
+
 - **Threshold circuits cost more on this CPU loop.** Using the same learned decoder, the Python threshold graph and software interpreter had equivalent accuracy. The interpreter was approximately 7.7 times faster at the median single composition task. Accuracy on the independent known-codebook software control was already saturated.
 - **The recurrent route correction contributed no measured composition accuracy.** A7 tied A6 in the pilot. An error-driven graft also tied its restored control. Current evidence does not justify a performance claim for growing that topology.
 - **The confidence fallback hurt shift accuracy.** A10 underperformed A9 by 1.75 points on the five-seed shifted assay. The fallback remains a configurable research variant in the workbench.

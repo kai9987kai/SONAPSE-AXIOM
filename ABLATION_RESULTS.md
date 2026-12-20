@@ -1,5 +1,22 @@
 # Ablation results
 
+## Sensor and memory follow-up
+
+Paired contrasts below are absolute percentage points. Columns show mean differences and working 95% intervals for the 0–3 and 6–9 problems. Each comparison holds the test cases fixed. The first two use training-seed contrasts. The delivery rows use crossed variation over models and streams, with 20 trained sensor pairs and 40 separate 128-trip streams per group. See [estimators and limits](research/RESULTS.md#design-and-sources-of-uncertainty).
+
+| Intervention | 0–3 | 6–9 |
+|---|---:|---:|
+| [Speech KRR](reports/speech-v1/receipt.json), 32 four-bit questions, variance selection minus random | +0.725 [0.268, 1.182] | +0.889 [0.215, 1.563] |
+| [Uncertain alignment](reports/alignment-v1/receipt.json), mixture minus speech over four regimes | +2.231 [2.035, 2.427] | +1.947 [1.586, 2.308] |
+| [Floating support](reports/faces-v1a/receipt.json) minus top-wiring confidence at one byte in drift | +3.908 [2.856, 4.961] | +4.257 [3.234, 5.279] |
+| [AXF1](reports/fixed-faces-v1/receipt.json) minus floating support in drift | −0.005 [−0.218, 0.208] | −0.047 [−0.284, 0.190] |
+| AXF1 minus top-wiring confidence in drift | +3.903 [2.879, 4.927] | +4.210 [3.210, 5.210] |
+| AXF1 minus full Bayesian filter in drift | −1.029 [−1.512, −0.547] | −1.793 [−2.542, −1.044] |
+
+The floating comparison isolates the representation at a fixed persistent byte budget. AXF1 also changes arithmetic, tie handling and score quantisation. Uniformly redrawing the wiring every trip leaves the same model with a detrimental persistence assumption. Removing obstacle history also hurts, so map and association effects need separate controls. The [counterfactual forecast test](reports/observability-v1/receipt.json) changes only current decision weights and does not describe a deployable higher-accuracy filter.
+
+## Original instruction pilot
+
 Five seed pilot. Differences are absolute percentage points, computed within each seed on matching test observations. Intervals use Student t over the five paired differences.
 
 | Comparison | Split | Difference | 95% interval |

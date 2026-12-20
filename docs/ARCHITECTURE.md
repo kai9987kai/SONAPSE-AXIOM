@@ -1,5 +1,21 @@
 # Architecture and contracts
 
+## Sensor and memory paths
+
+These paths are additional specialists. They use the original project's CPU execution and audit interfaces. The exact graph pilot, its weights, and its command-line modes are still available.
+
+1. **Observe.** The optical model consumes 64 integers scaled internally. The speech model consumes 104 pooled coefficients and uses training-only feature statistics. A separate kernel reads eight coordinate pairs. The classifiers are frozen during the paired sensor tests. [Inputs](../DATASET_CARD.md)
+2. **Compose.** An arithmetic instruction can represent uncertainty over operators. A repeated variable has one shared identity. The [binding experiment](../research/BINDING_PROTOCOL.md) sums over compatible identities. AXJ1 also handles absent or uncertain links through the declared [mixture](SENSORS.md). Execution can skip evaluating images when a bound settles the winner.
+3. **Retain.** The courier sees a mask with two known speech positions and four camera items. AXW1 ranks connections using their recency. AXF1 decodes an index into a set of matchings, mixes it with the reset law, scores words and compresses the next posterior back to one index. The states use different priors and encodings. Choose a contract before starting a stream. [AXW1](COURIER.md) · [AXF1](FACES.md)
+4. **Act.** The simulator commits to an order before movement. A software planner updates a partial map while visiting stations and returning to the start. The controller receives neither the true order nor a success label. Map bytes and wiring bytes serve different purposes. [Environment](../research/COURIER_PROTOCOL.md)
+5. **Inspect.** The workbench exposes the selected word, memory and route. For AXF1 the search either proves a strict bound or checks all words. The bound certifies only a score comparison. We separately verify the sensor bytes, predictions, state updates, outcomes and runtime parity. [Scope](../research/RESULTS.md)
+
+### Interoperability
+
+AXG1, AXS1 and AXK1 are standalone assets with contracts and manifests. AXJ1, AXW1 and AXF1 combine sensor sections with version-specific headers and a digest. AXR1 transports replies. The original AXM1 and PICO parsers retain their prior meaning. Consumers should validate the exact format, version, input shape, ranges and digest before processing. No implicit conversion of algorithm state, checkpoint averaging or format substitution is supported.
+
+## Original instruction pipeline
+
 A trial has observed sensor vectors of shape `[steps,16]` and exactly `steps+1` three-bit unsigned operands. The sensor decoder proposes four logits for each observed step. The graph adds a bounded recurrent correction. Online calibration and associative retrieval contribute additional scores when explicitly enabled and supplied support examples. A deterministic argmax selects a module. A11 may add a fixed prototype vote when the top-two logit margin is below 0.65. The software variants execute the same selected operators directly.
 
 The compiler lowers a registered finite program to a DAG of AND, OR and NOT. It emits Boolean graphs, fixed threshold units, smooth sigmoid approximations and signed INT8 coefficients. Ripple-carry addition wraps modulo the declared width. XOR, min/max, count, comparison, reverse, sorting networks, all-of constraints, binary DFA unrolls and graph/grid reachability share the graph builder. Native C offers specialized three-bit integer operations and a packed decoder. Finite audit coverage for compositions is explicitly bounded. Unit tests exercise other primitives on controlled domains.

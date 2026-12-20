@@ -1,5 +1,13 @@
 # SONAPSE-AXIOM scientific report
 
+## Follow-up on real sensor features and persistent memory
+
+The [complete comparative study](research/RESULTS.md) reports the progression from terminal-answer learning to uncertain correspondence, exact search and constrained memory. Its strongest empirical result concerns the allocation of **one byte of persistent state**. With an 8% chance of redrawing the wiring on each simulated trip, the released AXF1 order selector plus the same planner improved delivery over a one-byte point estimate with confidence by **3.903** [2.879, 4.927] and **4.210** [3.210, 5.210] percentage points. These are paired working intervals across 20 sensor models and 40 streams in each digit group. A 192-byte Bayesian reference did better. Independent redraws removed the practical advantage over the no-history control.
+
+The [observability analysis](research/OBSERVABILITY.md) identifies the lost direction in an exact one-observation forecast. Under its assumptions an action can depend on that direction, even when the observation law does not. The deployed family of 251 states has distinct forecasts. The result suggests testing an action objective before using prediction alone as a memory target.
+
+These are closed-set tasks with simulated pairings of UCI handwriting and speech features. The following sections retain the original synthetic A0–A11 study, with its own task, controls and measurement units.
+
 ## Question and result
 
 Can explicitly constructed computations combine with learned perception and adaptive routing to outperform conventional neural networks at comparable budgets? This release tests a bounded synthetic task with independent software and learned controls.

@@ -1,5 +1,21 @@
 # Research hypotheses
 
+## Sensor and memory tests
+
+| Question | Prior decision rule or diagnostic | Disposition |
+|---|---|---|
+| Can operand selection improve training from terminal answers? | [128 interactions, credit vs random](research/OUTCOME_PROTOCOL.md) | Primary comparison failed. |
+| Can a small query menu match a full search? | [Two clean replies, one-point tolerance](research/TRANSFER_PROTOCOL.md) | Four triples met the target on both groups. The later [one-time width increase](research/BIT_BUDGET_PROTOCOL.md) missed a downstream target. |
+| Does feedback help away from the original training source? | [Pen](research/ANNOTATION_PROTOCOL.md) and [speech](research/SPEECH_PROTOCOL.md), paired support pools | The pen criterion failed jointly. The speech interaction gain held on both groups. Equal reply bits favoured direct labels. |
+| Can uncertain correspondence be incorporated without blindly pairing the modalities? | [Mixture averaged across four regimes](research/ALIGNMENT_PROTOCOL.md) | Positive average against speech, loss on unrelated data. |
+| How should a controller spend a single byte? | [251 matching groups vs confidence, 20 models × 40 streams](research/FACES_PROTOCOL.md) | Positive gain. Failed the joint two-point comparison to numeric Bayes. |
+| Can an integer decision preserve the floating outcome within half a point? | [Paired criterion on the reused 40 streams](research/FIXED_FACES_PROTOCOL.md) | Both lower bounds exceeded −0.5 points. Individual orders changed. |
+| Is a one-step forecast sufficient for decisions? | [Analytical diagnostic and endpoint perturbation](research/OBSERVABILITY.md) | Counterexample in the larger family. The deployed one-byte family has distinct signatures. |
+
+Each link documents scope and timing. Local Git ordering records the sequence of decisions. The [results](research/RESULTS.md) label follow-ups and reused samples. None of these is an externally registered clinical or population study.
+
+## Original pilot
+
 1. A supervised sensor decoder plus an explicit interpreter generalises across operator sequences withheld during training better than compact end-to-end predictors. Compare A6 with A0, A1, A2 and A5 over frozen two- and four-step sequences under near-parameter and storage ceilings.
 2. Replacing the software interpreter with verified threshold circuits may improve resource efficiency without changing exact outputs. Compare A6 with A3-L on identical decoded inputs. Report compiler gates and interpreter operations separately from measured latencies.
 3. The sparse recurrent correction improves noisy perception over independent token decoding. Compare A7 with A6 and run modular, degree-matched and random topology controls.

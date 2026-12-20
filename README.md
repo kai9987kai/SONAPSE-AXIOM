@@ -6,7 +6,7 @@ Principal investigator · Kai William Piper (kai9987kai)
 
 A CPU-first laboratory for a specific question. When does it pay to build a computation into a small model, and when does ordinary software do the same job better? The original synthetic pilot and the follow-up studies are independently runnable. They cover noisy instructions, handwritten digits, speech features, arithmetic and simulated deliveries.
 
-[Scientific report](SCIENTIFIC_REPORT.md) · [Reproduction guide](REPRODUCTION_GUIDE.md) · [Implementation status](docs/IMPLEMENTATION_STATUS.md) · [Research dependency graph](research/SOURCES.md) · [Model card](MODEL_CARD.md) · [Central integration](docs/CENTRAL_INTEGRATION.md)
+[Sensor and memory results](research/RESULTS.md) · [A0–A11 report](SCIENTIFIC_REPORT.md) · [Reproduction guide](REPRODUCTION_GUIDE.md) · [Implementation status](docs/IMPLEMENTATION_STATUS.md) · [Research dependency graph](research/SOURCES.md) · [Model cards](MODEL_CARD.md) · [Central integration](docs/CENTRAL_INTEGRATION.md)
 
 ## New in the sensor and memory studies
 
@@ -21,7 +21,9 @@ A CPU-first laboratory for a specific question. When does it pay to build a comp
 | Unrestricted uniform set | 87.38% | 82.63% | 3 B |
 | Full Bayesian filter | 87.44% | 83.28% | 192 B |
 
-There were 20 sensor pairs and 5,120 trips per alphabet, with shared missions across methods. State excludes the recognisers, generated tables, planner and temporary arrays. [Design](research/FACES_PROTOCOL.md) · [Raw comparisons](reports/faces-v1a/receipt.json) · [Failures and uncertainty](NEGATIVE_RESULTS.md)
+There were 20 sensor pairs and 5,120 trips per alphabet, with shared missions across methods. State excludes the recognisers, generated tables, planner and temporary arrays. The table reports the floating study. The [released integer decision rule](docs/FACES.md) delivered **86.41% and 81.48%**, preserving the aggregate result within the prespecified half-point criterion on the same streams. Individual orders changed. [Design](research/FACES_PROTOCOL.md) · [Raw comparisons](reports/faces-v1a/receipt.json) · [Failures and uncertainty](NEGATIVE_RESULTS.md)
+
+**Can a perfect forecast give the wrong route?** Under the specified four-slot observation model, exactly one direction in the distribution of wirings is invisible to all one-step forecasts. Two observations can resolve it. In an ideal binary example that missing information costs 3/64 of orders. The 251 deployed states avoid this ambiguity. [Proof and counterexample](research/OBSERVABILITY.md) · [What the data show](research/RESULTS.md#what-the-state-can-identify)
 
 Three finite results motivate the implementation. A [single extra feedback bit](research/ONE_EXTRA_BIT.md) suffices for an idealised remapping problem. The [reply channel](research/REPLY_CHANNEL.md) has different optima per bit and per interaction. [Twenty bits](research/WIRING_THEOREM.md) suffice and are necessary for a specified exact four-slot history problem. Each result depends on a particular alphabet, task and observation model.
 
@@ -32,6 +34,7 @@ Three finite results motivate the implementation. A [single extra feedback bit](
 ```powershell
 python -m axiom audit exports/AXIOM-NANO
 python -m axiom audit exports/AXIOM-COURIER-0123
+python -m axiom audit exports/AXIOM-FACES-0123
 python -m axiom serve --port 8788
 ```
 
@@ -41,9 +44,11 @@ Run from the checkout. All pages work without network access or paid services.
 
 * [Calibration lab](http://127.0.0.1:8788/lab) lets you inspect arithmetic feedback, label remapping and corruption.
 * [Sensor studio](http://127.0.0.1:8788/studio) combines real UCI features in simulated programs. Swap images, test when the model can skip an input or teach it with final answers.
-* [Courier](http://127.0.0.1:8788/courier) runs nine controllers, including the released ordinal decoder. Compare trip 4 against no history. Block a link, clear memory, or select 40 streams to inspect where the smaller methods lost. Export individual traces.
+* [Courier](http://127.0.0.1:8788/courier) runs ten controllers, including the one-byte AXF1 and three-byte AXW1 decoders. Compare trip 4 against no history. Block a link, clear memory or inspect a strict winner that gave a wrong order. Export individual traces.
 
 ## Train and evaluate
+
+To verify the bundled evidence offline, run `python -m scripts.check_research`. To recompute the portable campaigns from the bundled data, run `python -m scripts.check_research --full --retrain`. See the [reproduction guide](REPRODUCTION_GUIDE.md) for the Windows native suite, dependency versions, scope and historical source exceptions.
 
 ```powershell
 python -m axiom benchmark --profile pilot --output reports/new-pilot --cc C:/msys64/ucrt64/bin/gcc.exe
@@ -59,8 +64,11 @@ Calibration and associative retrieval helped during sensor shift. The ten-seed a
 
 ## Release artifacts
 
-- [Sensor lab ZIP](exports/SONAPSE-AXIOM-lab-windows.zip) with eight specialists, C99 source, x64 and ARM64 executables, sample inputs and an offline verifier. [Usage](docs/LAB_RELEASE.md) · [Checksums](exports/lab-release.json)
-- [Courier ZIP](exports/SONAPSE-AXIOM-courier-windows.zip) with two 4,976-byte AXW1 models and both Windows runtimes. These models use the three-byte ordinal algorithm. The 251-group method is a separate experiment. [Stream format](docs/COURIER.md) · [Checksums](exports/courier-release.json)
+- [Sensor and memory models on Hugging Face](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-Lab) with specialist cards, Windows downloads and a complete source and evidence snapshot. The twelve packages share trained sensor weights.
+- [One-byte courier ZIP](exports/SONAPSE-AXIOM-faces-windows.zip) with two 4,976-byte AXF1 models, commands for Windows x64 and ARM64, C99 source, replay examples and a verifier. [Scoring and state](docs/FACES.md) · [Checksums](exports/faces-release.json)
+
+- [Sensor lab ZIP](exports/SONAPSE-AXIOM-lab-windows.zip) with eight specialists, C99 source, x64 and ARM64 executables, sample inputs and an offline verifier. [Sensor commands](docs/SENSORS.md) · [Calibration commands](docs/NATIVE_LAB.md) · [Checksums](exports/lab-release.json)
+- [Ordinal courier ZIP](exports/SONAPSE-AXIOM-courier-windows.zip) with two 4,976-byte AXW1 models and both Windows runtimes. These models use the three-byte ordinal algorithm. [Stream format](docs/COURIER.md) · [Checksums](exports/courier-release.json)
 
 - [Hugging Face model release](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM) includes the reference AXIOM-NANO package and individually indexed pilot and full campaign seed exports.
 - [AXIOM-NANO model directory](exports/AXIOM-NANO/) has a Hugging Face-ready card and 1,353 bytes of required inference assets.

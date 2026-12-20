@@ -1,5 +1,24 @@
 # Resource accounting
 
+## Sensor and memory packages
+
+The totals below count required model files, contracts, scales, biases, statistics and integrity data. Separate model cards, training banks, sample inputs, executables and state are excluded. Each entry is a complete specialist within its declared runtime. The tiny models share code and reuse weights across tasks. Summing the packages double-counts sensors. None supplies a self-contained autonomous vehicle.
+
+| Role and format | Required bytes, 0–3 / 6–9 | Other resources |
+|---|---:|---|
+| Optical AXG1 | 1,852 / 1,848 | 1,256-byte INT8 core and two JSON files |
+| Pen AXK1 | 2,510 / 2,550 | Includes 93 / 95 support points, coefficients and metadata |
+| Speech AXS1 | 4,299 / 4,299 | 3,656-byte core, 208 feature statistics included |
+| Uncertain pairing AXJ1 | 4,992 / 4,992 | Both cores, 48-byte header and 32-byte digest |
+| Ordinal assignment AXW1 | 4,976 / 4,976 | 3 B retained per stream. Windows commands 30,720 B x64 and 29,184 B ARM64 |
+| Fixed assignment AXF1 | 4,976 / 4,976 | 1 B retained per stream. Windows commands 30,720 B x64 and 27,648 B ARM64 |
+
+AXF1 counts both complete sensor sections (3,728 trainable scalars and 208 statistics), a 32-byte contract and a 32-byte digest. Its generated tables take 8,880 B and score workspace 2,760 B in the measured implementation. Process RAM also includes feature arrays, stack, runtime and I/O buffers. The simulator separately tracks the room, local map, planner and traces. The 192 B numeric Bayesian comparison is 24 binary64 entries only. Equal **persistent** bytes for the two one-byte methods do not establish equal total RAM, effort, package size or latency.
+
+The Windows ZIPs include source, receipts, examples and multiple architectures. [Sensor lab](exports/lab-release.json) totals 372,711 bytes, [ordinal courier](exports/courier-release.json) 87,231 and [fixed courier](exports/faces-release.json) 95,900. [Timing boundaries](research/RESULTS.md#stage-4--correcting-a-numerical-reproducibility-issue) and [native samples](reports/fixed-native-v1/receipt.json) distinguish batches from CLI startup or simulation. No power measurements were taken. Paired speedups refer to the reported host and inputs only.
+
+## Original pilot
+
 | AXIOM-NANO inference asset | Bytes |
 |---|---:|
 | Packed AXM1 decoder including header, scales and biases | 256 |

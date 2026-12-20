@@ -2,6 +2,16 @@
 
 This repository is an independent leaf experiment. Submit a link and a pinned evidence manifest to each central index using its normal review process. Keep the existing index entries and historical receipts.
 
+## Sensor and memory entry
+
+For SONAPSE-central link [sensor memory and planning](../research/RESULTS.md), [the one-byte contract](FACES.md) and [the observation bound](../research/OBSERVABILITY.md). For SUPERMIX-central link the [paired-input studies](SENSORS.md), [training banks](../checkpoints/README.md), [four UCI inventories](../DATASET_CARD.md) and [model directory](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-Lab). These integrations require no checkpoint merge.
+
+* Pin the source tree and [research index](../reports/research-index.json) by digest. Preserve the separately versioned [original release](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM). Resolve archive files by the release manifests, not by similar names or file length.
+* Register the two four-class alphabets separately. Provide the expected sensor schema, station order, class order, state reset identifier and section checksums. Never feed AXW1 stream bytes to the one-byte AXF1 path.
+* Report the 8% redraw outcome next to independent redraw, numeric Bayes and point-confidence controls. State size excludes working tables, model and planner. Carry the per-component licences and UCI attribution into any derived catalogue.
+
+## Original entry
+
 | Field | Value |
 |---|---|
 | Project | SONAPSE-AXIOM |

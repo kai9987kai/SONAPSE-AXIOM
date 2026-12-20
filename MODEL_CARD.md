@@ -10,6 +10,8 @@ tags:
 
 # AXIOM-NANO
 
+This card's MIT metadata applies to the original AXIOM-NANO model. [Version 0.2 packages](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-Lab) are separately licensed. See the [specialist directory](#sensor-and-memory-specialists) below.
+
 A bounded four-symbol instruction specialist released as an experimental research artifact. Principal investigator · Kai William Piper (kai9987kai).
 
 The model maps a 16-feature synthetic sensor reading to scores for ADD, XOR, MIN and MAX. The Python runtime can compose those operations on unsigned three-bit operands and exposes intermediate route and threshold activations. It also supports a separate synthetic grid policy that reuses the decoder and employs software planning. This artifact supports investigation of compact perception and fixed algorithm composition.
@@ -28,3 +30,20 @@ The release uses seed 11, the first prespecified pilot seed. It preserves the ev
 Training used deterministic CPU PyTorch on synthetic instruction symbols with a 32-unit teacher. See [dataset card](DATASET_CARD.md), [scientific report](SCIENTIFIC_REPORT.md), and [pilot receipts](reports/pilot/receipt.json). Native parity covers the decoder and integer primitives on finite fixtures. Router, plasticity and associative memory run in Python. Runtime libraries and deployment files are accounted for separately.
 
 The model's sensor codebook is artificial. Expected behavior is limited to its input and output contracts. No general language, semantic, agent safety or biological validity claims follow from these evaluations.
+
+## Sensor and memory specialists
+
+The following cards cover the additional **twelve deployment packages**. Columns select one of two disjoint four-class alphabets. All use the preselected deployment seed 211. A joint file contains the same speech and optical sections for that alphabet plus its own decision contract. AXF1 here denotes a family of matching sets in a graph. It does not process photographs of people.
+
+| Accepted input and output | 0–3 | 6–9 |
+|---|---|---|
+| 64 optical block counts → digit probabilities | [AXG1](exports/AXIOM-GLYPH/README.md) | [AXG1](exports/AXIOM-GLYPH-6789/README.md) |
+| Eight pen coordinate pairs → digit | [AXK1](exports/AXIOM-PEN-0123/README.md) | [AXK1](exports/AXIOM-PEN-6789/README.md) |
+| 8 × 13 pooled MFCCs → digit probabilities | [AXS1](exports/AXIOM-VOICE-0123/README.md) | [AXS1](exports/AXIOM-VOICE-6789/README.md) |
+| Arithmetic operands, speech and optional optical batch → final answer | [AXJ1](exports/AXIOM-SENSORS-0123/README.md) | [AXJ1](exports/AXIOM-SENSORS-6789/README.md) |
+| Two speech slots and four images → order and three-byte ordinal state | [AXW1](exports/AXIOM-COURIER-0123/README.md) | [AXW1](exports/AXIOM-COURIER-6789/README.md) |
+| Same inputs → order, one-byte state and search certificate | [AXF1](exports/AXIOM-FACES-0123/README.md) | [AXF1](exports/AXIOM-FACES-6789/README.md) |
+
+The 0–3 optical AXIOM-GLYPH card designates MIT. The other eleven new model cards designate CC BY 4.0. All four underlying UCI datasets retain CC BY 4.0 attribution. See [dataset documentation](DATASET_CARD.md) and [size boundaries](RESOURCE_ACCOUNTING.md). Run `python -m axiom audit exports/AXIOM-FACES-0123` from a complete checkout. Each card includes a Python example.
+
+For assessment, separate [single-checkpoint results](exports/) from [cross-seed estimates](research/RESULTS.md). These experimental packages expect precomputed features, not microphone audio, arbitrary photographs or raw pen sampling. The camera and speech examples are joined synthetically. Do not use them for safety-critical navigation, human identification or open-vocabulary decisions. A strict AXF1 winner can still be an incorrect interpretation.
