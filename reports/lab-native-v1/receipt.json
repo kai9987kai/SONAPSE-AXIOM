@@ -1,0 +1,194 @@
+{
+  "compilers": [
+    {
+      "compiler": "gcc.exe (Rev8, Built by MSYS2 project) 15.2.0",
+      "flags": [
+        "-std=c99",
+        "-O2",
+        "-ffp-contract=off",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-s",
+        "-Wl,--no-insert-timestamp"
+      ]
+    },
+    {
+      "compiler": "clang version 22.1.8",
+      "flags": [
+        "-std=c99",
+        "-O2",
+        "-ffp-contract=off",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-s"
+      ]
+    }
+  ],
+  "protocol": "axiom-native-lab-v1",
+  "seconds": 282.13654260000476,
+  "source": {
+    "logical_cpu": 8,
+    "machine": "ARM64",
+    "numpy": "2.4.3",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "revision": "035b2e35a42070f3fe24078fca6705cb8fa93902",
+    "source_sha256": {
+      "axiom/compiler/annotation.py": "34dda58027f5dad3b753b1b8f2249b75c052e542ea74d3a0fc8cf82da1a07806",
+      "axiom/learning/geometry.py": "7e908685acaa1b2ca8d51d441cb766d7fd28525186294689e97e54a23e5f09b0",
+      "axiom/learning/pen.py": "427f1e07c0ccdb16d28d227a5a0e2a76efa2b2caba8a8f3002130a4469b421ba",
+      "axiom/quantisation/glyph.py": "a5197a145b9b016f796ff929dfd4521282a6870871dfbfc06db3b87e83c01916",
+      "axiom/quantisation/pen.py": "b31e4c6c1dfceb52723b2f8e07c41ca7e777562d157f2d22aae778ce4d76150d",
+      "axiom/router/questions.py": "c5dd42e086252e31cffe74db213a06be2eafaccc9fe5cf14083978afd76f94da",
+      "axiom/router/switching.py": "f3d41b08914601624e28abd933adad1deda6a3aace622a2878a73690180b17fb",
+      "datasets/external.py": "d8e130ff708a8a41d9e377724b75b493c35f15e69d6afcec322fab1920633f72",
+      "datasets/pen.py": "1feb08b8222f19198d31028e32d162d8470bd5d1983c103c566b360ce0fddc27",
+      "experiments/lab_native.py": "2cc761db8339227a664038d672e52b3404bc19529fd24b69591118c1786a617c",
+      "native/c99/annotation.c": "c5b0f3eca661d40bc60a5429df243c191bd3adf3008a068f4cf997d6bc4bb739",
+      "native/c99/geometry.c": "ac376345c98b5264864f3c28ff0eadc4023f05a6caac53feb6c734d717bd6994",
+      "native/c99/glyph.c": "32961ecc76a3e524ded18d9788ea72b808706a76ec5ca607f10992e725a2a469",
+      "native/c99/lab_cli.c": "666f8113bfd8c4f0aa09943ebe736c6064ab9bb2d495ae650d5e5156c9e76817",
+      "native/c99/pen.c": "3941a8b1795ef92efd7361e4428e79108fe0bab434f504330d01bdcff0788572",
+      "native/c99/questions.c": "e08d05e6c91ea6057568bd139a857fe5d6151cb38f7e41cf091fe7f6755a8492",
+      "native/c99/switch.c": "49e58fcb48a9239e3716866c2a1461ba285df0daab67ad8eb71b42900cebe23c"
+    },
+    "system": "Windows-11-10.0.28120-SP0",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "verified": [
+    {
+      "annotation": {
+        "complete_through_length_six": 5460,
+        "empirical": 160,
+        "questions": 32016
+      },
+      "basis_coefficients": 8257536,
+      "basis_images": 129024,
+      "bytes": 31232,
+      "file": "axiom-lab.exe",
+      "filter": {
+        "max_abs_error": 6.661338147750939e-16,
+        "steps": 2048
+      },
+      "glyph_sha256": "3539d60a8b6a40b77b3077d8a07a330d9ce49a4b690e5a3e69f4a7fde163c141",
+      "invalid_rejected": 26,
+      "machine": "x64",
+      "pen": {
+        "0123": {
+          "cases": 3058,
+          "max_abs_error": 4.9404924595819466e-15,
+          "mismatches": 0,
+          "model_sha256": "61ef8e5c921ad6db1cfe988fa3ed9204c046df20d2982aa4628717a2ed4a0987"
+        },
+        "6789": {
+          "cases": 2936,
+          "max_abs_error": 1.3322676295501878e-15,
+          "mismatches": 0,
+          "model_sha256": "043d33c6711a08333d2d1ccae7703b2a420eb0b34f1576e9379ee7426d38123e"
+        }
+      },
+      "questions": {
+        "one_extra": 3344,
+        "three": 4112,
+        "wide": 3344
+      },
+      "sha256": "c9391da10569943687432d89deb8839aa0d4d35ab365125deb118983b1ca1bf4",
+      "views": {
+        "pendigits-centre": {
+          "cases": 1299,
+          "code": 49,
+          "max_abs_error": 5.300479158365512e-07,
+          "mismatches": 0
+        },
+        "pendigits-selected": {
+          "cases": 1299,
+          "code": 50,
+          "max_abs_error": 3.549304725680713e-07,
+          "mismatches": 0
+        },
+        "semeion-centre": {
+          "cases": 513,
+          "code": 49,
+          "max_abs_error": 3.3766942164614733e-07,
+          "mismatches": 0
+        },
+        "semeion-selected": {
+          "cases": 513,
+          "code": 19,
+          "max_abs_error": 3.4023512007763657e-07,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "annotation": {
+        "complete_through_length_six": 5460,
+        "empirical": 160,
+        "questions": 32016
+      },
+      "basis_coefficients": 8257536,
+      "basis_images": 129024,
+      "bytes": 34304,
+      "file": "axiom-lab-arm64.exe",
+      "filter": {
+        "max_abs_error": 6.661338147750939e-16,
+        "steps": 2048
+      },
+      "glyph_sha256": "3539d60a8b6a40b77b3077d8a07a330d9ce49a4b690e5a3e69f4a7fde163c141",
+      "invalid_rejected": 26,
+      "machine": "arm64",
+      "pen": {
+        "0123": {
+          "cases": 3058,
+          "max_abs_error": 4.579669976578771e-15,
+          "mismatches": 0,
+          "model_sha256": "61ef8e5c921ad6db1cfe988fa3ed9204c046df20d2982aa4628717a2ed4a0987"
+        },
+        "6789": {
+          "cases": 2936,
+          "max_abs_error": 1.4432899320127035e-15,
+          "mismatches": 0,
+          "model_sha256": "043d33c6711a08333d2d1ccae7703b2a420eb0b34f1576e9379ee7426d38123e"
+        }
+      },
+      "questions": {
+        "one_extra": 3344,
+        "three": 4112,
+        "wide": 3344
+      },
+      "sha256": "613a3dd51389a56343e66055849273e7dff88a7a2aa186d8e50024a977f3bfa8",
+      "views": {
+        "pendigits-centre": {
+          "cases": 1299,
+          "code": 49,
+          "max_abs_error": 5.300479158365512e-07,
+          "mismatches": 0
+        },
+        "pendigits-selected": {
+          "cases": 1299,
+          "code": 50,
+          "max_abs_error": 3.549304725680713e-07,
+          "mismatches": 0
+        },
+        "semeion-centre": {
+          "cases": 513,
+          "code": 49,
+          "max_abs_error": 3.3766942164614733e-07,
+          "mismatches": 0
+        },
+        "semeion-selected": {
+          "cases": 513,
+          "code": 19,
+          "max_abs_error": 3.4023512007763657e-07,
+          "mismatches": 0
+        }
+      }
+    }
+  ]
+}
