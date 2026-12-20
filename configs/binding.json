@@ -1,0 +1,14 @@
+{
+  "protocol": "axiom-binding-v1",
+  "seed": 29483057,
+  "cases_per_layout": 2048,
+  "layouts": {
+    "adjacent": [0,0,1,1,2,2,3,3],
+    "crossed": [0,1,2,3,0,1,2,3],
+    "nested": [0,1,2,3,3,2,1,0]
+  },
+  "optical": {"queries":512,"condition":"credit","bits":8},
+  "speech": {"budget":64,"choice":"variance-four","bits":8},
+  "smoothing":0.01,
+  "primary_layout":"crossed"
+}

@@ -1,0 +1,27 @@
+{
+  "archive_sha256": "3c8c83404289c49631605421830872be337d92d887e61798385aacbe9423010d",
+  "bytes": 3374805,
+  "data_sha256": "d0aa05e8bd71a9f3f194d84ade024caebb4f76e09a72872240d4f0a1fd092cd9",
+  "exact_cross_split_matches": 0,
+  "parts": {
+    "Test": {
+      "frames": 87063,
+      "max_length": 83,
+      "min_length": 7,
+      "pooled_sha256": "55e046f37c447682f77e8e06ac10f5c6eda05db1b074e12633bc291a47f1c473",
+      "sha256": "de40eac66ce18fca8924bad592002ee7ef646fc84d48b065ce21ac9f88946922",
+      "unique_pooled": 2175,
+      "utterances": 2200
+    },
+    "Train": {
+      "frames": 263256,
+      "max_length": 93,
+      "min_length": 4,
+      "pooled_sha256": "016d13c7d7f47789001207adf3c03b18d7080aa9804792df285e9eccd6854473",
+      "sha256": "cecd3ee9951658e5391f0342e9b6467ba7c0e7ecff5c9012b9c1ed9f81b97bc6",
+      "unique_pooled": 6518,
+      "utterances": 6600
+    }
+  },
+  "schema": "axiom-speech-8-v1"
+}

@@ -1,0 +1,15 @@
+{
+  "protocol": "axiom-speech-v1",
+  "seeds": [211,223,227,229,233,239,241,251,257,263,269,271,277,281,283,293,307,311,313,317],
+  "alphabets": [[0,1,2,3],[6,7,8,9]],
+  "support_offset": 2187531,
+  "pool": 384,
+  "budgets": [32,64],
+  "orders": ["random","variance","farthest"],
+  "acquisition": ["two","three","four","labels_3b","labels_4b"],
+  "ridge": 0.1,
+  "training": {"width":24,"steps":100,"rate":0.01,"decay":0.01,"std_floor":0.0001},
+  "primary_budget":32,
+  "train_neural": ["random-two","random-four","variance-two","variance-four","variance-labels_4b"],
+  "deployment": {"seed":211,"budget":64,"choice":"variance-four","bits":8}
+}
