@@ -1,0 +1,213 @@
+{
+  "files": 1299,
+  "jobs": [
+    {
+      "args": [
+        "-c",
+        "import axiom,datasets,experiments; from pathlib import Path; assert all(Path.cwd() in Path(x.__file__).resolve().parents for x in [axiom,datasets,experiments]);print('Imports resolved in the extracted source tree')"
+      ],
+      "exit_code": 0,
+      "log_sha256": "78a26e7540c65fdb67da91b97a75d8d07108b5722f64f1215f9944d6889fd946",
+      "name": "local_resolution",
+      "seconds": 0.3029268999962369
+    },
+    {
+      "args": [
+        "-m",
+        "docs.verification.suite"
+      ],
+      "exit_code": 0,
+      "log_sha256": "da52834b51b4852f7d01319386a58eed4c24b83143dac41948d13f32f6cea308",
+      "name": "quick_suite",
+      "seconds": 29.04811779999727
+    },
+    {
+      "args": [
+        "-m",
+        "docs.verification.exchange_preflight"
+      ],
+      "exit_code": 0,
+      "log_sha256": "41f9e7bc47600d6157673b926e21d5105cb3364a13f3c21251cc759054e1833a",
+      "name": "preflight",
+      "seconds": 3.5447632999930647
+    },
+    {
+      "args": [
+        "-m",
+        "scripts.check_exchange"
+      ],
+      "exit_code": 0,
+      "log_sha256": "27f4ad4f36527423589ed47d9a3780be5371a28929855f274ebbf581d517d529",
+      "name": "gate_quick",
+      "seconds": 10.011316100004478
+    },
+    {
+      "args": [
+        "-m",
+        "docs.verification.recovery",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "35b0103e9f2a793803068a4daaba4ebbdcc77bd1a851325db1601f643d2db953",
+      "name": "recovery",
+      "seconds": 1.4574670000001788
+    },
+    {
+      "args": [
+        "-m",
+        "docs.verification.exchange_tables",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e95f48445a9b45efd28d3cfa43769627515b4aa327dd67ab06c7230c21e8d774",
+      "name": "tables",
+      "seconds": 0.6334350999968592
+    },
+    {
+      "args": [
+        "-m",
+        "scripts.package_gate_numpy",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "0aa5551f316f5751cb06d1ccbb7ffc27b18bb5c3f0356b2e43e2e3e4a00b32cd",
+      "name": "numpy",
+      "seconds": 6.353502599995409
+    },
+    {
+      "args": [
+        "-m",
+        "scripts.package_gate",
+        "--check",
+        "--execute",
+        "both"
+      ],
+      "exit_code": 0,
+      "log_sha256": "9da69c4bfc7ed0f29f84b69dbddf983b01681f7b8897a3f9309dd7ffda2c416e",
+      "name": "gate_windows",
+      "seconds": 1.4886862999992445
+    },
+    {
+      "args": [
+        "-m",
+        "docs.verification.check_recovery_ui",
+        "--browser",
+        "C:/Program Files/Google/Chrome/Application/chrome.exe"
+      ],
+      "exit_code": 0,
+      "log_sha256": "2f26647c2a0e5ce71a009e5770dd268837466efee34e6d72ab0909562fdfc9e0",
+      "name": "recovery_ui",
+      "seconds": 4.058524899999611
+    },
+    {
+      "args": [
+        "-c",
+        "import re; from pathlib import Path; cards=list(Path('exports').glob('AXIOM-GATE-*/README.md')); assert len(cards)==2; [exec(re.search(r'`{3}python\\n(.*?)`{3}', p.read_text(encoding='utf8'), re.S)[1],{}) for p in cards]"
+      ],
+      "exit_code": 0,
+      "log_sha256": "a98e106e57680cf60e2c2acf74c49e5ef8a55119510057055a8576fea1ff6143",
+      "name": "examples",
+      "seconds": 0.7995924999995623
+    },
+    {
+      "args": [
+        "-m",
+        "pytest",
+        "-q",
+        "--disable-warnings"
+      ],
+      "exit_code": 0,
+      "log_sha256": "911931f85e703667e832c4bc2463e962b1125e8af9a6b9ba3739e326dd0a05f8",
+      "name": "pytest",
+      "seconds": 30.508895500002836
+    },
+    {
+      "args": [
+        "docs/verification/check_action_ui.py",
+        "--browser",
+        "C:/Program Files/Google/Chrome/Application/chrome.exe"
+      ],
+      "exit_code": 0,
+      "log_sha256": "59c7d541f45ccbfade7e86c763143f2737045d11effb6201a2d11a1a3df9b8c9",
+      "name": "action_explorer",
+      "seconds": 2.459609099998488
+    },
+    {
+      "args": [
+        "scripts/check_gate.py",
+        "--browser",
+        "C:/Program Files/Google/Chrome/Application/chrome.exe",
+        "--url",
+        "<loopback>"
+      ],
+      "exit_code": 0,
+      "log_sha256": "901f231da75864dc6f8a0264cf06a7fc9bfeca3b0f2597a66b8a650282e34041",
+      "name": "gate",
+      "seconds": 4.665209999999206
+    },
+    {
+      "args": [
+        "scripts/check_lab.py",
+        "--browser",
+        "C:/Program Files/Google/Chrome/Application/chrome.exe",
+        "--url",
+        "<loopback>"
+      ],
+      "exit_code": 0,
+      "log_sha256": "4e91db1976873abe2470fecc285537957bbd142d97a901df2c5b9df8e63b2929",
+      "name": "lab",
+      "seconds": 4.062890500004869
+    },
+    {
+      "args": [
+        "scripts/check_studio.py",
+        "--browser",
+        "C:/Program Files/Google/Chrome/Application/chrome.exe",
+        "--url",
+        "<loopback>"
+      ],
+      "exit_code": 0,
+      "log_sha256": "ae70b93c67113974779e3c91873ff9a60a7203a0f39072109cc0be717b0c8e71",
+      "name": "studio",
+      "seconds": 6.970113900002616
+    },
+    {
+      "args": [
+        "scripts/check_courier_ui.py",
+        "--browser",
+        "C:/Program Files/Google/Chrome/Application/chrome.exe",
+        "--url",
+        "<loopback>"
+      ],
+      "exit_code": 0,
+      "log_sha256": "97e23e8afcd429f1e973384a179b84ca51f2686f960859a320a5facdb72c3048",
+      "name": "courier_ui",
+      "seconds": 6.5389997999955085
+    },
+    {
+      "args": [
+        "scripts/check_dashboard.py",
+        "--browser",
+        "C:/Program Files/Google/Chrome/Application/chrome.exe",
+        "--url",
+        "<loopback>",
+        "--train"
+      ],
+      "exit_code": 0,
+      "log_sha256": "5cbed81924253b9e95ed05ec8a869a98a70cf371b0ac1f29bde57cab83fafe02",
+      "name": "dashboard",
+      "seconds": 11.751828000000387
+    }
+  ],
+  "protocol": "axiom-exg-extracted-distribution-v1",
+  "release_index_sha256": "93f8e5d4d2916aa7f804df704876d0c9373c8ae6dc16229769a51b62d8624d81",
+  "revision": "50807a114a11ca0fe04c8253f9509f21556dd557",
+  "scope": "Extracted distribution on the same host, fresh loopback server, original workbench smoke training and temporary checkpoint import. No external reproduction claim.",
+  "seconds": 127.15434340000502,
+  "source_archive": {
+    "bytes": 79425843,
+    "sha256": "508932b9b96b2cb0725044ea50f62f2408cf6dd791b79b883b870d329249ded2"
+  },
+  "unchanged_after_smoke": 1237,
+  "utc": "2026-12-20T06:54:01.547886+00:00"
+}

@@ -2,6 +2,21 @@
 
 These checks are separated from the model-building experiments. They do not add independent samples to the published results. For commands and dependency versions see the [reproduction guide](../../REPRODUCTION_GUIDE.md). Use `python -m docs.verification.suite` at the project root to start.
 
+## EXG1 publication
+
+The [Hugging Face revision](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1/tree/4ee1d951bd3fcbbc0f7e03046b61f18f12f90899) contains two models, both runtimes, the proof explorer and [all 1,299 files](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1/resolve/4ee1d951bd3fcbbc0f7e03046b61f18f12f90899/source/SONAPSE-AXIOM-50807a114a11.zip?download=true) from [GitHub 50807a1](https://github.com/kai9987kai/SONAPSE-AXIOM/tree/50807a114a11ca0fe04c8253f9509f21556dd557). The two receipts in this section were added after publication.
+
+* [Distribution checks](exg-distribution-check.json) ran 17 jobs on a fresh extraction of the exact source ZIP. They included 171 tests, both model cards, both offline proof explorers, the five local interfaces, an isolated smoke training run and a checkpoint round trip. All 1,237 indexed study files and supplements still matched after the checks.
+* [Anonymous downloads](exg-public-downloads.json) retrieved all 37 authored Hub files (82,958,120 bytes) and 30 selected GitHub files at the two pinned revisions. Each matched its expected size and SHA-256. The Hub-managed `.gitattributes` is separate. Both previous model repositories still pointed to their published revisions at the time of the check.
+
+The source ZIP is 79,425,843 bytes. Compare its SHA-256 with `508932b9b96b2cb0725044ea50f62f2408cf6dd791b79b883b870d329249ded2` before extraction. To check a complete EXG1 snapshot, use the command below from the directory containing the Hub's `release-index.json` and `verify_release.py`. Review downloaded code before running it.
+
+```powershell
+python verify_release.py --index-sha256 93f8e5d4d2916aa7f804df704876d0c9373c8ae6dc16229769a51b62d8624d81
+```
+
+For individual downloads see the [Python ZIP](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1/resolve/4ee1d951bd3fcbbc0f7e03046b61f18f12f90899/releases/SONAPSE-AXIOM-gate-numpy.zip?download=true) and its [checksum](../../exports/gate-numpy.json), or the [Windows ZIP](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1/resolve/4ee1d951bd3fcbbc0f7e03046b61f18f12f90899/releases/SONAPSE-AXIOM-gate-windows.zip?download=true) and its [checksum](../../exports/gate-release.json).
+
 ## EXG1 checks
 
 The [clean replay](exchange-replay.json) ran from [e3f62c6](https://github.com/kai9987kai/SONAPSE-AXIOM/tree/e3f62c66ec1d56a9307ffe8b7f8bf0b104158a33). Its 12 jobs passed in 2,623.88 seconds. They included 19 earlier checks, both gate searches, the full test set, native replay and the two integer studies. All 1,276 original archive members matched after the run. The first test invocation skipped six optional compiler tests. With GCC on PATH, 171 passed with no skips. Later executable additions have separate checks, including the isolated Python ZIP and the C99 source rebuild.

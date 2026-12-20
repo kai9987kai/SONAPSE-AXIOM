@@ -1,0 +1,287 @@
+{
+  "finished_utc": "2026-12-20T06:55:14.788844+00:00",
+  "github": {
+    "docs/GATE.md": {
+      "bytes": 9802,
+      "sha256": "3366a8eb6203e29c6a11eb871ff37c315f882c44363a0c146c244fd8c7ebc901"
+    },
+    "docs/GATE_NUMPY.md": {
+      "bytes": 3200,
+      "sha256": "a252000b1251968e87026c626bbbb483b53d2d01d6cb2134eb4ee86bc23b6e9b"
+    },
+    "docs/verification/RECOVERY.md": {
+      "bytes": 9297,
+      "sha256": "1e477262ef2a76d74f69683d23100c8fc20a6cf1fe36f38c4a63b4c5d0c9bc0f"
+    },
+    "docs/verification/check_numpy.py": {
+      "bytes": 4487,
+      "sha256": "10f2c6f0360da0b6bd2e5643228344c3c3fac7a15945f6e541d591580ec63f2c"
+    },
+    "docs/verification/exchange-comparisons.csv": {
+      "bytes": 35456,
+      "sha256": "706c629d8bcbe33db09f62c23f81b47b8ea7accac90e5905ed166b4f4a0f4cce"
+    },
+    "docs/verification/exchange-index.json": {
+      "bytes": 10631,
+      "sha256": "236ced2d333019f8d2eaaf7db20909547cd886ad8cb5127333df468e5a708454"
+    },
+    "docs/verification/exchange-preflight.json": {
+      "bytes": 5888,
+      "sha256": "49e2953b812d82fcb0a941b47397d2d16d7a1358d41f21b4b89ba5fc4b0d00b7"
+    },
+    "docs/verification/exchange-replay.json": {
+      "bytes": 5736,
+      "sha256": "db44c3a5a09299970e004b4bceb9eb23534cf1815c283a25841c2111ff289c08"
+    },
+    "docs/verification/exchange-seeds.csv": {
+      "bytes": 180389,
+      "sha256": "a7d1fa4e79b4c3bbc44abdd9ea52f34d516c7e68111a94407a6ea86643e50e77"
+    },
+    "docs/verification/exchange_preflight.py": {
+      "bytes": 8411,
+      "sha256": "a9b7e1c8e14a6828b3878928f78cc32063baeed129f860bea9694d96c3a3348b"
+    },
+    "docs/verification/numpy-replay.json": {
+      "bytes": 2000,
+      "sha256": "2dce45d0ac4b44b25e48e5d87264a558ee13ac7abb6a9c9b42c9d202017a0904"
+    },
+    "docs/verification/rebuild_gate.py": {
+      "bytes": 6416,
+      "sha256": "97c229439c86c515543ae0921605817e7e8f16d00cc9cd1bd56f5611bbca4265"
+    },
+    "docs/verification/rebuilt-gate.json": {
+      "bytes": 1762,
+      "sha256": "787fef1c80661f1a8e737180e47ae8f0f31d34e8f7ecbcc256e79dd1b7da8f13"
+    },
+    "docs/verification/recovery-ui.json": {
+      "bytes": 565,
+      "sha256": "b81872b974ded8dafe0aea34319019be7956b59e7a9c4a18c4460d50a0c6ad19"
+    },
+    "docs/verification/recovery.json": {
+      "bytes": 154431,
+      "sha256": "95ae135c698f9df5d51bb0c4c981f0fec444866e9fbe2d22644b2f6abbfe38d1"
+    },
+    "exports/AXIOM-GATE-0123/model.axf": {
+      "bytes": 4976,
+      "sha256": "59a043d0ddd7460672be04f75974f0a6bf2e558b528acf193133e81b79dba48e"
+    },
+    "exports/AXIOM-GATE-0123/rank.exg": {
+      "bytes": 20,
+      "sha256": "51a728d7be60e6ea06413533434ae656361103246023fcc82ac194115f4b16be"
+    },
+    "exports/AXIOM-GATE-6789/model.axf": {
+      "bytes": 4976,
+      "sha256": "46b18116815dda989638d5823678fdac90bcd049fe9bd1fed37838b32054d5ac"
+    },
+    "exports/AXIOM-GATE-6789/rank.exg": {
+      "bytes": 20,
+      "sha256": "871e32fe5aecd1ea9e00005333bd3d1f842bed8b83391b36b2b156f2e35fff50"
+    },
+    "exports/SONAPSE-AXIOM-gate-numpy.zip": {
+      "bytes": 60854,
+      "sha256": "1a3812bc3c45dc9664348c3badb98d11d6e869ab1c41555c35a7af522827918e"
+    },
+    "exports/SONAPSE-AXIOM-gate-windows.zip": {
+      "bytes": 166086,
+      "sha256": "b66bcd71ee057b6bfe5ef7ae8f2b7ddc86b030d3d6861be0734d547ce2b9ae30"
+    },
+    "exports/exg-models.json": {
+      "bytes": 1295,
+      "sha256": "b034ed2e7a56126781258d28cb2e21baa805f1a3454d63f1d647764c51b3f5e0"
+    },
+    "exports/gate-numpy.json": {
+      "bytes": 477,
+      "sha256": "88c358ca119887fe62f990710aeb23201cc5d57569dd27e3e953d20dbd9676ee"
+    },
+    "exports/gate-release.json": {
+      "bytes": 681,
+      "sha256": "ec8d1202f1f2d22d718759eacc716c2c6148b7a8c1858ebaf2dc08f7a06d9a59"
+    },
+    "reports/exg-native-v1/receipt.json": {
+      "bytes": 17202,
+      "sha256": "873fce674064067bbbbb20e732ec08ea85bebbe86bca88b78ded0384fa292210"
+    },
+    "reports/exg-test-v1/receipt.json": {
+      "bytes": 302231,
+      "sha256": "734a45cc1b1b75915388af2257bcb94a2e10b2f76b11697c7ee4382f377bcb8f"
+    },
+    "reports/learn-exchange-v1/receipt.json": {
+      "bytes": 40073,
+      "sha256": "1aa600ff23fc27fcf2cce2042112896d74f0e8d9493176a3305ae3fb40296cd2"
+    },
+    "research/EXCHANGE_RESULTS.md": {
+      "bytes": 18614,
+      "sha256": "167561db675c674d0ea572cd80a630a1cf6c8b99c3fc60f9c3dadcd2142f9f12"
+    },
+    "research/EXG_BOUND.md": {
+      "bytes": 6987,
+      "sha256": "9abd5ada34a481eb688c79de77ce55173cf8939582c55d4a8f833637d108e9c0"
+    },
+    "research/LEARN_EXCHANGE_PROTOCOL.md": {
+      "bytes": 7402,
+      "sha256": "272137df4fb121c6177681b3dfce48a11c3e327f137effbad067f8ad4e5b78fe"
+    }
+  },
+  "hugging_face": {
+    "LICENSE": {
+      "bytes": 3338,
+      "sha256": "5e5b56bae5728c0dcfa2bb4596d1bb8ccb85b99b5a21f3006eb262b85949246c"
+    },
+    "README.md": {
+      "bytes": 12066,
+      "sha256": "652aedf7205616066ed4567455c7839ecf53aa5620acb79e23197281a27185df"
+    },
+    "assets/gate.png": {
+      "bytes": 154015,
+      "sha256": "5cd5b13b226fe093d6ec42cfec3379e79fbaff96e693a71bf5a9f4500d72db8d"
+    },
+    "evidence/exchange-comparisons.csv": {
+      "bytes": 35456,
+      "sha256": "706c629d8bcbe33db09f62c23f81b47b8ea7accac90e5905ed166b4f4a0f4cce"
+    },
+    "evidence/exchange-index.json": {
+      "bytes": 10631,
+      "sha256": "236ced2d333019f8d2eaaf7db20909547cd886ad8cb5127333df468e5a708454"
+    },
+    "evidence/exchange-native-v1a/receipt.json": {
+      "bytes": 109537,
+      "sha256": "13b169ef2b68374631495f417ba6c3a69c93835a78390b7e29b76b75f574f182"
+    },
+    "evidence/exchange-native-v1a/runtime.json": {
+      "bytes": 18342,
+      "sha256": "1f0385329abb3a9612e54efa6a87abcc8a422097daad9bc3b9dab5e03439d649"
+    },
+    "evidence/exchange-preflight.json": {
+      "bytes": 5888,
+      "sha256": "49e2953b812d82fcb0a941b47397d2d16d7a1358d41f21b4b89ba5fc4b0d00b7"
+    },
+    "evidence/exchange-replay.json": {
+      "bytes": 5736,
+      "sha256": "db44c3a5a09299970e004b4bceb9eb23534cf1815c283a25841c2111ff289c08"
+    },
+    "evidence/exchange-seeds.csv": {
+      "bytes": 180389,
+      "sha256": "a7d1fa4e79b4c3bbc44abdd9ea52f34d516c7e68111a94407a6ea86643e50e77"
+    },
+    "evidence/exchange-v1/receipt.json": {
+      "bytes": 2175074,
+      "sha256": "c2f28c0c335f4f77c3fa572f670dc4f29ffa77296c301a6f735768d79de4e4a0"
+    },
+    "evidence/exchange-v1/runtime.json": {
+      "bytes": 4676,
+      "sha256": "2e7f0841ffbe64e920e0f4fe60a2287f3ddbdb1cbe1d54a5730855f683066074"
+    },
+    "evidence/exg-models.json": {
+      "bytes": 1295,
+      "sha256": "b034ed2e7a56126781258d28cb2e21baa805f1a3454d63f1d647764c51b3f5e0"
+    },
+    "evidence/exg-native-v1/receipt.json": {
+      "bytes": 17202,
+      "sha256": "873fce674064067bbbbb20e732ec08ea85bebbe86bca88b78ded0384fa292210"
+    },
+    "evidence/exg-native-v1/runtime.json": {
+      "bytes": 11527,
+      "sha256": "20bd2b8223a33cddcf3710e051b2ad1c9504c185f8b6c667515e3986b6cf63d7"
+    },
+    "evidence/exg-test-v1/receipt.json": {
+      "bytes": 302231,
+      "sha256": "734a45cc1b1b75915388af2257bcb94a2e10b2f76b11697c7ee4382f377bcb8f"
+    },
+    "evidence/exg-test-v1/runtime.json": {
+      "bytes": 5135,
+      "sha256": "88c6b55d8762d7d9d5719e03121c8a552e1073209560307d44ea83ff7387c6c9"
+    },
+    "evidence/learn-exchange-v1/receipt.json": {
+      "bytes": 40073,
+      "sha256": "1aa600ff23fc27fcf2cce2042112896d74f0e8d9493176a3305ae3fb40296cd2"
+    },
+    "evidence/learn-exchange-v1/runtime.json": {
+      "bytes": 8010,
+      "sha256": "a2a2483034339519283b1c9241a692ef91444bc14eb15f8e6c9c06e414550890"
+    },
+    "evidence/numpy-replay.json": {
+      "bytes": 2000,
+      "sha256": "2dce45d0ac4b44b25e48e5d87264a558ee13ac7abb6a9c9b42c9d202017a0904"
+    },
+    "evidence/rebuilt-gate.json": {
+      "bytes": 1762,
+      "sha256": "787fef1c80661f1a8e737180e47ae8f0f31d34e8f7ecbcc256e79dd1b7da8f13"
+    },
+    "evidence/recovery-ui.json": {
+      "bytes": 565,
+      "sha256": "b81872b974ded8dafe0aea34319019be7956b59e7a9c4a18c4460d50a0c6ad19"
+    },
+    "evidence/recovery.json": {
+      "bytes": 154431,
+      "sha256": "95ae135c698f9df5d51bb0c4c981f0fec444866e9fbe2d22644b2f6abbfe38d1"
+    },
+    "extras/recovery-lab.html": {
+      "bytes": 16277,
+      "sha256": "18bf15958ba6717c6a6b757d6e1e7a2a45631a9d4fda23ec76e054236ef6ad5e"
+    },
+    "models/AXIOM-GATE-0123/README.md": {
+      "bytes": 5237,
+      "sha256": "e2b3ccad33b2672a22819fd1af980ce0fa10c296817cbe6546bb2d636336091b"
+    },
+    "models/AXIOM-GATE-0123/model.axf": {
+      "bytes": 4976,
+      "sha256": "59a043d0ddd7460672be04f75974f0a6bf2e558b528acf193133e81b79dba48e"
+    },
+    "models/AXIOM-GATE-0123/rank.exg": {
+      "bytes": 20,
+      "sha256": "51a728d7be60e6ea06413533434ae656361103246023fcc82ac194115f4b16be"
+    },
+    "models/AXIOM-GATE-6789/README.md": {
+      "bytes": 5237,
+      "sha256": "baaafe47598d9a101ad1d4a1cf26e42d558e92454d1b4259da2e1a9f72aa051a"
+    },
+    "models/AXIOM-GATE-6789/model.axf": {
+      "bytes": 4976,
+      "sha256": "46b18116815dda989638d5823678fdac90bcd049fe9bd1fed37838b32054d5ac"
+    },
+    "models/AXIOM-GATE-6789/rank.exg": {
+      "bytes": 20,
+      "sha256": "871e32fe5aecd1ea9e00005333bd3d1f842bed8b83391b36b2b156f2e35fff50"
+    },
+    "release-index.json": {
+      "bytes": 5970,
+      "sha256": "93f8e5d4d2916aa7f804df704876d0c9373c8ae6dc16229769a51b62d8624d81"
+    },
+    "releases/SONAPSE-AXIOM-gate-numpy.zip": {
+      "bytes": 60854,
+      "sha256": "1a3812bc3c45dc9664348c3badb98d11d6e869ab1c41555c35a7af522827918e"
+    },
+    "releases/SONAPSE-AXIOM-gate-windows.zip": {
+      "bytes": 166086,
+      "sha256": "b66bcd71ee057b6bfe5ef7ae8f2b7ddc86b030d3d6861be0734d547ce2b9ae30"
+    },
+    "releases/gate-numpy.json": {
+      "bytes": 477,
+      "sha256": "88c358ca119887fe62f990710aeb23201cc5d57569dd27e3e953d20dbd9676ee"
+    },
+    "releases/gate-release.json": {
+      "bytes": 681,
+      "sha256": "ec8d1202f1f2d22d718759eacc716c2c6148b7a8c1858ebaf2dc08f7a06d9a59"
+    },
+    "source/SONAPSE-AXIOM-50807a114a11.zip": {
+      "bytes": 79425843,
+      "sha256": "508932b9b96b2cb0725044ea50f62f2408cf6dd791b79b883b870d329249ded2"
+    },
+    "verify_release.py": {
+      "bytes": 2087,
+      "sha256": "f715859c565a21e6cd87d2ec92ee075ca409701e631e36c7181a267c373a60ea"
+    }
+  },
+  "hugging_face_commit": "4ee1d951bd3fcbbc0f7e03046b61f18f12f90899",
+  "lab": "Kai9987kai/SONAPSE-AXIOM-Lab",
+  "lab_unchanged_sha": "dde6470cd7c414b8c7ab50fe11a7597e14591a79",
+  "original_repository": "Kai9987kai/SONAPSE-AXIOM",
+  "original_unchanged_sha": "e2b09557583a6a4b92aa03e5ec6293658b9e6b69",
+  "release_index_sha256": "93f8e5d4d2916aa7f804df704876d0c9373c8ae6dc16229769a51b62d8624d81",
+  "repository": "Kai9987kai/SONAPSE-AXIOM-EXG1",
+  "source": "https://github.com/kai9987kai/SONAPSE-AXIOM",
+  "source_commit": "50807a114a11ca0fe04c8253f9509f21556dd557",
+  "total_hub_bytes": 82958120,
+  "total_hub_files": 37,
+  "verification": "Anonymous HTTPS GET of each authored Hub file and listed GitHub files at exact commits, checked byte count and SHA-256 against staging. Hub-managed .gitattributes excluded."
+}

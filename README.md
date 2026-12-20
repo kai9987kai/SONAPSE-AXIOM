@@ -10,6 +10,8 @@ A CPU-first laboratory for a specific question. When does it pay to build a comp
 
 ## When should the agent trust its memory?
 
+[Download the portable Python application](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1/resolve/4ee1d951bd3fcbbc0f7e03046b61f18f12f90899/releases/SONAPSE-AXIOM-gate-numpy.zip?download=true) · [Windows x64 and ARM64](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1/resolve/4ee1d951bd3fcbbc0f7e03046b61f18f12f90899/releases/SONAPSE-AXIOM-gate-windows.zip?download=true) · [EXG1 source and research archive](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1/resolve/4ee1d951bd3fcbbc0f7e03046b61f18f12f90899/source/SONAPSE-AXIOM-50807a114a11.zip?download=true) · [Checksums and public verification](docs/verification/README.md#exg1-publication)
+
 **[Run both models from a 60,854-byte ZIP](exports/SONAPSE-AXIOM-gate-numpy.zip)** with Python and NumPy. The ZIP includes the inference code, two trained model packages and examples. Check the [digest](exports/gate-numpy.json), then run `python SONAPSE-AXIOM-gate-numpy.zip demo 0123` from its download directory. No extraction or data download is needed. [Commands and input format](docs/GATE_NUMPY.md)
 
 **Try the new [EXG1 models](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1).** Each combines two trained sensors with a four-byte learned rule about when to use history. With format and checksums the two inference files total **4,996 bytes per alphabet**. The agent carries one additional byte per stream. The runtime and working memory are larger.
