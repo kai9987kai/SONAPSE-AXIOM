@@ -1,0 +1,208 @@
+{
+  "boundary": "Seed 211, drift, 512 missions. Sensor scores prepared. Preparation measures shared word tables and emission calculation. Policy measurements include state updates and route readout, no movement. Ordinal includes recording mask and strength traces. Both also checks the enumerative code. Navigation excludes setup.",
+  "seconds": 110.11769749999803,
+  "source": {
+    "logical_cpu": 8,
+    "machine": "AMD64",
+    "numpy": "2.4.3",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "revision": "74d883653cdf2b465b1f23d4a38ae38cfbdbbf71",
+    "source_sha256": {
+      "axiom/connectome/courier.py": "210f5fe3fa79a08bd96822982c5afbec244b266dd7e66774d7a29381cc4aa485",
+      "axiom/connectome/wiring.py": "f7eec2045a33993dadebb3512743a947f4226981bd48e8e30b0d5aed9e38b555",
+      "axiom/router/alignment.py": "e59a1a3e8527e53392042dae1b806c828aa035671f2d7e1bfbcfd9b97b560ee9",
+      "configs/binding.json": "431fee161e4d7198df0eb495ce71c6b840f66ba47b5fa6a890914ffd87320478",
+      "configs/courier.json": "11efc3a14bab784639287e67cb44faf879bdebd63ca8da72f8f94d53cec31ce3",
+      "environments/__init__.py": "afe9df9a532985863e5a3df922a6679cbdd87a01825daefc1691e37bd69114f7",
+      "environments/courier.py": "7e7ed7af71efba56b4f7e2a5068a1e2ae7c6c0b4a695b1744ac668b250e77220",
+      "experiments/binding.py": "ab5fa74f3e6d8edd689e041f4eba776ae0e3af2a1436670dbbb02b2e7de5bdb3",
+      "experiments/courier.py": "d6353d8ee5b507fefc2f1718cc26e3de4206068f8395a5499d337cd8c00059ae",
+      "experiments/evidence.py": "ac8213fcaac80f7b31b214058f341d5ac6e6f6864a67c53cc2d1916c21ea5395",
+      "reports/wiring-v1/certificate.json": "12129acda58aa2ff5c73bf9669dc5e3d4418260deac6715c19bf2214eac26035",
+      "research/COURIER_PROTOCOL.md": "c24e9f99327129c2ec7c7d035c68a55a473c5d761315027aacc682beba0e6de5",
+      "research/WIRING_THEOREM.md": "1946a4d7694852756ae0574c88ce6b070552c32c96204c1050d5314bc0179ad9",
+      "scripts/check_courier.py": "c447d91cef83f3a09eb891ba9ba57a0e1b9060ee605eeacb9d5e03c610d53be1"
+    },
+    "system": "Windows-11-10.0.28120-SP0",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "timings": {
+    "0123": {
+      "bayes": {
+        "median_us": 32.7078125,
+        "us": [
+          24.645703125,
+          40.68984375,
+          32.587890625,
+          30.2453125,
+          35.7419921875,
+          32.7078125,
+          34.8267578125
+        ]
+      },
+      "both": {
+        "median_us": 455.8998046875,
+        "us": [
+          367.930078125,
+          456.3029296875,
+          431.486328125,
+          459.9796875,
+          455.8998046875,
+          473.6701171875,
+          361.4314453125
+        ]
+      },
+      "frame": {
+        "median_us": 13.4876953125,
+        "us": [
+          13.4236328125,
+          13.4876953125,
+          12.68671875,
+          17.6220703125,
+          14.405859375,
+          15.6890625,
+          11.7294921875
+        ]
+      },
+      "mask": {
+        "median_us": 70.9060546875,
+        "us": [
+          66.69140625,
+          78.22109375,
+          73.955859375,
+          68.4732421875,
+          71.3984375,
+          66.5216796875,
+          70.9060546875
+        ]
+      },
+      "navigation": {
+        "median_us": 509.6345703125,
+        "us": [
+          540.6482421875,
+          509.6345703125,
+          545.92578125,
+          515.003515625,
+          493.5443359375,
+          439.59296875,
+          500.0451171875
+        ]
+      },
+      "ordinal": {
+        "median_us": 387.05234375,
+        "us": [
+          371.370703125,
+          374.7650390625,
+          397.4865234375,
+          396.31015625,
+          400.195703125,
+          387.05234375,
+          371.7232421875
+        ]
+      },
+      "prepare": {
+        "median_us": 60.176953125,
+        "us": [
+          59.8927734375,
+          60.176953125,
+          63.231640625,
+          54.3341796875,
+          62.3177734375,
+          59.579296875,
+          60.6947265625
+        ]
+      }
+    },
+    "6789": {
+      "bayes": {
+        "median_us": 26.050390625,
+        "us": [
+          23.484765625,
+          24.551171875,
+          56.1861328125,
+          26.050390625,
+          25.8296875,
+          26.6548828125,
+          39.7544921875
+        ]
+      },
+      "both": {
+        "median_us": 373.0876953125,
+        "us": [
+          640.2328125,
+          331.5072265625,
+          319.8126953125,
+          332.3939453125,
+          373.0876953125,
+          423.19609375,
+          495.425390625
+        ]
+      },
+      "frame": {
+        "median_us": 12.3345703125,
+        "us": [
+          9.3015625,
+          27.0310546875,
+          9.319140625,
+          12.759375,
+          14.3283203125,
+          11.2375,
+          12.3345703125
+        ]
+      },
+      "mask": {
+        "median_us": 65.9953125,
+        "us": [
+          54.155859375,
+          209.5361328125,
+          56.3166015625,
+          65.9953125,
+          67.1029296875,
+          65.4642578125,
+          70.0595703125
+        ]
+      },
+      "navigation": {
+        "median_us": 437.686328125,
+        "us": [
+          572.4826171875,
+          304.093359375,
+          452.7294921875,
+          353.97578125,
+          336.5537109375,
+          437.686328125,
+          454.9888671875
+        ]
+      },
+      "ordinal": {
+        "median_us": 354.57265625,
+        "us": [
+          200.0857421875,
+          649.6486328125,
+          312.69609375,
+          353.9220703125,
+          354.57265625,
+          360.092578125,
+          363.5572265625
+        ]
+      },
+      "prepare": {
+        "median_us": 54.167578125,
+        "us": [
+          41.344140625,
+          42.345703125,
+          50.69296875,
+          54.167578125,
+          55.5646484375,
+          60.853125,
+          58.52578125
+        ]
+      }
+    }
+  }
+}
