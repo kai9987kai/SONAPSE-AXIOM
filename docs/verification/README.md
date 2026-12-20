@@ -1,6 +1,6 @@
 # SONAPSE-AXIOM · verification records
 
-These checks are separated from the model-building experiments. They do not add independent samples to the published results. For commands and dependency versions see the [reproduction guide](../../REPRODUCTION_GUIDE.md). Use `python -m docs.verification.suite` at the project root to start.
+These checks are separated from the model-building experiments. They do not add independent samples to the published results. For commands and dependency versions see the [reproduction guide](../../REPRODUCTION_GUIDE.md). Start with `python -m scripts.check_navigation` for the latest deployment or `python -m docs.verification.suite` for the earlier sensor suite.
 
 ## From released models to motion
 
@@ -8,6 +8,7 @@ These checks are separated from the model-building experiments. They do not add 
 
 | Record | Scope |
 |---|---|
+| [Final integrated browser and test run](combined-ui.json) | [ace955a](https://github.com/kai9987kai/SONAPSE-AXIOM/tree/ace955a2b162c635fbd78b7d72d025feb9e3b3ba) passed all 16 jobs, including **204 tests with no skips**, all seven workbenches, offline viewers, exported files, a real smoke training run and a duplicate-stream fixture. All 1,597 archive files matched afterward. Elapsed time was 251.88 s. |
 | [Public model identity](hub-to-motion.json) | An anonymous check confirmed the three revision IDs, then compared all 42 model assets, cards and associated files in the two new model directories plus the EXG1 Windows and NumPy ZIPs. All 340,368 bytes matched. The original pilot was checked by revision. Both gate binaries and all six model files including the cards matched their counterparts in the motion package. |
 | [Windows package download](motion-public.json) | All 20 selected files at [64a0dd6](https://github.com/kai9987kai/SONAPSE-AXIOM/tree/64a0dd689f5dc961276d24058b19ce3343ad4e6e) matched after anonymous download, including the complete ZIP, route viewer, source and build record. |
 | [Source rebuild](rebuilt-motion.json) | Compiling only the supplied sources reproduced all four binaries byte for byte with the recorded toolchain. Both rebuilt command pairs matched all 600 sample routes with 41,954 actions. |
@@ -16,6 +17,8 @@ These checks are separated from the model-building experiments. They do not add 
 | [Delivery explorer](delivery-ui.json) | A later offline Chrome run checked all 40 group and policy selections against the saved counts, 18 viewport widths, all three embedded recordings and four exact downloads. A deliberately duplicated stream was rejected. No network requests were observed. |
 
 Use `python -m docs.verification.published_models` to check the archived hashes and bundle identities locally. Passing `--public` additionally checks the live public revisions and downloads the bounded subset above. A later release tip will require review even if the old pinned files remain intact. This optional command uses no credentials and does not execute the downloaded contents.
+
+The [assigned](route-js-assigned.json) and [sensor-order](route-js-neural.json) checks ran the exact JavaScript solver embedded in the HTML file under Node 24.13.1. They covered 32 and 80 batches in 424.58 and 1,599.17 seconds respectively. The initial assigned-order run encountered a reporting error after processing the last batch because the count and its digest used the same field name. The corrected checker stores digests separately. The recorded result comes from a complete rerun. The solver matched all 59,432,016 actions after sharing the Python board generator and saved order inputs.
 
 ## Motion checks
 
