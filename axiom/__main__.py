@@ -36,6 +36,13 @@ def main():
         except ValueError as error:
             parser.error(str(error))
     else:
+        if args.path and (args.path.suffix == ".axw" or (args.path / "model.axw").is_file()):
+            from axiom.quantisation.courier import inspect
+            try:
+                print(json.dumps(inspect(args.path), indent=2))
+            except (ValueError, OSError) as error:
+                parser.error(str(error))
+            return
         if args.path and (args.path.suffix == ".axj" or (args.path / "model.axj").is_file()):
             from axiom.quantisation.joint import inspect
             try:
