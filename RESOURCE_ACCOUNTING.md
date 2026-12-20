@@ -17,6 +17,12 @@ AXF1 counts both complete sensor sections (3,728 trainable scalars and 208 stati
 
 The Windows ZIPs include source, receipts, examples and multiple architectures. [Sensor lab](exports/lab-release.json) totals 372,711 bytes, [ordinal courier](exports/courier-release.json) 87,231 and [fixed courier](exports/faces-release.json) 95,900. [Timing boundaries](research/RESULTS.md#stage-4--correcting-a-numerical-reproducibility-issue) and [native samples](reports/fixed-native-v1/receipt.json) distinguish batches from CLI startup or simulation. No power measurements were taken. Paired speedups refer to the reported host and inputs only.
 
+### Smaller optical commands
+
+The [source rebuilds](docs/verification/rebuilt-commands.json) matched all lab ZIP samples. Ten commands reproduced the release bytes. The two glyph commands built with the common stripped settings took **22,016 B x64** and **18,432 B ARM64**, reductions of 84.95% and 90.35% from the original 146,242 and 190,976 B. These savings concern deployment files. The 1,852 and 1,848 B model assets remain unchanged. The [separate archive](docs/verification/compact-glyph.json) totals 37,694 B and contains the new executables, models, source, verifier and evidence.
+
+For each combination of architecture, alphabet and search mode we used the original evaluation generator with 1,024 problems per length (2, 4 and 8). All 24,576 answers across 6,144 distinct rows agreed with NumPy. Both reduced commands returned byte-identical score streams to their same-architecture originals. The maximum absolute deviation from NumPy marginal scores was below 6.5 × 10⁻⁷. [Protocol and scope](docs/verification/GLYPH.md)
+
 ## Original pilot
 
 | AXIOM-NANO inference asset | Bytes |

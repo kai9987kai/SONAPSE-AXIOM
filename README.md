@@ -72,6 +72,7 @@ Calibration and associative retrieval helped during sensor shift. The ten-seed a
 - [One-byte courier ZIP](exports/SONAPSE-AXIOM-faces-windows.zip) with two 4,976-byte AXF1 models, commands for Windows x64 and ARM64, C99 source, replay examples and a verifier. [Scoring and state](docs/FACES.md) · [Checksums](exports/faces-release.json)
 
 - [Sensor lab ZIP](exports/SONAPSE-AXIOM-lab-windows.zip) with eight specialists, C99 source, x64 and ARM64 executables, sample inputs and an offline verifier. [Sensor commands](docs/SENSORS.md) · [Calibration commands](docs/NATIVE_LAB.md) · [Checksums](exports/lab-release.json)
+- [Compact handwriting ZIP](docs/verification/SONAPSE-AXIOM-glyph-compact-windows.zip) with both AXG1 models and smaller Windows commands. The x64 executable is 22,016 bytes and the ARM64 one is 18,432. Both reproduced their original score streams. [Run and rebuild](docs/verification/GLYPH.md) · [Checksums](docs/verification/compact-glyph.json)
 - [Ordinal courier ZIP](exports/SONAPSE-AXIOM-courier-windows.zip) with two 4,976-byte AXW1 models and both Windows runtimes. These models use the three-byte ordinal algorithm. [Stream format](docs/COURIER.md) · [Checksums](exports/courier-release.json)
 
 - [Hugging Face model release](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM) includes the reference AXIOM-NANO package and individually indexed pilot and full campaign seed exports.

@@ -1,0 +1,27 @@
+{
+  "archive": {
+    "bytes": 37694,
+    "sha256": "f78df5237b72f4a72ba168f2bcc2b761f3baaadcce689e0b544e75f888ae4686"
+  },
+  "binaries": {
+    "glyph-arm64.exe": {
+      "bytes": 18432,
+      "sha256": "35e33cea0c6c9b89b96e5144b684c427710bef0708c8f79d44434d4afd670581"
+    },
+    "glyph.exe": {
+      "bytes": 22016,
+      "sha256": "09186aff1c60fce48c455b57a1502e1367e50bec45a19beebc107c6f92035c5a"
+    }
+  },
+  "manifest": {
+    "bytes": 2913,
+    "sha256": "23fce398532bf51d04bc86156a98df8cd41040309a72dc1f596f013e70dcbb65"
+  },
+  "name": "SONAPSE-AXIOM-glyph-compact-windows.zip",
+  "packer_sha256": "9e9123bfe8e18151b13f8eda87e3481613c2e601eaa3b770b88de8e3cf91a15a",
+  "parity": {
+    "bytes": 5425,
+    "sha256": "62e2376ebda8431c8800d62c0b2423fc36727cce4defce8235f58d6c0e876a76"
+  },
+  "payloads": 20
+}

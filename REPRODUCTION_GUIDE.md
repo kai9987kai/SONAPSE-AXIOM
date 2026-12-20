@@ -62,6 +62,13 @@ On a Windows ARM64 machine with x64 support, use `--arch both` and install the P
 
 The [clean builds](docs/verification/rebuilt-commands.json) matched 36 sensor, 40 ordinal and 24 fixed-controller output rows on **each** architecture. Ten executables had the same bytes as the released files. Two smaller optical builds used the common stripping flags. These sample checks are distinct from the larger campaigns with the originally shipped commands.
 
+The [compact optical deployment](docs/verification/GLYPH.md) has a separate archive check and full comparison with the original optical executables. Use the following commands on Windows ARM64 with x64 support. For a portable integrity check omit `--execute both` and skip the second command.
+
+```powershell
+python docs/verification/package_compact.py --check --execute both
+python -m docs.verification.compact_glyph --check
+```
+
 ## CPU campaign
 
 ```powershell
