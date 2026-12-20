@@ -14,3 +14,4 @@ datasets/optdigits/optdigits.* -text
 *.axg binary
 *.gz binary
 *.axt binary
+*.axk binary

@@ -1,0 +1,26 @@
+{
+  "seconds": 7.358367599998019,
+  "source": {
+    "logical_cpu": 8,
+    "machine": "AMD64",
+    "numpy": "2.4.3",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "revision": "1dd80eb702492cb60fae2541644500593cec99d8",
+    "source_sha256": {
+      "axiom/compiler/__init__.py": "792e5cefac9d8322373809e6d54d47ea0f5c14f807d8fc3ad4dcdfb00bd3f063",
+      "axiom/compiler/annotation.py": "34dda58027f5dad3b753b1b8f2249b75c052e542ea74d3a0fc8cf82da1a07806",
+      "axiom/compiler/probes.py": "e74da879381d638ec947427e31617c472a51957f3d2e191b1aab251268a63503",
+      "experiments/evidence.py": "ac8213fcaac80f7b31b214058f341d5ac6e6f6864a67c53cc2d1916c21ea5395",
+      "experiments/rate.py": "5e2c6365e6fbe64d1703533c0b654f90c1e620d6965fad47fa4221465d1fd8cc",
+      "research/ANNOTATION_RATE.md": "f1bfbd38331c4a3162747feeb968dce15d8cedaadb430cbb0f106815ce891e89",
+      "scripts/check_rate.py": "6a2baafa8838a084c7773b14092e55c66515564d710ce50313fcb7059d2f19aa"
+    },
+    "system": "Windows-11-10.0.28120-SP0",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  }
+}
