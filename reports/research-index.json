@@ -1485,8 +1485,8 @@
       "sha256": "821da1e5fc3b04abd7bc5cbd84f1a7a95cf87587d23f1e8d9b5fc887bfc8bafc"
     },
     "reports/adaptation/results.json": {
-      "bytes": 15851,
-      "sha256": "6b7757727db866fb5a58fc0f4d704b8c90f0875b39101d986eb7b1c9179918e2"
+      "bytes": 15144,
+      "sha256": "1bd7f4ca6643ea0fb296823b8133c3642e986bdb471a8b5eab977a3dc761bf22"
     },
     "reports/adaptation/xor-bit-policy-seed-11.pt": {
       "bytes": 2833,
@@ -1541,8 +1541,8 @@
       "sha256": "e7d23fb836b89539dba3540b85ca3a630f78d9540189c13cd6bb2c6fed8894c8"
     },
     "reports/ascent-reproduction.json": {
-      "bytes": 4491,
-      "sha256": "648b744285f7a5444b229a045e50c3f9c01beb8d725c413cde08dc55bc5d58f4"
+      "bytes": 4385,
+      "sha256": "1c1b3b8578cbb825569d30801fc648e4cb90c989c9be212f6d7492ae47613569"
     },
     "reports/binding-v1/0123-adjacent.npz": {
       "bytes": 73773,
@@ -3017,16 +3017,16 @@
       "sha256": "8ebff6e800d2a662c2e05e284ee70f27268b328b35584ea543349ffac26aed3b"
     },
     "reports/lexical-learning.json": {
-      "bytes": 3943,
-      "sha256": "52efeed51e88db0803ca85c1067cc0bf07ade9f273688cfd49c556b275437ca2"
+      "bytes": 3805,
+      "sha256": "9f9e71fbd5fa55d18e3c1df472614e2eb831a0317ef40e7343cab47ed850ca47"
     },
     "reports/matched-compute.json": {
-      "bytes": 70193,
-      "sha256": "30eff5d04f362c257b54c868c7226e8e6884b336ebc65e61077727320c4bb4d6"
+      "bytes": 67187,
+      "sha256": "a16ef6bb20c0b62ea4069f8905a30d93c0c192a09fd09d58f14f2daf12c3209d"
     },
     "reports/mechanisms.json": {
-      "bytes": 2690,
-      "sha256": "dd0492487eed411b2fcc667edb0dba40967efd7aaf154323489ed2f0c6a40127"
+      "bytes": 2553,
+      "sha256": "f9a78ed04e6ad6f2c4c2962b8050e2f4c6cc4da1a362bf9e080bd0ab87ae54c0"
     },
     "reports/native-arm64-final/axiom-decoder-windows-arm64.exe": {
       "bytes": 190464,
@@ -3041,16 +3041,16 @@
       "sha256": "26f3c36919b2d74c988b55cb63f48b9da85d06412e4a971df5d5d899257c3ab1"
     },
     "reports/native-arm64-final/receipt.json": {
-      "bytes": 396,
-      "sha256": "0b9b6ba289eaf0f9fb6e0899e25154a84dcddac472f63d5f958a7bb11154b73c"
+      "bytes": 385,
+      "sha256": "bee65bb80ef7f1610b9a9f4f8443f3eef745c71638667abeb8e812ffa19140cb"
     },
     "reports/native-graph/axiom_graph.dll": {
       "bytes": 96373,
       "sha256": "0f7b99d5555c92a1ccef95962707072b74591a8e02030c0b5a8a45483bc823a4"
     },
     "reports/native-graph/receipt.json": {
-      "bytes": 1244,
-      "sha256": "134dbd34d1386a1bf33135317818058e17a78a75a1ad99eda3f66ea5c7dce2ef"
+      "bytes": 1203,
+      "sha256": "ed892136ee67890a2963f2c6df4ca0f4c3be7ed4696860ecfb5a4325c161e6cd"
     },
     "reports/observability-v1/0123.npz": {
       "bytes": 482683,
@@ -4417,8 +4417,8 @@
       "sha256": "e42450d32d30a0876b15c5bc3cd341521eb819cc9a77271aca12fa856ac5b7fd"
     },
     "reports/topology.json": {
-      "bytes": 7788,
-      "sha256": "0671671881bfb248dd69f558612a88079a07de2a09860f68e1a6d8ff43999b4e"
+      "bytes": 7466,
+      "sha256": "d4eae18da3ccb14298d5a7ffbc3a921265cf87cd0183025b5f9b1213f19b98b8"
     },
     "reports/transfer-v1a/0123.npz": {
       "bytes": 1697294,
@@ -4437,16 +4437,16 @@
       "sha256": "96b57d0c0fa7567485050d326bd14a62d605e0c088211eae14b6a7a329c0f078"
     },
     "reports/upstream-reproduction-final.json": {
-      "bytes": 3315,
-      "sha256": "e83d9c8d9ab810c6315b854dbfac25e2b152a54d7775a91a7904ba59ccf2b0fe"
+      "bytes": 3218,
+      "sha256": "a84ace86e5e2d7b0854baf376bd89789a70f088a704d0bc75f8d47eed2bc1dd7"
     },
     "reports/upstream-reproduction-pinned.json": {
-      "bytes": 2983,
-      "sha256": "b3646d88cec840c286293ccf97399ef674dffcdb2e7327e5f04d95327af65352"
+      "bytes": 2894,
+      "sha256": "b92b272613f75913cb917833a94391552632562c0084a8d63f26ef4641c4d611"
     },
     "reports/upstream-reproduction.json": {
-      "bytes": 2642,
-      "sha256": "59f2c6d3833c9656c52a816e553ec9f2917a8f214eeaf2e2f0528aa9221dfb91"
+      "bytes": 2566,
+      "sha256": "9b3599af52890a11dff43d1a1daed17793554d0a7c2e18b65a14f14dae8a0ed4"
     },
     "reports/width-v1/certificate.json": {
       "bytes": 15897,
@@ -4893,8 +4893,8 @@
       "sha256": "a9a0b371c1de37c1159328de96b9f5bfb295bffe28094a0af69f3ff31359026e"
     },
     "scripts/check_research.py": {
-      "bytes": 12991,
-      "sha256": "d80a20ab200347f399ce58ade110412372210ed137a09bcdcab04c68b113c6d7"
+      "bytes": 14739,
+      "sha256": "52e5e1ac2a233d76a279cebf3cbeeb6d3c2c3d51c4f11ec89343476e5f9bbc87"
     },
     "scripts/check_skip.py": {
       "bytes": 2586,
@@ -5059,6 +5059,10 @@
     "tests/test_predictive.py": {
       "bytes": 3134,
       "sha256": "bcb81ae7021283593c9250c90840819ff628e918c5b42e3a40781ef4f74ce18c"
+    },
+    "tests/test_release_content.py": {
+      "bytes": 1173,
+      "sha256": "ddb0543d010b0691126b573f695356a0fdbbde4bce716c23107558e92af625c4"
     },
     "tests/test_replies.py": {
       "bytes": 1641,
@@ -5236,6 +5240,52 @@
       "source": "axiom/__main__.py"
     }
   ],
+  "original_crlf_copies": {
+    "reports/adaptation/results.json": {
+      "bytes": 15851,
+      "sha256": "6b7757727db866fb5a58fc0f4d704b8c90f0875b39101d986eb7b1c9179918e2"
+    },
+    "reports/ascent-reproduction.json": {
+      "bytes": 4491,
+      "sha256": "648b744285f7a5444b229a045e50c3f9c01beb8d725c413cde08dc55bc5d58f4"
+    },
+    "reports/lexical-learning.json": {
+      "bytes": 3943,
+      "sha256": "52efeed51e88db0803ca85c1067cc0bf07ade9f273688cfd49c556b275437ca2"
+    },
+    "reports/matched-compute.json": {
+      "bytes": 70193,
+      "sha256": "30eff5d04f362c257b54c868c7226e8e6884b336ebc65e61077727320c4bb4d6"
+    },
+    "reports/mechanisms.json": {
+      "bytes": 2690,
+      "sha256": "dd0492487eed411b2fcc667edb0dba40967efd7aaf154323489ed2f0c6a40127"
+    },
+    "reports/native-arm64-final/receipt.json": {
+      "bytes": 396,
+      "sha256": "0b9b6ba289eaf0f9fb6e0899e25154a84dcddac472f63d5f958a7bb11154b73c"
+    },
+    "reports/native-graph/receipt.json": {
+      "bytes": 1244,
+      "sha256": "134dbd34d1386a1bf33135317818058e17a78a75a1ad99eda3f66ea5c7dce2ef"
+    },
+    "reports/topology.json": {
+      "bytes": 7788,
+      "sha256": "0671671881bfb248dd69f558612a88079a07de2a09860f68e1a6d8ff43999b4e"
+    },
+    "reports/upstream-reproduction-final.json": {
+      "bytes": 3315,
+      "sha256": "e83d9c8d9ab810c6315b854dbfac25e2b152a54d7775a91a7904ba59ccf2b0fe"
+    },
+    "reports/upstream-reproduction-pinned.json": {
+      "bytes": 2983,
+      "sha256": "b3646d88cec840c286293ccf97399ef674dffcdb2e7327e5f04d95327af65352"
+    },
+    "reports/upstream-reproduction.json": {
+      "bytes": 2642,
+      "sha256": "59f2c6d3833c9656c52a816e553ec9f2917a8f214eeaf2e2f0528aa9221dfb91"
+    }
+  },
   "scope": "Tracked code, tests, protocols, data, experiments, native libraries, dashboards, models and results before indexing. Excludes this index, local jobs and publication notes.",
-  "source_revision": "1be259e7c4b59bf0790afb30a9009696b80b9e8c"
+  "source_revision": "701f1cfcc35a4864257c597676d8213c5edcc959"
 }
