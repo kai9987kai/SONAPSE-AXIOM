@@ -1,0 +1,140 @@
+{
+  "mean_timings": {
+    "0123": {
+      "permutation": {
+        "max_abs_error": 5.551115123125783e-16,
+        "median_us_per_case": {
+          "explicit": 181.25205078125,
+          "orbits": 4.002587890625
+        },
+        "samples_us_per_case": {
+          "explicit": [
+            179.2537109375,
+            181.25205078125,
+            170.690234375,
+            185.131591796875,
+            183.275146484375,
+            179.085693359375,
+            185.15927734375
+          ],
+          "orbits": [
+            4.002587890625,
+            4.775732421875,
+            3.855078125,
+            5.274365234375,
+            4.684912109375,
+            3.627392578125,
+            3.47275390625
+          ]
+        }
+      },
+      "rotation": {
+        "max_abs_error": 5.551115123125783e-17,
+        "median_us_per_case": {
+          "explicit": 36.391748046875,
+          "orbits": 4.36162109375
+        },
+        "samples_us_per_case": {
+          "explicit": [
+            34.463525390625,
+            42.303955078125,
+            39.869775390625,
+            33.123828125,
+            39.68857421875,
+            36.38935546875,
+            36.391748046875
+          ],
+          "orbits": [
+            4.440478515625,
+            4.421728515625,
+            4.30498046875,
+            5.31962890625,
+            3.681103515625,
+            3.6908203125,
+            4.36162109375
+          ]
+        }
+      }
+    },
+    "6789": {
+      "permutation": {
+        "max_abs_error": 4.440892098500626e-16,
+        "median_us_per_case": {
+          "explicit": 109.5583984375,
+          "orbits": 3.907275390625
+        },
+        "samples_us_per_case": {
+          "explicit": [
+            108.586962890625,
+            103.76142578125,
+            106.876611328125,
+            109.5583984375,
+            111.89833984375,
+            112.020703125,
+            129.842333984375
+          ],
+          "orbits": [
+            3.907275390625,
+            3.735546875,
+            4.884375,
+            4.94345703125,
+            3.7970703125,
+            3.831689453125,
+            4.934423828125
+          ]
+        }
+      },
+      "rotation": {
+        "max_abs_error": 5.551115123125783e-17,
+        "median_us_per_case": {
+          "explicit": 21.296875,
+          "orbits": 4.4630859375
+        },
+        "samples_us_per_case": {
+          "explicit": [
+            21.640087890625,
+            22.706396484375,
+            20.7060546875,
+            18.5046875,
+            22.04736328125,
+            20.943359375,
+            21.296875
+          ],
+          "orbits": [
+            5.555908203125,
+            4.40009765625,
+            5.217529296875,
+            3.738134765625,
+            3.6423828125,
+            4.59609375,
+            4.4630859375
+          ]
+        }
+      }
+    }
+  },
+  "seconds": 33.57531509999535,
+  "source": {
+    "logical_cpu": 8,
+    "machine": "AMD64",
+    "numpy": "2.4.3",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "revision": "af5de5a66c8f4d959d8c6c2ec2f6291e143a19e3",
+    "source_sha256": {
+      "axiom/compiler/marginal.py": "48d444c9797d468508ef732863d5fbff90b7b433c7564d896c3d1f9547fe1d6a",
+      "axiom/router/alignment.py": "e59a1a3e8527e53392042dae1b806c828aa035671f2d7e1bfbcfd9b97b560ee9",
+      "configs/alignment.json": "3b082fbd2d9925020f30dd4e473e0459ab65c061c3e5e9ff295ae05e232d56a1",
+      "experiments/alignment.py": "131c1bc251384237fe4f8d059558112f77be948b0558677717a7677d43e11bf2",
+      "experiments/binding.py": "ab5fa74f3e6d8edd689e041f4eba776ae0e3af2a1436670dbbb02b2e7de5bdb3",
+      "experiments/evidence.py": "ac8213fcaac80f7b31b214058f341d5ac6e6f6864a67c53cc2d1916c21ea5395",
+      "research/ALIGNMENT_PROTOCOL.md": "18da88008bff8a107a6ac00b828b31d5835acfc006e86d49e54688e75e838147"
+    },
+    "system": "Windows-11-10.0.28120-SP0",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  }
+}
