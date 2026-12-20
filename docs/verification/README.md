@@ -2,6 +2,19 @@
 
 These checks are separated from the model-building experiments. They do not add independent samples to the published results. For commands and dependency versions see the [reproduction guide](../../REPRODUCTION_GUIDE.md). Use `python -m docs.verification.suite` at the project root to start.
 
+## EXG1 checks
+
+The [study](../../research/EXCHANGE_RESULTS.md) distinguishes the original fixed gate, its learned successor and controls. The **two trained model pairs** in this release are the prespecified seed 211. The larger test used 20 seeds and reused the same simulated missions across policies. [Individual measurements](exchange-seeds.csv) · [Paired comparisons](exchange-comparisons.csv) · [Checks for numerical summaries](exchange_tables.py)
+
+| Evidence | How to interpret it |
+|---|---|
+| [NumPy ZIP](numpy-replay.json) | An isolated copy of the 60,854-byte application returned the expected outputs on all 81,920 deployed cases. The four groups have 20,480 predictions each. The host provides Python and NumPy. |
+| [C99 rebuild](rebuilt-gate.json) | Using only the Windows ZIP sources, GCC reproduced the 36,864-byte x64 program and Clang reproduced the 34,304-byte ARM64 program byte for byte. Both matched all 1,184 sample outputs including restarts. The [checker](rebuild_gate.py) never extracts the original binaries. These are repeated samples, not additional test missions. |
+| [Native parity](../../reports/exg-native-v1/receipt.json) | The batch comparison includes all 20 fits. Each deployed program was also tested on both alphabets, restored decisions and malformed inputs. |
+| [Trust after a switch](RECOVERY.md) | The [interactive proof](recovery-lab.html) runs from a file. Its [browser checks](recovery-ui.json) cover all legal instructions. The bound applies to a specific probabilistic model. |
+
+Run `python -m docs.verification.exchange_preflight` to check the release files without running either native executable. The [reproduction guide](../../REPRODUCTION_GUIDE.md#reproduce-the-exg1-addendum) covers cold builds, the optional history check and independent reruns. Each run recorded here used the same Windows machine.
+
 ## Published release 0.2
 
 The [public Lab snapshot](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-Lab/tree/dde6470cd7c414b8c7ab50fe11a7597e14591a79) contains twelve specialist packages, four Windows bundles, a decision explorer and the [complete source archive](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-Lab/resolve/dde6470cd7c414b8c7ab50fe11a7597e14591a79/source/SONAPSE-AXIOM-882cb07606d9.zip). It pins [GitHub source 882cb07](https://github.com/kai9987kai/SONAPSE-AXIOM/tree/882cb07606d90761d2fd89d1b757f086ec827b7d). The publication checks and these links were added to GitHub after the upload. The [original pilot](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM/tree/e2b09557583a6a4b92aa03e5ec6293658b9e6b69) remains separately available.

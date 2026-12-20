@@ -1,0 +1,65 @@
+{
+  "archive_sha256": "b66bcd71ee057b6bfe5ef7ae8f2b7ddc86b030d3d6861be0734d547ce2b9ae30",
+  "builds": [
+    {
+      "architecture": "x64",
+      "bytes": 36864,
+      "compiler": "gcc.exe (Rev8, Built by MSYS2 project) 15.2.0",
+      "differences": 0,
+      "flags": [
+        "-std=c99",
+        "-O2",
+        "-ffp-contract=off",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-s",
+        "-Wl,--no-insert-timestamp"
+      ],
+      "libraries": [
+        "-lm",
+        "-lbcrypt"
+      ],
+      "resumed_boundaries": 62,
+      "same_binary": true,
+      "sample_predictions_including_restarts": 1184,
+      "sha256": "d2b4aeab3b5b0867cb3183fa5f3fa14baf25590253a1246e0754f91feb49b303"
+    },
+    {
+      "architecture": "arm64",
+      "bytes": 34304,
+      "compiler": "clang version 22.1.8",
+      "differences": 0,
+      "flags": [
+        "-std=c99",
+        "-O2",
+        "-ffp-contract=off",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-s"
+      ],
+      "libraries": [
+        "-lm",
+        "-lbcrypt"
+      ],
+      "resumed_boundaries": 62,
+      "same_binary": true,
+      "sample_predictions_including_restarts": 1184,
+      "sha256": "04657c55822d54b092c2eaf6e2508226699a6e1cd35176df4c79997f3c641c18"
+    }
+  ],
+  "checker_sha256": "97c229439c86c515543ae0921605817e7e8f16d00cc9cd1bd56f5611bbca4265",
+  "platform": "Windows-11-10.0.28120-SP0",
+  "scope": "Built from ZIP sources only, all 32 rows per alphabet, every nonempty resumed suffix and two repeated sample streams. No distributed executable extracted.",
+  "seconds": 105.17822819999856,
+  "source_files": [
+    "exg_cli.c",
+    "exg.c",
+    "exchange.c",
+    "fixed.c",
+    "voice.c",
+    "glyph.c"
+  ],
+  "utc": "2026-12-20T06:41:47.284906+00:00"
+}

@@ -24,6 +24,17 @@ python -m docs.verification.check_numpy --check
 
 The first command reconstructs the Python package and runs it in isolation against recorded decisions. The second checks the Windows archive without launching its binaries. The third runs the isolated Python application across 81,920 evaluation rows and compares its exact outputs to the recorded Python and Windows results. Use a few minutes for that replay. Inference, verification and the demonstrations never train on the supplied test packets.
 
+To verify the file inventory and build the C99 commands from source, run the following commands on a trusted copy.
+
+```powershell
+python -m docs.verification.exchange_preflight
+python docs/verification/rebuild_gate.py --cc C:/msys64/ucrt64/bin/gcc.exe --arm64 --record ../gate-local-build.json
+```
+
+The first command checks the original research index, the EX1 and EXG1 index and the additional verification files in the [preflight record](docs/verification/exchange-preflight.json). In a full Git clone, append `--git` to verify historical sources and compare the original model and report files with the recorded snapshot. A source ZIP lacks the Git objects needed for that additional step.
+
+The second command extracts only C sources, model files and example data from the Windows ZIP. It compiles the programs and runs both example streams, every nonempty resumed suffix and a reset test. Omit `--arm64` on a Windows x64 machine. The dual build used an ARM64 Windows host with x64 support, MSYS2 UCRT64 GCC and the Python `ziglang` package. Use a fresh output path. The POSIX host option needs a local compiler and OpenSSL development files and remains untested. See the [recorded build](docs/verification/rebuilt-gate.json) for the exact flags and compiler versions.
+
 Use this branch or the [EXG1 release](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1). Its Python packaging base remains 0.2.0. Run from source so relative paths resolve to the bundled datasets and evidence. The original 0.2 snapshot predates the new commands. Use the exact Python 3.12.10 and NumPy 2.4.3 environment for the recorded numeric comparisons. No remote API or further data download is required once the dependencies and archive are local.
 
 ```powershell
