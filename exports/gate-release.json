@@ -1,0 +1,22 @@
+{
+  "archive": "SONAPSE-AXIOM-gate-windows.zip",
+  "bytes": 166086,
+  "executables": {
+    "bin/axiom-gate-arm64.exe": {
+      "bytes": 34304,
+      "sha256": "04657c55822d54b092c2eaf6e2508226699a6e1cd35176df4c79997f3c641c18"
+    },
+    "bin/axiom-gate.exe": {
+      "bytes": 36864,
+      "sha256": "d2b4aeab3b5b0867cb3183fa5f3fa14baf25590253a1246e0754f91feb49b303"
+    }
+  },
+  "files": 27,
+  "manifest_sha256": "ef3818191ae44f011123fc67edc592f218336b9f6647b5c8d2176e5e7e1edcc4",
+  "model_asset_bytes": {
+    "AXIOM-GATE-0123": 4996,
+    "AXIOM-GATE-6789": 4996
+  },
+  "sha256": "b66bcd71ee057b6bfe5ef7ae8f2b7ddc86b030d3d6861be0734d547ce2b9ae30",
+  "uncompressed_bytes": 371676
+}
