@@ -1,0 +1,128 @@
+{
+  "boundary": "Seed 211, first blocks sequence, 256 frames. Prepared speech and program maps. Includes NumPy image prediction, batching all 1024 images for the dense reference and calling one row per request for the other modes. Traced peak excludes already resident inputs, libraries, interpreter, GPU and untraced native allocations.",
+  "seconds": 464.7916741000008,
+  "source": {
+    "logical_cpu": 8,
+    "machine": "AMD64",
+    "numpy": "2.4.3",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "revision": "23dad0285be5f3fdd7c31caf38bc87a6db84b85c",
+    "source_sha256": {
+      "axiom/learning/glyph.py": "f0ff8997fca208cd172c83d93f108d0c5c9c8efdfaa0f9b3caf25dec60229e59",
+      "axiom/quantisation/glyph.py": "a5197a145b9b016f796ff929dfd4521282a6870871dfbfc06db3b87e83c01916",
+      "axiom/router/acquisition.py": "e5bd76d232eec22adea3e445501fd30606d7ebeee3099970d94f50c31e945a72",
+      "axiom/router/alignment.py": "e59a1a3e8527e53392042dae1b806c828aa035671f2d7e1bfbcfd9b97b560ee9",
+      "axiom/router/deferred.py": "c7028004d143a0b0de5041798c597503408d16deff8a701be04a93350e5d739b",
+      "axiom/router/switching.py": "f3d41b08914601624e28abd933adad1deda6a3aace622a2878a73690180b17fb",
+      "configs/binding.json": "431fee161e4d7198df0eb495ce71c6b840f66ba47b5fa6a890914ffd87320478",
+      "configs/deferred.json": "e17ad8dc44f081ea1f04e39f26c2c1a8763c51c8392df2cb1ac044a758a331c0",
+      "experiments/alignment.py": "131c1bc251384237fe4f8d059558112f77be948b0558677717a7677d43e11bf2",
+      "experiments/binding.py": "ab5fa74f3e6d8edd689e041f4eba776ae0e3af2a1436670dbbb02b2e7de5bdb3",
+      "experiments/deferred.py": "b57fa37279ccb7fd292258e8ff043feae744d593025100d0bd1ba9971cefd1d8",
+      "experiments/evidence.py": "ac8213fcaac80f7b31b214058f341d5ac6e6f6864a67c53cc2d1916c21ea5395",
+      "research/DEFERRED_PROTOCOL.md": "6c2be435a2af1ba8b90d13c0c1fd1615597290cf6dd21f70da43ed0d8f63bc8a",
+      "scripts/check_deferred.py": "5f2a2caef6d6ee11fd2b758f3eceeccec6a06abed8a3ebdbc4ccb214bb5e40d4"
+    },
+    "system": "Windows-11-10.0.28120-SP0",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "timing": {
+    "0123": {
+      "adaptive": {
+        "median_us": 137.040234375,
+        "peak_traced_bytes": 4937292,
+        "samples_us": [
+          101.743359375,
+          137.040234375,
+          149.216015625,
+          137.9296875,
+          93.873828125
+        ]
+      },
+      "deferred": {
+        "median_us": 1940.01171875,
+        "peak_traced_bytes": 433975,
+        "samples_us": [
+          1935.7421875,
+          1892.886328125,
+          2074.242578125,
+          1940.01171875,
+          1951.91328125
+        ]
+      },
+      "discard": {
+        "median_us": 1227.699609375,
+        "peak_traced_bytes": 213046,
+        "samples_us": [
+          1442.321875,
+          1227.699609375,
+          1188.24453125,
+          1238.960546875,
+          1196.181640625
+        ]
+      },
+      "whole": {
+        "median_us": 1881.95625,
+        "peak_traced_bytes": 432132,
+        "samples_us": [
+          2030.07265625,
+          1612.889453125,
+          1835.238671875,
+          1881.95625,
+          1982.340234375
+        ]
+      }
+    },
+    "6789": {
+      "adaptive": {
+        "median_us": 134.572265625,
+        "peak_traced_bytes": 4937244,
+        "samples_us": [
+          135.22265625,
+          134.572265625,
+          155.415234375,
+          107.22109375,
+          99.2859375
+        ]
+      },
+      "deferred": {
+        "median_us": 2075.5515625,
+        "peak_traced_bytes": 432463,
+        "samples_us": [
+          2150.173828125,
+          2075.5515625,
+          2243.524609375,
+          1833.453125,
+          1548.891015625
+        ]
+      },
+      "discard": {
+        "median_us": 1342.903125,
+        "peak_traced_bytes": 212974,
+        "samples_us": [
+          1351.05078125,
+          1342.903125,
+          1330.406640625,
+          1402.74609375,
+          1185.348046875
+        ]
+      },
+      "whole": {
+        "median_us": 2050.06171875,
+        "peak_traced_bytes": 430715,
+        "samples_us": [
+          2050.06171875,
+          2073.192578125,
+          2117.986328125,
+          1766.3015625,
+          1493.3
+        ]
+      }
+    }
+  }
+}

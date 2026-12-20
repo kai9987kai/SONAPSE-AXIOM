@@ -1,0 +1,23 @@
+{
+  "seconds": 20.773320300002524,
+  "source": {
+    "logical_cpu": 8,
+    "machine": "AMD64",
+    "numpy": "2.4.3",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "revision": "784121bec000f933556ac32184b3f61f6d639887",
+    "source_sha256": {
+      "axiom/connectome/wiring.py": "f7eec2045a33993dadebb3512743a947f4226981bd48e8e30b0d5aed9e38b555",
+      "experiments/evidence.py": "ac8213fcaac80f7b31b214058f341d5ac6e6f6864a67c53cc2d1916c21ea5395",
+      "research/WIRING_THEOREM.md": "1946a4d7694852756ae0574c88ce6b070552c32c96204c1050d5314bc0179ad9",
+      "scripts/check_wiring.py": "11f8a12dd365be55a4a74b86a1e9b4d0e59f539cc96ae62c21bd40c216919916"
+    },
+    "system": "Windows-11-10.0.28120-SP0",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  }
+}
