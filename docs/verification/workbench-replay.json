@@ -1,0 +1,208 @@
+{
+  "format": "axiom-integrated-browser-v1",
+  "jobs": [
+    {
+      "args": [
+        "-c",
+        "from pathlib import Path;import axiom,experiments,datasets,environments;assert all(Path.cwd() in Path(x.__file__).resolve().parents for x in [axiom,experiments,datasets,environments]);print('Local modules verified')"
+      ],
+      "exit": 0,
+      "job": "imports",
+      "log_sha256": "c131942a286cc36a93951f49683a5e03a351b720aec245687db855f08d93cb6c",
+      "seconds": 0.43680209999729414
+    },
+    {
+      "args": [
+        "-m",
+        "pytest",
+        "-q",
+        "--disable-warnings"
+      ],
+      "exit": 0,
+      "job": "tests",
+      "log_sha256": "eae57184c2ff727c838d34812c1c3fdbeeb3a604140208fe65e40ebcc12f0ced",
+      "passed": 200,
+      "seconds": 66.06485030000476,
+      "skipped": 0
+    },
+    {
+      "args": [
+        "-m",
+        "docs.verification.exchange_preflight"
+      ],
+      "exit": 0,
+      "job": "preflight",
+      "log_sha256": "41f9e7bc47600d6157673b926e21d5105cb3364a13f3c21251cc759054e1833a",
+      "seconds": 11.081239899998764
+    },
+    {
+      "args": [
+        "docs/verification/check_history.py"
+      ],
+      "exit": 0,
+      "job": "historical",
+      "log_sha256": "a67d83865f14c0f20cbd14be9ca51305b4f0e4dc7af4a7c50601f61c2fac5233",
+      "seconds": 0.8905333999937284
+    },
+    {
+      "args": [
+        "docs/verification/check_action_ui.py",
+        "--browser",
+        "<browser>"
+      ],
+      "exit": 0,
+      "job": "decision_view",
+      "log_sha256": "59c7d541f45ccbfade7e86c763143f2737045d11effb6201a2d11a1a3df9b8c9",
+      "seconds": 3.201155299997481
+    },
+    {
+      "args": [
+        "-m",
+        "docs.verification.check_recovery_ui",
+        "--browser",
+        "<browser>"
+      ],
+      "exit": 0,
+      "job": "recovery_view",
+      "log_sha256": "2f26647c2a0e5ce71a009e5770dd268837466efee34e6d72ab0909562fdfc9e0",
+      "seconds": 6.184458099996846
+    },
+    {
+      "args": [
+        "scripts/check_offline_motion.py",
+        "--browser",
+        "<browser>"
+      ],
+      "exit": 0,
+      "job": "route_view",
+      "log_sha256": "dd3efec9a23ea7f6dc14a03208beb91d172c85f85634273b089d12dec108aeb8",
+      "seconds": 9.654167400003644
+    },
+    {
+      "args": [
+        "-m",
+        "docs.verification.check_stream_ui",
+        "--browser",
+        "<browser>"
+      ],
+      "exit": 0,
+      "job": "stream_view",
+      "log_sha256": "67ded17dd64e017204f18c3f38b5c3e6be00018005190ca84811fe206d7b4cdf",
+      "seconds": 23.489749099993787
+    },
+    {
+      "args": [
+        "scripts/check_contacts.py",
+        "--browser",
+        "<browser>",
+        "--url",
+        "<loopback>"
+      ],
+      "exit": 0,
+      "job": "contacts",
+      "log_sha256": "1b74fbcdf20a16a964843e0c41584e6838bce5b5f28499f6fa13ffe0f4ba64b3",
+      "seconds": 11.434460199998284
+    },
+    {
+      "args": [
+        "scripts/check_loops.py",
+        "--browser",
+        "<browser>",
+        "--url",
+        "<loopback>"
+      ],
+      "exit": 0,
+      "job": "loops",
+      "log_sha256": "7fab9e7c6a5c3870f657bd465a60ff78d78966936607d2bc76efd7f6d8fe79c7",
+      "seconds": 8.068198399996618
+    },
+    {
+      "args": [
+        "scripts/check_gate.py",
+        "--browser",
+        "<browser>",
+        "--url",
+        "<loopback>"
+      ],
+      "exit": 0,
+      "job": "gate",
+      "log_sha256": "901f231da75864dc6f8a0264cf06a7fc9bfeca3b0f2597a66b8a650282e34041",
+      "seconds": 6.061427400003595
+    },
+    {
+      "args": [
+        "scripts/check_courier_ui.py",
+        "--browser",
+        "<browser>",
+        "--url",
+        "<loopback>"
+      ],
+      "exit": 0,
+      "job": "courier_ui",
+      "log_sha256": "97e23e8afcd429f1e973384a179b84ca51f2686f960859a320a5facdb72c3048",
+      "seconds": 9.457182999998622
+    },
+    {
+      "args": [
+        "scripts/check_studio.py",
+        "--browser",
+        "<browser>",
+        "--url",
+        "<loopback>"
+      ],
+      "exit": 0,
+      "job": "studio",
+      "log_sha256": "ae70b93c67113974779e3c91873ff9a60a7203a0f39072109cc0be717b0c8e71",
+      "seconds": 8.915020899999945
+    },
+    {
+      "args": [
+        "scripts/check_lab.py",
+        "--browser",
+        "<browser>",
+        "--url",
+        "<loopback>"
+      ],
+      "exit": 0,
+      "job": "lab",
+      "log_sha256": "4e91db1976873abe2470fecc285537957bbd142d97a901df2c5b9df8e63b2929",
+      "seconds": 5.6442212000038126
+    },
+    {
+      "args": [
+        "scripts/check_dashboard.py",
+        "--browser",
+        "<browser>",
+        "--url",
+        "<loopback>",
+        "--train"
+      ],
+      "exit": 0,
+      "job": "dashboard",
+      "log_sha256": "5cbed81924253b9e95ed05ec8a869a98a70cf371b0ac1f29bde57cab83fafe02",
+      "seconds": 22.878802300001553
+    }
+  ],
+  "pages": [
+    "contacts",
+    "loops",
+    "gate",
+    "courier",
+    "studio",
+    "lab",
+    ""
+  ],
+  "python": "3.12.10",
+  "scope": "Local tests on a fresh Git archive and isolated loopback server. No changes to the live dashboard or promotion of models.",
+  "seconds": 208.50192199999583,
+  "smoke_training": true,
+  "source": {
+    "archive_bytes": 89952326,
+    "archive_sha256": "afa803edaa1ecc47fe0b99dc971eccfcc905c318586866e8000a69ac71a05b59",
+    "files": 1584,
+    "revision": "14d24d1afb10fe7e62ec04216d324ae306d7a3c5"
+  },
+  "system": "Windows-11-10.0.28120-SP0",
+  "unchanged_members": 1584,
+  "utc": "2026-12-20T08:29:57.510670+00:00"
+}

@@ -1,11 +1,13 @@
 """The paired local replay must never score a wrong order as a delivery."""
 from hashlib import sha256
+import json
 from types import SimpleNamespace
 
 import numpy as np
 import pytest
 
 from scripts import check_navigation as nav
+from scripts import deployment_report as view
 from scripts import route_report as report
 from scripts import route_stream as stream
 
@@ -77,3 +79,29 @@ def test_stream_interval_is_paired_and_scaled():
     assert report.difference(np.zeros(160))["dz"] is None
     with pytest.raises(ValueError):
         report.difference(np.zeros(159))
+
+
+def test_offline_report_contains_exact_data_and_streams():
+    contents = view.build()
+    for name, payload in contents.items():
+        assert payload == (view.EXPORT/name).read_bytes()
+    tag = b'<script id="records" type="application/json">'
+    raw = contents[view.HTML].split(tag)[1].split(b"</script>")[0]
+    assert b"<" not in raw
+    data = json.loads(raw)
+    assert data["csv"].encode("ascii") == (view.OUT/"streams.csv").read_bytes()
+    assert len(data["csv"].splitlines()) == 5121
+    assert set(data["cases"]) == {"49", "15598", "18142"}
+    for case in data["cases"].values():
+        assert case["content"].encode("utf-8") == (view.EXPORT/case["file"]).read_bytes()
+
+
+def test_return_disagreements_explain_the_delivery_difference():
+    manifest = nav.read(view.EXPORT/"route-streams.json")
+    misses = manifest["bank_or_wait_timeout"]
+    assert len(misses) == 9
+    differing = {r["trip"]: (r["wait"][0], r["bank"][0], r["right"])
+                 for r in misses if r["wait"][0] != r["bank"][0]}
+    assert differing == {18142: (1, 0, True), 15598: (0, 1, False)}
+    assert sum(r["wait"][0]-r["bank"][0] for r in misses) == 0
+    assert sum(r["wait"][0]-r["bank"][0] for r in misses if r["right"]) == 1

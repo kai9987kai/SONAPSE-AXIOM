@@ -1,0 +1,33 @@
+{
+  "browser": "159.0.8154.110",
+  "checker_sha256": "15404661ab7c8ed102b55f9ec91fa6b16a75f419a4c307f10b1597f9a9ac78fb",
+  "duplicate_rejected": true,
+  "errors": 0,
+  "external_requests": 0,
+  "filter_policy_pairs": 40,
+  "format": "axiom-deployment-view-test-v1",
+  "html_sha256": "6d1ecab3dbc6d2d9df9dcfc96f7e74236629fe2f16637cd5c7ae77ffd7dc42fa",
+  "paired_recordings": 3,
+  "utc": "2026-12-20T08:33:37.535295+00:00",
+  "verified_downloads": 4,
+  "widths": [
+    1440,
+    1280,
+    1110,
+    1031,
+    1024,
+    956,
+    881,
+    880,
+    800,
+    635,
+    611,
+    610,
+    512,
+    420,
+    390,
+    375,
+    360,
+    320
+  ]
+}

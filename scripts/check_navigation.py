@@ -103,6 +103,11 @@ def check_release():
         require(cli["name"] in pair["binaries"] and cli["sha256"] == pair["binaries"][cli["name"]]["sha256"]
                 and cli["tests"]["word_cases"] == 256 and cli["tests"]["invalid_rejected"] == 45, "CLI tests")
     require(checked == set(release["binary_files"]) and len(checked) == 4, "binary coverage")
+    ui = read(VERIFY/"delivery-ui.json")
+    require(ui["checker_sha256"] == digest(VERIFY/"check_delivery_ui.py") and
+            ui["html_sha256"] == digest(ROOT/"exports/SONAPSE-AXIOM-deliveries.html") and
+            ui["filter_policy_pairs"] == 40 and ui["verified_downloads"] == 4 and
+            ui["duplicate_rejected"] and not ui["external_requests"] and not ui["errors"], "offline explorer")
 
 
 def check_recorded_routes():
@@ -145,6 +150,7 @@ def commands(a):
         yield "random phases", ["experiments.contact", "--check", "--output", "reports/contact-v1", *compiler]
     yield "deployed scores", ["scripts.route_report", "--check"]
     yield "paired examples", ["scripts.stream_samples", "--check"]
+    yield "offline report", ["scripts.deployment_report", "--check"]
     yield "bundle", ["scripts.package_motion", "--check", *(["--execute", a.arch] if a.arch else [])]
     if a.arch:
         yield "native commands", ["experiments.route_parity", "--arch", a.arch, "--check" if a.full else "--quick"]

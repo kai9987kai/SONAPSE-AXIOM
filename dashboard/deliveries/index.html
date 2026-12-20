@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; frame-src 'self' about:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Delivery results · SONAPSE-AXIOM</title>
+<style>@STYLE@</style>
+<script id="records" type="application/json">@RECORDS@</script>
+</head>
+<body>
+<header>
+ <nav aria-label="Research report">
+  <div class="brand"><svg viewBox="0 0 40 40" width="29" height="29" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 27 13 8l13 23 8-19M11 21l18-3"/><circle cx="13" cy="8" r="4"/><circle cx="26" cy="31" r="4"/></svg> SONAPSE <span>/</span> AXIOM</div>
+  <span class="tag">EXG1 · Deployment</span>
+  <button id="csv" class="save">Save stream CSV ↓</button>
+ </nav>
+</header>
+<main>
+ <div class="intro">
+  <p class="kicker">Simulation results &nbsp; / &nbsp; Seed 211 &nbsp; / &nbsp; Offline</p>
+  <h1>Did the right order arrive?</h1>
+  <p>The courier can finish a route perfectly after misreading the request. Check what the model recognised, what the planner recovered and which deliveries counted.</p>
+  <div class="links"><a href="#compare">Compare policies ↓</a><a href="#cases">Replay three trips ↓</a><a href="#methods">Scoring method ↓</a></div>
+ </div>
+ <noscript>Enable JavaScript to calculate the results from the embedded records.</noscript>
+ <p role="alert" id="error" hidden></p>
+ <section class="board" aria-label="Study selection">
+  <div class="choices">
+   <label>Test group<select id="panel">
+    <option value="all">All four groups</option>
+    <option value="0123-drift">0–3 · Drift</option>
+    <option value="0123-independent">0–3 · Independent</option>
+    <option value="6789-drift">6–9 · Drift</option>
+    <option value="6789-independent">6–9 · Independent</option>
+   </select></label>
+   <label>Motion policy<select id="policy"></select></label>
+   <div id="size"></div>
+  </div>
+  <div class="stats" aria-live="polite">
+   <div><span>Correct deliveries</span><strong id="delivered"></strong><small id="accuracy"></small></div>
+   <div><span>Wrong order returned</span><strong id="wrong"></strong><small>No delivery credit</small></div>
+   <div><span>Timed out</span><strong id="timeout"></strong><small id="late"></small></div>
+   <div><span>All on-time returns</span><strong id="returned"></strong><small>Correct and wrong orders</small></div>
+  </div>
+  <div class="plot"><div class="segments" id="segments" aria-hidden="true"></div>
+   <div class="legend"><span>Delivered</span><span>Wrong return</span><span>Timeout</span></div></div>
+  <p id="limit"></p>
+ </section>
+
+ <section class="contrast" aria-labelledby="compare">
+  <div>
+   <p class="kicker">Fixed predictions · same boards</p>
+   <h2 id="compare">Compare eight motion policies</h2>
+   <p>Each policy follows the same orders. Select a row to see how its results compare with the original planner.</p>
+  </div>
+  <div class="compare">
+   <div>
+    <table aria-label="Paired delivery results">
+     <thead><tr><th scope="col">Policy</th><th scope="col">Delivered</th><th scope="col">Rate</th><th scope="col">Change</th></tr></thead>
+     <tbody id="rows"></tbody>
+    </table>
+    <p class="caption">Change shows the net gain in correct deliveries over the original. Rates use the full trip count.</p>
+   </div>
+   <aside>
+    <h3 id="name"></h3>
+    <p id="method"></p>
+    <dl>
+     <div><dt>Correct orders</dt><dd id="ceiling"></dd></div>
+     <div><dt>Deliveries gained / lost</dt><dd id="paired"></dd></div>
+     <div><dt>Policy switches</dt><dd id="triggers"></dd></div>
+     <div><dt>Actions taken</dt><dd id="actions"></dd></div>
+    </dl>
+    <p id="interval"></p>
+   </aside>
+  </div>
+ </section>
+
+ <section aria-labelledby="cases">
+  <p class="kicker">Full study · selected trips</p>
+  <h2 id="cases">Same return count, different deliveries</h2>
+  <p>The packed bank and ordinary waiting both returned <b>81,912</b> times. Waiting delivered one more correct order. These two disagreements explain the entire difference. The third replay shows a recovery.</p>
+  <div class="examples">
+   <article>
+    <span>6–9 · Drift</span><h3>Trip 18,142</h3><p>Waiting finished at tick 153. The bank never switched and ran out of time at 156.</p>
+    <button data-case="18142">Inspect the missed delivery →</button>
+   </article>
+   <article>
+    <span>6–9 · Independent</span><h3>Trip 15,598</h3><p>The bank returned on the final tick. The order was wrong. Neither policy earned credit.</p>
+    <button data-case="15598">Inspect the wrong order →</button>
+   </article>
+   <article>
+    <span>0–3 · Drift</span><h3>Trip 49</h3><p>The model read 1021 correctly. The original planner got stuck. The bank switched at tick 20.</p>
+    <button data-case="49">Inspect the rescue →</button>
+   </article>
+  </div>
+  <p class="caption">Each replay covers the entire 128-trip stream under both schedules. You can change the policy, inspect the remembered map and run the path checker offline.</p>
+ </section>
+
+ <details id="methods">
+  <summary>How the scores were calculated</summary>
+  <div>
+   <p>Each of two digit groups has 160 streams of 128 simulated trips. Drift redraws the optical wiring with probability 8% per trip. Independent redraws on every trip. Both schedules use the same maps, requests and underlying sensor samples within a group. The combined 81,920 instances reuse 40,960 missions.</p>
+   <p>Each prediction comes from the deployed EXG1 model at seed 211. The courier must collect four stops in the predicted order and return by 12 times the board side. It earns a delivery only when the prediction matches the request. An incorrect order and a timeout can occur together. The chart places all timeouts in one category.</p>
+   <p>For a single group the paired interval is the mean difference in delivery fractions across 160 streams plus or minus 1.974996 times the sample SD divided by √160. It is conditional on one model fit per alphabet. The data reuse earlier tests. No independent replication or extrapolation to physical navigation is implied.</p>
+   <p>This page recalculates totals from 5,120 archived rows. The path viewer independently computes each route from saved orders. Python and C99 performed the neural inference. No model training, network connection or live telemetry is involved.</p>
+   <p class="caption">Embedded CSV SHA-256</p><code id="digest"></code>
+  </div>
+ </details>
+ <footer>SONAPSE-AXIOM · Kai William Piper <span>EXG1 + AXN1 · Recorded experiment</span></footer>
+</main>
+<dialog id="replay" aria-labelledby="title">
+ <div class="toolbar"><strong id="title"></strong><button id="separate">Save HTML ↓</button><button id="close">Close ×</button></div>
+ <iframe id="view" title="Recorded simulation and route checker" sandbox="allow-scripts allow-downloads"></iframe>
+</dialog>
+<script>@APP@</script>
+</body></html>

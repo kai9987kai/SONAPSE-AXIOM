@@ -1,0 +1,19 @@
+{
+  "bytes": 1284586,
+  "format": "axiom-delivery-view-v1",
+  "html": "SONAPSE-AXIOM-deliveries.html",
+  "scope": "Local view of the 5120 paired stream rows and three selected recordings. The browser replays saved orders. It does not perform EXG1 inference.",
+  "sha256": "6d1ecab3dbc6d2d9df9dcfc96f7e74236629fe2f16637cd5c7ae77ffd7dc42fa",
+  "source_sha256": {
+    "dashboard/deliveries/app.js": "96e71e51976b7a295d264d91f7ef084c1cef35b438149f2c73ade234cf5937ed",
+    "dashboard/deliveries/index.html": "68a3859d4094dfaa527f5a36b5276f86652889df06da0e66ccbcd09d1f4a6f2a",
+    "dashboard/deliveries/style.css": "5876c152fbaa13b12ba03b9796ad00dab9f47219f2e7c1a8ad98aa66de2c8ddb",
+    "exports/SONAPSE-AXIOM-trip-15598.html": "fbc0992b79eb38767391f863553d5f959625ae7b707a48f0ab4cab7c3e9f0ecd",
+    "exports/SONAPSE-AXIOM-trip-18142.html": "250d94685171d7a4b00c7d93d959d6b3ca5184a822c2df27e9eb7aeb83f06c99",
+    "exports/SONAPSE-AXIOM-trip-49.html": "5bc1b75ee6c238848513f413cc9b0db5baf9bf8f4c7761c33d9825898be65930",
+    "exports/route-streams.json": "3783657bc1ea079a1e928a7ee59baaca5dd61b5700252dd6211687a37f5d214b",
+    "reports/route-results-v1/receipt.json": "4f755e19b0282f0b2e26d804e82e3ffe05b038e2ee268b29e656d811be1ddfbb",
+    "reports/route-results-v1/streams.csv": "86466f68628f593107942a8e1f978ddb071eb541e08c7d24f00bf538efe8ead6",
+    "scripts/deployment_report.py": "8724c940265001016009f3d95df9bec76bc85972fd1828abed36b5957aac70b1"
+  }
+}
