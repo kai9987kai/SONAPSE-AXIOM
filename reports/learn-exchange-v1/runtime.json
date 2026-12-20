@@ -1,0 +1,183 @@
+{
+  "per_seed_seconds": [
+    {
+      "budget_control": 0.7243942999994033,
+      "constrained": 0.7129247000048053,
+      "seed": 211,
+      "signals": 2.0737747000021045
+    },
+    {
+      "budget_control": 0.5402198000010685,
+      "constrained": 0.6449397000033059,
+      "seed": 223,
+      "signals": 1.953035099999397
+    },
+    {
+      "budget_control": 0.547271899995394,
+      "constrained": 0.6888566999987233,
+      "seed": 227,
+      "signals": 1.775033899997652
+    },
+    {
+      "budget_control": 0.6860855000049924,
+      "constrained": 0.742921999997634,
+      "seed": 229,
+      "signals": 2.050622900002054
+    },
+    {
+      "budget_control": 0.6439389000006486,
+      "constrained": 0.6511884999999893,
+      "seed": 233,
+      "signals": 2.081402600000729
+    },
+    {
+      "budget_control": 0.6119488999975147,
+      "constrained": 0.6657893000010517,
+      "seed": 239,
+      "signals": 1.7804232999988017
+    },
+    {
+      "budget_control": 0.49480599999515107,
+      "constrained": 0.5564747000025818,
+      "seed": 241,
+      "signals": 2.0105165999993915
+    },
+    {
+      "budget_control": 0.4520475999961491,
+      "constrained": 0.4709803000005195,
+      "seed": 251,
+      "signals": 1.6519518999994034
+    },
+    {
+      "budget_control": 0.4984362000031979,
+      "constrained": 0.477741499998956,
+      "seed": 257,
+      "signals": 1.5448969999997644
+    },
+    {
+      "budget_control": 0.5904482000041753,
+      "constrained": 0.6166561999998521,
+      "seed": 263,
+      "signals": 1.5640106999999261
+    },
+    {
+      "budget_control": 0.7412180999963311,
+      "constrained": 0.735914099997899,
+      "seed": 269,
+      "signals": 2.0879357000012533
+    },
+    {
+      "budget_control": 0.6480704999994487,
+      "constrained": 0.5103401000014856,
+      "seed": 271,
+      "signals": 2.0554364000054193
+    },
+    {
+      "budget_control": 0.6687094000008074,
+      "constrained": 0.5255143999966094,
+      "seed": 277,
+      "signals": 1.8669934999998077
+    },
+    {
+      "budget_control": 0.6445045000000391,
+      "constrained": 0.7274780000007013,
+      "seed": 281,
+      "signals": 2.367669500003103
+    },
+    {
+      "budget_control": 0.5981553999954485,
+      "constrained": 0.6781558000002406,
+      "seed": 283,
+      "signals": 2.0761694999964675
+    },
+    {
+      "budget_control": 0.638912700000219,
+      "constrained": 0.6517579999999725,
+      "seed": 293,
+      "signals": 1.9353037999972003
+    },
+    {
+      "budget_control": 0.751387700001942,
+      "constrained": 0.7174668000006932,
+      "seed": 307,
+      "signals": 2.01498609999544
+    },
+    {
+      "budget_control": 0.6219359000024269,
+      "constrained": 0.6334365000002435,
+      "seed": 311,
+      "signals": 2.0467551999972784
+    },
+    {
+      "budget_control": 0.5760891000027186,
+      "constrained": 0.6866856999986339,
+      "seed": 313,
+      "signals": 1.9322633999981917
+    },
+    {
+      "budget_control": 0.7073864999983925,
+      "constrained": 0.7160841000004439,
+      "seed": 317,
+      "signals": 2.015305699998862
+    }
+  ],
+  "scope": "CPU fit of gates on frozen neural sensors. Includes discrete search. Excludes original AXF1 training, which both controls share.",
+  "seconds": 72.71085429999948,
+  "source": {
+    "logical_cpu": 8,
+    "machine": "AMD64",
+    "numpy": "2.4.3",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "revision": "25e520721da464ba952f0e6504f3d4c7f6ec2e18",
+    "source_sha256": {
+      "axiom/connectome/courier.py": "210f5fe3fa79a08bd96822982c5afbec244b266dd7e66774d7a29381cc4aa485",
+      "axiom/connectome/wiring.py": "f7eec2045a33993dadebb3512743a947f4226981bd48e8e30b0d5aed9e38b555",
+      "axiom/learning/glyph.py": "f0ff8997fca208cd172c83d93f108d0c5c9c8efdfaa0f9b3caf25dec60229e59",
+      "axiom/learning/speech.py": "b43ac9d5cd6efdd3cbd25937e33b8c57547d832ed496d7c710a0d56a0aae9603",
+      "axiom/memory/faces.py": "b2727c363809a49777c7cdf3b382f8af15c2cc796c0ca572d85e0f04872e2e6e",
+      "axiom/quantisation/courier.py": "1e36655b1fe5525d36047214de365e9ed820218e4ab81101e07d6e12d1f65970",
+      "axiom/quantisation/fixed.py": "f52591d9e8d4cc40637c7957c92aad16f9dfdd60669a06a33202491599448490",
+      "axiom/quantisation/glyph.py": "a5197a145b9b016f796ff929dfd4521282a6870871dfbfc06db3b87e83c01916",
+      "axiom/quantisation/joint.py": "d92b8aef3c9e0c4d69c3316d69d8bb38012ba39a44865ec4b3e28ae2e5382f5f",
+      "axiom/quantisation/speech.py": "da41a4af4d11a0a9a9fadc684f804bdedf49240879d4d0cfc446b7734372cf5d",
+      "axiom/router/alignment.py": "e59a1a3e8527e53392042dae1b806c828aa035671f2d7e1bfbcfd9b97b560ee9",
+      "axiom/router/exchange.py": "9a15c3a813ac87576e064ed1bc01dadb3a553eb7faf33b7db27acf663fa65000",
+      "axiom/router/ranked.py": "0a37fbb7d4cd7011295dceec9ecb3c89eb78d754d3c35147c3624f5e62e9d94d",
+      "configs/binding.json": "431fee161e4d7198df0eb495ce71c6b840f66ba47b5fa6a890914ffd87320478",
+      "configs/exchange.json": "58392efc79578783db7581b52d827fd8d88bb88ebdc651bdf3385a2ba0536a3c",
+      "configs/faces.json": "4a1f4554af8bd52cbe7a7933e033f6832b1ed4d173f07e6ad0bd73983363c491",
+      "configs/fixed_faces.json": "a80ee48d010b8a691b1b00653baedb6d6f64b2e7d0c310f7735ac8fff9f9722a",
+      "configs/learn_exchange.json": "3f7703a1a445452084d1a7994fedeeb66d47221b772d1289be261807d5cc8dd2",
+      "datasets/handwriting.py": "1b2b4c40165e3fb8543e7b0049a33e822533a7813e78c97d395503258f748c4a",
+      "datasets/utterances.py": "095be4081c22dd471efab460817f9832f7ebecd001b61660e990a399a73b7f52",
+      "environments/__init__.py": "afe9df9a532985863e5a3df922a6679cbdd87a01825daefc1691e37bd69114f7",
+      "environments/courier.py": "7e7ed7af71efba56b4f7e2a5068a1e2ae7c6c0b4a695b1744ac668b250e77220",
+      "experiments/binding.py": "ab5fa74f3e6d8edd689e041f4eba776ae0e3af2a1436670dbbb02b2e7de5bdb3",
+      "experiments/courier.py": "d6353d8ee5b507fefc2f1718cc26e3de4206068f8395a5499d337cd8c00059ae",
+      "experiments/evidence.py": "ac8213fcaac80f7b31b214058f341d5ac6e6f6864a67c53cc2d1916c21ea5395",
+      "experiments/exchange.py": "ebe2f79c1db623de38c8c7e28fd9445a1c1d6a76cc202d13c7c6a36d09138ee3",
+      "experiments/exchange_checks.py": "f5b585c4f31fd48fd11e307f40b8ded39242303d3fe58872b30a623a7eb23729",
+      "experiments/exg_bounds.py": "91677feff3c0ea66c36bc50d32d2d6fd1592f2ef929d838e401340e1be9bea2f",
+      "experiments/faces.py": "edafc4c5329dc12a8bebac166f30085db7a637151e0228964d95ab4e0869d0ec",
+      "experiments/fixed_faces.py": "e81cf36890fbdccf44f1d7f8f36ed2990ca5f16edafa4c5437efaa323f1e2e55",
+      "experiments/joint.py": "50de3192bdc4ec5c26170e2922e9c21415bdbdf2ce93417f90c84fbfdc4d658d",
+      "experiments/learn_exchange.py": "2c49270029600cfb996e9cc2ed8cdc7022620d613d46f53254f548990a5361d3",
+      "experiments/sensors_native.py": "c74cbf339d983f4b51d6ad4a7349e86d366f4541b4237fb83a37968e1b1a7308",
+      "experiments/ties.py": "33bb2095b4b98f04a1ff5ddf3f6e662ec718ef10c221ee01598c4cf9bc5da81f",
+      "reports/faces-v1a/receipt.json": "99b2a7d3e5c597eb0c1968e6d7445555da5ece867784978ce29de8aa4d7aeeeb",
+      "reports/fixed-faces-v1/receipt.json": "12ce23be5cd0a7cd921acda6b211044c9245050b76c6ea29aae7906d9877675f",
+      "research/EXCHANGE_PROTOCOL.md": "54a6ea53dc75bf9bd68d3d8c0701a1983c966f89df4dd3aa9f1f85a1db7f52b7",
+      "research/FACES_PROTOCOL.md": "3cd4f7181c2229affb22d5a63850bd796f5a0574ffcb77c8f6665b4d50438484",
+      "research/FIXED_FACES_PROTOCOL.md": "bb30786c5806a81373662ba02b9447ebc81b4e89446864360dfb4fd2071f1f6d",
+      "research/LEARN_EXCHANGE_PROTOCOL.md": "272137df4fb121c6177681b3dfce48a11c3e327f137effbad067f8ad4e5b78fe",
+      "research/TIE_PROTOCOL.md": "7d6f0329c4e710b7d0090d4d15997bdfdfa6840f840f8f9b64e35aea0e8eca84"
+    },
+    "system": "Windows-11-10.0.28120-SP0",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  }
+}
