@@ -1,0 +1,57 @@
+{
+  "models": {
+    "0123": {
+      "alphabet": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "asset_bytes": 4996,
+      "bound": "16/5201",
+      "files": {
+        "model.axf": {
+          "bytes": 4976,
+          "sha256": "59a043d0ddd7460672be04f75974f0a6bf2e558b528acf193133e81b79dba48e"
+        },
+        "rank.exg": {
+          "bytes": 20,
+          "sha256": "51a728d7be60e6ea06413533434ae656361103246023fcc82ac194115f4b16be"
+        }
+      },
+      "format": "EXG1",
+      "ok": true,
+      "program": "23232727",
+      "reset": 154,
+      "state_bytes": 1
+    },
+    "6789": {
+      "alphabet": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "asset_bytes": 4996,
+      "bound": "16/5201",
+      "files": {
+        "model.axf": {
+          "bytes": 4976,
+          "sha256": "46b18116815dda989638d5823678fdac90bcd049fe9bd1fed37838b32054d5ac"
+        },
+        "rank.exg": {
+          "bytes": 20,
+          "sha256": "871e32fe5aecd1ea9e00005333bd3d1f842bed8b83391b36b2b156f2e35fff50"
+        }
+      },
+      "format": "EXG1",
+      "ok": true,
+      "program": "23232727",
+      "reset": 154,
+      "state_bytes": 1
+    }
+  },
+  "protocol": "EXG1",
+  "seed": 211,
+  "training_sha256": "1aa600ff23fc27fcf2cce2042112896d74f0e8d9493176a3305ae3fb40296cd2"
+}

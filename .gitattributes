@@ -20,3 +20,4 @@ datasets/optdigits/optdigits.* -text
 *.axj binary
 *.axw binary
 *.axf binary
+*.exg binary
