@@ -97,7 +97,8 @@ def check(args):
             ("decision_view",["docs/verification/check_action_ui.py"]),
             ("recovery_view",["-m","docs.verification.check_recovery_ui"]),
             ("route_view",["scripts/check_offline_motion.py"]),
-            ("stream_view",["-m","docs.verification.check_stream_ui"])]:
+            ("stream_view",["-m","docs.verification.check_stream_ui"]),
+            ("delivery_view",["-m","docs.verification.check_delivery_ui"])]:
             run(label,[*cmd,*browser])
         flags=subprocess.CREATE_NO_WINDOW if os.name=="nt" else 0
         http=subprocess.Popen([sys.executable,"-u","-m","axiom.contact_lab","--port","0"],cwd=source,
