@@ -14,6 +14,17 @@ Open `http://127.0.0.1:8788`. The dashboard runs on loopback and uses local file
 
 ## Verify a complete checkout or source archive
 
+Use the **combined suite** for a new checkout. It runs the frozen research suite and the later decision, compact-package and history checks. Each optional `--record` target must be a fresh path. The output lists core checks separately from the supplement. The original index reports a source absent from Git history. Look for the final successful resolution of all 589 recorded references.
+
+```powershell
+python -m docs.verification.suite
+python -m docs.verification.suite --full --retrain --record ../all-portable.json
+```
+
+Use `python -m docs.verification.suite --full --native --retrain --list` to review all 46 checks. On **Windows ARM64 with x64 compatibility**, only after trusting the distributed binaries, replace `--list` with `--record ../all-windows.json` to execute every check. To repeat only the supplemental checks on that host, use `python -m docs.verification.suite --supplement-only --native`. Unit tests, UI checks and rebuilding from source remain separate so they do not add a compiler or browser dependency to routine verification.
+
+### Core suite and frozen measurements
+
 Keep the full directory tree, including `reports`, `datasets` and `exports`. An installed wheel by itself lacks those resources. The replay uses no network. The tested environment used Python 3.12.10 x64 on Windows 11 ARM64, NumPy 2.4.3, PyTorch 2.11.0 CPU, pytest 8.4.2 and Playwright 1.65.2. BLAS, OpenMP and MKL thread counts are set to one inside the replay. Exact rounding and byte-identical retraining on different stacks remain open.
 
 ```powershell

@@ -1,0 +1,59 @@
+{
+  "failures": [],
+  "finished_utc": "2026-12-20T04:37:19.916604+00:00",
+  "index_sha256": "d85d6d52f57b3d8b8368c1fd942b298c4591fc2bc7d11c8827184ef4252a1394",
+  "jobs": [
+    {
+      "argv": [
+        "scripts.check_receipts",
+        "reports/pilot",
+        "reports/full",
+        "reports/workbench-90013b34b6",
+        "reports/workbench-c24781f4b4"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b510b666b2629e554d18ca0ea1a6a8258fecd7edcf5cc564be29f5300c693a52",
+      "name": "legacy",
+      "seconds": 11.863058700000693
+    },
+    {
+      "argv": [
+        "scripts.package_lab",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "f0fad13bef531258cc7fdce1a17103418b3b77c1d79b6b12a5801111b1d0b517",
+      "name": "package_lab",
+      "seconds": 2.4288904999993974
+    },
+    {
+      "argv": [
+        "scripts.package_courier",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "c0a9b4a233202cbf96ed2c7d8e29b8ef9b2cbc0c077c81b59d2dbc18d10bdd72",
+      "name": "package_courier",
+      "seconds": 1.860003299996606
+    },
+    {
+      "argv": [
+        "scripts.package_faces",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log_sha256": "0f3e04a66e008bf16c9a20bb56a5742f2da6c6fa89fea62332702e2af6fc2739",
+      "name": "package_faces",
+      "seconds": 2.363240400001814
+    }
+  ],
+  "platform": "Windows-11-10.0.28120-SP0",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "source_revision": "701f1cfcc35a4864257c597676d8213c5edcc959",
+  "threads": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "total_seconds": 18.517384099999617
+}

@@ -1,0 +1,40 @@
+{
+  "base": "55ba38aed4ee82a7f2648b21d90d3994dc640687",
+  "changed": [
+    ".gitattributes",
+    ".gitignore",
+    "ABLATION_RESULTS.md",
+    "DATASET_CARD.md",
+    "FUTURE_RESEARCH.md",
+    "MODEL_CARD.md",
+    "NEGATIVE_RESULTS.md",
+    "NOVELTY_ASSESSMENT.md",
+    "README.md",
+    "REPRODUCTION_GUIDE.md",
+    "RESEARCH_HYPOTHESES.md",
+    "RESOURCE_ACCOUNTING.md",
+    "SCIENTIFIC_REPORT.md",
+    "axiom/__init__.py",
+    "axiom/__main__.py",
+    "axiom/server.py",
+    "checkpoints/README.md",
+    "dashboard/index.html",
+    "dashboard/style.css",
+    "docs/ARCHITECTURE.md",
+    "docs/CENTRAL_INTEGRATION.md",
+    "docs/IMPLEMENTATION_STATUS.md",
+    "pyproject.toml",
+    "research/SOURCES.md"
+  ],
+  "original_evidence": {
+    "exports": 6,
+    "index_subset_sha256": "9da7388605c73ddc7544fbd7272822818e6096ac94aa31e3324540a5e2f2eba0",
+    "method": "Compared file paths, modes and Git blob IDs using git ls-tree -r -z for both revisions. Aggregate digest uses the research index SHA-256 in lowercase, two spaces, relative POSIX path, LF. Sort the 543 original report and export paths lexicographically.",
+    "reports": 537
+  },
+  "previous_files": 611,
+  "removed": [],
+  "scope": "Intermediate preservation check of Git-tracked files. Unchanged bytes do not imply every possible behavioural property is preserved.",
+  "snapshot": "56fed54104ab51a3458b26326a423885aaffb67e",
+  "unmodified_files": 587
+}

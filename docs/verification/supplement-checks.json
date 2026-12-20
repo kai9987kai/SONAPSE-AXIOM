@@ -1,0 +1,74 @@
+{
+  "failures": [],
+  "finished_utc": "2026-12-20T04:50:35.754873+00:00",
+  "format": "axiom-verification-suite-v1",
+  "index_sha256": "d85d6d52f57b3d8b8368c1fd942b298c4591fc2bc7d11c8827184ef4252a1394",
+  "jobs": [
+    {
+      "argv": [
+        "docs/verification/action_codes.py",
+        "--check"
+      ],
+      "component": "supplement",
+      "exit_code": 0,
+      "log_sha256": "04b3dbecb162a868c769b8751ce54d8cd29377deb7a2bfd8255d38842038623b",
+      "name": "action_codes",
+      "seconds": 13.800928100004967
+    },
+    {
+      "argv": [
+        "docs/verification/action_value.py",
+        "--check"
+      ],
+      "component": "supplement",
+      "exit_code": 0,
+      "log_sha256": "9fac87f5b4048d1547a3483baf546781c4133e47ce85ab91255297b06b5b8107",
+      "name": "action_value",
+      "seconds": 2.8099482000034186
+    },
+    {
+      "argv": [
+        "docs/verification/package_compact.py",
+        "--check",
+        "--execute",
+        "both"
+      ],
+      "component": "supplement",
+      "exit_code": 0,
+      "log_sha256": "6cf30d0cbc37458da90ec3095bb7b00add7b2593a768f098d1894affd40857bd",
+      "name": "compact_package",
+      "seconds": 1.2729585000051884
+    },
+    {
+      "argv": [
+        "-m",
+        "docs.verification.compact_glyph",
+        "--check"
+      ],
+      "component": "supplement",
+      "exit_code": 0,
+      "log_sha256": "bac14d65d9a4938edac7edd6a1e2a66bb51a0f0ed19676fad7d9ce42e071b0b3",
+      "name": "compact_glyph",
+      "seconds": 13.223894000002474
+    },
+    {
+      "argv": [
+        "docs/verification/check_history.py"
+      ],
+      "component": "supplement",
+      "exit_code": 0,
+      "log_sha256": "a67d83865f14c0f20cbd14be9ca51305b4f0e4dc7af4a7c50601f61c2fac5233",
+      "name": "source_resolution",
+      "seconds": 1.1015456999957678
+    }
+  ],
+  "platform": "Windows-11-10.0.28120-SP0",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "seconds": 32.92621650000365,
+  "suite_sha256": "f5578e9c1a3ec580ef2c7cec72bac6f91867359ff1125243c45eea9affe02b2b",
+  "threads": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  }
+}

@@ -50,9 +50,9 @@ Run from the checkout. All pages work without network access or paid services.
 
 ## Train and evaluate
 
-To verify the bundled evidence offline, run `python -m scripts.check_research`. To recompute the portable campaigns from the bundled data, run `python -m scripts.check_research --full --retrain`. See the [reproduction guide](REPRODUCTION_GUIDE.md) for the Windows native suite, dependency versions, scope and historical source exceptions.
+Run `python -m docs.verification.suite` for the eight offline checks, or `python -m docs.verification.suite --full --retrain` for the portable campaigns and CPU retraining. [Reproduction guide](REPRODUCTION_GUIDE.md) · [Verification records](docs/verification/README.md)
 
-Run `python docs/verification/check_history.py` to resolve the original index's missing Git snapshot against the [recovered source archive](docs/verification/historical-sources.zip). This checks all 589 source references, including earlier versions retained separately from the live code.
+The original index reports one missing Git snapshot. The last check resolves it against the [recovered source archive](docs/verification/historical-sources.zip). It checks all 589 source references, including earlier versions retained separately from the live code.
 
 ```powershell
 python -m axiom benchmark --profile pilot --output reports/new-pilot --cc C:/msys64/ucrt64/bin/gcc.exe
