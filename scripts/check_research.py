@@ -29,10 +29,11 @@ PORTABLE = {
     "annotation": "annotation-v1", "speech": "speech-v1", "binding": "binding-v1",
     "alignment": "alignment-v1", "acquisition": "acquisition-v1a", "joint": "joint-v1a",
     "deferred": "deferred-v1", "wiring": "wiring-v1", "courier": "courier-v1",
-    "posterior": "posterior-v1", "faces": "faces-v1a", "ties": "ties-v1"}
+    "posterior": "posterior-v1", "faces": "faces-v1a", "ties": "ties-v1", "fixed_faces": "fixed-faces-v1"}
 NATIVE = {"certification": "certification-v1", "parallel": "parallel-v1", "skip": "skip-v1",
           "lab_native": "lab-native-v1", "sensors_native": "sensors-native-v1",
-          "joint_native": "joint-native-v1", "courier_native": "courier-native-v1"}
+          "joint_native": "joint-native-v1", "courier_native": "courier-native-v1",
+          "fixed_native": "fixed-native-v1"}
 THREADS = {"OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1", "MKL_NUM_THREADS": "1"}
 
 
@@ -145,7 +146,7 @@ def jobs(full=False, native=False, retrain=False):
     """All process arguments are fixed here, never loaded from a receipt or model."""
     train = ["--retrain"] if retrain else []
     yield "legacy", ["scripts.check_receipts", *("reports/"+p for p in PILOT), *train]
-    for name in ("lab", "courier"):
+    for name in ("lab", "courier", "faces"):
         yield "package_"+name, ["scripts.package_"+name, "--check", *(["--execute", "both"] if native else [])]
     if full or retrain:
         yield "outcomes", ["scripts.check_outcomes", "reports/outcomes-v1", *train]

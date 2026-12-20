@@ -1,0 +1,22 @@
+{
+  "archive": "SONAPSE-AXIOM-faces-windows.zip",
+  "bytes": 95900,
+  "executables": {
+    "bin/axiom-faces-arm64.exe": {
+      "bytes": 27648,
+      "sha256": "b835ae14d69353202405648bebc8a31cc857be295a5616a50e4db2cf900dbf4f"
+    },
+    "bin/axiom-faces.exe": {
+      "bytes": 30720,
+      "sha256": "e4886051ab8156813510fa8b2bfe2211fe7e8157a93c55f0b86d42ef6432a9b0"
+    }
+  },
+  "files": 19,
+  "manifest_sha256": "13ecfceaf50b21dc48f18cdf4336a07cc0d40f2fea19e50eb0458deee724664e",
+  "model_asset_bytes": {
+    "AXIOM-FACES-0123": 4976,
+    "AXIOM-FACES-6789": 4976
+  },
+  "sha256": "5d03a8d6be24d5bad06d9a7d7627253097fcd956829c0e2202b8586a740291e9",
+  "uncompressed_bytes": 248502
+}
