@@ -1,0 +1,141 @@
+{
+  "archive_sha256": "01200d39f146d926f5c91bef8591af242f0fb1120c7eafa79be4426844ac01e1",
+  "cases": 737280,
+  "floating_mismatches": 0,
+  "groups": {
+    "0123-adjacent": {
+      "fused": [
+        168,
+        40792,
+        0
+      ],
+      "visual": [
+        504,
+        40456,
+        0
+      ],
+      "voice": [
+        533,
+        40427,
+        0
+      ]
+    },
+    "0123-crossed": {
+      "fused": [
+        117,
+        40843,
+        0
+      ],
+      "visual": [
+        425,
+        40535,
+        0
+      ],
+      "voice": [
+        470,
+        40490,
+        0
+      ]
+    },
+    "0123-nested": {
+      "fused": [
+        199,
+        40761,
+        0
+      ],
+      "visual": [
+        473,
+        40487,
+        0
+      ],
+      "voice": [
+        476,
+        40484,
+        0
+      ]
+    },
+    "6789-adjacent": {
+      "fused": [
+        167,
+        40793,
+        0
+      ],
+      "visual": [
+        718,
+        40242,
+        0
+      ],
+      "voice": [
+        312,
+        40648,
+        0
+      ]
+    },
+    "6789-crossed": {
+      "fused": [
+        213,
+        40747,
+        0
+      ],
+      "visual": [
+        617,
+        40343,
+        0
+      ],
+      "voice": [
+        305,
+        40655,
+        0
+      ]
+    },
+    "6789-nested": {
+      "fused": [
+        150,
+        40810,
+        0
+      ],
+      "visual": [
+        676,
+        40284,
+        0
+      ],
+      "voice": [
+        345,
+        40615,
+        0
+      ]
+    }
+  },
+  "integer_changes_restored": 3,
+  "modes": [
+    "scalar",
+    "lookup",
+    "parallel",
+    "fast_lookup",
+    "fast_parallel"
+  ],
+  "premises": 65536,
+  "protocol": "axiom-parallel-v1",
+  "route_names": [
+    "all",
+    "majority",
+    "reference_order"
+  ],
+  "stress": {
+    "broad": [
+      2048,
+      0,
+      0
+    ],
+    "sharp": [
+      425,
+      1623,
+      0
+    ],
+    "uniform": [
+      2045,
+      0,
+      3
+    ]
+  }
+}
