@@ -1,0 +1,40 @@
+{
+  "seconds": 446.5211454999953,
+  "source": {
+    "logical_cpu": 8,
+    "machine": "AMD64",
+    "numpy": "2.4.3",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "revision": "ea4d62c8c5607f89ce6a7311769470262ce7e44b",
+    "source_sha256": {
+      "axiom/connectome/courier.py": "210f5fe3fa79a08bd96822982c5afbec244b266dd7e66774d7a29381cc4aa485",
+      "axiom/connectome/wiring.py": "f7eec2045a33993dadebb3512743a947f4226981bd48e8e30b0d5aed9e38b555",
+      "axiom/learning/glyph.py": "f0ff8997fca208cd172c83d93f108d0c5c9c8efdfaa0f9b3caf25dec60229e59",
+      "axiom/learning/speech.py": "b43ac9d5cd6efdd3cbd25937e33b8c57547d832ed496d7c710a0d56a0aae9603",
+      "axiom/memory/faces.py": "b2727c363809a49777c7cdf3b382f8af15c2cc796c0ca572d85e0f04872e2e6e",
+      "axiom/quantisation/joint.py": "d92b8aef3c9e0c4d69c3316d69d8bb38012ba39a44865ec4b3e28ae2e5382f5f",
+      "axiom/router/alignment.py": "e59a1a3e8527e53392042dae1b806c828aa035671f2d7e1bfbcfd9b97b560ee9",
+      "configs/binding.json": "431fee161e4d7198df0eb495ce71c6b840f66ba47b5fa6a890914ffd87320478",
+      "configs/faces.json": "4a1f4554af8bd52cbe7a7933e033f6832b1ed4d173f07e6ad0bd73983363c491",
+      "environments/__init__.py": "afe9df9a532985863e5a3df922a6679cbdd87a01825daefc1691e37bd69114f7",
+      "environments/courier.py": "7e7ed7af71efba56b4f7e2a5068a1e2ae7c6c0b4a695b1744ac668b250e77220",
+      "experiments/binding.py": "ab5fa74f3e6d8edd689e041f4eba776ae0e3af2a1436670dbbb02b2e7de5bdb3",
+      "experiments/courier.py": "d6353d8ee5b507fefc2f1718cc26e3de4206068f8395a5499d337cd8c00059ae",
+      "experiments/evidence.py": "ac8213fcaac80f7b31b214058f341d5ac6e6f6864a67c53cc2d1916c21ea5395",
+      "experiments/faces.py": "edafc4c5329dc12a8bebac166f30085db7a637151e0228964d95ab4e0869d0ec",
+      "experiments/joint.py": "50de3192bdc4ec5c26170e2922e9c21415bdbdf2ce93417f90c84fbfdc4d658d",
+      "experiments/sensors_native.py": "c74cbf339d983f4b51d6ad4a7349e86d366f4541b4237fb83a37968e1b1a7308",
+      "experiments/ties.py": "33bb2095b4b98f04a1ff5ddf3f6e662ec718ef10c221ee01598c4cf9bc5da81f",
+      "reports/faces-v1a/receipt.json": "99b2a7d3e5c597eb0c1968e6d7445555da5ece867784978ce29de8aa4d7aeeeb",
+      "research/FACES_PROTOCOL.md": "3cd4f7181c2229affb22d5a63850bd796f5a0574ffcb77c8f6665b4d50438484",
+      "research/TIE_PROTOCOL.md": "7d6f0329c4e710b7d0090d4d15997bdfdfa6840f840f8f9b64e35aea0e8eca84"
+    },
+    "system": "Windows-11-10.0.28120-SP0",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  }
+}
