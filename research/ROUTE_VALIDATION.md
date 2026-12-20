@@ -1,0 +1,11 @@
+# Native route validation plan
+
+This is an engineering extension to the [EXG1 study](EXCHANGE_RESULTS.md) and the [motion comparisons](CONTACT_RESULTS.md). All earlier efficacy outcomes are already known. We are checking deployment equivalence, including trips in which the model misread the request. We will not use replay outcomes to train, tune or select any policy.
+
+1. Take both published EXG1 packages at the prespecified deployment seed 211. Feed their original held-out feature packets in order to each released Windows command. Use the existing 128-trip reset and both wiring schedules. Check all eight emitted integers per packet against the frozen inference records.
+2. Feed the exact command output to the matching Windows AXN1 route executable. Give the simulator the corresponding ordered sequence of maps without itinerary labels. Run all eight motion policies. Compare every response, including the action string, against fresh Python simulation of the **predicted** order. Validate 2 × 2 × 20,480 = 81,920 packets and 655,360 trajectories per platform. Retain wrong orders. An on-time return is credited only if the order was correct.
+3. Reconcile the original, six-movement and wait delivery totals with the earlier factorised scoring for seed 211. Record the other five outcomes as descriptive replays on known data. Report the distinction between return rate and delivery. No new samples or policy-specific efficacy threshold.
+4. In assigned mode, use the separately generated 32,768 random-phase cases. Compare against the archived Python/C99 records of 262,144 full paths per architecture. The same data are reused to exercise the interchange and parsing code. Also test all 256 orders and malformed inputs. Never average discrepancies away. Zero mismatches required.
+5. Record the actual command sizes, model assets, combined download, implementation sources, CPU and environment. Keep outputs and receipts immutable and provide an isolated verification procedure. Do not change EXG1 or an upstream file contract.
+
+The simulator validates the board geometry off-policy. The policy sees adjacent cells, its accumulated map and the current target. A valid record establishes compatible input structure. It does not authenticate that a particular model produced a given row. File checksums are verified separately.

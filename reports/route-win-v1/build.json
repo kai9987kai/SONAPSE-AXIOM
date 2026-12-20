@@ -1,0 +1,96 @@
+{
+  "format": "axiom-route-build-v1",
+  "programs": {
+    "arm64": {
+      "bytes": 19968,
+      "compiler": "clang version 22.1.8",
+      "flags": [
+        "-std=c99",
+        "-Os",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-s"
+      ],
+      "name": "axiom-route-arm64.exe",
+      "sha256": "f8671674965bfab486731cbefe73ee726b4b3cd6d726fc91c13a4391300b632d",
+      "target": "aarch64-windows-gnu",
+      "tests": {
+        "edge_sha256": "f2edba9b29cdea501933936dd79d2ffb6d8c06481bc31ecace9f7e132fc9dbad",
+        "invalid_rejected": 45,
+        "policies": [
+          "local",
+          "six",
+          "wait",
+          "first",
+          "streak",
+          "count",
+          "hybrid",
+          "bank"
+        ],
+        "sample_cases": 12,
+        "word_cases": 256
+      }
+    },
+    "x64": {
+      "bytes": 24576,
+      "compiler": "gcc.exe (Rev8, Built by MSYS2 project) 15.2.0",
+      "flags": [
+        "-std=c99",
+        "-Os",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-s",
+        "-Wl,--no-insert-timestamp"
+      ],
+      "name": "axiom-route.exe",
+      "sha256": "27fa3eb7439eea3453bbaf82feb84902e3b90a1ed9431091f682d12fbf277984",
+      "target": "host",
+      "tests": {
+        "edge_sha256": "f2edba9b29cdea501933936dd79d2ffb6d8c06481bc31ecace9f7e132fc9dbad",
+        "invalid_rejected": 45,
+        "policies": [
+          "local",
+          "six",
+          "wait",
+          "first",
+          "streak",
+          "count",
+          "hybrid",
+          "bank"
+        ],
+        "sample_cases": 12,
+        "word_cases": 256
+      }
+    }
+  },
+  "source": {
+    "logical_cpu": 8,
+    "machine": "ARM64",
+    "numpy": "2.4.3",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "revision": "50d8c4daf8cfc7563f3fece56986133b57ddb1db",
+    "source_sha256": {
+      "axiom/compiler/loop.py": "1cd026527e3c5d2ca168191405ab99ed38f9fc70691339c0b393651ba6e978e6",
+      "axiom/memory/contacts.py": "bf04118084b6634581745894693dc646e7739029170de58d9e50c7c65ea76d98",
+      "axiom/runtime/motion.py": "82305200abf01029f48961d3705bba9cd41fe6cc0f7d2720644e7d60fb6185f8",
+      "environments/__init__.py": "afe9df9a532985863e5a3df922a6679cbdd87a01825daefc1691e37bd69114f7",
+      "environments/contact.py": "38c7eb9dba8fed95d6feab9379a3d5508c9b132da6bb99a9378bddc428ce9d43",
+      "environments/courier.py": "7e7ed7af71efba56b4f7e2a5068a1e2ae7c6c0b4a695b1744ac668b250e77220",
+      "environments/loop.py": "556e51dda4a17e719a1003a78cb79942f85f59aff94cdaf17c57c83025e1f1f7",
+      "experiments/lab_native.py": "2cc761db8339227a664038d672e52b3404bc19529fd24b69591118c1786a617c",
+      "experiments/route_build.py": "44f91ed0464e6782e3cdcb4716f0fe65c4ce41411e816ff161da236704deadf6",
+      "native/c99/contact.c": "4e2719dd06682c70c6ac1980b7dccaf139f8bf56e4ee22049e8e7d3ae3f12a29",
+      "native/c99/loop.c": "b18d746f5afff70f9af6375d7cd3b20359eab942cd728f811c55096bf565c5f6",
+      "native/c99/route_cli.c": "07b2e26948b221b1233851f5441f14e3114c99d0a805933c6283eb825ff0d325"
+    },
+    "system": "Windows-11-10.0.28120-SP0",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  }
+}
