@@ -2,6 +2,39 @@
 
 Principal investigator · Kai William Piper
 
+## Sensor and memory studies
+
+The [results and evidence map](RESULTS.md) connects each experimental claim to its decision record, inputs and measured comparison. The earlier registry below remains a snapshot of the original pilot. The follow-up uses four licensed UCI datasets, with [Optdigits](../datasets/optdigits/README.md), [Semeion and PenDigits](../datasets/transfer/README.md) and [pooled speech](../datasets/speech/README.md) tracked separately. The project generated all pairings. Citations in the linked protocols identify source mechanisms and specify which comparisons are independent implementations.
+
+| Dependency and status | What it informed | Local evidence |
+|---|---|---|
+| [DeepProbLog](https://proceedings.neurips.cc/paper/2018/file/dc5d637ed5e62c36ecb73b654b05ba2a-Paper.pdf), [APEL](https://aclanthology.org/2023.emnlp-main.312/) and [Takemura et al., KR 2026](https://proceedings.kr.org/2026/106/kr2026-0106-takemura-et-al.pdf) | Latent concept ambiguity, summing compatible worlds and selecting inputs that discriminate programs | [Optical objective](OUTCOME_PROTOCOL.md), [remapping](REMAP_PROTOCOL.md), [transfer](TRANSFER_PROTOCOL.md) and [task-directed scoring](PREDICTIVE_PROTOCOL.md). A planned image learning gain failed. |
+| [Wilson et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC2966286/) and [Zhou et al., ICML 2026](https://proceedings.mlr.press/v306/zhou26be.html) | Hazard uncertainty, adaptation delay and the importance of first-step errors | [Finite switching study](SWITCHING_PROTOCOL.md). An explicit hazard mixture helped persistent noise but lagged changes. |
+| [Cohn et al.](https://mlg.eng.cam.ac.uk/pub/pdf/CohGhaJor96b.pdf) and the selection methods in the [speech protocol](SPEECH_PROTOCOL.md) | Optimising a regression variance surrogate on a training pool | [Supervision rates](ANNOTATION_RATE.md), [raw vs packed channels](REPLY_CHANNEL.md), [pen study](ANNOTATION_PROTOCOL.md). The symbolic rate result does not guarantee better classification. |
+| [Aronsson et al., IJCAI 2026](https://ijcai.org/proceedings/2026/860) and [Yang et al., Sensors 2026](https://www.mdpi.com/1424-8220/26/24/7822) | The survey separates acquisition strategies. Yang et al. control worst-history losses under a fitted sensor model. | Our [instantaneous](ACQUISITION_PROTOCOL.md) and [delayed](DEFERRED_PROTOCOL.md) read rules preserve a specific reference choice in the measured cases. They have different objectives from cost-optimised classification. |
+| [Schumitsch et al.](https://robots.stanford.edu/papers/schumitch-data-assoc05.pdf), [Huang et al.](https://jmlr.org/papers/v10/huang09a.html) and [Brualdi and Gibson](https://www.sciencedirect.com/science/article/pii/0097316577900516) | Data association, permutation marginals, matching geometry | [Assignment proof](WIRING_THEOREM.md), [ordinal codec](EDGE_CODEC.md) and [251-state projection](FACES_PROTOCOL.md). The proof has stricter assumptions than the measured task. |
+| [Reznik](https://www.reznik.org/papers/DCC11_quantization_of_distributions.pdf) and [Kim, December 2026 revision](https://arxiv.org/abs/2601.03132) | Rational belief quantisation and performance under finite-history filtering | [Soft memory](POSTERIOR_PROTOCOL.md). We test recursive state projection in a simulator. The finite-window guarantees are not transferred. |
+| [I-BERT](https://proceedings.mlr.press/v139/kim21d.html) and [I-ViT](https://arxiv.org/abs/2207.01405) | Designing numerical approximations with explicit integer contracts | [AXF1](FIXED_FACES_PROTOCOL.md) uses its own count conversion, integer score bounds and floating sensor reductions. |
+| [Kutay et al., November 2026 preprint](https://arxiv.org/abs/2611.03414) and [Baumgartner et al., December 2026 preprint](https://arxiv.org/abs/2612.15300) | Decision witnesses, predictive priors and training memory to predict observations and rewards | [New observability analysis](OBSERVABILITY.md) tests the sufficiency of a next-observation law alone. It neither implements nor benchmarks these systems. |
+
+```mermaid
+flowchart LR
+  T["Established terminal-supervision methods"] --> V["Optical and speech fits, held-out cohorts"]
+  V --> J["Shared-variable arithmetic and uncertain correspondence"]
+  J --> K["Verified skipping on paired finite suites"]
+  J --> D["Simulated deliveries with erased speech"]
+  G["Established permutation representations"] --> H["Hard observation theorem and finite checks"]
+  H --> D
+  D --> B["Measured 1-byte groups vs 1-byte confidence"]
+  B --> F["AXF1 fixed scoring and native parity"]
+  F --> A["Counterfactual observation sensitivity"]
+  R["Predictive controller research"] --> A
+  A -.-> U["Untested transfer to real paired sensors"]
+  B -.-> X["Unsupported general efficiency claim"]
+```
+
+## Original upstream inventory
+
 The machine-readable [upstream registry](upstream.json) records exact Git revisions, repository visibility, pinned license and README digests, source paths, and Hugging Face model and dataset revisions. The auditor fetched metadata and small text assets. The separate PICO and WordNet replay fetched only named, bounded, checksum-verified assets. Compatibility below refers to concrete interfaces or experiment designs.
 
 | Upstream | Audit and relationship to AXIOM |
