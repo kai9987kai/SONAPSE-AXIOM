@@ -1,0 +1,31 @@
+{
+  "seconds": 57.23906580000039,
+  "source": {
+    "logical_cpu": 8,
+    "machine": "AMD64",
+    "numpy": "2.4.3",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "revision": "cc6a6147667e0e84f99ff1cf3fb8ce1a0678851f",
+    "source_sha256": {
+      "axiom/quantisation/glyph.py": "a5197a145b9b016f796ff929dfd4521282a6870871dfbfc06db3b87e83c01916",
+      "axiom/quantisation/joint.py": "d92b8aef3c9e0c4d69c3316d69d8bb38012ba39a44865ec4b3e28ae2e5382f5f",
+      "axiom/quantisation/speech.py": "da41a4af4d11a0a9a9fadc684f804bdedf49240879d4d0cfc446b7734372cf5d",
+      "axiom/router/alignment.py": "e59a1a3e8527e53392042dae1b806c828aa035671f2d7e1bfbcfd9b97b560ee9",
+      "axiom/runtime/sensors.py": "2fe6aea5300a42dc104d105938d1fa185efa634610195e816d38d16b37545471",
+      "experiments/binding.py": "ab5fa74f3e6d8edd689e041f4eba776ae0e3af2a1436670dbbb02b2e7de5bdb3",
+      "experiments/evidence.py": "ac8213fcaac80f7b31b214058f341d5ac6e6f6864a67c53cc2d1916c21ea5395",
+      "experiments/glyph_native.py": "366b1c39a6864f5698b05507d432268339dd6ebf944fc5c16c3567b25df66dba",
+      "experiments/joint.py": "50de3192bdc4ec5c26170e2922e9c21415bdbdf2ce93417f90c84fbfdc4d658d",
+      "experiments/speech.py": "f1bcce5cef60b4fb8c57db84e7df1a142a7bbc4dd7fb836931abc9dde7c6361b",
+      "reports/alignment-v1/receipt.json": "739e5121bdf18eff6cda22d02fb25680e3cab90ff4184a92da5ba790226284c8",
+      "research/JOINT_PROTOCOL.md": "25673aca406fa46e31bd0d729c0ad2beb8fd1f855f671b36e5bb7dbf171af17d"
+    },
+    "system": "Windows-11-10.0.28120-SP0",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  }
+}
