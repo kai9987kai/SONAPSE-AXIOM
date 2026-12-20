@@ -1,0 +1,90 @@
+{
+  "bank_misses_extended": [
+    {
+      "bank_finish": 75,
+      "bank_trigger": 17,
+      "extended_limit": 300,
+      "limit": 72,
+      "local_finish": null,
+      "mission": 14447,
+      "original_repeats_within_limit": true,
+      "six_finish": null,
+      "wait_finish": 65
+    },
+    {
+      "bank_finish": 198,
+      "bank_trigger": null,
+      "extended_limit": 750,
+      "limit": 180,
+      "local_finish": 198,
+      "mission": 22165,
+      "original_repeats_within_limit": false,
+      "six_finish": 198,
+      "wait_finish": 198
+    },
+    {
+      "bank_finish": 103,
+      "bank_trigger": null,
+      "extended_limit": 400,
+      "limit": 96,
+      "local_finish": 103,
+      "mission": 25854,
+      "original_repeats_within_limit": false,
+      "six_finish": 103,
+      "wait_finish": 102
+    },
+    {
+      "bank_finish": 74,
+      "bank_trigger": 39,
+      "extended_limit": 300,
+      "limit": 72,
+      "local_finish": null,
+      "mission": 27724,
+      "original_repeats_within_limit": true,
+      "six_finish": null,
+      "wait_finish": 66
+    },
+    {
+      "bank_finish": 86,
+      "bank_trigger": 27,
+      "extended_limit": 350,
+      "limit": 84,
+      "local_finish": null,
+      "mission": 29852,
+      "original_repeats_within_limit": true,
+      "six_finish": 88,
+      "wait_finish": 78
+    }
+  ],
+  "format": "axiom-contact-witnesses-v1",
+  "missions": 32768,
+  "original_misses": 973,
+  "original_misses_with_recurrence": 971,
+  "repeated_contact_lags": {
+    "2": 510,
+    "4": 400,
+    "6": 50,
+    "8": 11
+  },
+  "scope": "Retrospective full-state audit on all original misses. First exact contact triplicate in a stable epoch. Same-start and same-end are equal pre-action states. Lags need not be minimal periods. Extended deadlines used only to diagnose bank misses.",
+  "source_sha256": {
+    "axiom/compiler/loop.py": "1cd026527e3c5d2ca168191405ab99ed38f9fc70691339c0b393651ba6e978e6",
+    "axiom/memory/contacts.py": "bf04118084b6634581745894693dc646e7739029170de58d9e50c7c65ea76d98",
+    "environments/__init__.py": "afe9df9a532985863e5a3df922a6679cbdd87a01825daefc1691e37bd69114f7",
+    "environments/contact.py": "38c7eb9dba8fed95d6feab9379a3d5508c9b132da6bb99a9378bddc428ce9d43",
+    "environments/courier.py": "7e7ed7af71efba56b4f7e2a5068a1e2ae7c6c0b4a695b1744ac668b250e77220",
+    "environments/loop.py": "556e51dda4a17e719a1003a78cb79942f85f59aff94cdaf17c57c83025e1f1f7",
+    "scripts/contact_report.py": "8a994566e517e77804d723832b6c32c72b7d54c57c755cf196bdb31dd2210c6c",
+    "scripts/contact_witnesses.py": "f32ea3d333836fbb0e4249420c77921aa47ae4d8d8005f266cedfaff14a659c8",
+    "scripts/loop_report.py": "656027bad6d862e5c1e0e59f5490625a3436fdb195f09ef3e43748974f174f79"
+  },
+  "summary_sha256": "cf72d9272d4a5f231453b260dd3ee776f5dc218effe8cb187c2427614a26fe08",
+  "table_sha256": "77a17eecfcb34a58fb440849ead23c0e912921e90401db6b228be0f39eae48d3",
+  "verified": {
+    "bank": 971,
+    "count": 129,
+    "first": 866,
+    "hybrid": 786,
+    "streak": 745
+  }
+}

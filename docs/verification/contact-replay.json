@@ -1,0 +1,56 @@
+{
+  "source": {
+    "revision": "d7c4f93707e7c7cb017339967601bbaa70565389",
+    "bytes": 84823206,
+    "sha256": "736ac553c17e9caab916ca448f3e08b5642f6c5421d032f595af6d564b52c18c",
+    "files": 1450
+  },
+  "jobs": [
+    {
+      "name": "encoding",
+      "args": [
+        "-m",
+        "experiments.contact_checks",
+        "--check",
+        "--cc",
+        "gcc"
+      ],
+      "exit": 0,
+      "seconds": 10.124631900005625,
+      "log_sha256": "ca202558cd123aafa2852df9b6c7b1f9ff4195677a7b1604cdbfea9822ec0a9c"
+    },
+    {
+      "name": "recount",
+      "args": [
+        "-m",
+        "scripts.contact_report",
+        "--check"
+      ],
+      "exit": 0,
+      "seconds": 3.679481700004544,
+      "log_sha256": "779e3b53265a37716d3715204c03f30b097bdf2f42bad391c82e4b394c841633"
+    },
+    {
+      "name": "routes",
+      "args": [
+        "-m",
+        "experiments.contact",
+        "--output",
+        "reports/contact-v1",
+        "--check",
+        "--cc",
+        "gcc"
+      ],
+      "exit": 0,
+      "seconds": 353.85340949999954,
+      "log_sha256": "5a66e5c1ff5bc3a34c95df828f981eda75bc3ce9611224e98b35f9d6ab1c7b85"
+    }
+  ],
+  "seconds": 378.7579007999957,
+  "utc": "2026-12-20T07:42:13.154416+00:00",
+  "python": "3.12.10",
+  "machine": "AMD64",
+  "system": "Windows-11-10.0.28120-SP0",
+  "same_files": true,
+  "scope": "Same host. Fresh Git archive. NumPy block and trajectory recount, contact encoding checks and Python/C99 simulation. No new samples or model training."
+}
