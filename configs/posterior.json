@@ -1,0 +1,18 @@
+{
+  "protocol": "axiom-posterior-v1",
+  "seed": 92631853,
+  "cases": 512,
+  "length": 128,
+  "sizes": [7, 11],
+  "schedule": ["fixed", "drift", "independent", "forced"],
+  "primary": "drift",
+  "hazard": 0.08,
+  "step_factor": 12,
+  "smoothing": 0.01,
+  "missing": 2,
+  "ties": 10,
+  "maximum_loss": 0.005,
+  "timing_repeats": 7,
+  "lattice": [1,2,3,4,5,6,7,8],
+  "support": [9,10,12,18,19,20,21,22,23,24]
+}
