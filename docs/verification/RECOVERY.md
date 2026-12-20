@@ -8,7 +8,7 @@ Kai William Piper · SONAPSE-AXIOM · [Open the offline calculation](recovery-la
 
 **From the most confident initial state, the deployment rule needs 13 independent updates to certify the 1/256 cap using the comparison process.** The upper probability is 0.436789% after 12 and 0.381294% after 13, straddling 0.390625%. Count updates *before* making the next decision. This is a conservative certificate on permission at a fixed time. The empirical gate can close earlier. A late delivery can still occur even if permission is never given.
 
-The fixed rank rule recovers this bound after four updates. More surprisingly, there are **19 legal learned programs** that satisfy the cap from a fresh reset yet never reach it in finite time from the top of the comparison process. Their upper bounds approach the target from above. These are design alternatives, not selected deployment programs.
+The fixed rank rule recovers this bound after four updates. More surprisingly, there are **19 eligible candidate programs** that satisfy the cap from a fresh reset yet never reach it in finite time from the top of the comparison process. Their upper bounds approach the target from above. None of the 20 training runs selected these rules.
 
 Download the [single-file explorer](recovery-lab.html) and open it in a browser. Compare `33 33 33 33` with `19 19 19 19`. Both have the same stationary bound, but the second rule can hold a level on inconclusive evidence. Slide the number of fresh observations or enter any of the four-byte programs. The chart uses exact integer tests and a log scale. It works without network access.
 
