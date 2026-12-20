@@ -1,0 +1,13 @@
+{
+  "protocol": "axiom-acquisition-v1",
+  "seed": 40590301,
+  "cases": 256,
+  "layout": [0,1,2,3,0,1,2,3],
+  "regimes": ["aligned","rotation","permutation","unrelated"],
+  "prior": [0.25,0.25,0.25,0.25],
+  "guard": 1e-8,
+  "smoothing": 0.01,
+  "policies": ["fixed","reverse","entropy","information","optimal_discrete"],
+  "primary": "optimal_discrete",
+  "timing_repeats": 9
+}
