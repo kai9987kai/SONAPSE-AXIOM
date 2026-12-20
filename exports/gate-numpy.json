@@ -1,0 +1,17 @@
+{
+  "archive": "SONAPSE-AXIOM-gate-numpy.zip",
+  "bytes": 60854,
+  "checks": {
+    "example_decisions": 8,
+    "isolated_python": true,
+    "predictions": 166,
+    "rejections": 5
+  },
+  "codec_subsets": 3,
+  "files": 30,
+  "manifest_sha256": "859ba2a3295995e0370e9dcd4da85ab31e65d41bbae3fb52ccad2a11aff2fe8b",
+  "package_namespaces": 4,
+  "sha256": "1a3812bc3c45dc9664348c3badb98d11d6e869ab1c41555c35a7af522827918e",
+  "uncompressed_bytes": 122070,
+  "verbatim_modules": 11
+}
