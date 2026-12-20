@@ -6,6 +6,8 @@ The [complete comparative study](research/RESULTS.md) reports the progression fr
 
 The [observability analysis](research/OBSERVABILITY.md) identifies the lost direction in an exact one-observation forecast. Under its assumptions an action can depend on that direction, even when the observation law does not. The deployed family of 251 states has distinct forecasts. The result suggests testing an action objective before using prediction alone as a memory target.
 
+The [decision supplement](docs/verification/ACTION_CODES.md) gives a tight one-shot message count with lexical ties and bounds the price of approximate decisions. Its independent arithmetic check recomputes the original continuous reachability witness by expanding reset histories. The exact side information, per-channel decision tables and their construction cost are outside the bit count. This result concerns a narrower interface than the deployed models.
+
 These are closed-set tasks with simulated pairings of UCI handwriting and speech features. The following sections retain the original synthetic A0–A11 study, with its own task, controls and measurement units.
 
 ## Question and result

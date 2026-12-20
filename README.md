@@ -25,6 +25,8 @@ There were 20 sensor pairs and 5,120 trips per alphabet, with shared missions ac
 
 **Can a perfect forecast give the wrong route?** Under the specified four-slot observation model, exactly one direction in the distribution of wirings is invisible to all one-step forecasts. Two observations can resolve it. In an ideal binary example that missing information costs 3/64 of orders. The 251 deployed states avoid this ambiguity. [Proof and counterexample](research/OBSERVABILITY.md) · [What the data show](research/RESULTS.md#what-the-state-can-identify)
 
+[Explore the price of a tie](docs/verification/ACTION_CODES.md). In a separate four-slot decision problem, give the controller the exact forecast for free. Choosing any best order needs seven more bits in the worst case. Always choosing the first best digit sequence needs eight. With soft readings the worst-case approximation error can decrease quadratically with the number of messages. Download the [offline explorer](docs/verification/decision-lab.html) and open it in a browser to inspect the two rules.
+
 Three finite results motivate the implementation. A [single extra feedback bit](research/ONE_EXTRA_BIT.md) suffices for an idealised remapping problem. The [reply channel](research/REPLY_CHANNEL.md) has different optima per bit and per interaction. [Twenty bits](research/WIRING_THEOREM.md) suffice and are necessary for a specified exact four-slot history problem. Each result depends on a particular alphabet, task and observation model.
 
 ![The Courier lab with a real AXW1 prediction, editable wiring and a simulated path](docs/images/courier.png)

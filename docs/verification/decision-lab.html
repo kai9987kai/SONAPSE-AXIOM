@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>The price of a tie · SONAPSE-AXIOM</title>
+<style>
+:root{color-scheme:light;--ink:#201e37;--mute:#65637a;--rule:#e0dfeb;--purple:#6242c9;--lav:#efebff;--mint:#70edc5;--navy:#211e3b;--blue:#bac6ff;--paper:#f6f6fb;font:16px/1.5 "Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure{margin:0}
+body{padding-bottom:28px}
+header{border-bottom:1px solid var(--rule);background:#fff}
+.wrap{margin:auto;max-width:1108px;padding:0 24px}
+.mast, .row, .tabs{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.mast,.row{justify-content:space-between}
+.mast{min-height:62px;font-size:.82rem}
+.brand{font-weight:750;letter-spacing:.02em;font-size:1rem;display:flex;align-items:center}
+.mark{color:var(--purple);font-size:1.6rem;margin-right:8px;line-height:1}
+.dot{color:var(--purple);margin:0 2px}
+.tag,.result{color:#12684e;font-weight:650;padding:5px 11px;border-radius:20px;background:#e4f8f0;font-size:.78rem;display:inline-flex;align-items:center;gap:7px}
+.tag:before{content:"";width:7px;height:7px;border-radius:50%;background:#149972}
+.intro{padding:30px 0 23px}
+h1{font-size:clamp(2rem,4vw,3.2rem);line-height:1.06;letter-spacing:-.05em}
+h1 em{font-style:normal;color:var(--purple)}
+.intro p{font-size:1rem;max-width:750px;margin-top:11px;color:#53516b}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:stretch}
+.panel{padding:21px 23px;border:1px solid var(--rule);border-radius:18px;min-width:0;background:white}
+.visual{background:var(--navy);color:white;border:0;padding-bottom:15px}
+h2{font-size:1.06rem;letter-spacing:-.015em}
+h3{font-size:.93rem}
+.visual h2{color:#fff}
+.kicker{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--purple)}
+.minor,.help,footer{font-size:.84rem;color:var(--mute)}
+.minor{font-size:.78rem}
+.visual .minor,.visual .help{color:#ccc9e3}
+#diagram{display:block;width:100%;height:auto;max-height:241px}
+.legend{display:flex;justify-content:space-around;gap:8px 20px;flex-wrap:wrap;font-size:.79rem}
+.legend b:before{content:"";display:inline-block;width:19px;margin:0 6px 3px 0;border-top:3px solid}
+.even{color:var(--mint)}
+.odd{color:var(--blue)}
+.odd b:before{border-top-style:dashed}
+.bar{height:10px;background:var(--blue);border-radius:10px;overflow:hidden;position:relative;margin:12px 0 7px}
+.bar div{background:var(--mint);height:100%}
+.bar:after{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--navy)}
+.visual .row .help{font-size:.78rem}
+button,input{font:inherit}
+button{border:1px solid var(--rule);color:var(--ink);background:white;border-radius:9px;font-size:.82rem;font-weight:650;padding:7px 12px;min-height:35px;cursor:pointer}
+button:hover{background:#f4f1ff;border-color:#c5b9ee}
+.visual button{background:#38355c;color:#f1efff;border:1px solid #54507d}
+.visual button:hover{background:#524b82}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #d99436;outline-offset:3px}
+button[aria-pressed=true]{background:var(--purple);color:white;border-color:var(--purple)}
+button:disabled{opacity:.43;cursor:default}
+.controls .help{margin:6px 0 10px}
+.tabs{gap:6px}
+.tabs button{flex:1;white-space:nowrap}
+#range{display:block;margin:13px 0 2px;width:100%;accent-color:var(--purple);cursor:pointer;height:24px}
+.divider{height:1px;background:var(--rule);margin:17px 0 14px}
+.step{display:flex;align-items:center;gap:10px}
+.step button{font-size:1rem;padding:3px 10px}
+.step output{font-weight:650;font-size:.89rem}
+.signal{color:var(--purple);background:var(--lav);border-radius:9px;padding:10px 12px;font-size:.83rem;margin-top:15px}
+.signal strong{display:block;margin-bottom:3px;font-size:.9rem}
+.track{position:relative;height:15px;margin-top:12px;background:linear-gradient(90deg,#e3dbff 0,#ece8f9 100%);border-radius:5px;overflow:hidden}
+.track i{position:absolute;top:2px;height:11px;width:2px;background:#b7a2ec}
+.track .cur{height:100%;top:0;background:var(--purple);width:4px}
+.answers{margin-top:17px}
+.choice{padding:17px 21px 18px}
+.choice .row{gap:6px}
+.code{font:650 .93rem ui-monospace,Consolas,monospace;color:var(--purple);background:var(--lav);padding:4px 9px;border-radius:6px;letter-spacing:.07em}
+.word{display:flex;gap:6px;align-items:center}
+.tile{display:inline-flex;align-items:center;justify-content:center;width:35px;height:35px;font-weight:750;font-size:1.18rem;border-radius:9px;background:#e7e1ff}
+.d1{background:#c8f6e9}.d2{background:#ffd8ac}.d3{background:#ffd3e3}
+.choice .decision{margin:12px 0}
+.note{background:#fff4db;color:#7b4b0e}
+details{margin-top:15px;border-radius:13px;background:white;border:1px solid var(--rule);padding:13px 20px;font-size:.88rem}
+summary{cursor:pointer;color:var(--purple);font-weight:650}
+details p{margin:9px 0}
+pre{font-size:.8rem;border-radius:8px;padding:13px;background:#f4f3fa;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65}
+footer{padding-top:16px}
+@media(max-width:810px){.grid{grid-template-columns:1fr;gap:12px}.wrap{max-width:620px;padding-inline:17px}.panel{padding:18px}.answers{margin-top:12px}#diagram{max-height:258px}.intro{padding:22px 0 18px}}
+@media(max-width:480px){.mast{padding-block:12px;gap:7px}.tag{font-size:.69rem}.brand{font-size:.84rem}.mark{font-size:1.3rem}.wrap{padding-inline:12px}.panel{padding:15px}.intro p{font-size:.92rem}.tabs button{padding:7px 4px}.step{gap:7px}.legend{font-size:.73rem}.code{font-size:.81rem}h2{font-size:1rem}.visual .minor{font-size:.74rem}.word{gap:4px}.tile{width:29px;height:31px}.result{font-size:.73rem}details{padding:12px 15px}}
+</style>
+</head>
+<body>
+<header><div class="wrap mast">
+<div class="brand"><span class="mark" aria-hidden="true">✳</span>SONAPSE<span class="dot">·</span>AXIOM</div>
+<span class="tag">Offline proof explorer</span>
+</div></header>
+<main class="wrap">
+<section class="intro">
+<h1>The price of <em>a tie</em></h1>
+<p>Two possible wirings explain the same readings. Give the controller a perfect forecast for free. How many extra bits does it need to choose an order?</p>
+</section>
+<div class="grid">
+<figure class="panel visual">
+<div class="row"><h2>One reading, two routes</h2><button type="button" id="swap">Swap unseen digits</button></div>
+<svg id="diagram" viewBox="0 0 452 226" role="img" aria-label="Connections between camera digits and the four speech positions"></svg>
+<div class="legend"><span class="even"><b>Even</b> <span id="evenPct"></span></span><span class="odd"><b>Odd</b> <span id="oddPct"></span></span></div>
+<div class="bar"><div id="share"></div></div>
+<div class="row"><span class="help">Posterior probability for this reading</span><span class="minor" id="status"></span></div>
+</figure>
+<section class="panel controls">
+<div class="row"><h2>Vary the prior</h2><button id="reset" type="button">Reset</button></div>
+<p class="help">Move across the point where the two routes exchange places. The forecast stays fixed.</p>
+<div class="tabs" aria-label="Compare prior settings">
+<button data-side="-1" type="button">Before</button><button data-side="0" type="button">Exact tie</button><button data-side="1" type="button">After</button>
+</div>
+<input type="range" id="range" min="0" max="144" value="11" aria-label="Prior sample">
+<div class="row minor"><label for="range" id="position"></label><span id="crossing"></span></div>
+<div class="divider"></div>
+<div class="row"><h3>Wiring pair</h3><div class="step"><button id="prev" aria-label="Previous wiring pair">←</button><output id="pair"></output><button id="next" aria-label="Next wiring pair">→</button></div></div>
+<div class="track" id="rank" aria-hidden="true"></div>
+<div class="signal" aria-live="polite"><strong id="invariant"></strong><span id="hint"></span></div>
+</section>
+</div>
+<section class="grid answers" aria-live="polite">
+<div class="panel choice">
+<div class="row"><h2>Choose any best order</h2><span id="anyCode" class="code"></span></div>
+<div class="row decision"><div id="anyWord" class="word"></div><span class="result" id="anyLabel"></span></div>
+<p class="help">Seven bits cover 73 regions. This rule favours the even wiring when scores tie.</p>
+</div>
+<div class="panel choice">
+<div class="row"><h2>Choose the first best order</h2><span id="lexCode" class="code"></span></div>
+<div class="row decision"><div id="lexWord" class="word"></div><span class="result" id="lexLabel"></span></div>
+<p class="help">Eight bits cover 145 cases. Each of the 72 ties gets its own code so the smaller digit sequence wins.</p>
+</div>
+</section>
+<details>
+<summary>Inspect the exact weights and message</summary>
+<p>A wiring lists the camera slot for each speech position. Count the pairs of numbers that are out of ascending order. An even count gives the even wiring, and an odd count gives the odd wiring. Swapping the two unresolved positions always changes that parity.</p>
+<p>Each of the 24 wirings gets one positive integer weight. The prior adds the same amount to all even wirings and subtracts it from every odd one. Every observable pair contains one of each. Its total stays unchanged.</p>
+<pre id="receipt"></pre>
+<p>The slider steps through representative cases in order, with one point in each open interval and one at each tie. Neighbouring values can be extremely close. The decisions use integer scores even where the displayed percentages round to the same value.</p>
+<button id="download" type="button">Save this case as JSON</button>
+</details>
+<footer>Constructed four-slot example · Exact digits · One decision before movement. The decoder receives the complete forecast separately. The bit counts exclude that forecast, the codebook and runtime. No sensor network is running here.</footer>
+</main>
+<script>
+"use strict";
+const byId = id => document.getElementById(id);
+function permutations(values) {
+  if (!values.length) return [[]];
+  return values.flatMap(v => permutations(values.filter(x => x !== v)).map(t => [v, ...t]));
+}
+const digits = [0, 1, 2, 3];
+const wires = permutations(digits);
+const even = wires.map(w => {
+  let n = 0;
+  w.forEach((a,i) => w.slice(i+1).forEach(b => { if (a > b) n++; }));
+  return n % 2 === 0;
+});
+const base = wires.map((_,i) => 4*(2**25 + 2**i));
+const total = base.reduce((a,b) => a+b);
+const pairs = [];
+for (let a=0; a<24; a++) if (even[a]) {
+  for (let b=0; b<24; b++) if (!even[b]) {
+    const hidden = digits.filter(j => wires[a][j] !== wires[b][j]);
+    if (hidden.length === 2) {
+      pairs.push({a,b,hidden,sum:base[a]+base[b],cut:(base[b]-base[a])/2});
+    }
+  }
+}
+pairs.sort((x,y) => x.cut-y.cut);
+const shifts = [pairs[0].cut-1];
+pairs.forEach((p,i) => shifts.push(p.cut, i===71 ? p.cut+1 : (p.cut+pairs[i+1].cut)/2));
+// Reconstruct the public representative solely from invariant pair masses.
+const q = [0];
+for (let step=0; step<24; step++) {
+  for (const {a,b,sum} of pairs) {
+    if (q[a] !== undefined) q[b] = sum-q[a];
+    if (q[b] !== undefined) q[a] = sum-q[b];
+  }
+}
+const thresholds = pairs.map(({a,b}) => q[b]-q[a]).sort((a,b) => a-b);
+function encode(weight0) {
+  const left = thresholds.filter(t => t < 2*weight0).length;
+  const right = thresholds.filter(t => t <= 2*weight0).length;
+  return [right,left+right];
+}
+function decode(edge, camera, code, lexical) {
+  const rank = thresholds.indexOf(q[edge.b]-q[edge.a]);
+  const word = i => wires[i].map(k => camera[k]).join("");
+  if (lexical && code === 2*rank+1) return [word(edge.a),word(edge.b)].sort()[0];
+  return word(code > (lexical ? 2*rank+1 : rank) ? edge.a : edge.b);
+}
+function compute(sample, pair, swapped) {
+  const shift = shifts[sample], edge = pairs[pair];
+  const weights = base.map((v,i) => v + (even[i] ? shift : -shift));
+  const camera = digits.slice();
+  const [i,j] = edge.hidden.map(d => wires[edge.a][d]);
+  if (swapped) [camera[i],camera[j]] = [camera[j],camera[i]];
+  const visible = wires[edge.a].map((d,k) => edge.hidden.includes(k) ? null : camera[d]);
+  const [anyCode, lexCode] = encode(weights[0]);
+  const matchingSums = pairs.filter(p => weights[p.a]+weights[p.b] === p.sum).length;
+  return {
+    study:"axiom-action-codes-v1", sample, pair, swapped, shift, cut:edge.cut, total,
+    weights, forecastPairSums:pairs.map(p => p.sum), matchingSums, camera, visible,
+    evenWire:wires[edge.a], oddWire:wires[edge.b], evenWeight:weights[edge.a], oddWeight:weights[edge.b],
+    pairTotal:edge.sum, anyCode, lexCode,
+    anyWord:decode(edge,camera,anyCode,false), lexWord:decode(edge,camera,lexCode,true)
+  };
+}
+const colors = ["#e7e1ff","#c8f6e9","#ffd8ac","#ffd3e3"];
+const x = i => 53+115*i;
+function plot(data) {
+  const a = data.evenWire, b = data.oddWire;
+  let html = '<title>Possible connections from the camera to the two unknown speech positions</title>';
+  html += '<g font-size="12" fill="#cfcae5" text-anchor="middle" font-weight="600">'+
+    '<text x="226" y="18">CAMERA DIGITS</text><text x="226" y="218">SPEECH POSITIONS</text></g>';
+  function link(k,slot,color,dashed) {
+    return '<path d="M'+x(k)+' 69 C'+x(k)+' 116 '+x(slot)+' 108 '+x(slot)+' 157" fill="none" stroke="'+
+           color+'" stroke-width="3.3" stroke-linecap="round"'+(dashed?' stroke-dasharray="6 7"':'')+'/>';
+  }
+  digits.forEach(k => {
+    if (a[k] === b[k]) html += link(a[k],k,"#797299",false);
+    else html += link(a[k],k,"#70edc5",false);
+  });
+  digits.forEach(k => {
+    if (a[k] !== b[k]) html += link(b[k],k,"#bac6ff",true);
+  });
+  function node(d,k,y) {
+    const fill = d === null ? "#373454" : colors[d];
+    return '<g transform="translate('+x(k)+' '+y+')"><rect x="-23" y="-21" width="46" height="42" rx="10" fill="'+
+      fill+'" '+(d===null?'stroke="#938bb9" stroke-width="1.5" stroke-dasharray="5 3"':'')+
+      '/><text y="8" text-anchor="middle" fill="'+(d===null?'#edeaf9':'#201e37')+
+      '" font-weight="700" font-size="22">'+(d===null?'?':d)+'</text></g>';
+  }
+  digits.forEach(k => {html += node(data.camera[k],k,49)+node(data.visible[k],k,176);});
+  byId("diagram").innerHTML = html;
+  byId("diagram").setAttribute("aria-label","Camera digits "+data.camera.join(", ")+
+    ". Speech positions "+data.visible.map(v => v===null?"missing":v).join(", ")+".");
+}
+function wordTiles(id,word) {
+  const wrap = byId(id);
+  wrap.replaceChildren(...[...word].map(x => {
+    const tile = document.createElement("span");
+    tile.className = "tile d"+x; tile.textContent = x;
+    return tile;
+  }));
+  wrap.setAttribute("aria-label","Order "+[...word].join(", "));
+}
+let selection = 5, sample = 11, swapped = false, current;
+const number = n => n.toLocaleString("en-US");
+function render() {
+  const data = compute(sample,selection,swapped);
+  current = data;
+  const diff = data.evenWeight-data.oddWeight;
+  const ratio = data.evenWeight/data.pairTotal;
+  const agree = data.anyWord===data.lexWord;
+  const text = (id,value) => {byId(id).textContent = value;};
+  plot(data);
+  text("evenPct",(ratio*100).toFixed(3)+"%");
+  text("oddPct",((1-ratio)*100).toFixed(3)+"%");
+  text("status",diff === 0 ? "Equal weights" : diff > 0 ? "Even leads" : "Odd leads");
+  byId("share").style.width=(100*ratio)+"%";
+  byId("range").value=sample;
+  text("position","Prior "+(sample+1)+" of 145");
+  text("crossing",sample%2 ? "At tie "+((sample+1)/2) : "Region "+(sample/2+1));
+  text("pair",(selection+1)+" / 72");
+  text("swap", swapped ? "Restore digits" : "Swap unseen digits");
+  byId("prev").disabled=selection===0;
+  byId("next").disabled=selection===71;
+  byId("rank").replaceChildren(...pairs.map((p,k) => {
+    const tick=document.createElement("i"); tick.style.left=((k+.25)*100/72)+"%";
+    if (k===selection) tick.className="cur";
+    return tick;
+  }));
+  document.querySelectorAll("[data-side]").forEach(button => {
+    button.setAttribute("aria-pressed",sample === 2*selection+1+Number(button.dataset.side));
+  });
+  text("invariant",data.matchingSums+" of 72 forecast pair sums unchanged");
+  text("hint",diff ? "Both rules choose the stronger order. Select Exact tie to compare their tie breaks." :
+    (agree ? "Both rules agree here. Swap the two unseen digits to reverse the lexical preference." :
+             "The scores tie. One rule favours even wiring. The other chooses the smaller word."));
+  text("anyCode",data.anyCode.toString(2).padStart(7,"0"));
+  text("lexCode",data.lexCode.toString(2).padStart(8,"0"));
+  wordTiles("anyWord",data.anyWord);
+  wordTiles("lexWord",data.lexWord);
+  text("anyLabel",diff ? "Strict winner" : "Even tie break");
+  text("lexLabel",diff ? "Strict winner" : (agree ? "Same order" : "Other order"));
+  byId("lexLabel").className=agree?"result":"result note";
+  text("receipt",[
+    "Shift             "+number(data.shift),
+    "Crossing          "+number(data.cut),
+    "Even wiring       "+data.evenWire.join(" "),
+    "Even weight       "+number(data.evenWeight),
+    "Odd wiring        "+data.oddWire.join(" "),
+    "Odd weight        "+number(data.oddWeight),
+    "Difference        "+number(diff),
+    "Pair sum          "+number(data.pairTotal),
+    "Total weight      "+number(total),
+    "Any code          "+data.anyCode+" / 72  (zero-based)",
+    "Lexical code      "+data.lexCode+" / 144 (zero-based)"
+  ].join("\n"));
+}
+byId("range").oninput=e=>{sample=Number(e.target.value);render();};
+byId("prev").onclick=()=>{selection--;sample=2*selection+1;render();};
+byId("next").onclick=()=>{selection++;sample=2*selection+1;render();};
+byId("reset").onclick=()=>{selection=5;sample=11;swapped=false;render();};
+byId("swap").onclick=()=>{swapped=!swapped;render();};
+document.querySelectorAll("[data-side]").forEach(button => {
+  button.onclick=()=>{sample=2*selection+1+Number(button.dataset.side);render();};
+});
+byId("download").onclick=()=>{
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(current,null,2)+"\n"],{type:"application/json"}));
+  a.download="axiom-prior-"+(sample+1)+"-pair-"+(selection+1)+".json";
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1200);
+};
+render();
+</script>
+</body>
+</html>

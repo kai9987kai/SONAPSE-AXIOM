@@ -1,0 +1,266 @@
+{
+  "code_sha256": "42e27f4b3c81906219ee5572db7b0ffd26f48a8f630d1ff570e6f49e29161074",
+  "format": "axiom-action-value-v1",
+  "rows": [
+    {
+      "hard_examples": {
+        "clustered": {
+          "lines": 1,
+          "maximum_accuracy_loss": "27/3680"
+        },
+        "separated": {
+          "lines": 1,
+          "maximum_accuracy_loss": "49714711/1096111444"
+        },
+        "staggered": {
+          "lines": 1,
+          "maximum_accuracy_loss": "69/3824"
+        },
+        "uniform": {
+          "lines": 1,
+          "maximum_accuracy_loss": "3/64"
+        }
+      },
+      "messages": 1,
+      "soft_family_lower_bound": "1/2555904",
+      "upper_bound": "3/64"
+    },
+    {
+      "hard_examples": {
+        "clustered": {
+          "lines": 2,
+          "maximum_accuracy_loss": "519/147200"
+        },
+        "separated": {
+          "lines": 2,
+          "maximum_accuracy_loss": "122493232258945296155287/29618685192646254623981496"
+        },
+        "staggered": {
+          "lines": 2,
+          "maximum_accuracy_loss": "17529/3793408"
+        },
+        "uniform": {
+          "lines": 2,
+          "maximum_accuracy_loss": "0"
+        }
+      },
+      "messages": 2,
+      "soft_family_lower_bound": "1/10223616",
+      "upper_bound": "3/256"
+    },
+    {
+      "hard_examples": {
+        "clustered": {
+          "lines": 3,
+          "maximum_accuracy_loss": "3/2392"
+        },
+        "separated": {
+          "lines": 3,
+          "maximum_accuracy_loss": "35355497/52613349312"
+        },
+        "staggered": {
+          "lines": 3,
+          "maximum_accuracy_loss": "627/244736"
+        },
+        "uniform": {
+          "lines": 3,
+          "maximum_accuracy_loss": "0"
+        }
+      },
+      "messages": 3,
+      "soft_family_lower_bound": "1/23003136",
+      "upper_bound": "1/192"
+    },
+    {
+      "hard_examples": {
+        "clustered": {
+          "lines": 4,
+          "maximum_accuracy_loss": "27/25760"
+        },
+        "separated": {
+          "lines": 4,
+          "maximum_accuracy_loss": "354883479572136237601117/697102132153524821534700144"
+        },
+        "staggered": {
+          "lines": 4,
+          "maximum_accuracy_loss": "1793635/1275625216"
+        },
+        "uniform": {
+          "lines": 4,
+          "maximum_accuracy_loss": "0"
+        }
+      },
+      "messages": 4,
+      "soft_family_lower_bound": "1/40894464",
+      "upper_bound": "3/1024"
+    },
+    {
+      "hard_examples": {
+        "clustered": {
+          "lines": 5,
+          "maximum_accuracy_loss": "51/68080"
+        },
+        "separated": {
+          "lines": 5,
+          "maximum_accuracy_loss": "660133057859472970072529/4249487446745293118577816288"
+        },
+        "staggered": {
+          "lines": 5,
+          "maximum_accuracy_loss": "181/214144"
+        },
+        "uniform": {
+          "lines": 5,
+          "maximum_accuracy_loss": "0"
+        }
+      },
+      "messages": 5,
+      "soft_family_lower_bound": "1/63897600",
+      "upper_bound": "3/1600"
+    },
+    {
+      "hard_examples": {
+        "clustered": {
+          "lines": 6,
+          "maximum_accuracy_loss": "3/5888"
+        },
+        "separated": {
+          "lines": 6,
+          "maximum_accuracy_loss": "60597757/236760071904"
+        },
+        "staggered": {
+          "lines": 8,
+          "maximum_accuracy_loss": "186415387/497769758784"
+        },
+        "uniform": {
+          "lines": 6,
+          "maximum_accuracy_loss": "0"
+        }
+      },
+      "messages": 8,
+      "soft_family_lower_bound": "1/163577856",
+      "upper_bound": "3/4096"
+    },
+    {
+      "hard_examples": {
+        "clustered": {
+          "lines": 8,
+          "maximum_accuracy_loss": "87/390080"
+        },
+        "separated": {
+          "lines": 8,
+          "maximum_accuracy_loss": "1015765/13153337328"
+        },
+        "staggered": {
+          "lines": 10,
+          "maximum_accuracy_loss": "359/1713152"
+        },
+        "uniform": {
+          "lines": 8,
+          "maximum_accuracy_loss": "0"
+        }
+      },
+      "messages": 12,
+      "soft_family_lower_bound": "1/368050176",
+      "upper_bound": "1/3072"
+    },
+    {
+      "hard_examples": {
+        "clustered": {
+          "lines": 10,
+          "maximum_accuracy_loss": "0"
+        },
+        "separated": {
+          "lines": 10,
+          "maximum_accuracy_loss": "1015765/13153337328"
+        },
+        "staggered": {
+          "lines": 12,
+          "maximum_accuracy_loss": "17673533/151084588032"
+        },
+        "uniform": {
+          "lines": 10,
+          "maximum_accuracy_loss": "0"
+        }
+      },
+      "messages": 16,
+      "soft_family_lower_bound": "1/654311424",
+      "upper_bound": "3/16384"
+    },
+    {
+      "hard_examples": {
+        "clustered": {
+          "lines": 12,
+          "maximum_accuracy_loss": "0"
+        },
+        "separated": {
+          "lines": 19,
+          "maximum_accuracy_loss": "6830244211013735710607234582002318393/262634326660442711540356824191811625556892"
+        },
+        "staggered": {
+          "lines": 24,
+          "maximum_accuracy_loss": "10933/351471488"
+        },
+        "uniform": {
+          "lines": 18,
+          "maximum_accuracy_loss": "0"
+        }
+      },
+      "messages": 32,
+      "soft_family_lower_bound": "1/2617245696",
+      "upper_bound": "3/65536"
+    },
+    {
+      "hard_examples": {
+        "clustered": {
+          "lines": 16,
+          "maximum_accuracy_loss": "0"
+        },
+        "separated": {
+          "lines": 37,
+          "maximum_accuracy_loss": "451476709574580453737352918499784602067/58787004236550518728122567048298946724112512"
+        },
+        "staggered": {
+          "lines": 40,
+          "maximum_accuracy_loss": "2510703/239816806400"
+        },
+        "uniform": {
+          "lines": 34,
+          "maximum_accuracy_loss": "0"
+        }
+      },
+      "messages": 64,
+      "soft_family_lower_bound": "1/10468982784",
+      "upper_bound": "3/262144"
+    },
+    {
+      "hard_examples": {
+        "clustered": {
+          "lines": 17,
+          "maximum_accuracy_loss": "0"
+        },
+        "separated": {
+          "lines": 42,
+          "maximum_accuracy_loss": "103098063139521919064967936991036320/26819626327864161527091072302500771567823"
+        },
+        "staggered": {
+          "lines": 45,
+          "maximum_accuracy_loss": "136155/15838579712"
+        },
+        "uniform": {
+          "lines": 39,
+          "maximum_accuracy_loss": "0"
+        }
+      },
+      "messages": 73,
+      "soft_family_lower_bound": "1/13620412416",
+      "upper_bound": "3/341056"
+    }
+  ],
+  "scope": "Exact worst-case loss of constructed tangents on four hard forecast segments. Soft entry checks the constant in an analytic lower bound. No neural model evaluation.",
+  "vertices": {
+    "clustered": 9,
+    "separated": 74,
+    "staggered": 41,
+    "uniform": 3
+  }
+}

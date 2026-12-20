@@ -40,6 +40,16 @@ Each subprocess has a 5,400-second limit. Allow at least 150 MB free beyond the 
 
 The [study map](research/RESULTS.md) links the individual protocols and evidence. Open `/lab`, `/studio` and `/courier` on the same server for the new pages. The default dashboard stays at `/`.
 
+### Decision supplement
+
+The [action-code verification](docs/verification/ACTION_CODES.md) is an independent supplement outside the original 41 jobs and research index. The first two commands below use only Python's standard library. The third requires Playwright and a local installation of Chrome. You can also open `docs/verification/decision-lab.html` from disk without a server.
+
+```powershell
+python docs/verification/action_codes.py --check
+python docs/verification/action_value.py --check
+python docs/verification/check_action_ui.py --browser "C:/Program Files/Google/Chrome/Application/chrome.exe"
+```
+
 ## CPU campaign
 
 ```powershell
