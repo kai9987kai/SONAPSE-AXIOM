@@ -1,3 +1,12 @@
+---
+license: cc-by-4.0
+tags:
+- sonapse-axiom
+- quantized
+- cpu
+- speech-features
+---
+
 # AXIOM-VOICE-0123
 
 Experimental INT8 neural specialist for isolated **0, 1, 2, 3** in the UCI Spoken Arabic Digit feature convention. It always chooses one of these four classes. It does not implement waveform processing, speaker recognition, transcription or a general voice assistant.

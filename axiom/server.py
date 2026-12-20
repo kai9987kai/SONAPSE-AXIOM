@@ -217,8 +217,13 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Content-Security-Policy", "default-src 'self'; connect-src 'self'; object-src 'none'")
         if filename:
             self.send_header("Content-Disposition", f'attachment; filename="{filename}"')
-        self.end_headers()
-        self.wfile.write(content)
+        try:
+            self.end_headers()
+            self.wfile.write(content)
+        except ConnectionError:
+            # Navigation can cancel an in-flight fetch. Do not try to send
+            # an HTTP error response after the client has closed the socket.
+            self.close_connection = True
 
     def _json(self, value, status=200):
         self._send(json.dumps(value, allow_nan=False).encode(), status=status)

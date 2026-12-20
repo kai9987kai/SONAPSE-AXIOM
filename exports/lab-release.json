@@ -1,0 +1,53 @@
+{
+  "archive": "SONAPSE-AXIOM-lab-windows.zip",
+  "bytes": 372711,
+  "executables": {
+    "bin/axiom-joint-arm64.exe": {
+      "bytes": 27648,
+      "sha256": "194b73c305ee7fce2e7dae93521e183553073d7c0ad9fcd59c3a9739295f00ef"
+    },
+    "bin/axiom-joint.exe": {
+      "bytes": 29696,
+      "sha256": "175e0c7c017e24d77ef7b1946cd9e6445e4273c094c0d856d7e8305432086343"
+    },
+    "bin/axiom-lab-arm64.exe": {
+      "bytes": 34304,
+      "sha256": "613a3dd51389a56343e66055849273e7dff88a7a2aa186d8e50024a977f3bfa8"
+    },
+    "bin/axiom-lab.exe": {
+      "bytes": 31232,
+      "sha256": "c9391da10569943687432d89deb8839aa0d4d35ab365125deb118983b1ca1bf4"
+    },
+    "bin/axiom-sensors-arm64.exe": {
+      "bytes": 38400,
+      "sha256": "9be1d117a7cc13d22bb5a89cb0aee78e959771be5ff8387c5e32f3b348fd130b"
+    },
+    "bin/axiom-sensors.exe": {
+      "bytes": 33280,
+      "sha256": "55da2b56d50206f01ba05684b61933f5e1281e7fde6adf907ea1d464ec12a61d"
+    },
+    "bin/glyph-arm64.exe": {
+      "bytes": 190976,
+      "sha256": "be7651aba9e75d490cc4b9bdaec2a11636ee8e7e6a1e324b65464664164d3f08"
+    },
+    "bin/glyph.exe": {
+      "bytes": 146242,
+      "sha256": "7899510a4eefa8bb60ac17fd2fd0559bb61ad21f4b9f4748cfeb128371dcfb3a"
+    }
+  },
+  "files": 74,
+  "licences": "See README.md and individual model cards inside the archive.",
+  "manifest_sha256": "702a8ed21ade740c4629bad2d722dc8539232a8be8ce78edea8bb7459f7cf756",
+  "models": {
+    "AXIOM-GLYPH": 1852,
+    "AXIOM-GLYPH-6789": 1848,
+    "AXIOM-PEN-0123": 2510,
+    "AXIOM-PEN-6789": 2550,
+    "AXIOM-SENSORS-0123": 4992,
+    "AXIOM-SENSORS-6789": 4992,
+    "AXIOM-VOICE-0123": 4299,
+    "AXIOM-VOICE-6789": 4299
+  },
+  "sha256": "2963b3dcb690ab313ef041bd705c11ae935ee4cc3dd131be1b08a65a8599632a",
+  "uncompressed_bytes": 803914
+}

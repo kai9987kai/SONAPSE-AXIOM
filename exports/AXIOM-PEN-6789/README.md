@@ -1,3 +1,12 @@
+---
+license: cc-by-4.0
+tags:
+- sonapse-axiom
+- quantized
+- cpu
+- pen-trajectories
+---
+
 # AXIOM-PEN-6789
 
 Small four-way PenDigits classifier for integer trajectories of **6, 7, 8, 9**. This is a Gaussian kernel machine. A compiled query decoder obtained its training labels. Inference uses the selected support points, with no network service or external dataset.
