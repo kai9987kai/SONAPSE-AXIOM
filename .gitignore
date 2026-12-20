@@ -12,4 +12,5 @@ dist/
 *.sqlite-shm
 dashboard-state/
 reports/smoke/
+reports/workbench-*/
 .playwright-cli/
