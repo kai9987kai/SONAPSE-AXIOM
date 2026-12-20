@@ -1,0 +1,19 @@
+{
+  "protocol": "axiom-exg1-v1",
+  "train_seed": 371894615,
+  "candidate_seed": 39059117,
+  "test_seed": 519341843,
+  "train_streams": 40,
+  "test_streams": 160,
+  "length": 128,
+  "sizes": [9, 13, 17, 19],
+  "step_factor": 12,
+  "hazard": 0.08,
+  "schedule": ["drift", "independent"],
+  "advance": [1, 2, 3, 4, 5, 6],
+  "hold": [3, 5, 7, 9],
+  "pool": 2373,
+  "risk_denominator": 256,
+  "limits": {"drift_gain": 0.15, "fresh_loss": 0.015, "preserve_axf": 0.02, "beat_fixed": 0.0},
+  "deployment_seed": 211
+}
