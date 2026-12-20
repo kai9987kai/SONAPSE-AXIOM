@@ -1,0 +1,50 @@
+{
+  "numpy": "2.4.3",
+  "platform": "Windows-11-10.0.28120-SP0",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "result": {
+    "archive": {
+      "bytes": 60854,
+      "sha256": "1a3812bc3c45dc9664348c3badb98d11d6e869ab1c41555c35a7af522827918e"
+    },
+    "checker_sha256": "10f2c6f0360da0b6bd2e5643228344c3c3fac7a15945f6e541d591580ec63f2c",
+    "format": "exg-numpy-replay-v1",
+    "groups": {
+      "0123": {
+        "drift": {
+          "inputs_sha256": "2f108bcc8de5dd9789c1e4bd469390f306f6da5a5372155a1c21feaf476e1470",
+          "mismatches": 0,
+          "outputs_sha256": "cb5074b561c3af5a8570aa42a57e404915f73319e8e71b456cc9fb3eb5571039",
+          "rows": 20480
+        },
+        "independent": {
+          "inputs_sha256": "a4243705f4d097ef89f39a1145318f6e7abe672c6850a7700328ed22a297f022",
+          "mismatches": 0,
+          "outputs_sha256": "ac39dbe3e1f1b4069a47bb3459d8dd22896db9e82df116ef7ba3da45443c88be",
+          "rows": 20480
+        }
+      },
+      "6789": {
+        "drift": {
+          "inputs_sha256": "cce2d498c9113812b773a66f204a5aa903e56318e1c9872f5999d40d704e6140",
+          "mismatches": 0,
+          "outputs_sha256": "44985e4a884793af5c8ea091cb0084abdab11e8a6e57a6eef83b3d9522373295",
+          "rows": 20480
+        },
+        "independent": {
+          "inputs_sha256": "e3dc29a00fd3f2e0435f337bc159ebfa1f21880bf0f6166ceec95b340ad27c2d",
+          "mismatches": 0,
+          "outputs_sha256": "ee80ea172c287282fd4dfe5e2ac73dab4674c72bf161abfa1daf361e2ae68fb4",
+          "rows": 20480
+        }
+      }
+    },
+    "isolated": true,
+    "native_sha256": "873fce674064067bbbbb20e732ec08ea85bebbe86bca88b78ded0384fa292210",
+    "seed": 211,
+    "test_sha256": "734a45cc1b1b75915388af2257bcb94a2e10b2f76b11697c7ee4382f377bcb8f"
+  },
+  "scope": "Seed 211 on the same machine, includes startup, packet formatting and subprocess I/O.",
+  "seconds": 374.2942755999975,
+  "utc": "2026-12-20T06:34:51.690395+00:00"
+}
