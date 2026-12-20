@@ -1,0 +1,109 @@
+{
+  "files": {
+    "axiom/contact_lab.py": {
+      "bytes": 6389,
+      "sha256": "67b1d03a50de1c791bc83dd2e572c9a8fad1ac67822ca471881865011afd3d8b",
+      "status": 200
+    },
+    "dashboard/contacts.css": {
+      "bytes": 2221,
+      "sha256": "6e92b885a5cc8002e6180ba8854d72268695ea2d3d04c74bf1c0928afc3720ed",
+      "status": 200
+    },
+    "dashboard/contacts.html": {
+      "bytes": 7672,
+      "sha256": "2b7d2a7141a29abcbe974ebd03603c867769d8d4c9f9aa50531968fd131926ad",
+      "status": 200
+    },
+    "dashboard/contacts.js": {
+      "bytes": 13006,
+      "sha256": "b0f25f0e17ba22f34f2350f613ea1bcefc61ea9e6b1e74c08874b454739a9eac",
+      "status": 200
+    },
+    "docs/NATIVE_MOTION.md": {
+      "bytes": 10113,
+      "sha256": "3f483e350002612c93fe3a30733b93b6a570fc2e581a6c9d73b7ffdbb7c56d87",
+      "status": 200
+    },
+    "docs/verification/contact-replay.json": {
+      "bytes": 1493,
+      "sha256": "9397ecd2d0b4ba7e16a7b8973a6c172af7e821ebe7b4a218d5218c8ac29c868f",
+      "status": 200
+    },
+    "docs/verification/motion-replay.json": {
+      "bytes": 11744,
+      "sha256": "f807e94b241ce689c16e10095ebbe01334d6fea2f6009c6710b6d513229295d8",
+      "status": 200
+    },
+    "docs/verification/rebuilt-motion.json": {
+      "bytes": 1965,
+      "sha256": "900792a673cdb42616fa83efec7d78b045e52e5beb5f33d452bdc897562bd43f",
+      "status": 200
+    },
+    "exports/SONAPSE-AXIOM-motion-windows.zip": {
+      "bytes": 243491,
+      "sha256": "3a7e7e949fc361f5dd36da3bdef79a0aad8fd79bed6c52ef83f7367591df853f",
+      "status": 200
+    },
+    "exports/SONAPSE-AXIOM-route.html": {
+      "bytes": 117111,
+      "sha256": "62fa5ff5d2dccea84e2a77dbbce28221ae281b1ea23a4f8ea0e1178526694393",
+      "status": 200
+    },
+    "exports/motion-release.json": {
+      "bytes": 1240,
+      "sha256": "b8864e34dd2970ff0e77088f62dfc0662deac5400837e9faec3719b782d9fee4",
+      "status": 200
+    },
+    "native/c99/contact.c": {
+      "bytes": 5454,
+      "sha256": "4e2719dd06682c70c6ac1980b7dccaf139f8bf56e4ee22049e8e7d3ae3f12a29",
+      "status": 200
+    },
+    "native/c99/loop.c": {
+      "bytes": 4825,
+      "sha256": "b18d746f5afff70f9af6375d7cd3b20359eab942cd728f811c55096bf565c5f6",
+      "status": 200
+    },
+    "native/c99/route_cli.c": {
+      "bytes": 5886,
+      "sha256": "07b2e26948b221b1233851f5441f14e3114c99d0a805933c6283eb825ff0d325",
+      "status": 200
+    },
+    "reports/contact-results-v1/receipt.json": {
+      "bytes": 25483,
+      "sha256": "cf72d9272d4a5f231453b260dd3ee776f5dc218effe8cb187c2427614a26fe08",
+      "status": 200
+    },
+    "reports/contact-witnesses-v1/receipt.json": {
+      "bytes": 3018,
+      "sha256": "13accc74392ab5bdc558a520d95bc83dda7ced000dba364533d87f032d502960",
+      "status": 200
+    },
+    "reports/route-win-v1/build.json": {
+      "bytes": 3353,
+      "sha256": "b41bd773b259b39161b66a09f483a4a4bbce14cdce33b33c8172f9b8411f7aa9",
+      "status": 200
+    },
+    "research/CONTACT_RESULTS.md": {
+      "bytes": 11062,
+      "sha256": "e23e4fc6027aef8201fb758db77d3799103ad1504f9f294c2733bcfe904f1763",
+      "status": 200
+    },
+    "scripts/package_motion.py": {
+      "bytes": 5041,
+      "sha256": "cca74d420073e4955e78baab13ed6445e7fc932fae20cc10bc73a25171cfa808",
+      "status": 200
+    },
+    "scripts/verify_motion.py": {
+      "bytes": 8428,
+      "sha256": "f358e1630b5827f6eb9a827b8ea40e9bc9c49d3579474c24b219e211336ee94b",
+      "status": 200
+    }
+  },
+  "revision": "64a0dd689f5dc961276d24058b19ce3343ad4e6e",
+  "source": "kai9987kai/SONAPSE-AXIOM",
+  "total_bytes": 488995,
+  "type": "github-anonymous-files-v1",
+  "utc": "2026-12-20T08:09:07.943658+00:00"
+}

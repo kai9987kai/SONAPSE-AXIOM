@@ -1,0 +1,710 @@
+{
+  "assigned_actions_per_platform": 15347221,
+  "assigned_routes_per_platform": 262144,
+  "deployed_seed": 211,
+  "format": "axiom-route-scores-v1",
+  "groups": {
+    "0123-drift": {
+      "arms": {
+        "bank": {
+          "actions": 1372591,
+          "delivered": 17931,
+          "gained": 197,
+          "lost": 0,
+          "returned": 20479,
+          "triggers": 224,
+          "versus_local": {
+            "ci95": [
+              0.008242723932951649,
+              0.01099555731704835
+            ],
+            "dz": 1.0911705068082718,
+            "mean": 0.009619140625,
+            "negative": 0,
+            "positive": 111,
+            "sd": 0.008815433119738973,
+            "ties": 49
+          },
+          "wrong_order_returns": 2548
+        },
+        "count": {
+          "actions": 1386026,
+          "delivered": 17746,
+          "gained": 12,
+          "lost": 0,
+          "returned": 20268,
+          "triggers": 24,
+          "versus_local": {
+            "ci95": [
+              0.0002358042202840287,
+              0.0009360707797159713
+            ],
+            "dz": 0.26129083559007343,
+            "mean": 0.0005859375,
+            "negative": 0,
+            "positive": 11,
+            "sd": 0.0022424724490500273,
+            "ties": 149
+          },
+          "wrong_order_returns": 2522
+        },
+        "first": {
+          "actions": 1373911,
+          "delivered": 17911,
+          "gained": 177,
+          "lost": 0,
+          "returned": 20458,
+          "triggers": 203,
+          "versus_local": {
+            "ci95": [
+              0.007354856634218514,
+              0.009930299615781485
+            ],
+            "dz": 1.0479188347225863,
+            "mean": 0.008642578125,
+            "negative": 0,
+            "positive": 106,
+            "sd": 0.008247373592906108,
+            "ties": 54
+          },
+          "wrong_order_returns": 2547
+        },
+        "hybrid": {
+          "actions": 1376898,
+          "delivered": 17874,
+          "gained": 140,
+          "lost": 0,
+          "returned": 20415,
+          "triggers": 172,
+          "versus_local": {
+            "ci95": [
+              0.005645232820420296,
+              0.008026642179579704
+            ],
+            "dz": 0.8963968026062856,
+            "mean": 0.0068359375,
+            "negative": 0,
+            "positive": 91,
+            "sd": 0.007626017272846602,
+            "ties": 69
+          },
+          "wrong_order_returns": 2541
+        },
+        "local": {
+          "actions": 1386229,
+          "delivered": 17734,
+          "gained": 0,
+          "lost": 0,
+          "returned": 20256,
+          "triggers": 0,
+          "versus_local": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "dz": null,
+            "mean": 0.0,
+            "negative": 0,
+            "positive": 0,
+            "sd": 0.0,
+            "ties": 160
+          },
+          "wrong_order_returns": 2522
+        },
+        "six": {
+          "actions": 1375372,
+          "delivered": 17895,
+          "gained": 161,
+          "lost": 0,
+          "returned": 20436,
+          "triggers": 181,
+          "versus_local": {
+            "ci95": [
+              0.006545569359166907,
+              0.009177086890833094
+            ],
+            "dz": 0.9328803118328081,
+            "mean": 0.007861328125,
+            "negative": 0,
+            "positive": 97,
+            "sd": 0.008426941833036473,
+            "ties": 63
+          },
+          "wrong_order_returns": 2541
+        },
+        "streak": {
+          "actions": 1376053,
+          "delivered": 17878,
+          "gained": 144,
+          "lost": 0,
+          "returned": 20419,
+          "triggers": 164,
+          "versus_local": {
+            "ci95": [
+              0.005798455306032925,
+              0.008264044693967076
+            ],
+            "dz": 0.8905289843240265,
+            "mean": 0.00703125,
+            "negative": 0,
+            "positive": 92,
+            "sd": 0.007895588042355756,
+            "ties": 68
+          },
+          "wrong_order_returns": 2541
+        },
+        "wait": {
+          "actions": 1366400,
+          "delivered": 17931,
+          "gained": 197,
+          "lost": 0,
+          "returned": 20479,
+          "triggers": 0,
+          "versus_local": {
+            "ci95": [
+              0.008242723932951649,
+              0.01099555731704835
+            ],
+            "dz": 1.0911705068082718,
+            "mean": 0.009619140625,
+            "negative": 0,
+            "positive": 111,
+            "sd": 0.008815433119738973,
+            "ties": 49
+          },
+          "wrong_order_returns": 2548
+        }
+      },
+      "correct": 17932,
+      "n": 20480
+    },
+    "0123-independent": {
+      "arms": {
+        "bank": {
+          "actions": 1374730,
+          "delivered": 11890,
+          "gained": 120,
+          "lost": 0,
+          "returned": 20479,
+          "triggers": 213,
+          "versus_local": {
+            "ci95": [
+              0.0047996617438192755,
+              0.0069190882561807245
+            ],
+            "dz": 0.8633148324916002,
+            "mean": 0.005859375,
+            "negative": 0,
+            "positive": 84,
+            "sd": 0.0067870662931729595,
+            "ties": 76
+          },
+          "wrong_order_returns": 8589
+        },
+        "count": {
+          "actions": 1387493,
+          "delivered": 11778,
+          "gained": 8,
+          "lost": 0,
+          "returned": 20276,
+          "triggers": 21,
+          "versus_local": {
+            "ci95": [
+              0.00012393634556579581,
+              0.0006573136544342042
+            ],
+            "dz": 0.22869768599386261,
+            "mean": 0.000390625,
+            "negative": 0,
+            "positive": 8,
+            "sd": 0.0017080408938220867,
+            "ties": 152
+          },
+          "wrong_order_returns": 8498
+        },
+        "first": {
+          "actions": 1376088,
+          "delivered": 11877,
+          "gained": 107,
+          "lost": 0,
+          "returned": 20457,
+          "triggers": 191,
+          "versus_local": {
+            "ci95": [
+              0.004231245950226286,
+              0.006217972799773713
+            ],
+            "dz": 0.8212056634166894,
+            "mean": 0.005224609375,
+            "negative": 0,
+            "positive": 78,
+            "sd": 0.00636212048667883,
+            "ties": 82
+          },
+          "wrong_order_returns": 8580
+        },
+        "hybrid": {
+          "actions": 1378854,
+          "delivered": 11857,
+          "gained": 87,
+          "lost": 0,
+          "returned": 20413,
+          "triggers": 159,
+          "versus_local": {
+            "ci95": [
+              0.0033844523594756108,
+              0.005111641390524388
+            ],
+            "dz": 0.7680432922592378,
+            "mean": 0.004248046875,
+            "negative": 0,
+            "positive": 69,
+            "sd": 0.005530999252013721,
+            "ties": 91
+          },
+          "wrong_order_returns": 8556
+        },
+        "local": {
+          "actions": 1387625,
+          "delivered": 11770,
+          "gained": 0,
+          "lost": 0,
+          "returned": 20267,
+          "triggers": 0,
+          "versus_local": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "dz": null,
+            "mean": 0.0,
+            "negative": 0,
+            "positive": 0,
+            "sd": 0.0,
+            "ties": 160
+          },
+          "wrong_order_returns": 8497
+        },
+        "six": {
+          "actions": 1377245,
+          "delivered": 11871,
+          "gained": 101,
+          "lost": 0,
+          "returned": 20438,
+          "triggers": 172,
+          "versus_local": {
+            "ci95": [
+              0.0039486946938248075,
+              0.005914586556175192
+            ],
+            "dz": 0.7833720423687185,
+            "mean": 0.004931640625,
+            "negative": 0,
+            "positive": 74,
+            "sd": 0.006295400343989771,
+            "ties": 86
+          },
+          "wrong_order_returns": 8567
+        },
+        "streak": {
+          "actions": 1377748,
+          "delivered": 11860,
+          "gained": 90,
+          "lost": 0,
+          "returned": 20423,
+          "triggers": 157,
+          "versus_local": {
+            "ci95": [
+              0.003511216123844161,
+              0.005277846376155839
+            ],
+            "dz": 0.7767891762169811,
+            "mean": 0.00439453125,
+            "negative": 0,
+            "positive": 71,
+            "sd": 0.0056573023730861986,
+            "ties": 89
+          },
+          "wrong_order_returns": 8563
+        },
+        "wait": {
+          "actions": 1368629,
+          "delivered": 11890,
+          "gained": 120,
+          "lost": 0,
+          "returned": 20479,
+          "triggers": 0,
+          "versus_local": {
+            "ci95": [
+              0.0047996617438192755,
+              0.0069190882561807245
+            ],
+            "dz": 0.8633148324916002,
+            "mean": 0.005859375,
+            "negative": 0,
+            "positive": 84,
+            "sd": 0.0067870662931729595,
+            "ties": 76
+          },
+          "wrong_order_returns": 8589
+        }
+      },
+      "correct": 11891,
+      "n": 20480
+    },
+    "6789-drift": {
+      "arms": {
+        "bank": {
+          "actions": 1374261,
+          "delivered": 17445,
+          "gained": 202,
+          "lost": 0,
+          "returned": 20476,
+          "triggers": 249,
+          "versus_local": {
+            "ci95": [
+              0.008598358364056723,
+              0.011128204135943277
+            ],
+            "dz": 1.217485066006248,
+            "mean": 0.00986328125,
+            "negative": 0,
+            "positive": 119,
+            "sd": 0.008101357072374457,
+            "ties": 41
+          },
+          "wrong_order_returns": 3031
+        },
+        "count": {
+          "actions": 1389013,
+          "delivered": 17256,
+          "gained": 13,
+          "lost": 0,
+          "returned": 20246,
+          "triggers": 30,
+          "versus_local": {
+            "ci95": [
+              0.00027353252523237067,
+              0.0009959987247676293
+            ],
+            "dz": 0.2743671664013454,
+            "mean": 0.000634765625,
+            "negative": 0,
+            "positive": 12,
+            "sd": 0.0023135626369791724,
+            "ties": 148
+          },
+          "wrong_order_returns": 2990
+        },
+        "first": {
+          "actions": 1375483,
+          "delivered": 17426,
+          "gained": 183,
+          "lost": 0,
+          "returned": 20454,
+          "triggers": 227,
+          "versus_local": {
+            "ci95": [
+              0.007690313341323085,
+              0.010180780408676916
+            ],
+            "dz": 1.1204090437235146,
+            "mean": 0.008935546875,
+            "negative": 0,
+            "positive": 112,
+            "sd": 0.007975254149416739,
+            "ties": 48
+          },
+          "wrong_order_returns": 3028
+        },
+        "hybrid": {
+          "actions": 1379102,
+          "delivered": 17386,
+          "gained": 143,
+          "lost": 0,
+          "returned": 20407,
+          "triggers": 192,
+          "versus_local": {
+            "ci95": [
+              0.005857619948900704,
+              0.008107223801099296
+            ],
+            "dz": 0.969251115803624,
+            "mean": 0.006982421875,
+            "negative": 0,
+            "positive": 95,
+            "sd": 0.007203934832936194,
+            "ties": 65
+          },
+          "wrong_order_returns": 3021
+        },
+        "local": {
+          "actions": 1389302,
+          "delivered": 17243,
+          "gained": 0,
+          "lost": 0,
+          "returned": 20228,
+          "triggers": 0,
+          "versus_local": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "dz": null,
+            "mean": 0.0,
+            "negative": 0,
+            "positive": 0,
+            "sd": 0.0,
+            "ties": 160
+          },
+          "wrong_order_returns": 2985
+        },
+        "six": {
+          "actions": 1377492,
+          "delivered": 17403,
+          "gained": 160,
+          "lost": 0,
+          "returned": 20428,
+          "triggers": 201,
+          "versus_local": {
+            "ci95": [
+              0.006627704561261126,
+              0.008997295438738874
+            ],
+            "dz": 1.0295630140987,
+            "mean": 0.0078125,
+            "negative": 0,
+            "positive": 102,
+            "sd": 0.007588170799666127,
+            "ties": 58
+          },
+          "wrong_order_returns": 3025
+        },
+        "streak": {
+          "actions": 1378615,
+          "delivered": 17385,
+          "gained": 142,
+          "lost": 0,
+          "returned": 20403,
+          "triggers": 176,
+          "versus_local": {
+            "ci95": [
+              0.005839233491991595,
+              0.008027954008008403
+            ],
+            "dz": 0.9892461182127055,
+            "mean": 0.00693359375,
+            "negative": 0,
+            "positive": 95,
+            "sd": 0.007008967356401751,
+            "ties": 65
+          },
+          "wrong_order_returns": 3018
+        },
+        "wait": {
+          "actions": 1368436,
+          "delivered": 17446,
+          "gained": 203,
+          "lost": 0,
+          "returned": 20477,
+          "triggers": 0,
+          "versus_local": {
+            "ci95": [
+              0.008645453701343188,
+              0.011178765048656813
+            ],
+            "dz": 1.2218384524234351,
+            "mean": 0.009912109375,
+            "negative": 0,
+            "positive": 119,
+            "sd": 0.008112454928341789,
+            "ties": 41
+          },
+          "wrong_order_returns": 3031
+        }
+      },
+      "correct": 17448,
+      "n": 20480
+    },
+    "6789-independent": {
+      "arms": {
+        "bank": {
+          "actions": 1371521,
+          "delivered": 11650,
+          "gained": 142,
+          "lost": 0,
+          "returned": 20478,
+          "triggers": 247,
+          "versus_local": {
+            "ci95": [
+              0.005822262365060119,
+              0.00804492513493988
+            ],
+            "dz": 0.974139353780271,
+            "mean": 0.00693359375,
+            "negative": 0,
+            "positive": 95,
+            "sd": 0.00711766106470631,
+            "ties": 65
+          },
+          "wrong_order_returns": 8828
+        },
+        "count": {
+          "actions": 1386505,
+          "delivered": 11518,
+          "gained": 10,
+          "lost": 0,
+          "returned": 20250,
+          "triggers": 26,
+          "versus_local": {
+            "ci95": [
+              0.0001920823903152814,
+              0.0007844801096847186
+            ],
+            "dz": 0.257390753524675,
+            "mean": 0.00048828125,
+            "negative": 0,
+            "positive": 10,
+            "sd": 0.0018970426999165317,
+            "ties": 150
+          },
+          "wrong_order_returns": 8732
+        },
+        "first": {
+          "actions": 1372881,
+          "delivered": 11639,
+          "gained": 131,
+          "lost": 0,
+          "returned": 20457,
+          "triggers": 226,
+          "versus_local": {
+            "ci95": [
+              0.005303113315027944,
+              0.007489855434972056
+            ],
+            "dz": 0.9134400399535494,
+            "mean": 0.006396484375,
+            "negative": 0,
+            "positive": 88,
+            "sd": 0.007002631913667017,
+            "ties": 72
+          },
+          "wrong_order_returns": 8818
+        },
+        "hybrid": {
+          "actions": 1376569,
+          "delivered": 11611,
+          "gained": 103,
+          "lost": 0,
+          "returned": 20409,
+          "triggers": 186,
+          "versus_local": {
+            "ci95": [
+              0.00401150426263433,
+              0.006047089487365671
+            ],
+            "dz": 0.7715325515627594,
+            "mean": 0.005029296875,
+            "negative": 0,
+            "positive": 73,
+            "sd": 0.006518580278710248,
+            "ties": 87
+          },
+          "wrong_order_returns": 8798
+        },
+        "local": {
+          "actions": 1386821,
+          "delivered": 11508,
+          "gained": 0,
+          "lost": 0,
+          "returned": 20232,
+          "triggers": 0,
+          "versus_local": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "dz": null,
+            "mean": 0.0,
+            "negative": 0,
+            "positive": 0,
+            "sd": 0.0,
+            "ties": 160
+          },
+          "wrong_order_returns": 8724
+        },
+        "six": {
+          "actions": 1375042,
+          "delivered": 11620,
+          "gained": 112,
+          "lost": 0,
+          "returned": 20427,
+          "triggers": 196,
+          "versus_local": {
+            "ci95": [
+              0.004437682946518763,
+              0.0064998170534812365
+            ],
+            "dz": 0.8281470067498478,
+            "mean": 0.00546875,
+            "negative": 0,
+            "positive": 79,
+            "sd": 0.006603598099645012,
+            "ties": 81
+          },
+          "wrong_order_returns": 8807
+        },
+        "streak": {
+          "actions": 1376130,
+          "delivered": 11608,
+          "gained": 100,
+          "lost": 0,
+          "returned": 20404,
+          "triggers": 173,
+          "versus_local": {
+            "ci95": [
+              0.003908202719923451,
+              0.005857422280076549
+            ],
+            "dz": 0.7822499757945295,
+            "mean": 0.0048828125,
+            "negative": 0,
+            "positive": 73,
+            "sd": 0.006242010420058548,
+            "ties": 87
+          },
+          "wrong_order_returns": 8796
+        },
+        "wait": {
+          "actions": 1365730,
+          "delivered": 11650,
+          "gained": 142,
+          "lost": 0,
+          "returned": 20477,
+          "triggers": 0,
+          "versus_local": {
+            "ci95": [
+              0.005822262365060119,
+              0.00804492513493988
+            ],
+            "dz": 0.974139353780271,
+            "mean": 0.00693359375,
+            "negative": 0,
+            "positive": 95,
+            "sd": 0.00711766106470631,
+            "ties": 65
+          },
+          "wrong_order_returns": 8827
+        }
+      },
+      "correct": 11652,
+      "n": 20480
+    }
+  },
+  "neural_actions_per_platform": 44084795,
+  "neural_routes_per_platform": 655360,
+  "raw_sha256": "0d9109cb355d9958c4cc609adfa41b7902a1b50455667a18843553cec82e074b",
+  "scope": "Deployment check. 160 paired streams of 128 trips per cell, same released sensors and previously evaluated inputs. Stream intervals are conditional on this one fit. No new model comparison or independent replications across architectures.",
+  "score_sha256": "cd7237be0f1d7bd9cdc4fc5c7b9a8e86e9a45cb610dede1da9fa1735c2c5cdbf",
+  "streams_sha256": "86466f68628f593107942a8e1f978ddb071eb541e08c7d24f00bf538efe8ead6"
+}
