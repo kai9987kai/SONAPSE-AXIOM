@@ -61,7 +61,7 @@ The table compares bank with the original planner. Within a column we paired the
 | 0–3 | Drift | 87.554% | 197 / 0 | +0.962 [0.824, 1.100] | 0.882 | 1.091 |
 | 0–3 | Independent | 58.057% | 120 / 0 | +0.586 [0.480, 0.692] | 0.679 | 0.863 |
 | 6–9 | Drift | 85.181% | 202 / 0 | +0.986 [0.860, 1.113] | 0.810 | 1.217 |
-| 6–9 | Independent | 56.885% | 142 / 0 | +0.693 [0.582, 0.805] | 0.712 | 0.974 |
+| 6–9 | Independent | 56.885% | 142 / 0 | +0.693 [0.582, 0.804] | 0.712 | 0.974 |
 
 ## Checks and limits
 

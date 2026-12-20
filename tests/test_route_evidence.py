@@ -118,3 +118,26 @@ def test_published_exg1_assets_without_network(monkeypatch):
     assert len(result["shared_models"]) == 6
     assert len(result["shared_binaries"]) == 2
     assert result["bytes"] == 340368
+
+
+def test_printed_results_round_once_from_full_precision():
+    lines = (nav.ROOT/"research/ROUTE_RESULTS.md").read_text(encoding="utf-8").splitlines()
+    records = nav.read(report.OUT/"receipt.json")["groups"]
+    groups = [records[key] for key in ("0123-drift", "0123-independent", "6789-drift", "6789-independent")]
+    start = next(i for i, s in enumerate(lines) if s.startswith("| Policy |"))+2
+    for j, key in enumerate(report.LABELS):
+        arms = [g["arms"][key] for g in groups]
+        expected = [a["delivered"] for a in arms]
+        expected += [sum(a[k] for a in arms) for k in ("returned", "wrong_order_returns", "delivered", "actions")]
+        cells = lines[start+j].replace("**", "").split("|")[2:-1]
+        assert [x.strip() for x in cells] == [f"{x:,}" for x in expected]
+    start = next(i for i, s in enumerate(lines) if s.startswith("| Digits | Wiring |"))+2
+    for j, group in enumerate(groups):
+        arm = group["arms"]["bank"]
+        paired = arm["versus_local"]
+        lo, hi = (value*100 for value in paired["ci95"])
+        assert [x.strip() for x in lines[start+j].split("|")[3:-1]] == [
+            f'{100*arm["delivered"]/group["n"]:.3f}%',
+            f'{arm["gained"]} / {arm["lost"]}',
+            f'{100*paired["mean"]:+.3f} [{lo:.3f}, {hi:.3f}]',
+            f'{100*paired["sd"]:.3f}', f'{paired["dz"]:.3f}']
