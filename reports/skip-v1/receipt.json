@@ -1,0 +1,280 @@
+{
+  "cases": 40960,
+  "groups": {
+    "0123": {
+      "acquisition_sha256": "75c7e8863753ab667acaf6b428bb11f8ffd442ec68c1ef5e0b2dfa34acbc622a",
+      "archive_sha256": "cb85111bdb8693ece2165789ab2d2edfd7b742c4baf8338209478bbb52744d22",
+      "paths": {
+        "end_to_end": {
+          "baseline_vs_python": 0,
+          "correct": 19841,
+          "differences_from_full": {
+            "five": 0,
+            "full": 0,
+            "refined": 0
+          },
+          "differences_vs_prepared": 0,
+          "mean_skipped": {
+            "five": {
+              "ci95": [
+                0.5893378928316417,
+                0.6333183571683583
+              ],
+              "mean": 0.611328125,
+              "n": 20,
+              "sd": 0.046986230420149634
+            },
+            "full": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20,
+              "sd": 0.0
+            },
+            "refined": {
+              "ci95": [
+                0.657915873167885,
+                0.6913028768321149
+              ],
+              "mean": 0.674609375,
+              "n": 20,
+              "sd": 0.03566877864671043
+            }
+          },
+          "routes": {
+            "five": [
+              7960,
+              12520,
+              0
+            ],
+            "full": [
+              20480,
+              0,
+              0
+            ],
+            "refined": [
+              6664,
+              12520,
+              1296
+            ]
+          }
+        },
+        "prepared": {
+          "baseline_vs_python": 0,
+          "correct": 19841,
+          "differences_from_full": {
+            "five": 0,
+            "full": 0,
+            "refined": 0
+          },
+          "differences_vs_prepared": 0,
+          "mean_skipped": {
+            "five": {
+              "ci95": [
+                0.5893378928316417,
+                0.6333183571683583
+              ],
+              "mean": 0.611328125,
+              "n": 20,
+              "sd": 0.046986230420149634
+            },
+            "full": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20,
+              "sd": 0.0
+            },
+            "refined": {
+              "ci95": [
+                0.657915873167885,
+                0.6913028768321149
+              ],
+              "mean": 0.674609375,
+              "n": 20,
+              "sd": 0.03566877864671043
+            }
+          },
+          "routes": {
+            "five": [
+              7960,
+              12520,
+              0
+            ],
+            "full": [
+              20480,
+              0,
+              0
+            ],
+            "refined": [
+              6664,
+              12520,
+              1296
+            ]
+          }
+        }
+      },
+      "stress": {
+        "answer_sha256": "6644934cea5b3f1346c00a1380794678eca170cd4b8e90bf09ce60ce833776bc",
+        "cases": 512,
+        "routes": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "6789": {
+      "acquisition_sha256": "9d23109ed329bbf9edc6ecf45a9f71dc64fb4f264946018e815d0a11aa1f6f22",
+      "archive_sha256": "88a854c788aa7e2590e9a2521522ed5b628fc993ee03748dbc83e1d7c45a2a57",
+      "paths": {
+        "end_to_end": {
+          "baseline_vs_python": 0,
+          "correct": 19851,
+          "differences_from_full": {
+            "five": 0,
+            "full": 0,
+            "refined": 0
+          },
+          "differences_vs_prepared": 0,
+          "mean_skipped": {
+            "five": {
+              "ci95": [
+                0.5174044908605362,
+                0.5919705091394638
+              ],
+              "mean": 0.5546875,
+              "n": 20,
+              "sd": 0.07966209927988109
+            },
+            "full": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20,
+              "sd": 0.0
+            },
+            "refined": {
+              "ci95": [
+                0.6021150096172629,
+                0.6596037403827371
+              ],
+              "mean": 0.630859375,
+              "n": 20,
+              "sd": 0.06141769513000497
+            }
+          },
+          "routes": {
+            "five": [
+              9120,
+              11360,
+              0
+            ],
+            "full": [
+              20480,
+              0,
+              0
+            ],
+            "refined": [
+              7560,
+              11360,
+              1560
+            ]
+          }
+        },
+        "prepared": {
+          "baseline_vs_python": 0,
+          "correct": 19851,
+          "differences_from_full": {
+            "five": 0,
+            "full": 0,
+            "refined": 0
+          },
+          "differences_vs_prepared": 0,
+          "mean_skipped": {
+            "five": {
+              "ci95": [
+                0.5174044908605362,
+                0.5919705091394638
+              ],
+              "mean": 0.5546875,
+              "n": 20,
+              "sd": 0.07966209927988109
+            },
+            "full": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20,
+              "sd": 0.0
+            },
+            "refined": {
+              "ci95": [
+                0.6021150096172629,
+                0.6596037403827371
+              ],
+              "mean": 0.630859375,
+              "n": 20,
+              "sd": 0.06141769513000497
+            }
+          },
+          "routes": {
+            "five": [
+              9120,
+              11360,
+              0
+            ],
+            "full": [
+              20480,
+              0,
+              0
+            ],
+            "refined": [
+              7560,
+              11360,
+              1560
+            ]
+          }
+        }
+      },
+      "stress": {
+        "answer_sha256": "4990e341acf3495415eea7620013ca93e00d153222a1aab68271e71b7645cf72",
+        "cases": 512,
+        "routes": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "integer_checks": {
+    "generalised_cases": 100,
+    "max_abs_error": 7.105427357601002e-15,
+    "words": 7424
+  },
+  "modes": [
+    "full",
+    "five",
+    "refined"
+  ],
+  "paths": [
+    "prepared",
+    "end_to_end"
+  ],
+  "protocol": "axiom-optical-skip-v1",
+  "regimes": [
+    "aligned",
+    "rotation",
+    "permutation",
+    "unrelated"
+  ]
+}
