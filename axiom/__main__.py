@@ -36,8 +36,8 @@ def main():
         except ValueError as error:
             parser.error(str(error))
     else:
-        if args.path and (args.path / "glyph.axg").is_file():
-            from axiom.quantisation.glyph import inspect
+        if args.path and any((args.path / n).is_file() for n in ("glyph.axg", "voice.axs", "pen.axk")):
+            from axiom.runtime.sensors import inspect
             try:
                 print(json.dumps(inspect(args.path), indent=2))
             except (ValueError, OSError) as error:
