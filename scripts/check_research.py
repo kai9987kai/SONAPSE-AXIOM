@@ -22,6 +22,13 @@ ALGORITHM = "sonapse-axiom-research-v2"
 AREAS = {"axiom", "benchmarks", "configs", "dashboard", "datasets", "environments", "experiments",
          "exports", "native", "reports", "research", "scripts", "tests"}
 PILOT = ("pilot", "full", "workbench-90013b34b6", "workbench-c24781f4b4")
+# These original pilot reports were committed as LF before the repository
+# switched reports/** to -text. The original author's working copies are CRLF.
+# Never silently normalise other reports, source code or binary payloads.
+LEGACY_TEXT = frozenset("reports/"+name+".json" for name in (
+    "adaptation/results", "ascent-reproduction", "lexical-learning", "matched-compute", "mechanisms",
+    "native-arm64-final/receipt", "native-graph/receipt", "topology", "upstream-reproduction-final",
+    "upstream-reproduction-pinned", "upstream-reproduction"))
 PORTABLE = {
     "remap": "remap-v1", "transfer": "transfer-v1a", "width": "width-v1", "bit_budget": "bit-budget-v1",
     "predictive": "predictive-v1", "sensors": "context-bank-v1", "streams": "streams-v1.json",
@@ -62,6 +69,13 @@ def git(*args):
     return subprocess.check_output(["git", *args], cwd=ROOT, stderr=subprocess.PIPE, timeout=60)
 
 
+def legacy_choices(content):
+    if b"\r" in content or b"\n" not in content:
+        raise ValueError("expected the original LF report from Git")
+    return [{"bytes": len(data), "sha256": sha256(data).hexdigest()}
+            for data in (content, content.replace(b"\n", b"\r\n"))]
+
+
 def historical(name, expected, revision):
     """Look up source by content. A recorded HEAD need not match an uncommitted working tree."""
     revisions = git("log", "--format=%H", "--", name).decode().splitlines()
@@ -91,12 +105,17 @@ def make_index(path):
     if git("diff", "--name-only", "HEAD", "--", *sorted(AREAS)):
         raise ValueError("commit source and results before generating an index")
     names = git("ls-files", "-z").decode().strip("\0").split("\0")
-    files, campaigns, exceptions = {}, {}, []
+    files, campaigns, exceptions, variants = {}, {}, [], {}
     for name in names:
         if name == "reports/research-index.json":
             continue
         if name.split("/")[0] in AREAS or name in ("LICENSE", "pyproject.toml"):
             files[name] = digest(ROOT/name)
+            if name in LEGACY_TEXT:
+                canonical, original = legacy_choices(git("show", "HEAD:"+name))
+                if files[name] not in (canonical, original):
+                    raise ValueError("unrecognised working copy of "+name)
+                files[name], variants[name] = canonical, original
     for name in files:
         if not name.startswith("reports/") or not name.endswith(".json") or name.count("/") > 2:
             continue
@@ -120,6 +139,7 @@ def make_index(path):
                     "recorded_head": revision, "matching_revision": snapshot})
     record = {"format": ALGORITHM, "source_revision": git("rev-parse", "HEAD").decode().strip(),
               "files": files, "campaigns": campaigns, "historical_source_differences": exceptions,
+              "original_crlf_copies": variants,
               "scope": "Tracked code, tests, protocols, data, experiments, native libraries, dashboards, models "
                        "and results before indexing. Excludes this index, local jobs and publication notes."}
     save(path, record)
@@ -130,10 +150,21 @@ def validate(index):
     record = read(index)
     if record["format"] != ALGORITHM or not record["files"]:
         raise ValueError("unrecognised index")
+    local = []
     for name, expected in record["files"].items():
         path = ROOT/name
-        if path.relative_to(ROOT).as_posix() != name or digest(path) != expected:
+        if path.relative_to(ROOT).as_posix() != name:
+            raise ValueError("invalid file name in index")
+        actual = digest(path)
+        if actual == expected:
+            continue
+        if name not in LEGACY_TEXT or record.get("original_crlf_copies", {}).get(name) != actual:
             raise ValueError("release content differs for "+name)
+        if legacy_choices(path.read_bytes().replace(b"\r\n", b"\n")) != [expected, actual]:
+            raise ValueError("unexpected difference in historical report "+name)
+        local.append(name)
+    if local:
+        print("Original Windows pilot reports matching pinned CRLF copies", len(local))
     unresolved = [v for v in record["historical_source_differences"] if not v["matching_revision"]]
     print("Verified", len(record["files"]), "file digests against", index.name,
           "· historical source differences", len(record["historical_source_differences"]),
