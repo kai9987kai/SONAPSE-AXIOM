@@ -1,0 +1,577 @@
+{
+  "bank_or_wait_timeout": [
+    {
+      "bank": [
+        0,
+        108,
+        103,
+        4,
+        15,
+        37,
+        106,
+        5
+      ],
+      "digits": "0123",
+      "position": 85,
+      "prediction": 115,
+      "reference": 115,
+      "right": true,
+      "schedule": "drift",
+      "stream": 88,
+      "trip": 11221,
+      "wait": [
+        0,
+        108,
+        103,
+        4,
+        15,
+        0,
+        104,
+        1
+      ]
+    },
+    {
+      "bank": [
+        0,
+        108,
+        103,
+        4,
+        15,
+        37,
+        106,
+        5
+      ],
+      "digits": "0123",
+      "position": 85,
+      "prediction": 115,
+      "reference": 115,
+      "right": true,
+      "schedule": "independent",
+      "stream": 88,
+      "trip": 11221,
+      "wait": [
+        0,
+        108,
+        103,
+        4,
+        15,
+        0,
+        104,
+        1
+      ]
+    },
+    {
+      "bank": [
+        0,
+        108,
+        105,
+        3,
+        16,
+        0,
+        105,
+        2
+      ],
+      "digits": "6789",
+      "position": 29,
+      "prediction": 35,
+      "reference": 35,
+      "right": true,
+      "schedule": "drift",
+      "stream": 8,
+      "trip": 925,
+      "wait": [
+        0,
+        108,
+        105,
+        3,
+        16,
+        0,
+        105,
+        2
+      ]
+    },
+    {
+      "bank": [
+        0,
+        108,
+        100,
+        4,
+        16,
+        58,
+        106,
+        7
+      ],
+      "digits": "6789",
+      "position": 81,
+      "prediction": 204,
+      "reference": 204,
+      "right": true,
+      "schedule": "drift",
+      "stream": 39,
+      "trip": 4945,
+      "wait": [
+        0,
+        108,
+        100,
+        4,
+        16,
+        0,
+        104,
+        4
+      ]
+    },
+    {
+      "bank": [
+        0,
+        108,
+        104,
+        4,
+        15,
+        0,
+        105,
+        2
+      ],
+      "digits": "6789",
+      "position": 85,
+      "prediction": 115,
+      "reference": 124,
+      "right": false,
+      "schedule": "drift",
+      "stream": 61,
+      "trip": 7765,
+      "wait": [
+        0,
+        108,
+        103,
+        4,
+        15,
+        0,
+        104,
+        1
+      ]
+    },
+    {
+      "bank": [
+        0,
+        156,
+        151,
+        4,
+        29,
+        0,
+        157,
+        6
+      ],
+      "digits": "6789",
+      "position": 94,
+      "prediction": 156,
+      "reference": 156,
+      "right": true,
+      "schedule": "drift",
+      "stream": 142,
+      "trip": 18142,
+      "wait": [
+        1,
+        153,
+        148,
+        4,
+        29,
+        0,
+        149,
+        1
+      ]
+    },
+    {
+      "bank": [
+        0,
+        108,
+        105,
+        3,
+        16,
+        0,
+        105,
+        2
+      ],
+      "digits": "6789",
+      "position": 29,
+      "prediction": 35,
+      "reference": 35,
+      "right": true,
+      "schedule": "independent",
+      "stream": 8,
+      "trip": 925,
+      "wait": [
+        0,
+        108,
+        105,
+        3,
+        16,
+        0,
+        105,
+        2
+      ]
+    },
+    {
+      "bank": [
+        0,
+        108,
+        100,
+        4,
+        16,
+        58,
+        106,
+        7
+      ],
+      "digits": "6789",
+      "position": 81,
+      "prediction": 204,
+      "reference": 204,
+      "right": true,
+      "schedule": "independent",
+      "stream": 39,
+      "trip": 4945,
+      "wait": [
+        0,
+        108,
+        100,
+        4,
+        16,
+        0,
+        104,
+        4
+      ]
+    },
+    {
+      "bank": [
+        1,
+        156,
+        152,
+        4,
+        30,
+        0,
+        153,
+        3
+      ],
+      "digits": "6789",
+      "position": 110,
+      "prediction": 220,
+      "reference": 31,
+      "right": false,
+      "schedule": "independent",
+      "stream": 122,
+      "trip": 15598,
+      "wait": [
+        0,
+        156,
+        151,
+        4,
+        29,
+        0,
+        152,
+        5
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "byte_count": 319158,
+      "digits": "0123",
+      "file": "SONAPSE-AXIOM-trip-49.html",
+      "metrics": {
+        "bank": [
+          1,
+          58,
+          52,
+          4,
+          10,
+          20,
+          61,
+          12
+        ],
+        "count": [
+          0,
+          108,
+          108,
+          0,
+          4,
+          0,
+          160,
+          76
+        ],
+        "first": [
+          0,
+          108,
+          108,
+          0,
+          4,
+          0,
+          160,
+          76
+        ],
+        "hybrid": [
+          0,
+          108,
+          108,
+          0,
+          4,
+          0,
+          160,
+          76
+        ],
+        "local": [
+          0,
+          108,
+          108,
+          0,
+          4,
+          0,
+          108,
+          76
+        ],
+        "six": [
+          1,
+          60,
+          54,
+          4,
+          10,
+          21,
+          56,
+          13
+        ],
+        "streak": [
+          1,
+          58,
+          52,
+          4,
+          10,
+          20,
+          61,
+          12
+        ],
+        "wait": [
+          1,
+          48,
+          42,
+          4,
+          10,
+          0,
+          44,
+          3
+        ]
+      },
+      "position": 49,
+      "prediction": 73,
+      "reference": 73,
+      "schedule": "drift",
+      "sha256": "5bc1b75ee6c238848513f413cc9b0db5baf9bf8f4c7761c33d9825898be65930",
+      "stream": 1,
+      "stream_prediction_changes": 40,
+      "trip": 49
+    },
+    {
+      "byte_count": 312204,
+      "digits": "6789",
+      "file": "SONAPSE-AXIOM-trip-18142.html",
+      "metrics": {
+        "bank": [
+          0,
+          156,
+          151,
+          4,
+          29,
+          0,
+          157,
+          6
+        ],
+        "count": [
+          0,
+          156,
+          151,
+          4,
+          29,
+          0,
+          157,
+          6
+        ],
+        "first": [
+          0,
+          156,
+          151,
+          4,
+          29,
+          0,
+          157,
+          6
+        ],
+        "hybrid": [
+          0,
+          156,
+          151,
+          4,
+          29,
+          0,
+          157,
+          6
+        ],
+        "local": [
+          0,
+          156,
+          151,
+          4,
+          29,
+          0,
+          152,
+          6
+        ],
+        "six": [
+          0,
+          156,
+          151,
+          4,
+          29,
+          0,
+          152,
+          6
+        ],
+        "streak": [
+          0,
+          156,
+          151,
+          4,
+          29,
+          0,
+          157,
+          6
+        ],
+        "wait": [
+          1,
+          153,
+          148,
+          4,
+          29,
+          0,
+          149,
+          1
+        ]
+      },
+      "position": 94,
+      "prediction": 156,
+      "reference": 156,
+      "schedule": "drift",
+      "sha256": "250d94685171d7a4b00c7d93d959d6b3ca5184a822c2df27e9eb7aeb83f06c99",
+      "stream": 142,
+      "stream_prediction_changes": 51,
+      "trip": 18142
+    },
+    {
+      "byte_count": 317096,
+      "digits": "6789",
+      "file": "SONAPSE-AXIOM-trip-15598.html",
+      "metrics": {
+        "bank": [
+          1,
+          156,
+          152,
+          4,
+          30,
+          0,
+          153,
+          3
+        ],
+        "count": [
+          1,
+          156,
+          152,
+          4,
+          30,
+          0,
+          153,
+          3
+        ],
+        "first": [
+          1,
+          156,
+          152,
+          4,
+          30,
+          0,
+          153,
+          3
+        ],
+        "hybrid": [
+          1,
+          156,
+          152,
+          4,
+          30,
+          0,
+          153,
+          3
+        ],
+        "local": [
+          1,
+          156,
+          152,
+          4,
+          30,
+          0,
+          152,
+          3
+        ],
+        "six": [
+          1,
+          156,
+          152,
+          4,
+          30,
+          0,
+          152,
+          3
+        ],
+        "streak": [
+          1,
+          156,
+          152,
+          4,
+          30,
+          0,
+          153,
+          3
+        ],
+        "wait": [
+          0,
+          156,
+          151,
+          4,
+          29,
+          0,
+          152,
+          5
+        ]
+      },
+      "position": 110,
+      "prediction": 220,
+      "reference": 31,
+      "schedule": "independent",
+      "sha256": "fbc0992b79eb38767391f863553d5f959625ae7b707a48f0ab4cab7c3e9f0ecd",
+      "stream": 122,
+      "stream_prediction_changes": 50,
+      "trip": 15598
+    }
+  ],
+  "format": "axiom-deployment-streams-v1",
+  "generator_sha256": "dad6380d8ea9d25353b7b1c473c8b5643300d02fba141a4613c55197f660519d",
+  "metrics": [
+    "returned",
+    "ticks",
+    "moves",
+    "cargo",
+    "walls",
+    "trigger",
+    "searches",
+    "senses"
+  ],
+  "renderer_sha256": "bccc8aa485b68893dc3d7868c24ce4ca532debd9f3892539f794ca623f5c72c2",
+  "scope": "The original highlight and both bank versus wait return disagreements. Retrospective diagnostics from the deployment data. Each page replays both wiring schedules.",
+  "scorer_sha256": "4f755e19b0282f0b2e26d804e82e3ffe05b038e2ee268b29e656d811be1ddfbb",
+  "seed": 211
+}

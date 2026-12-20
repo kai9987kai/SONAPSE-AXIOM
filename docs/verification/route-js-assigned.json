@@ -1,0 +1,367 @@
+{
+  "actions": 15347221,
+  "batches": [
+    {
+      "actions": 483409,
+      "canonical": {
+        "boards": "1810bc5f8c1fe6486b973166778ebd32e98131fe2848a1c0ba5057cae2767e8e",
+        "routes": "14315043b3078d2f8b1cde7a387bd35eac4036e46e56914c1b4d589dcb830a1c"
+      },
+      "done": 8125,
+      "name": "contact-00.npz",
+      "routes": 8192,
+      "seconds": 13.115639499999816
+    },
+    {
+      "actions": 484789,
+      "canonical": {
+        "boards": "17470c867683c7029501839988444ad1f566ad6f2558d3c8ea4fae4b45bb07c5",
+        "routes": "32fd27fddf68ce51044085c4c6932c3453075848812d3d67d37b9e21b8dd8af8"
+      },
+      "done": 8077,
+      "name": "contact-01.npz",
+      "routes": 8192,
+      "seconds": 13.197224299998197
+    },
+    {
+      "actions": 484456,
+      "canonical": {
+        "boards": "b6612cc3f74135f99f50ef610cba189053ea28000bb6182501cb93f6ae232f06",
+        "routes": "7b754b24bf879f57f4a17a1e255ae6aaaf4d6226422b072517cd651754ec97bc"
+      },
+      "done": 8073,
+      "name": "contact-02.npz",
+      "routes": 8192,
+      "seconds": 13.055504000003566
+    },
+    {
+      "actions": 484922,
+      "canonical": {
+        "boards": "4516e012a0541d20585d433a3f13aa0da12230e1d0a5e71bb67ad169f49e6f31",
+        "routes": "1740f3b892a0fde2d99b08d308d52c66f6b0b438141b7ab3c446434b98e6b3d6"
+      },
+      "done": 8088,
+      "name": "contact-03.npz",
+      "routes": 8192,
+      "seconds": 12.901674300002924
+    },
+    {
+      "actions": 478950,
+      "canonical": {
+        "boards": "15ce9892841fe1e04a677c0d40c05c6e314e35488d223232484e169f6ef4067f",
+        "routes": "7daef783f35f18716dd14d8b3910a19f7a83cfcc843556edc8b140b199c61c77"
+      },
+      "done": 8129,
+      "name": "contact-04.npz",
+      "routes": 8192,
+      "seconds": 12.78599860000395
+    },
+    {
+      "actions": 489108,
+      "canonical": {
+        "boards": "1144302d65536646ed98fc37b547fe6c1412b3977ebeb203b3a157c3a5d1e85f",
+        "routes": "96a397915a8ea5613880f7e6ab3ca76e35470a836868fbd8e4cbcf616c2467e7"
+      },
+      "done": 8092,
+      "name": "contact-05.npz",
+      "routes": 8192,
+      "seconds": 12.917128299995966
+    },
+    {
+      "actions": 477140,
+      "canonical": {
+        "boards": "78db458ef0d25c8396f24216b3bddbf5b495634d4044d750230d2bda058a5f62",
+        "routes": "c9fd31ec37944459ec94a091665cd06377e61c37cbdc1d0afb2085b9b5874f61"
+      },
+      "done": 8093,
+      "name": "contact-06.npz",
+      "routes": 8192,
+      "seconds": 12.611049899998761
+    },
+    {
+      "actions": 475012,
+      "canonical": {
+        "boards": "14b369d2d5d05cfc459aa098db20fa7639165f6176f62aa3a43e97e4e77f2c3d",
+        "routes": "e706001732724f05d0cc5ed10d483ae53fcd09afed24776bee3f685b0b27e7dd"
+      },
+      "done": 8122,
+      "name": "contact-07.npz",
+      "routes": 8192,
+      "seconds": 13.096309999993537
+    },
+    {
+      "actions": 487834,
+      "canonical": {
+        "boards": "f53ed2007abf7f9e9525fbc1be4548bbef1b6307fed34ffabd5b9af00c694b26",
+        "routes": "d04ae94fbf509bea09f9e92ddee888ec682504dbd7103731a821e20fc2cff8ac"
+      },
+      "done": 8110,
+      "name": "contact-08.npz",
+      "routes": 8192,
+      "seconds": 13.386383599994588
+    },
+    {
+      "actions": 469096,
+      "canonical": {
+        "boards": "9311031635a5473b5a63e81fadfbcc9232d180024a726b7c28593a6f1d0fae3f",
+        "routes": "3c4a1405faeb8021d489ef00723209c6652f895ff1d8ab448bc2f696d9a4d3eb"
+      },
+      "done": 8116,
+      "name": "contact-09.npz",
+      "routes": 8192,
+      "seconds": 12.693579200000386
+    },
+    {
+      "actions": 484779,
+      "canonical": {
+        "boards": "a26758750c56b90f1d03490e457c20cd38f8bf0c5b801fce2c693e30020916f2",
+        "routes": "7b6f0221f796c57488d67b3d19debc13331294ae604766e21fe6943d0f7604ed"
+      },
+      "done": 8115,
+      "name": "contact-10.npz",
+      "routes": 8192,
+      "seconds": 13.224691399998846
+    },
+    {
+      "actions": 475466,
+      "canonical": {
+        "boards": "b77d871671ce9e55b694e0bb5f8974af794143dc283c7ea216b1f19e6ad6000f",
+        "routes": "367768609840d7430cb34c04686021cde8c40f9f2db8d0a3b6b18084c9c4d1d1"
+      },
+      "done": 8118,
+      "name": "contact-11.npz",
+      "routes": 8192,
+      "seconds": 12.781017400004202
+    },
+    {
+      "actions": 478330,
+      "canonical": {
+        "boards": "46ec8675a849dc29c6b0c2d671fdcdcb4efabfde9fd28b19760d9e8511fc83c0",
+        "routes": "81dd56e5fd8a170c3885d33a01ca823672b58511045704dd28a7887fbba1b9e8"
+      },
+      "done": 8118,
+      "name": "contact-12.npz",
+      "routes": 8192,
+      "seconds": 12.829024200000276
+    },
+    {
+      "actions": 482558,
+      "canonical": {
+        "boards": "e51613fb0ebb96ea91d0505c4971133ffa9cc1f282f23e07bacd85b57e9d6598",
+        "routes": "e3bcab760ac496f8fb022168b17af4a1146911a6cd15a65f98e551cb766d015a"
+      },
+      "done": 8100,
+      "name": "contact-13.npz",
+      "routes": 8192,
+      "seconds": 13.583038000004308
+    },
+    {
+      "actions": 484809,
+      "canonical": {
+        "boards": "8f6d8780cd667e6de25a3a537b51e5314b881ea6db98c874ae499ea6ffb1b5ba",
+        "routes": "bb29d6d2ace2ef4d45d177b57c8ebe6dbe091327acf13872d60c93f1c313d14f"
+      },
+      "done": 8128,
+      "name": "contact-14.npz",
+      "routes": 8192,
+      "seconds": 13.086203400001978
+    },
+    {
+      "actions": 481063,
+      "canonical": {
+        "boards": "b7a4f583658504aa46c3cc54d90abb1916ad5ddbecbcea6ae27021dd321f1d6f",
+        "routes": "2f7858048e2fa126e96b4f902a42c05b6c6605a5499ccb85a173d0cccb210560"
+      },
+      "done": 8119,
+      "name": "contact-15.npz",
+      "routes": 8192,
+      "seconds": 12.868386600006488
+    },
+    {
+      "actions": 482716,
+      "canonical": {
+        "boards": "248dfd4855e0712f5dbf4f40e77bb47820f17a8580eb71a293a5e938356ab88e",
+        "routes": "499f468eca8e2ebf73cf4682576d20af847bf14a6270246d0876e6a0b93cbcc9"
+      },
+      "done": 8100,
+      "name": "contact-16.npz",
+      "routes": 8192,
+      "seconds": 13.019991799999843
+    },
+    {
+      "actions": 472111,
+      "canonical": {
+        "boards": "0f239e64fa1f8fc46a9724ab35b14d00ddce34152508c23dcc03c4d01b80a181",
+        "routes": "aaaf68e7ee8e032adcb2c1f6377499711fb4e5d81a02209c36cb7147d68ae7cf"
+      },
+      "done": 8135,
+      "name": "contact-17.npz",
+      "routes": 8192,
+      "seconds": 13.12812120000308
+    },
+    {
+      "actions": 483004,
+      "canonical": {
+        "boards": "d889b2f3e4ebf9c1cf039839fc459ccfe16acac716b42b54cb63b5c6a7ff1111",
+        "routes": "8b2f2b72b65704b6524c6ef4888f4216981329b20017f220fc696d63adc210e2"
+      },
+      "done": 8103,
+      "name": "contact-18.npz",
+      "routes": 8192,
+      "seconds": 12.983946699998342
+    },
+    {
+      "actions": 478847,
+      "canonical": {
+        "boards": "6f0e2a4034800af7790481d9985a6f957da2872d01c78f7dd175b939f44de46c",
+        "routes": "f0ac47694aea84467dbe3a8202a8c7b8b24485ff14c619fdd78de4c2abfc1e06"
+      },
+      "done": 8126,
+      "name": "contact-19.npz",
+      "routes": 8192,
+      "seconds": 12.496073800000886
+    },
+    {
+      "actions": 473065,
+      "canonical": {
+        "boards": "2359f50833175fc55e8941002e06ea30b27d5f417240ea0c78dc3b782f3af2b3",
+        "routes": "7bc72841ed400d015e1c6122ecc8b624ad0a78af678c9a45a2fa242c8ca81756"
+      },
+      "done": 8131,
+      "name": "contact-20.npz",
+      "routes": 8192,
+      "seconds": 12.858735499998147
+    },
+    {
+      "actions": 476106,
+      "canonical": {
+        "boards": "8d85b3f25d72a8791a81e7ee1dda804a09f0ece463ff7d1f7476d0b5af497f58",
+        "routes": "33817bdaef9de8df5344091792f0845aba04455e77cd7cd205de1c666b2ef0cd"
+      },
+      "done": 8124,
+      "name": "contact-21.npz",
+      "routes": 8192,
+      "seconds": 12.97044559999631
+    },
+    {
+      "actions": 478327,
+      "canonical": {
+        "boards": "fa56cacabd4c15fd70122bb960d56b512aeebeec0520b25ec3d8efe3ec5964d1",
+        "routes": "405bb0903d6915e8cf4f1d746d0289f0b941265ed07c9736ceddbd1d56a5eba7"
+      },
+      "done": 8094,
+      "name": "contact-22.npz",
+      "routes": 8192,
+      "seconds": 12.822565300004499
+    },
+    {
+      "actions": 475999,
+      "canonical": {
+        "boards": "785270eaeaa64dd630cf442786964989810016c38e347dafe67c77864d0629c8",
+        "routes": "5d1005915b9ba3a8b517ad39d80e9e92d3466b7c291e6b5c2a9f160a4977890f"
+      },
+      "done": 8138,
+      "name": "contact-23.npz",
+      "routes": 8192,
+      "seconds": 13.229667300001893
+    },
+    {
+      "actions": 483897,
+      "canonical": {
+        "boards": "e9f8c42e8936ff890d44bfa409ebb1e50ad2e8902311717863c9be8ed32a0cda",
+        "routes": "934a076b75a2dd65252be8f115b0f0dead54f527030e0a157104548a84b237a0"
+      },
+      "done": 8116,
+      "name": "contact-24.npz",
+      "routes": 8192,
+      "seconds": 13.929536000003282
+    },
+    {
+      "actions": 480508,
+      "canonical": {
+        "boards": "5beefdefe29366e2e3b3b0ce05f85ea4c404fa619a0c823fdc022609a8b4dda5",
+        "routes": "0bbc568405d2a4cb74723625b786698e62fbb797e8e85d92b7f518efec122645"
+      },
+      "done": 8094,
+      "name": "contact-25.npz",
+      "routes": 8192,
+      "seconds": 13.23615090000385
+    },
+    {
+      "actions": 470163,
+      "canonical": {
+        "boards": "9134dfb06afd1bee64aca5c74e57d8fc9c106b77501f997b1e880d91684d08ba",
+        "routes": "beacaf9c984fa60e78c2d3c84ef2c93493468ad60caa4111fae4f40bbdf3f5d4"
+      },
+      "done": 8121,
+      "name": "contact-26.npz",
+      "routes": 8192,
+      "seconds": 13.113107199998922
+    },
+    {
+      "actions": 482013,
+      "canonical": {
+        "boards": "e41364014a6f7f9ff1fdafed9a2c01afebf05aa0dcb6d85575791fa9ad5d44f7",
+        "routes": "eac987220f16365c43339ff1c9ddb6b9f42007af75dca35c9f532368046261b5"
+      },
+      "done": 8102,
+      "name": "contact-27.npz",
+      "routes": 8192,
+      "seconds": 14.929842499994265
+    },
+    {
+      "actions": 481445,
+      "canonical": {
+        "boards": "ee0ac8d719e65687249487580fe92056e3332d52493bdbb1c4593ce9fcfe2374",
+        "routes": "95252a91ffbf9680f513d98c5ba20d2e7072c8675c5a7c9d852970db402f0265"
+      },
+      "done": 8118,
+      "name": "contact-28.npz",
+      "routes": 8192,
+      "seconds": 14.079765800001041
+    },
+    {
+      "actions": 471804,
+      "canonical": {
+        "boards": "9b81480928686af72bfa2a90981c192d907698a33b4eb33d324912b63ea8a997",
+        "routes": "f188b9368cb9a30b3b0244e3b447852195c0655d1ddc92504b07d5a56248f2f7"
+      },
+      "done": 8125,
+      "name": "contact-29.npz",
+      "routes": 8192,
+      "seconds": 13.4869577999998
+    },
+    {
+      "actions": 482977,
+      "canonical": {
+        "boards": "285b20093c6c676c260366747e167813d72f664fb6d388ad9b1378e2cbbb06b6",
+        "routes": "737cc1f38d61e44cde7e74165cf03e4bb4d535768dc2d50b9ca1ca92daf24335"
+      },
+      "done": 8124,
+      "name": "contact-30.npz",
+      "routes": 8192,
+      "seconds": 14.920502499997383
+    },
+    {
+      "actions": 472518,
+      "canonical": {
+        "boards": "f920612ebb27e4422f0ce9c0d8a597286307b980e126148b0d97a065eec9219b",
+        "routes": "15d745d505c292d3f3aa3b3e6654fc041ae8b80495f68f16ec04834685c308ef"
+      },
+      "done": 8113,
+      "name": "contact-31.npz",
+      "routes": 8192,
+      "seconds": 14.850717099994654
+    }
+  ],
+  "checker_sha256": "18c0965656d5f32bb521bc72d0b3078ad011af55eef6d38754d0900ec0a9c6c3",
+  "core_sha256": "5374f67a30c5472c46137f1f82b87a999bec9ee7d090802477e545ba740dab1e",
+  "format": "axiom-route-js-replay-v1",
+  "phase": "assigned",
+  "routes": 262144,
+  "runtime": "v24.13.1",
+  "scope": "Full trajectory solver under Node. Shared Python world generator. No browser interaction or neural forward pass.",
+  "seconds": 424.583987799997,
+  "utc": "2026-12-20T08:24:07.115932+00:00",
+  "viewer_sha256": "62fa5ff5d2dccea84e2a77dbbce28221ae281b1ea23a4f8ea0e1178526694393"
+}
