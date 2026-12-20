@@ -30,6 +30,8 @@ STATIC = {"/": ("index.html", "text/html"), "/style.css": ("style.css", "text/cs
           "/lab.js": ("lab.js", "text/javascript"),
           "/studio": ("studio.html", "text/html"), "/studio.css": ("studio.css", "text/css"),
           "/studio.js": ("studio.js", "text/javascript"),
+          "/courier": ("courier.html", "text/html"), "/courier.css": ("courier.css", "text/css"),
+          "/courier.js": ("courier.js", "text/javascript"),
           "/app.js": ("app.js", "text/javascript")}
 
 
@@ -252,6 +254,12 @@ class Handler(BaseHTTPRequestHandler):
             elif path == "/api/studio/evidence":
                 from axiom.studio import evidence
                 self._json(evidence())
+            elif path == "/api/courier/model":
+                from urllib.parse import parse_qs
+                from axiom.courier_ui import model_asset
+                params = parse_qs(query, strict_parsing=True, keep_blank_values=True, max_num_fields=1)
+                key = params["alphabet"][0]
+                self._send(model_asset(key), "application/octet-stream", filename=f"AXIOM-COURIER-{key}.axw")
             elif path == "/api/studio/model":
                 from urllib.parse import parse_qs
                 from axiom.studio import model_asset
@@ -294,6 +302,9 @@ class Handler(BaseHTTPRequestHandler):
             elif self.path in ("/api/studio/sensor", "/api/studio/lesson"):
                 from axiom import studio
                 result = studio.sensor(cfg) if self.path.endswith("sensor") else studio.lesson(cfg)
+            elif self.path == "/api/courier/trial":
+                from axiom.courier_ui import trial
+                result = trial(cfg)
             elif self.path == "/api/audit":
                 folder = models().get(cfg.get("model"))
                 result = {"package": verify_package(folder) if folder else None,

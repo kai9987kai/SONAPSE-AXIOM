@@ -191,3 +191,6 @@ footer {margin:25px 0 35px;color:var(--muted);font-size:.78rem;flex-wrap:wrap}
  nav {column-gap:10px}
  nav a:not(.identity) {font-size:.71rem}
 }
+@media (max-width:970px){nav {flex-wrap:wrap;gap:6px 14px;padding-top:10px}nav a:not(.identity){order:3;padding-block:8px}nav .identity {flex:1 0 calc(100% - 125px);margin-right:0}}
+@media (max-width:450px){nav{column-gap:8px}nav a:not(.identity){font-size:.69rem}}
+@media (max-width:380px){nav a:not(.identity){font-size:.61rem}nav{column-gap:7px}}

@@ -225,3 +225,7 @@ th:first-child,td:first-child {text-align:left}
  .identity .mark {width:26px;height:26px;margin-right:4px}
  #status {font-size:.55rem}
 }
+@media (min-width:761px) and (max-width:935px){nav {gap:11px}nav a:not(.identity) {font-size:.79rem}.identity{margin-right:0}}
+@media (max-width:760px){nav .identity{flex:1 0 calc(100% - 129px)}nav a:not(.identity){padding-block:8px}}
+@media (max-width:430px){nav{column-gap:9px}nav a:not(.identity){font-size:.69rem}}
+@media (max-width:350px){nav{column-gap:7px}nav a:not(.identity){font-size:.64rem}}

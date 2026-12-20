@@ -11,3 +11,5 @@ form{display:grid;gap:9px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:8
 @media (max-width:360px){.connection{font-size:.62rem}.identity{font-size:.76rem;gap:6px}}
 .lab-link+.lab-link{margin-left:0}
 @media (max-width:710px){.top{flex-wrap:wrap;gap:8px;padding-block:10px}.lab-link{order:3;width:calc(50% - 5px);margin:0}}
+@media (max-width:810px){.top{flex-wrap:wrap;gap:10px;padding-block:10px}.lab-link{order:3;width:auto;flex:1 0 auto;margin:0;font-size:.76rem}.connection{margin-left:auto}.top .identity{flex:1 1 50%}}
+@media (max-width:420px){.top{column-gap:6px}.lab-link{font-size:.68rem}}

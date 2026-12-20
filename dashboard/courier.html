@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Courier · SONAPSE-AXIOM</title>
+<link rel="stylesheet" href="/studio.css">
+<link rel="stylesheet" href="/courier.css">
+<script src="/courier.js" defer></script>
+</head>
+<body>
+<header>
+ <nav aria-label="Research areas">
+  <a href="/" class="identity"><span class="mark" aria-hidden="true">✳</span>SONAPSE<span>·</span>AXIOM</a>
+  <a href="/">Workbench</a><a href="/lab">Calibration lab</a><a href="/studio">Sensor studio</a><a href="/courier" aria-current="page">Courier</a>
+  <span id="status" role="status">Connecting</span>
+ </nav>
+</header>
+<main>
+ <section class="lead">
+  <div><p class="eyebrow">Courier &nbsp; / &nbsp; Adaptive memory</p>
+   <h1>Two missing <em>signals</em></h1></div>
+  <p>The courier heard only two of four stops. Its camera saw all four, out of order. Can it use earlier trips to recover the route?</p>
+ </section>
+ <div class="toolbar">
+  <label>Digit set<select id="alphabet"><option value="0123">0, 1, 2, 3</option><option value="6789">6, 7, 8, 9</option></select></label>
+  <label>Camera wiring<select id="schedule"><option value="drift">8% reset</option><option value="fixed">Fixed</option><option value="independent">Redraw every trip</option><option value="forced">Force a change</option></select></label>
+  <label>Mission set<select id="corpus"><option value="initial">Original</option><option value="followup">Follow-up</option></select></label>
+  <label>Link memory<select id="method"></select></label>
+  <div class="case"><label for="case" id="countLabel">Trip out of 512</label>
+   <div class="steps"><button id="back" aria-label="Previous trip">‹</button><input id="case" type="number" min="1" max="512" value="4"><button id="next" aria-label="Next trip">›</button></div>
+  </div>
+  <button id="export" class="dark" disabled>Save trace ↓</button>
+ </div>
+ <p id="error" hidden role="alert"></p>
+ <div id="workspace" aria-busy="true">
+  <div class="field">
+   <article class="map-frame">
+    <div class="row"><h2>Delivery run</h2><span class="chip" id="boardLabel">Simulated world</span></div>
+    <div class="map-stage">
+     <svg id="board" viewBox="0 0 460 460" role="img" aria-label="Courier path on a simulated grid"></svg>
+    </div>
+    <div class="map-key"><span>Courier</span><span>Moving gate</span><span>Known wall</span><span>Depot</span></div>
+    <div class="player">
+     <button id="play">▶ Replay</button>
+     <button id="prevStep" aria-label="Previous step">‹</button>
+     <input type="range" min="0" max="1" id="tick" value="0" aria-label="Simulation step">
+     <button id="step" aria-label="Next step">›</button>
+     <output id="counter" for="tick"></output>
+    </div>
+    <div class="stats" id="stats"></div>
+   </article>
+   <div class="column">
+    <article class="card">
+     <div class="row"><h2>Stop order</h2><span id="verdict" aria-live="polite" class="chip"></span></div>
+     <div id="itinerary"></div>
+     <div class="row summary-line"><span id="reason"></span><span id="lag"></span></div>
+    </article>
+    <article class="card matrix">
+     <div class="row"><h2>Which image belongs where?</h2><span id="state" class="chip"></span></div>
+     <p id="interpret"></p>
+     <div id="connections" aria-label="Link weights by stop and image"></div>
+     <div class="row action-note"><span id="intervention">Select a cell to block that link for this decision.</span>
+      <button id="unblock" disabled>Restore</button></div>
+     <p class="warning" id="warning" hidden></p>
+    </article>
+   </div>
+  </div>
+  <section class="card test-controls">
+   <div>
+    <p class="eyebrow">Counterfactual</p>
+    <h2>Change one assumption</h2>
+    <p>Keep the same observations and map.</p>
+   </div>
+   <label>Wall memory<select id="map"><option value="local">Remember nearby walls</option><option value="forget">Forget after each step</option><option value="survey">Reveal entire map · privileged</option></select></label>
+   <div class="options">
+    <label><input type="checkbox" id="reset">Forget previous trips</label>
+    <label><input type="checkbox" id="reveal" checked>Show hidden walls to me</label>
+   </div>
+   <button id="restoreAll">Reset changes</button>
+  </section>
+  <section class="card comparisons">
+   <div class="row"><h2>Same trip, different memory</h2><span class="chip live">Live decisions · seed 211</span></div>
+   <p>Choose a row to replay its route. The last column shows recorded delivery rates on <span id="trips">512</span> trips across 20 trained sensor pairs. Interventions affect only the live columns.</p>
+   <div id="methods"></div>
+   <p id="caveat">These are synthetic pairings of held-out UCI handwriting and pooled speech features. A dash means this method was evaluated on other missions. State bytes exclude the map, model, generated tables and temporary arrays.</p>
+  </section>
+  <section class="card crossing" id="crossing" hidden>
+   <div class="row"><h2>Does one byte help on different maps?</h2><span class="chip">Recorded study</span></div>
+   <p>Each tile shows the delivery gain in percentage points for the 251-group memory across one stream of 128 missions, averaged over 20 trained sensor pairs. Choose a tile to replay its first trip.</p>
+   <div class="cross-summary">
+    <label>Compare one byte with<select id="opponent">
+     <option value="confidence">One-byte confidence</option>
+     <option value="bayes">Full Bayesian memory</option>
+     <option value="frame">No memory</option>
+     <option value="ordinal">Ordinal memory</option>
+     <option value="graph">Two-byte graph</option>
+     <option value="set">Three-byte uniform set</option>
+    </select></label>
+    <div><b id="deliveryChange"></b><span>Mean change</span></div>
+    <div><b id="interval"></b><span>Working 95% interval</span></div>
+    <div><b id="wins"></b><span>Streams improved</span></div>
+   </div>
+   <div id="streamTiles"></div>
+   <p>Green values favour the 251 groups. Orange values favour the comparison. The interval combines variation across both streams and sensor pairs. These are the original, unmodified runs.</p>
+  </section>
+  <details class="card" id="diagnostics">
+   <summary>Inspect the three-byte ordinal controller</summary>
+   <p id="evidence"></p>
+   <div id="rankTrail" aria-label="Number of co-best assignments by trip"></div>
+   <div id="receipt"></div>
+   <p>The ordinal controller ranks 24 wirings by their weakest surviving link. The height of each bar is the number still tied for first. It treats inconsistent packets as uninformative. The hard-label proof does not guarantee correct delivery with noisy classifiers.</p>
+   <div id="hash"></div>
+  </details>
+ </div>
+ <footer><span id="timing"></span><a id="model" href="/api/courier/model?alphabet=0123" download>Download ordinal AXW1 ↓</a><a href="/studio">Sensor studio ↗</a></footer>
+</main>
+</body>
+</html>
