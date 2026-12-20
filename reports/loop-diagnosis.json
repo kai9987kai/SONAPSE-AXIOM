@@ -1,0 +1,2924 @@
+{
+  "counts": {
+    "late_after_intervention": 4,
+    "late_without_cycle": 2,
+    "other_cycle_10": 3,
+    "other_cycle_4": 50,
+    "other_cycle_6": 30,
+    "other_cycle_8": 11
+  },
+  "data_sha256": "53b0ae436ccdc7f765ece48e82fd1c438201973675cd1cd08de9667213c1db08",
+  "protocol": "loop-retrospective-v1",
+  "rows": [
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        3,
+        3,
+        1,
+        1,
+        0,
+        2
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 59
+      },
+      "from_tick": 59,
+      "gate_period": 6,
+      "limit": 120,
+      "mission": 344,
+      "period": 6,
+      "seed": 4119740256,
+      "side": 10,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 39
+      },
+      "from_tick": 30,
+      "gate_period": 4,
+      "limit": 84,
+      "mission": 1211,
+      "period": 4,
+      "seed": 3099246259,
+      "side": 7,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 15
+      },
+      "from_tick": 10,
+      "gate_period": 4,
+      "limit": 60,
+      "mission": 2096,
+      "period": 4,
+      "seed": 2095283313,
+      "side": 5,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "classification": "late_without_cycle",
+      "cycle_directions": [],
+      "extended_completions": {
+        "original": 70,
+        "six": 70,
+        "wait": 74
+      },
+      "from_tick": null,
+      "gate_period": 4,
+      "limit": 60,
+      "mission": 2102,
+      "period": null,
+      "seed": 868354223,
+      "side": 5,
+      "trigger_extended": 0,
+      "word": [
+        2,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "classification": "late_after_intervention",
+      "cycle_directions": [
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": 111,
+        "wait": 105
+      },
+      "from_tick": 9,
+      "gate_period": 2,
+      "limit": 108,
+      "mission": 2326,
+      "period": 2,
+      "seed": 386382703,
+      "side": 9,
+      "trigger_extended": 14,
+      "word": [
+        3,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 65
+      },
+      "from_tick": 30,
+      "gate_period": 4,
+      "limit": 120,
+      "mission": 2383,
+      "period": 4,
+      "seed": 3136979336,
+      "side": 10,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 71
+      },
+      "from_tick": 34,
+      "gate_period": 4,
+      "limit": 108,
+      "mission": 3330,
+      "period": 4,
+      "seed": 1054061637,
+      "side": 9,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "classification": "late_after_intervention",
+      "cycle_directions": [
+        2,
+        0
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": 110,
+        "wait": 104
+      },
+      "from_tick": 43,
+      "gate_period": 2,
+      "limit": 108,
+      "mission": 3371,
+      "period": 2,
+      "seed": 2214683412,
+      "side": 9,
+      "trigger_extended": 49,
+      "word": [
+        2,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 58
+      },
+      "from_tick": 14,
+      "gate_period": 4,
+      "limit": 120,
+      "mission": 3425,
+      "period": 4,
+      "seed": 2333027405,
+      "side": 10,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 48
+      },
+      "from_tick": 17,
+      "gate_period": 4,
+      "limit": 60,
+      "mission": 4129,
+      "period": 4,
+      "seed": 2053656885,
+      "side": 5,
+      "trigger_extended": 0,
+      "word": [
+        2,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 48
+      },
+      "from_tick": 6,
+      "gate_period": 4,
+      "limit": 72,
+      "mission": 4207,
+      "period": 4,
+      "seed": 1892637284,
+      "side": 6,
+      "trigger_extended": 0,
+      "word": [
+        2,
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        2,
+        0,
+        3,
+        3,
+        1,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 28
+      },
+      "from_tick": 24,
+      "gate_period": 6,
+      "limit": 96,
+      "mission": 4313,
+      "period": 6,
+      "seed": 2577000614,
+      "side": 8,
+      "trigger_extended": 0,
+      "word": [
+        2,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        0,
+        3,
+        3,
+        1,
+        1,
+        2
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 64
+      },
+      "from_tick": 37,
+      "gate_period": 6,
+      "limit": 180,
+      "mission": 4776,
+      "period": 6,
+      "seed": 2221690823,
+      "side": 15,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 34
+      },
+      "from_tick": 24,
+      "gate_period": 4,
+      "limit": 60,
+      "mission": 5158,
+      "period": 4,
+      "seed": 882621613,
+      "side": 5,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        0,
+        2,
+        3,
+        3,
+        1,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 22
+      },
+      "from_tick": 9,
+      "gate_period": 6,
+      "limit": 72,
+      "mission": 5195,
+      "period": 6,
+      "seed": 3846532772,
+      "side": 6,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        3,
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 39
+      },
+      "from_tick": 32,
+      "gate_period": 6,
+      "limit": 108,
+      "mission": 5394,
+      "period": 6,
+      "seed": 2351122473,
+      "side": 9,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        0,
+        3,
+        0,
+        2,
+        1,
+        2
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 139
+      },
+      "from_tick": 37,
+      "gate_period": 6,
+      "limit": 204,
+      "mission": 5902,
+      "period": 6,
+      "seed": 2146955484,
+      "side": 17,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        1,
+        3,
+        3
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        2,
+        1,
+        2,
+        0,
+        3,
+        0
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 58
+      },
+      "from_tick": 16,
+      "gate_period": 6,
+      "limit": 96,
+      "mission": 6356,
+      "period": 6,
+      "seed": 1663541208,
+      "side": 8,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 25
+      },
+      "from_tick": 10,
+      "gate_period": 4,
+      "limit": 84,
+      "mission": 7311,
+      "period": 4,
+      "seed": 2809120662,
+      "side": 7,
+      "trigger_extended": 0,
+      "word": [
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        0,
+        3,
+        3,
+        1,
+        1,
+        2
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 24
+      },
+      "from_tick": 25,
+      "gate_period": 6,
+      "limit": 60,
+      "mission": 8215,
+      "period": 6,
+      "seed": 2153141135,
+      "side": 5,
+      "trigger_extended": 0,
+      "word": [
+        2,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        1,
+        3,
+        1,
+        3,
+        3,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 44
+      },
+      "from_tick": 11,
+      "gate_period": 6,
+      "limit": 72,
+      "mission": 8279,
+      "period": 6,
+      "seed": 2039211451,
+      "side": 6,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 55
+      },
+      "from_tick": 14,
+      "gate_period": 4,
+      "limit": 108,
+      "mission": 8496,
+      "period": 4,
+      "seed": 699558867,
+      "side": 9,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "classification": "other_cycle_8",
+      "cycle_directions": [
+        1,
+        1,
+        3,
+        1,
+        3,
+        3,
+        2,
+        0
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 96
+      },
+      "from_tick": 66,
+      "gate_period": 8,
+      "limit": 192,
+      "mission": 8924,
+      "period": 8,
+      "seed": 2006573669,
+      "side": 16,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 38
+      },
+      "from_tick": 14,
+      "gate_period": 4,
+      "limit": 60,
+      "mission": 9264,
+      "period": 4,
+      "seed": 1089724123,
+      "side": 5,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 139
+      },
+      "from_tick": 76,
+      "gate_period": 4,
+      "limit": 240,
+      "mission": 10216,
+      "period": 4,
+      "seed": 1046650375,
+      "side": 20,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        3,
+        3,
+        1,
+        3,
+        1,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 52
+      },
+      "from_tick": 31,
+      "gate_period": 6,
+      "limit": 84,
+      "mission": 10387,
+      "period": 6,
+      "seed": 2182971763,
+      "side": 7,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        3,
+        0,
+        3
+      ]
+    },
+    {
+      "classification": "other_cycle_8",
+      "cycle_directions": [
+        2,
+        3,
+        0,
+        2,
+        0,
+        1,
+        0,
+        2
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 77
+      },
+      "from_tick": 70,
+      "gate_period": 8,
+      "limit": 180,
+      "mission": 11927,
+      "period": 8,
+      "seed": 328657926,
+      "side": 15,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        1,
+        1,
+        3,
+        3,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 31
+      },
+      "from_tick": 23,
+      "gate_period": 6,
+      "limit": 60,
+      "mission": 12323,
+      "period": 6,
+      "seed": 2424097275,
+      "side": 5,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "classification": "late_after_intervention",
+      "cycle_directions": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": 83,
+        "wait": 73
+      },
+      "from_tick": 11,
+      "gate_period": 4,
+      "limit": 72,
+      "mission": 12366,
+      "period": 4,
+      "seed": 3172469025,
+      "side": 6,
+      "trigger_extended": 17,
+      "word": [
+        3,
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 23
+      },
+      "from_tick": 10,
+      "gate_period": 4,
+      "limit": 84,
+      "mission": 12457,
+      "period": 4,
+      "seed": 764076626,
+      "side": 7,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        0,
+        3,
+        3
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 35
+      },
+      "from_tick": 24,
+      "gate_period": 4,
+      "limit": 108,
+      "mission": 12597,
+      "period": 4,
+      "seed": 1833073276,
+      "side": 9,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 123
+      },
+      "from_tick": 50,
+      "gate_period": 4,
+      "limit": 168,
+      "mission": 13943,
+      "period": 4,
+      "seed": 2526734215,
+      "side": 14,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        0,
+        2,
+        0,
+        3,
+        1,
+        2
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 27
+      },
+      "from_tick": 24,
+      "gate_period": 6,
+      "limit": 72,
+      "mission": 14428,
+      "period": 6,
+      "seed": 3578982937,
+      "side": 6,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 25
+      },
+      "from_tick": 13,
+      "gate_period": 4,
+      "limit": 60,
+      "mission": 15382,
+      "period": 4,
+      "seed": 2902496102,
+      "side": 5,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 37
+      },
+      "from_tick": 26,
+      "gate_period": 4,
+      "limit": 72,
+      "mission": 15425,
+      "period": 4,
+      "seed": 3214688597,
+      "side": 6,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 53
+      },
+      "from_tick": 38,
+      "gate_period": 4,
+      "limit": 108,
+      "mission": 15651,
+      "period": 4,
+      "seed": 288896245,
+      "side": 9,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "classification": "other_cycle_8",
+      "cycle_directions": [
+        0,
+        2,
+        0,
+        3,
+        0,
+        2,
+        1,
+        2
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 33
+      },
+      "from_tick": 16,
+      "gate_period": 8,
+      "limit": 132,
+      "mission": 15784,
+      "period": 8,
+      "seed": 1322518949,
+      "side": 11,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        3,
+        2,
+        0,
+        1,
+        0,
+        2
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 59
+      },
+      "from_tick": 29,
+      "gate_period": 6,
+      "limit": 156,
+      "mission": 15917,
+      "period": 6,
+      "seed": 2214519031,
+      "side": 13,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 27
+      },
+      "from_tick": 18,
+      "gate_period": 4,
+      "limit": 72,
+      "mission": 16488,
+      "period": 4,
+      "seed": 2927094932,
+      "side": 6,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 43
+      },
+      "from_tick": 38,
+      "gate_period": 4,
+      "limit": 96,
+      "mission": 16577,
+      "period": 4,
+      "seed": 3956402432,
+      "side": 8,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        0,
+        3,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 39
+      },
+      "from_tick": 12,
+      "gate_period": 4,
+      "limit": 180,
+      "mission": 17044,
+      "period": 4,
+      "seed": 2469022336,
+      "side": 15,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "classification": "other_cycle_8",
+      "cycle_directions": [
+        3,
+        2,
+        0,
+        1,
+        2,
+        2,
+        0,
+        0
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 100
+      },
+      "from_tick": 51,
+      "gate_period": 8,
+      "limit": 240,
+      "mission": 17365,
+      "period": 8,
+      "seed": 33739878,
+      "side": 20,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 29
+      },
+      "from_tick": 17,
+      "gate_period": 4,
+      "limit": 72,
+      "mission": 17502,
+      "period": 4,
+      "seed": 2664193232,
+      "side": 6,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 26
+      },
+      "from_tick": 19,
+      "gate_period": 4,
+      "limit": 72,
+      "mission": 17508,
+      "period": 4,
+      "seed": 619216193,
+      "side": 6,
+      "trigger_extended": 0,
+      "word": [
+        2,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        1,
+        1,
+        3,
+        3,
+        2,
+        0
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 38
+      },
+      "from_tick": 26,
+      "gate_period": 6,
+      "limit": 96,
+      "mission": 17659,
+      "period": 6,
+      "seed": 296966475,
+      "side": 8,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        2,
+        3,
+        2,
+        0,
+        1,
+        0
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 85
+      },
+      "from_tick": 100,
+      "gate_period": 6,
+      "limit": 204,
+      "mission": 18202,
+      "period": 6,
+      "seed": 1007649636,
+      "side": 17,
+      "trigger_extended": 0,
+      "word": [
+        2,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        1,
+        2,
+        0,
+        3,
+        0,
+        2
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 152
+      },
+      "from_tick": 41,
+      "gate_period": 6,
+      "limit": 216,
+      "mission": 18273,
+      "period": 6,
+      "seed": 3485264417,
+      "side": 18,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 30
+      },
+      "from_tick": 16,
+      "gate_period": 4,
+      "limit": 60,
+      "mission": 18468,
+      "period": 4,
+      "seed": 878257066,
+      "side": 5,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "classification": "other_cycle_10",
+      "cycle_directions": [
+        2,
+        2,
+        1,
+        0,
+        0,
+        2,
+        0,
+        3,
+        0,
+        2
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 33
+      },
+      "from_tick": 27,
+      "gate_period": 10,
+      "limit": 72,
+      "mission": 18551,
+      "period": 10,
+      "seed": 819606139,
+      "side": 6,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_8",
+      "cycle_directions": [
+        1,
+        1,
+        3,
+        1,
+        3,
+        3,
+        0,
+        2
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 27
+      },
+      "from_tick": 14,
+      "gate_period": 8,
+      "limit": 84,
+      "mission": 18610,
+      "period": 8,
+      "seed": 20176938,
+      "side": 7,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "classification": "other_cycle_8",
+      "cycle_directions": [
+        2,
+        2,
+        1,
+        0,
+        0,
+        2,
+        0,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 57
+      },
+      "from_tick": 53,
+      "gate_period": 8,
+      "limit": 96,
+      "mission": 18660,
+      "period": 8,
+      "seed": 130325878,
+      "side": 8,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        3,
+        0,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_8",
+      "cycle_directions": [
+        3,
+        2,
+        2,
+        1,
+        0,
+        0,
+        2,
+        0
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 26
+      },
+      "from_tick": 20,
+      "gate_period": 8,
+      "limit": 60,
+      "mission": 19477,
+      "period": 8,
+      "seed": 1332832303,
+      "side": 5,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 17
+      },
+      "from_tick": 6,
+      "gate_period": 4,
+      "limit": 72,
+      "mission": 19543,
+      "period": 4,
+      "seed": 3060937841,
+      "side": 6,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_10",
+      "cycle_directions": [
+        1,
+        0,
+        0,
+        2,
+        2,
+        3,
+        2,
+        0,
+        2,
+        0
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 33
+      },
+      "from_tick": 33,
+      "gate_period": 10,
+      "limit": 72,
+      "mission": 19567,
+      "period": 10,
+      "seed": 2643926907,
+      "side": 6,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 35
+      },
+      "from_tick": 6,
+      "gate_period": 4,
+      "limit": 84,
+      "mission": 19587,
+      "period": 4,
+      "seed": 3356122388,
+      "side": 7,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        3,
+        3,
+        1,
+        1,
+        2,
+        0
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 41
+      },
+      "from_tick": 14,
+      "gate_period": 6,
+      "limit": 96,
+      "mission": 19658,
+      "period": 6,
+      "seed": 2191252865,
+      "side": 8,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        2,
+        2,
+        0,
+        1,
+        0,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 26
+      },
+      "from_tick": 15,
+      "gate_period": 6,
+      "limit": 96,
+      "mission": 19667,
+      "period": 6,
+      "seed": 111699202,
+      "side": 8,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "classification": "late_after_intervention",
+      "cycle_directions": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": 110,
+        "wait": 104
+      },
+      "from_tick": 49,
+      "gate_period": 4,
+      "limit": 108,
+      "mission": 20754,
+      "period": 4,
+      "seed": 3751842476,
+      "side": 9,
+      "trigger_extended": 55,
+      "word": [
+        1,
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        0,
+        2,
+        0,
+        3,
+        1,
+        2
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 67
+      },
+      "from_tick": 36,
+      "gate_period": 6,
+      "limit": 156,
+      "mission": 21044,
+      "period": 6,
+      "seed": 1576431215,
+      "side": 13,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        1,
+        3,
+        3
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 101
+      },
+      "from_tick": 12,
+      "gate_period": 4,
+      "limit": 156,
+      "mission": 21054,
+      "period": 4,
+      "seed": 1462922064,
+      "side": 13,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        1,
+        3,
+        1,
+        3,
+        3,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 61
+      },
+      "from_tick": 23,
+      "gate_period": 6,
+      "limit": 132,
+      "mission": 21892,
+      "period": 6,
+      "seed": 3172542382,
+      "side": 11,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "classification": "other_cycle_8",
+      "cycle_directions": [
+        3,
+        3,
+        1,
+        3,
+        1,
+        1,
+        2,
+        0
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 85
+      },
+      "from_tick": 42,
+      "gate_period": 8,
+      "limit": 144,
+      "mission": 22010,
+      "period": 8,
+      "seed": 1690214662,
+      "side": 12,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 32
+      },
+      "from_tick": 6,
+      "gate_period": 4,
+      "limit": 84,
+      "mission": 22701,
+      "period": 4,
+      "seed": 3873748668,
+      "side": 7,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 25
+      },
+      "from_tick": 22,
+      "gate_period": 4,
+      "limit": 84,
+      "mission": 22717,
+      "period": 4,
+      "seed": 3423981513,
+      "side": 7,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        0,
+        2,
+        3,
+        2,
+        0,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 67
+      },
+      "from_tick": 57,
+      "gate_period": 6,
+      "limit": 108,
+      "mission": 22785,
+      "period": 6,
+      "seed": 146132188,
+      "side": 9,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        0,
+        2,
+        0,
+        1,
+        2,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 23
+      },
+      "from_tick": 24,
+      "gate_period": 6,
+      "limit": 72,
+      "mission": 23638,
+      "period": 6,
+      "seed": 2746198294,
+      "side": 6,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 29
+      },
+      "from_tick": 10,
+      "gate_period": 4,
+      "limit": 96,
+      "mission": 23802,
+      "period": 4,
+      "seed": 3914742129,
+      "side": 8,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 83
+      },
+      "from_tick": 12,
+      "gate_period": 4,
+      "limit": 120,
+      "mission": 23931,
+      "period": 4,
+      "seed": 178363252,
+      "side": 10,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "classification": "late_without_cycle",
+      "cycle_directions": [],
+      "extended_completions": {
+        "original": 172,
+        "six": 172,
+        "wait": 172
+      },
+      "from_tick": null,
+      "gate_period": 8,
+      "limit": 156,
+      "mission": 24066,
+      "period": null,
+      "seed": 1928694315,
+      "side": 13,
+      "trigger_extended": 0,
+      "word": [
+        2,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 86
+      },
+      "from_tick": 36,
+      "gate_period": 4,
+      "limit": 168,
+      "mission": 24151,
+      "period": 4,
+      "seed": 3279568720,
+      "side": 14,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 87
+      },
+      "from_tick": 25,
+      "gate_period": 4,
+      "limit": 168,
+      "mission": 24171,
+      "period": 4,
+      "seed": 4070268442,
+      "side": 14,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 53
+      },
+      "from_tick": 34,
+      "gate_period": 4,
+      "limit": 72,
+      "mission": 24699,
+      "period": 4,
+      "seed": 516417535,
+      "side": 6,
+      "trigger_extended": 0,
+      "word": [
+        2,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 38
+      },
+      "from_tick": 6,
+      "gate_period": 4,
+      "limit": 72,
+      "mission": 24702,
+      "period": 4,
+      "seed": 2344357866,
+      "side": 6,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 46
+      },
+      "from_tick": 18,
+      "gate_period": 4,
+      "limit": 84,
+      "mission": 24753,
+      "period": 4,
+      "seed": 3635289846,
+      "side": 7,
+      "trigger_extended": 0,
+      "word": [
+        2,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        3,
+        1,
+        3,
+        1,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 49
+      },
+      "from_tick": 38,
+      "gate_period": 6,
+      "limit": 108,
+      "mission": 24839,
+      "period": 6,
+      "seed": 3536221367,
+      "side": 9,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_8",
+      "cycle_directions": [
+        1,
+        3,
+        3,
+        0,
+        2,
+        1,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 83
+      },
+      "from_tick": 17,
+      "gate_period": 8,
+      "limit": 180,
+      "mission": 25264,
+      "period": 8,
+      "seed": 51033740,
+      "side": 15,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 23
+      },
+      "from_tick": 12,
+      "gate_period": 4,
+      "limit": 72,
+      "mission": 25668,
+      "period": 4,
+      "seed": 570147371,
+      "side": 6,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 47
+      },
+      "from_tick": 38,
+      "gate_period": 4,
+      "limit": 84,
+      "mission": 25735,
+      "period": 4,
+      "seed": 372080378,
+      "side": 7,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 38
+      },
+      "from_tick": 4,
+      "gate_period": 4,
+      "limit": 60,
+      "mission": 26678,
+      "period": 4,
+      "seed": 431100608,
+      "side": 5,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        3,
+        1,
+        1,
+        3,
+        3,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 27
+      },
+      "from_tick": 19,
+      "gate_period": 6,
+      "limit": 72,
+      "mission": 26699,
+      "period": 6,
+      "seed": 1997096815,
+      "side": 6,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 34
+      },
+      "from_tick": 8,
+      "gate_period": 4,
+      "limit": 84,
+      "mission": 26781,
+      "period": 4,
+      "seed": 3946708041,
+      "side": 7,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        3,
+        1,
+        1,
+        3,
+        3,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 40
+      },
+      "from_tick": 22,
+      "gate_period": 6,
+      "limit": 84,
+      "mission": 26808,
+      "period": 6,
+      "seed": 640515409,
+      "side": 7,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        3,
+        0,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        3,
+        1,
+        1,
+        3,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 46
+      },
+      "from_tick": 30,
+      "gate_period": 6,
+      "limit": 96,
+      "mission": 26826,
+      "period": 6,
+      "seed": 3750116602,
+      "side": 8,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        3,
+        1,
+        3,
+        3,
+        1,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 68
+      },
+      "from_tick": 18,
+      "gate_period": 6,
+      "limit": 108,
+      "mission": 26895,
+      "period": 6,
+      "seed": 568737051,
+      "side": 9,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 45
+      },
+      "from_tick": 13,
+      "gate_period": 4,
+      "limit": 108,
+      "mission": 26912,
+      "period": 4,
+      "seed": 569476398,
+      "side": 9,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        3,
+        3,
+        1,
+        1,
+        2,
+        0
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 71
+      },
+      "from_tick": 32,
+      "gate_period": 6,
+      "limit": 132,
+      "mission": 27065,
+      "period": 6,
+      "seed": 107863634,
+      "side": 11,
+      "trigger_extended": 0,
+      "word": [
+        2,
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 30
+      },
+      "from_tick": 6,
+      "gate_period": 4,
+      "limit": 72,
+      "mission": 27724,
+      "period": 4,
+      "seed": 240974615,
+      "side": 6,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 23
+      },
+      "from_tick": 14,
+      "gate_period": 4,
+      "limit": 96,
+      "mission": 27890,
+      "period": 4,
+      "seed": 420878149,
+      "side": 8,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_10",
+      "cycle_directions": [
+        3,
+        1,
+        1,
+        0,
+        0,
+        2,
+        2,
+        3,
+        3,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 71
+      },
+      "from_tick": 61,
+      "gate_period": 10,
+      "limit": 132,
+      "mission": 28083,
+      "period": 10,
+      "seed": 366854812,
+      "side": 11,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "classification": "other_cycle_8",
+      "cycle_directions": [
+        0,
+        3,
+        3,
+        1,
+        3,
+        1,
+        1,
+        2
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 42
+      },
+      "from_tick": 33,
+      "gate_period": 8,
+      "limit": 60,
+      "mission": 28675,
+      "period": 8,
+      "seed": 2118374992,
+      "side": 5,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_8",
+      "cycle_directions": [
+        1,
+        1,
+        3,
+        1,
+        3,
+        3,
+        0,
+        2
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 93
+      },
+      "from_tick": 70,
+      "gate_period": 8,
+      "limit": 144,
+      "mission": 29160,
+      "period": 8,
+      "seed": 222406594,
+      "side": 12,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 15
+      },
+      "from_tick": 12,
+      "gate_period": 4,
+      "limit": 60,
+      "mission": 29747,
+      "period": 4,
+      "seed": 116182586,
+      "side": 5,
+      "trigger_extended": 0,
+      "word": [
+        2,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 30
+      },
+      "from_tick": 8,
+      "gate_period": 4,
+      "limit": 84,
+      "mission": 29828,
+      "period": 4,
+      "seed": 3206534877,
+      "side": 7,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        1,
+        3,
+        3,
+        1,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 97
+      },
+      "from_tick": 43,
+      "gate_period": 6,
+      "limit": 144,
+      "mission": 30157,
+      "period": 6,
+      "seed": 851690905,
+      "side": 12,
+      "trigger_extended": 0,
+      "word": [
+        2,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "classification": "other_cycle_6",
+      "cycle_directions": [
+        3,
+        3,
+        1,
+        1,
+        2,
+        0
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 125
+      },
+      "from_tick": 110,
+      "gate_period": 6,
+      "limit": 192,
+      "mission": 30450,
+      "period": 6,
+      "seed": 3750339100,
+      "side": 16,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 27
+      },
+      "from_tick": 10,
+      "gate_period": 4,
+      "limit": 72,
+      "mission": 30826,
+      "period": 4,
+      "seed": 2046167736,
+      "side": 6,
+      "trigger_extended": 0,
+      "word": [
+        2,
+        1,
+        0,
+        3
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 42
+      },
+      "from_tick": 22,
+      "gate_period": 4,
+      "limit": 84,
+      "mission": 30909,
+      "period": 4,
+      "seed": 485118980,
+      "side": 7,
+      "trigger_extended": 0,
+      "word": [
+        1,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 43
+      },
+      "from_tick": 20,
+      "gate_period": 4,
+      "limit": 108,
+      "mission": 31011,
+      "period": 4,
+      "seed": 3577624340,
+      "side": 9,
+      "trigger_extended": 0,
+      "word": [
+        3,
+        0,
+        3,
+        3
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 36
+      },
+      "from_tick": 16,
+      "gate_period": 4,
+      "limit": 60,
+      "mission": 31748,
+      "period": 4,
+      "seed": 3266725992,
+      "side": 5,
+      "trigger_extended": 0,
+      "word": [
+        2,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "classification": "other_cycle_4",
+      "cycle_directions": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "extended_completions": {
+        "original": null,
+        "six": null,
+        "wait": 30
+      },
+      "from_tick": 18,
+      "gate_period": 4,
+      "limit": 60,
+      "mission": 31803,
+      "period": 4,
+      "seed": 867762743,
+      "side": 5,
+      "trigger_extended": 0,
+      "word": [
+        0,
+        0,
+        3,
+        1
+      ]
+    }
+  ],
+  "scope": "After inspecting primary outcomes. Gate phase used only for diagnosis. Original prefixes replayed. Limit extended from 12 to 50 times side. Missing values reflect noncompletion within the extended budget. No change to the original endpoints.",
+  "source_sha256": "6e5fc807fce6852818b23a9ad409ad17864dbc2b0ecb1f72c3b2d9177fe2396e"
+}

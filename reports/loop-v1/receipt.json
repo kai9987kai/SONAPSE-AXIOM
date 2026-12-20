@@ -1,0 +1,186 @@
+{
+  "arms": [
+    "local",
+    "six",
+    "four",
+    "wait"
+  ],
+  "audit": {
+    "clock": {
+      "equal_triples": 4798,
+      "instances": 91200,
+      "stride_two_equal_triples": 4
+    },
+    "encoding_cases": 512,
+    "graph": {
+      "connections": 86,
+      "depth": 15,
+      "gates": 50,
+      "inputs": 9,
+      "precision": "binary signals, signed INT8 coefficients, abs(preactivation)<=3"
+    },
+    "graph_json_bytes": 3394,
+    "graph_json_sha256": "aa9182276f3e8832c76e0e90e43277aa61ef69e6976cbaf528993d3f5bf0d1fe",
+    "mismatches": {
+      "boolean": 0,
+      "int8": 0,
+      "soft": 0,
+      "threshold": 0
+    },
+    "partition_sizes": [
+      2,
+      6,
+      10,
+      14,
+      18,
+      22
+    ],
+    "transition_table_sha256": "cba79712a9ecfb4ec0a7fe84594514e2b448d7aac4c8a9eec576602c49c1b02b",
+    "valid_cases": 352
+  },
+  "fields": [
+    "returned",
+    "ticks",
+    "moves",
+    "shortest",
+    "collected",
+    "walls",
+    "trigger"
+  ],
+  "phase": "fresh",
+  "protocol": "axiom-loop-v1",
+  "rows": {
+    "fresh": 32768
+  },
+  "seed": 747163203,
+  "shards": {
+    "fresh-00.npz": {
+      "bytes": 46044,
+      "sha256": "6a47eb7f0cb531a21f09d6fe3e79837be0b1340f4dd6f1de55e263b12a2df824"
+    },
+    "fresh-01.npz": {
+      "bytes": 45614,
+      "sha256": "3cefb880a4d3c20ab68e481a8ae826842058ec5645cd116eeb0a975c3a9f573a"
+    },
+    "fresh-02.npz": {
+      "bytes": 45962,
+      "sha256": "55d2f051039512c99ff178dd29c65589f715e72db0b7851b27048960429f58aa"
+    },
+    "fresh-03.npz": {
+      "bytes": 45761,
+      "sha256": "4458719dba68485d8b228e101419b5de521431dc09301b1bb4dd47b5aae9db4b"
+    },
+    "fresh-04.npz": {
+      "bytes": 45850,
+      "sha256": "a1fadd91efa3fd9a78ff9e604a21d4cc0c41c7d1c9a69f3b09fb358dd870c6b0"
+    },
+    "fresh-05.npz": {
+      "bytes": 45798,
+      "sha256": "f0828bbbf2d894a28ba3a98d2889c69ca38bff9a029f8f62563ce6a415d23fbb"
+    },
+    "fresh-06.npz": {
+      "bytes": 45911,
+      "sha256": "403b3703d735602797ca1010a4cd33fc34c54665f3217d3ab23adea0a2762666"
+    },
+    "fresh-07.npz": {
+      "bytes": 46188,
+      "sha256": "d927afab5f55f27e56d8d61f6d99c4f77b4c5207d845cd4c3cb8cf265bed7cbc"
+    },
+    "fresh-08.npz": {
+      "bytes": 46286,
+      "sha256": "af52d153890489b73d04641bccbff3a7620057c1d1a80cf186e47bbf4c31430d"
+    },
+    "fresh-09.npz": {
+      "bytes": 46469,
+      "sha256": "13e974984b6a3dbe358b88931d02251a1ce684d9d7ab1d6e0ba007ff5f3bcbcf"
+    },
+    "fresh-10.npz": {
+      "bytes": 46781,
+      "sha256": "1352c3d5ea32f3b7aab2ca92606fa534bd18f4b24ba2048cf99d2c79cd545dc0"
+    },
+    "fresh-11.npz": {
+      "bytes": 46194,
+      "sha256": "e0f0a9a070a6b2174156d215a3b2d304fd4643eb6b779beb8c0ff83b29e6d126"
+    },
+    "fresh-12.npz": {
+      "bytes": 46184,
+      "sha256": "bf0b3fda7dc53b91570f7cb5f1d33f57e676e06f098b383f6578206770aef389"
+    },
+    "fresh-13.npz": {
+      "bytes": 45622,
+      "sha256": "5eb73d66be1d63c86812e48b5c44c80f58972431b3ff57306bf706e7a060269d"
+    },
+    "fresh-14.npz": {
+      "bytes": 45569,
+      "sha256": "bca1b4640e8c54c614d55f0400712dee723d71ffa1527a8ce7193a0eb46f3312"
+    },
+    "fresh-15.npz": {
+      "bytes": 45807,
+      "sha256": "5f7c28fd9d80dacf4935d470225bbb443176f7f2b723ca4dc43052090b747f72"
+    },
+    "fresh-16.npz": {
+      "bytes": 45899,
+      "sha256": "bc3e8115f4182fc346caa4bc2762a9c6f5d84b06015f1222a05f3a9065e0cf78"
+    },
+    "fresh-17.npz": {
+      "bytes": 46113,
+      "sha256": "302d8d853b8f71b3bdcd10e18f308c4d4ff0ed0464cc0b06bbe3a26751cddd22"
+    },
+    "fresh-18.npz": {
+      "bytes": 46038,
+      "sha256": "9b5df086e80c4e813a93ed912c3ea7882a90e0249871c8913c9abf1c6e822e99"
+    },
+    "fresh-19.npz": {
+      "bytes": 46314,
+      "sha256": "c8120a5a743aad09c471eed7b436bdbe21f0873eb47de8fdb05873dd9672e514"
+    },
+    "fresh-20.npz": {
+      "bytes": 45850,
+      "sha256": "99039995c07b686c30f877f41e69f3d323dd478e3eacac4aaa533c4271a54d0d"
+    },
+    "fresh-21.npz": {
+      "bytes": 46239,
+      "sha256": "98fd561234ceae4837028d3e74452654cfa621340c767b06862be935f672b875"
+    },
+    "fresh-22.npz": {
+      "bytes": 45970,
+      "sha256": "4ed0e74756bf8430fda87bbaace2b54825918253b574022d0e9b3bb551512196"
+    },
+    "fresh-23.npz": {
+      "bytes": 45951,
+      "sha256": "3dbfcd572a67d369e1e3358fd3e96c0d0e0dddcb22da84e9bb6ae65153a20734"
+    },
+    "fresh-24.npz": {
+      "bytes": 46233,
+      "sha256": "a7f14e02cd96edda202d755323a75597998507b73a5e858ff29a585d3813299f"
+    },
+    "fresh-25.npz": {
+      "bytes": 45621,
+      "sha256": "37d37f0417f0ddd0b92dec178c03f7d27cdeb6db9e2e9ad803bee46415bdefd6"
+    },
+    "fresh-26.npz": {
+      "bytes": 45766,
+      "sha256": "4991f3770e26289dae37d5f5dd3cfbd8e8d519391db59700ff67db92abd392be"
+    },
+    "fresh-27.npz": {
+      "bytes": 46289,
+      "sha256": "28cf1a9a9faf729db3d8e6da28cd765697ba509f0971ac216ed5adf45d2f4bdf"
+    },
+    "fresh-28.npz": {
+      "bytes": 46049,
+      "sha256": "935c41ce6e22ae463ed0641037cc8a36fa0d5db050f474309df5ae090023c8cf"
+    },
+    "fresh-29.npz": {
+      "bytes": 45996,
+      "sha256": "68196b517f7a1ff3594fbe976777382f9c5c02a44a53c1d6af371a02a3a5dc9a"
+    },
+    "fresh-30.npz": {
+      "bytes": 45903,
+      "sha256": "114b9a835434c9dbf1efbba413c1701c561cb6915b2bcdc1510d9922747d0540"
+    },
+    "fresh-31.npz": {
+      "bytes": 46241,
+      "sha256": "41b92824e2609bf82b05bcdc632dccb48c28674393298d710cf7d32a10a69cff"
+    }
+  }
+}
