@@ -1,0 +1,15 @@
+{
+  "protocol":"axiom-external-v1",
+  "sources":["semeion","pendigits"],
+  "seed_offset":4097483,
+  "support_images":128,
+  "queries":[16,64],
+  "test_programs":1024,
+  "length":4,
+  "triple":[3,4,1],
+  "uniform_mix":0.01,
+  "widths":[14,18,20,22,26,30,32],
+  "heights":[28,32],
+  "slants":[-6,0,6],
+  "offsets":[-2,0,2]
+}

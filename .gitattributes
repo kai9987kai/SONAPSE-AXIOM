@@ -12,3 +12,5 @@ reports/** -text whitespace=blank-at-eol,space-before-tab,blank-at-eof,cr-at-eol
 research/upstream.json -text whitespace=blank-at-eol,space-before-tab,blank-at-eof,cr-at-eol
 datasets/optdigits/optdigits.* -text
 *.axg binary
+*.gz binary
+*.axt binary
