@@ -1,0 +1,17 @@
+{
+  "protocol": "axiom-courier-v1",
+  "seed": 81522717,
+  "cases": 512,
+  "length": 128,
+  "sizes": [7, 11],
+  "schedule": ["fixed", "drift", "independent", "forced"],
+  "primary": "drift",
+  "hazard": 0.08,
+  "step_factor": 12,
+  "smoothing": 0.01,
+  "missing": 2,
+  "minimum_gain": 0.05,
+  "state_margin": 0.01,
+  "ties": 10,
+  "timing_repeats": 7
+}

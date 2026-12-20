@@ -1,0 +1,36 @@
+# Courier study · can a compact plastic wiring help if two instructions are lost?
+
+The [20-bit result](WIRING_THEOREM.md) concerns ideal packets and a set of wiring hypotheses. It does **not** establish task performance, robustness or speed. We register a new environment and its [configuration](../configs/courier.json) here before running the empirical test.
+
+## Setup
+
+A robot must visit four resource stations in an ordered itinerary that can include repeats, collect one item on each visit and deliver the four items to the depot. The instructions consist of four spoken digits and four independently sampled images of those digits. Two speech positions, chosen uniformly without replacement, are always erased and explicitly marked missing. The camera has a persistent but potentially changing permutation between its slots and the four steps of the mission. The task order is always the speech order. Do not give the learner permutation labels, true station labels, hidden speech rows, test feedback or change notifications. Use the same independent UCI test speakers and writers, seed list, two alphabets, INT8 recognition checkpoints and 1% smoothing as in [the original order study](ALIGNMENT_PROTOCOL.md). These are **simulated** pairings. Test people and observations can recur. There is no new data collection or gradient training.
+
+Use four new sequences of 128 missions per alphabet. Use identical underlying itinerary, observed slots, source rows and terrain for each control and schedule. At each position the resource is independently uniform. Initially draw one uniform permutation. Under fixed wiring keep it, under drift redraw uniformly with probability 0.08 at every step, under independent wiring redraw every step, and in the forced control draw uniformly among the 23 different wirings. A redraw can otherwise return the same wiring. Store the entire sequence of changes. Use the same switch prior of 0.08 in numeric adaptation irrespective of schedule.
+
+Use the existing procedural world generator at sizes 7 and 11, alternating between them. The moving obstacle blocks entry into one cell on a predictable back-and-forth track. Only adjacent walls and a nearby current obstacle are visible, station positions and depot are given. A route is planned over the known map using breadth-first search, breaking ties in the order south, east, north, west. If no next step exists wait one tick. Collecting at the requested station takes one tick, including repeated requests. Stop at the depot with four items or after 12 × side length ticks. A team scores only when the four actual pickups are correct in order and delivered. Controllers get no information from completion for subsequent decisions. Replanning with accumulated wall memory is the default. Compare forgetting walls after each action and an explicitly privileged full initial map on the ordinal controller. A shortest-path lower bound uses full terrain without the moving obstacle.
+
+## Controls and equal access
+
+Markers $a_i$ and $b_j$ are speech and camera distributions. Missing speech rows are uniform. For a given prior over permutations, score an itinerary $x$ by
+
+$$\prod_i a_i(x_i) \sum_\pi p(\pi) \prod_i b_{\pi(i)}(x_i).$$
+
+Normalise and take the first maximum after rounding to ten decimal places. The finite word table has 256 rows. The full soft Bayesian filter updates its 24 probabilities by the product of the four inner products $\langle a_i,b_{\pi(i)}\rangle$ after mixing its prior with uniform mass. Each online controller sees the same observations and begins fresh at sequence boundaries.
+
+* Speech alone, blindly trusted links, counting the remaining hard image labels after subtracting the two speech labels, and the uniform-permutation order model. Counting fills missing positions from the sorted remainder, with the blind-pair estimate as fallback on a contradiction.
+* An explicitly privileged oracle uses the true wiring with the same recognisers. It does not receive true item values. A separate correct-itinerary control isolates map failures.
+* The 24-value FP64 Bayesian posterior with and without the reset mechanism, and a hard-observation numeric filter using the same 0.08 reset. A conventional memoryless uniform mixture is the primary nonadaptive control.
+* A **three-byte** baseline retains a 24-bit viable-set mask by intersecting with the current compatible set. A contradiction between frames restarts the mask at the current set. An internally impossible packet is uninformative.
+* The primary **ordinal** wiring update uses the rank of the last contradiction on each edge. Integrate over its tied best wirings with equal weights in the score above. Also try the first tied wiring alone. With noisy classifiers these masks can be wrong. The gating rule reuses the observation in the soft readout and is a heuristic. A nonempty but incorrect mask can be worse than retaining uncertainty. No soft-posterior equivalence claim follows from the hard theorem.
+* The packed three-byte identifiers and direct eight-byte edge implementation must give identical tied sets. Account separately for model assets, working storage, table data and interpreter. Compare against a smaller state without a calibration catalogue. Account for the catalogue or regenerated constants when discussing deployment.
+
+## Endpoints
+
+Primary endpoint is the proportion of successful deliveries in **drift**, including every mission. For each alphabet require the lower two-sided 95% Student endpoint over the 20 paired seed differences to exceed +5 percentage points for ordinal minus the memoryless mixture. Separately test ordinal minus the equal-byte viable set at a lower margin of −1 point. Require both alphabets for each joint claim. Compare the best numerical Bayesian control openly. These intervals describe variation of the pretrained recognisers on common fixed missions. They do not estimate uncertainty over new terrain populations. The other comparisons are descriptive.
+
+Retain every action word and completion, pickup sequence accuracy, first changed-wiring performance, recovery by lag, impossible packets, tied sets, state comparison, mission length, motion efficiency on completed missions and results by world size. Measure isolated policy and navigation costs separately. Use seven repeats at seed 211 on the same drift trace. Check planner paths independently against queue-based shortest paths. Budgets include every changed packet and all failures. No post hoc promotion based on the exploratory schedules.
+
+## Research relation
+
+The numerical baseline is the small exact version of a data association problem. [Schumitsch et al.](https://robots.stanford.edu/papers/schumitch-data-assoc05.pdf) use numerical links to represent assignment probabilities. [Huang et al.](https://jmlr.org/papers/v10/huang09a.html) study permutation inference by Fourier representations. [Corrales and Ríos Insua, 2026 preprint](https://arxiv.org/abs/2606.26457) discuss online adaptation using state-space models. The new edge update has bounded integer strengths and a hard compatibility rule. It resembles competitive plasticity in a connection graph. There is no anatomical or biological validation.
