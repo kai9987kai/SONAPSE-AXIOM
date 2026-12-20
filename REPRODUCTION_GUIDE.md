@@ -12,6 +12,20 @@ python -m axiom serve --port 8788
 
 Open `http://127.0.0.1:8788`. The dashboard runs on loopback and uses local files. No installation is needed on a machine with the listed dependencies already available.
 
+## Motion lab
+
+Use the current GitHub branch. The earlier Hugging Face EXG1 snapshot contains the trained models used here. The [motion comparison](research/LOOP_RESULTS.md) is a later experiment on unchanged predictions. Its [data recount](scripts/loop_report.py) works with Python and NumPy only. The full check regenerates the 32,768 original benchmark maps of this study and 40,960 archived neural missions. Under `--cc` it builds an independent C99 implementation in a temporary directory. Its controller runs in a child process so Windows can release the mapped file. Omit `--cc gcc` to use only Python. Each recording command requires an unused output name.
+
+```powershell
+python -m scripts.check_motion
+python -m scripts.check_motion --tests --full --cc gcc --record ../motion-local.json
+python -m axiom.loop_lab --port 8805
+```
+
+The last command starts the server. Open [Motion lab](http://127.0.0.1:8805/loops). With Playwright and local Chrome installed, run `python scripts/check_loops.py --browser "C:/Program Files/Google/Chrome/Application/chrome.exe"` in a second terminal. To reproduce one path without a browser use `python -c "from axiom.loop_lab import replay; print(replay('fresh',14)['arms']['six']['trigger'])"`. The expected detection tick is 17.
+
+The saved arrays group cases in chunks of 1,024. Each case row contains block or stream, side, world seed and four requested stations. The metric order is in the corresponding receipt. The last dimension of `tape` contains south, east, north, west, wait or collect as 0 through 5. Code 255 pads to 240 entries. Recorded mission numbers in the dashboard start at 1. Block and array indices start at 0. Current timing samples and native binary hashes can vary. The replay compares the actual input arrays, action sequences and outcomes.
+
 ## Reproduce the EXG1 addendum
 
 To try the two released models without the research checkout, use the [60,854-byte NumPy ZIP](docs/GATE_NUMPY.md) or the [166,086-byte Windows archive](docs/GATE.md). To check these packages from a source tree, use the following commands.

@@ -8,6 +8,14 @@ A CPU-first laboratory for a specific question. When does it pay to build a comp
 
 [Sensor and memory results](research/RESULTS.md) · [A0–A11 report](SCIENTIFIC_REPORT.md) · [Reproduction guide](REPRODUCTION_GUIDE.md) · [Implementation status](docs/IMPLEMENTATION_STATUS.md) · [Research dependency graph](research/SOURCES.md) · [Model cards](MODEL_CARD.md) · [Central integration](docs/CENTRAL_INTEGRATION.md)
 
+## Can the courier tell when it is stuck?
+
+**[Motion lab](research/LOOP_RESULTS.md)** compares a compiled movement monitor with the original planner, early intervention and always waiting for an obstructed step. On 32,768 new simulated missions, six alternating movements on a stable map identified 860 doomed routes in time to intervene. The courier rescued 856 of them. All 31,812 original successes kept exactly the same actions. Completion rose from 97.08% to 99.69%. Always waiting did better on average, and lost 182 original successes at the shortest deadline. [Read the proof and assumptions](research/LOOP_PROOF.md) · [Inspect all paired outcomes](reports/loop-results-v1/receipt.json)
+
+Run `python -m axiom.loop_lab --port 8805` from this branch. Open [mission 14](http://127.0.0.1:8805/loops?source=fresh&number=14) and select **Jump to detection**. The local server also exposes all earlier workbenches. This optional study was added after the EXG1 source ZIP. It uses the same trained recognisers and preserves the original commands.
+
+![Motion lab showing the two live trajectories from the first saved rescue](docs/images/loops.png)
+
 ## When should the agent trust its memory?
 
 [Download the portable Python application](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1/resolve/4ee1d951bd3fcbbc0f7e03046b61f18f12f90899/releases/SONAPSE-AXIOM-gate-numpy.zip?download=true) · [Windows x64 and ARM64](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1/resolve/4ee1d951bd3fcbbc0f7e03046b61f18f12f90899/releases/SONAPSE-AXIOM-gate-windows.zip?download=true) · [EXG1 source and research archive](https://huggingface.co/Kai9987kai/SONAPSE-AXIOM-EXG1/resolve/4ee1d951bd3fcbbc0f7e03046b61f18f12f90899/source/SONAPSE-AXIOM-50807a114a11.zip?download=true) · [Checksums and public verification](docs/verification/README.md#exg1-publication)

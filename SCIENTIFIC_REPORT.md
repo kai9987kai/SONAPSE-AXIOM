@@ -1,5 +1,7 @@
 # SONAPSE-AXIOM scientific report
 
+The [movement study](research/LOOP_RESULTS.md) is a separate comparison on 32,768 new assigned orders and a retrospective transfer to frozen neural predictions. The original pilot results below retain their original environment and planner.
+
 ## Follow-up on the cost of trusting history
 
 The [EX1 and EXG1 study](research/EXCHANGE_RESULTS.md) evaluates a failure of AXF1 under independent rewiring. The initial fixed gate missed its delivery tolerance. The separately specified follow-up learned four bytes of threshold instructions on frozen sensors, repeated the trial on larger new streams and cleared its four criteria. The improvement over the fixed gate appeared during gradual drift. The two tied on independent delivery, and both lost to unrestricted approaches during drift. [Evidence by seed](docs/verification/exchange-seeds.csv) · [Uncertainty and controls](docs/verification/exchange-comparisons.csv) · [Recovery after unannounced changes](docs/verification/RECOVERY.md)
