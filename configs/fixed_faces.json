@@ -1,0 +1,13 @@
+{
+  "protocol": "axiom-fixed-faces-v1",
+  "scale": 512,
+  "exponent_bits": 30,
+  "squares": 16,
+  "gap_limit": 32,
+  "hazard": [2,25],
+  "initial": 250,
+  "precision": 8,
+  "deployment_seed": 211,
+  "maximum_loss": 0.005,
+  "timing_repeats": 9
+}
