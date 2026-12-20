@@ -1,0 +1,432 @@
+{
+  "compilers": [
+    {
+      "compiler": "gcc.exe (Rev8, Built by MSYS2 project) 15.2.0",
+      "flags": [
+        "-std=c99",
+        "-O2",
+        "-ffp-contract=off",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-s",
+        "-Wl,--no-insert-timestamp"
+      ]
+    },
+    {
+      "compiler": "clang version 22.1.8",
+      "flags": [
+        "-std=c99",
+        "-O2",
+        "-ffp-contract=off",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-s"
+      ]
+    }
+  ],
+  "protocol": "axiom-native-sensors-v1",
+  "seconds": 135.79715209999995,
+  "source": {
+    "logical_cpu": 8,
+    "machine": "ARM64",
+    "numpy": "2.4.3",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "revision": "f713c65b43113f0294f76d0c3bc68b4ee6637c14",
+    "source_sha256": {
+      "axiom/compiler/binding.py": "8a14114f5c2034efde7fd4ac5a5a58e0f9649a2cf275bf75467746d11a571631",
+      "axiom/learning/glyph.py": "f0ff8997fca208cd172c83d93f108d0c5c9c8efdfaa0f9b3caf25dec60229e59",
+      "axiom/learning/speech.py": "b43ac9d5cd6efdd3cbd25937e33b8c57547d832ed496d7c710a0d56a0aae9603",
+      "axiom/quantisation/glyph.py": "a5197a145b9b016f796ff929dfd4521282a6870871dfbfc06db3b87e83c01916",
+      "axiom/quantisation/speech.py": "da41a4af4d11a0a9a9fadc684f804bdedf49240879d4d0cfc446b7734372cf5d",
+      "axiom/router/alignment.py": "e59a1a3e8527e53392042dae1b806c828aa035671f2d7e1bfbcfd9b97b560ee9",
+      "axiom/runtime/sensors.py": "2fe6aea5300a42dc104d105938d1fa185efa634610195e816d38d16b37545471",
+      "datasets/handwriting.py": "1b2b4c40165e3fb8543e7b0049a33e822533a7813e78c97d395503258f748c4a",
+      "datasets/utterances.py": "095be4081c22dd471efab460817f9832f7ebecd001b61660e990a399a73b7f52",
+      "experiments/binding.py": "ab5fa74f3e6d8edd689e041f4eba776ae0e3af2a1436670dbbb02b2e7de5bdb3",
+      "experiments/lab_native.py": "2cc761db8339227a664038d672e52b3404bc19529fd24b69591118c1786a617c",
+      "experiments/sensors_native.py": "c74cbf339d983f4b51d6ad4a7349e86d366f4541b4237fb83a37968e1b1a7308",
+      "native/c99/glyph.c": "32961ecc76a3e524ded18d9788ea72b808706a76ec5ca607f10992e725a2a469",
+      "native/c99/orbits.c": "526963f9bfe166601c65974eb950e0c92b07c01b408f3ab3066d88a4c8e51f49",
+      "native/c99/orbits.h": "1a75d5e7fad7d9574f4120576b576a1a10dc7a53b567b45b6b282090d26aebd5",
+      "native/c99/parallel.c": "f99ac703c4ae7eac0976b10587a5331f24164d8a2a11100cfc72c40fab656c85",
+      "native/c99/sensors_cli.c": "c5c5053826cffb411eb5aec7a32b55d41c8bbac6afd921937dd1eb7fa7562a36",
+      "native/c99/voice.c": "273fbfa32bd3d32f930f9fd99ac19e9004371e9a2d63df062b9783a54d00cea2",
+      "reports/alignment-v1/receipt.json": "739e5121bdf18eff6cda22d02fb25680e3cab90ff4184a92da5ba790226284c8",
+      "reports/binding-v1/receipt.json": "7fa288629865064e514f77ccb55bbbc3d2117a530eb907fadec1e1284c3c2ae9"
+    },
+    "system": "Windows-11-10.0.28120-SP0",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "tolerance": 5e-05,
+  "verified": [
+    {
+      "alphabets": {
+        "0123": {
+          "bind": {
+            "adjacent": {
+              "cases": 2048,
+              "choice_sha256": "839f0b96094021d6df182a1344d9401df530fe1919222fd9a3a01a68959afb2b",
+              "correct": 2036,
+              "max_bound_slack_required": 1.9646647642090898e-09,
+              "mismatches": 0,
+              "routes": [
+                15,
+                2033,
+                0
+              ]
+            },
+            "crossed": {
+              "cases": 2048,
+              "choice_sha256": "46e7544af531c89034d2e8af71c71477bf04026b3d39b7d1209a6865b8f0e9d5",
+              "correct": 2030,
+              "max_bound_slack_required": 1.5991537982706916e-08,
+              "mismatches": 0,
+              "routes": [
+                8,
+                2040,
+                0
+              ]
+            },
+            "nested": {
+              "cases": 2048,
+              "choice_sha256": "40723852f6c1ed7a4738831f1790b4842b51355a51a554497f754804c98bff60",
+              "correct": 2035,
+              "max_bound_slack_required": 2.442299388283331e-07,
+              "mismatches": 0,
+              "routes": [
+                19,
+                2029,
+                0
+              ]
+            }
+          },
+          "model": {
+            "seed": 211,
+            "visual": "3539d60a8b6a40b77b3077d8a07a330d9ce49a4b690e5a3e69f4a7fde163c141",
+            "voice": "95249590b042fe169f404d7d10e6bb45c0859115affd646081151d3d455ddb81"
+          },
+          "orbit": {
+            "aligned": {
+              "cases": 2048,
+              "choice_sha256": "1a1670895f9fc650c76777f98734ff439051e1181a738760a271af3fab6e8cd5",
+              "correct": 2032,
+              "max_answer_error": 5.176211840263178e-07,
+              "max_regime_error": 2.897659639178318e-07,
+              "mismatches": 0
+            },
+            "permutation": {
+              "cases": 2048,
+              "choice_sha256": "7c464a873eaa8695afc2a33a8b5469098451fd95a6b3a3987a8648aae541d85e",
+              "correct": 2013,
+              "max_answer_error": 5.54569774435798e-07,
+              "max_regime_error": 4.5342063503817087e-07,
+              "mismatches": 0
+            },
+            "rotation": {
+              "cases": 2048,
+              "choice_sha256": "84d50533d94359f93fb740fdcca13cdd0e83c71922a65d92eb5ed98b5471796f",
+              "correct": 2022,
+              "max_answer_error": 5.176211840263178e-07,
+              "max_regime_error": 2.8965545390002845e-07,
+              "mismatches": 0
+            },
+            "unrelated": {
+              "cases": 2048,
+              "choice_sha256": "a6748161c22e83be5dfa2dccba4521382ea4616d04e226f16b7bcbc340c485ad",
+              "correct": 1969,
+              "max_answer_error": 5.283043483794714e-07,
+              "max_regime_error": 3.8852425177093863e-07,
+              "mismatches": 0
+            }
+          },
+          "voice": {
+            "cases": 869,
+            "choice_sha256": "19bb094f2bcb0f59c14865cd94597021a50874ed57365546742055ec5d16381f",
+            "correct": 859,
+            "max_abs_error": 4.2311257175686734e-07,
+            "mismatches": 0
+          }
+        },
+        "6789": {
+          "bind": {
+            "adjacent": {
+              "cases": 2048,
+              "choice_sha256": "42fb48c1000adbd68f7bf3a73b87cb7cff69e758c1789fdfe5758d207b72f327",
+              "correct": 2045,
+              "max_bound_slack_required": 6.086587234221952e-09,
+              "mismatches": 0,
+              "routes": [
+                0,
+                2048,
+                0
+              ]
+            },
+            "crossed": {
+              "cases": 2048,
+              "choice_sha256": "65455f7160b11f58ef884389a8a7d5a5904b78b77b89091c576ba8073674fcb6",
+              "correct": 2038,
+              "max_bound_slack_required": 1.5601514080643142e-08,
+              "mismatches": 0,
+              "routes": [
+                2,
+                2046,
+                0
+              ]
+            },
+            "nested": {
+              "cases": 2048,
+              "choice_sha256": "535c8a154b7dc2d8a03bfa727b72ecdf5dcf9128610163cb9cedf537b9be34a2",
+              "correct": 2042,
+              "max_bound_slack_required": 2.4042506208132863e-08,
+              "mismatches": 0,
+              "routes": [
+                1,
+                2047,
+                0
+              ]
+            }
+          },
+          "model": {
+            "seed": 211,
+            "visual": "e300ae0b3e3d714ef7ee85640bc3ea79f670732a52026e00d7343c976fe6c03d",
+            "voice": "8169863cde06ea0b28e72a4edaecc140830b859344420cef18773e17fed97e9b"
+          },
+          "orbit": {
+            "aligned": {
+              "cases": 2048,
+              "choice_sha256": "08489a2cf6b720c0793b5858cd212bac9aab030a14509eaec4ed5be0f2bca9bd",
+              "correct": 2032,
+              "max_answer_error": 4.498961793386602e-07,
+              "max_regime_error": 4.6079212567828876e-07,
+              "mismatches": 0
+            },
+            "permutation": {
+              "cases": 2048,
+              "choice_sha256": "d68bcb626e495b214d7cc5dbcd5d454a3384228cdd76c6a810996d6849e17cf4",
+              "correct": 2021,
+              "max_answer_error": 4.795083770048336e-07,
+              "max_regime_error": 6.606496100181047e-07,
+              "mismatches": 0
+            },
+            "rotation": {
+              "cases": 2048,
+              "choice_sha256": "924c64d67b2455642bfa16c3392cc5e08628c5da3693f54f348c42d9567b9143",
+              "correct": 2024,
+              "max_answer_error": 2.690699129337393e-07,
+              "max_regime_error": 6.168179315091393e-07,
+              "mismatches": 0
+            },
+            "unrelated": {
+              "cases": 2048,
+              "choice_sha256": "e47e29156db391db9332320cc3439bc4c34c0489b988e64311ad7a655c8707f7",
+              "correct": 1990,
+              "max_answer_error": 3.083729386288425e-07,
+              "max_regime_error": 4.076826588539362e-07,
+              "mismatches": 0
+            }
+          },
+          "voice": {
+            "cases": 866,
+            "choice_sha256": "14980f8faddb495b86693b1e467f9e48bb2d5a2e1e4455532e43b4bea50ea086",
+            "correct": 857,
+            "max_abs_error": 3.1663052479924403e-07,
+            "mismatches": 0
+          }
+        }
+      },
+      "bytes": 33280,
+      "file": "axiom-sensors.exe",
+      "invalid_rejected": 30,
+      "machine": "x64",
+      "sha256": "55da2b56d50206f01ba05684b61933f5e1281e7fde6adf907ea1d464ec12a61d"
+    },
+    {
+      "alphabets": {
+        "0123": {
+          "bind": {
+            "adjacent": {
+              "cases": 2048,
+              "choice_sha256": "839f0b96094021d6df182a1344d9401df530fe1919222fd9a3a01a68959afb2b",
+              "correct": 2036,
+              "max_bound_slack_required": 1.9646647642090898e-09,
+              "mismatches": 0,
+              "routes": [
+                15,
+                2033,
+                0
+              ]
+            },
+            "crossed": {
+              "cases": 2048,
+              "choice_sha256": "46e7544af531c89034d2e8af71c71477bf04026b3d39b7d1209a6865b8f0e9d5",
+              "correct": 2030,
+              "max_bound_slack_required": 1.5991537982706916e-08,
+              "mismatches": 0,
+              "routes": [
+                8,
+                2040,
+                0
+              ]
+            },
+            "nested": {
+              "cases": 2048,
+              "choice_sha256": "40723852f6c1ed7a4738831f1790b4842b51355a51a554497f754804c98bff60",
+              "correct": 2035,
+              "max_bound_slack_required": 2.442299388283331e-07,
+              "mismatches": 0,
+              "routes": [
+                19,
+                2029,
+                0
+              ]
+            }
+          },
+          "model": {
+            "seed": 211,
+            "visual": "3539d60a8b6a40b77b3077d8a07a330d9ce49a4b690e5a3e69f4a7fde163c141",
+            "voice": "95249590b042fe169f404d7d10e6bb45c0859115affd646081151d3d455ddb81"
+          },
+          "orbit": {
+            "aligned": {
+              "cases": 2048,
+              "choice_sha256": "1a1670895f9fc650c76777f98734ff439051e1181a738760a271af3fab6e8cd5",
+              "correct": 2032,
+              "max_answer_error": 5.176211839152955e-07,
+              "max_regime_error": 2.897659639178318e-07,
+              "mismatches": 0
+            },
+            "permutation": {
+              "cases": 2048,
+              "choice_sha256": "7c464a873eaa8695afc2a33a8b5469098451fd95a6b3a3987a8648aae541d85e",
+              "correct": 2013,
+              "max_answer_error": 5.54569774435798e-07,
+              "max_regime_error": 4.5342063503817087e-07,
+              "mismatches": 0
+            },
+            "rotation": {
+              "cases": 2048,
+              "choice_sha256": "84d50533d94359f93fb740fdcca13cdd0e83c71922a65d92eb5ed98b5471796f",
+              "correct": 2022,
+              "max_answer_error": 5.176211839152955e-07,
+              "max_regime_error": 2.8965545390002845e-07,
+              "mismatches": 0
+            },
+            "unrelated": {
+              "cases": 2048,
+              "choice_sha256": "a6748161c22e83be5dfa2dccba4521382ea4616d04e226f16b7bcbc340c485ad",
+              "correct": 1969,
+              "max_answer_error": 5.283043483794714e-07,
+              "max_regime_error": 3.8852425177093863e-07,
+              "mismatches": 0
+            }
+          },
+          "voice": {
+            "cases": 869,
+            "choice_sha256": "19bb094f2bcb0f59c14865cd94597021a50874ed57365546742055ec5d16381f",
+            "correct": 859,
+            "max_abs_error": 4.2311257175686734e-07,
+            "mismatches": 0
+          }
+        },
+        "6789": {
+          "bind": {
+            "adjacent": {
+              "cases": 2048,
+              "choice_sha256": "42fb48c1000adbd68f7bf3a73b87cb7cff69e758c1789fdfe5758d207b72f327",
+              "correct": 2045,
+              "max_bound_slack_required": 6.086587234221952e-09,
+              "mismatches": 0,
+              "routes": [
+                0,
+                2048,
+                0
+              ]
+            },
+            "crossed": {
+              "cases": 2048,
+              "choice_sha256": "65455f7160b11f58ef884389a8a7d5a5904b78b77b89091c576ba8073674fcb6",
+              "correct": 2038,
+              "max_bound_slack_required": 1.5601514080643142e-08,
+              "mismatches": 0,
+              "routes": [
+                2,
+                2046,
+                0
+              ]
+            },
+            "nested": {
+              "cases": 2048,
+              "choice_sha256": "535c8a154b7dc2d8a03bfa727b72ecdf5dcf9128610163cb9cedf537b9be34a2",
+              "correct": 2042,
+              "max_bound_slack_required": 2.4042506208132863e-08,
+              "mismatches": 0,
+              "routes": [
+                1,
+                2047,
+                0
+              ]
+            }
+          },
+          "model": {
+            "seed": 211,
+            "visual": "e300ae0b3e3d714ef7ee85640bc3ea79f670732a52026e00d7343c976fe6c03d",
+            "voice": "8169863cde06ea0b28e72a4edaecc140830b859344420cef18773e17fed97e9b"
+          },
+          "orbit": {
+            "aligned": {
+              "cases": 2048,
+              "choice_sha256": "08489a2cf6b720c0793b5858cd212bac9aab030a14509eaec4ed5be0f2bca9bd",
+              "correct": 2032,
+              "max_answer_error": 4.498961793386602e-07,
+              "max_regime_error": 4.6079212567828876e-07,
+              "mismatches": 0
+            },
+            "permutation": {
+              "cases": 2048,
+              "choice_sha256": "d68bcb626e495b214d7cc5dbcd5d454a3384228cdd76c6a810996d6849e17cf4",
+              "correct": 2021,
+              "max_answer_error": 4.795083770048336e-07,
+              "max_regime_error": 6.606496100181047e-07,
+              "mismatches": 0
+            },
+            "rotation": {
+              "cases": 2048,
+              "choice_sha256": "924c64d67b2455642bfa16c3392cc5e08628c5da3693f54f348c42d9567b9143",
+              "correct": 2024,
+              "max_answer_error": 2.690699129337393e-07,
+              "max_regime_error": 6.168179315091393e-07,
+              "mismatches": 0
+            },
+            "unrelated": {
+              "cases": 2048,
+              "choice_sha256": "e47e29156db391db9332320cc3439bc4c34c0489b988e64311ad7a655c8707f7",
+              "correct": 1990,
+              "max_answer_error": 3.083729386288425e-07,
+              "max_regime_error": 4.076826588539362e-07,
+              "mismatches": 0
+            }
+          },
+          "voice": {
+            "cases": 866,
+            "choice_sha256": "14980f8faddb495b86693b1e467f9e48bb2d5a2e1e4455532e43b4bea50ea086",
+            "correct": 857,
+            "max_abs_error": 3.1663052479924403e-07,
+            "mismatches": 0
+          }
+        }
+      },
+      "bytes": 38400,
+      "file": "axiom-sensors-arm64.exe",
+      "invalid_rejected": 30,
+      "machine": "arm64",
+      "sha256": "9be1d117a7cc13d22bb5a89cb0aee78e959771be5ff8387c5e32f3b348fd130b"
+    }
+  ]
+}
