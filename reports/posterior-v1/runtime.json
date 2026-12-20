@@ -1,0 +1,164 @@
+{
+  "boundary": "Seed 211, 512 drift tasks. Includes actual packing, unpacking, update, metrics and word inference. Excludes perception, common table construction, file I/O, midpoint restart checks and navigation.",
+  "seconds": 169.29141289999825,
+  "source": {
+    "logical_cpu": 8,
+    "machine": "AMD64",
+    "numpy": "2.4.3",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "revision": "05a73e438f2dacebe05ea74580976b184de822e9",
+    "source_sha256": {
+      "axiom/connectome/courier.py": "210f5fe3fa79a08bd96822982c5afbec244b266dd7e66774d7a29381cc4aa485",
+      "axiom/connectome/wiring.py": "f7eec2045a33993dadebb3512743a947f4226981bd48e8e30b0d5aed9e38b555",
+      "axiom/memory/posterior.py": "0697642f41341f3f2f0dfa39525ab8a2a8e217a5d1f16692583119df8fc98daf",
+      "axiom/router/alignment.py": "e59a1a3e8527e53392042dae1b806c828aa035671f2d7e1bfbcfd9b97b560ee9",
+      "configs/binding.json": "431fee161e4d7198df0eb495ce71c6b840f66ba47b5fa6a890914ffd87320478",
+      "configs/courier.json": "11efc3a14bab784639287e67cb44faf879bdebd63ca8da72f8f94d53cec31ce3",
+      "configs/posterior.json": "65156d1ae0b324d7789c6a94a8601f97962ef88db637bc5bc7a663ca7a53ad80",
+      "environments/__init__.py": "afe9df9a532985863e5a3df922a6679cbdd87a01825daefc1691e37bd69114f7",
+      "environments/courier.py": "7e7ed7af71efba56b4f7e2a5068a1e2ae7c6c0b4a695b1744ac668b250e77220",
+      "experiments/binding.py": "ab5fa74f3e6d8edd689e041f4eba776ae0e3af2a1436670dbbb02b2e7de5bdb3",
+      "experiments/courier.py": "d6353d8ee5b507fefc2f1718cc26e3de4206068f8395a5499d337cd8c00059ae",
+      "experiments/evidence.py": "ac8213fcaac80f7b31b214058f341d5ac6e6f6864a67c53cc2d1916c21ea5395",
+      "experiments/posterior.py": "153c7f7bb4e1a0d90aa1854088bbd457b2062359fdc45ca6f6a3f7c337ec0daa",
+      "reports/wiring-v1/certificate.json": "12129acda58aa2ff5c73bf9669dc5e3d4418260deac6715c19bf2214eac26035",
+      "research/COURIER_PROTOCOL.md": "c24e9f99327129c2ec7c7d035c68a55a473c5d761315027aacc682beba0e6de5",
+      "research/POSTERIOR_PROTOCOL.md": "925a05058d29b35d2ffe1ba25bf2e9fc6a23d5eada956c95898b0cf249aec3da",
+      "research/WIRING_THEOREM.md": "1946a4d7694852756ae0574c88ce6b070552c32c96204c1050d5314bc0179ad9",
+      "scripts/check_courier.py": "c447d91cef83f3a09eb891ba9ba57a0e1b9060ee605eeacb9d5e03c610d53be1"
+    },
+    "system": "Windows-11-10.0.28120-SP0",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "timings": {
+    "0123": {
+      "bayes": {
+        "median_us": 32.3404296875,
+        "us": [
+          32.3404296875,
+          41.645703125,
+          40.86796875,
+          27.5560546875,
+          31.216015625,
+          29.481640625,
+          33.990625
+        ]
+      },
+      "eighths": {
+        "median_us": 108.9228515625,
+        "us": [
+          120.990625,
+          108.6087890625,
+          108.9228515625,
+          142.2294921875,
+          104.470703125,
+          108.317578125,
+          113.2099609375
+        ]
+      },
+      "lattice": {
+        "median_us": 270.637109375,
+        "us": [
+          287.533203125,
+          297.1197265625,
+          300.922265625,
+          270.637109375,
+          267.1259765625,
+          263.6705078125,
+          269.935546875
+        ]
+      },
+      "uniform_set": {
+        "median_us": 83.0248046875,
+        "us": [
+          79.1578125,
+          82.7599609375,
+          89.9541015625,
+          69.9853515625,
+          117.894140625,
+          83.0248046875,
+          85.83984375
+        ]
+      },
+      "union": {
+        "median_us": 302.821484375,
+        "us": [
+          337.4119140625,
+          300.3154296875,
+          302.821484375,
+          313.9060546875,
+          293.607421875,
+          289.9751953125,
+          317.3662109375
+        ]
+      }
+    },
+    "6789": {
+      "bayes": {
+        "median_us": 31.2779296875,
+        "us": [
+          25.232421875,
+          31.08984375,
+          45.3884765625,
+          26.429296875,
+          33.8849609375,
+          31.2896484375,
+          31.2779296875
+        ]
+      },
+      "eighths": {
+        "median_us": 107.5962890625,
+        "us": [
+          110.8654296875,
+          107.5962890625,
+          94.731640625,
+          103.532421875,
+          108.1857421875,
+          104.80625,
+          109.17109375
+        ]
+      },
+      "lattice": {
+        "median_us": 271.82109375,
+        "us": [
+          259.7783203125,
+          278.235546875,
+          271.82109375,
+          268.7212890625,
+          292.77890625,
+          275.8173828125,
+          270.12265625
+        ]
+      },
+      "uniform_set": {
+        "median_us": 82.4470703125,
+        "us": [
+          82.4470703125,
+          89.73515625,
+          78.6609375,
+          80.5791015625,
+          87.2765625,
+          79.6478515625,
+          93.740625
+        ]
+      },
+      "union": {
+        "median_us": 297.05234375,
+        "us": [
+          301.84609375,
+          284.66875,
+          300.738671875,
+          314.8458984375,
+          265.119140625,
+          297.05234375,
+          294.7634765625
+        ]
+      }
+    }
+  }
+}
