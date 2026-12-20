@@ -5,6 +5,7 @@ from axiom.router.acquisition import (acquire, compile_scores, optimal, hindsigh
                                        POLICIES, GUARD, contract)
 from axiom.router.alignment import combine, answers
 from experiments.binding import world_table
+from experiments.acquisition import check_reads
 from scripts.check_acquisition import check
 
 
@@ -39,6 +40,8 @@ def test_no_unobserved_image_reads_and_all_routes():
 
         out = acquire(a, t, read, policy)
         assert np.array_equal(out.actions, actual.argmax(1))
+        audited = check_reads(scores, a, b, t, actual.argmax(1), lower, policy)
+        assert np.array_equal(audited.route, out.route)
         assert np.all(out.reads >= lower)
         assert out.fallback[1] and out.reads[1] == 4
         assert out.reads[0] == 0

@@ -59,7 +59,7 @@ def check_reads(scores, a, b, table, ref, lower, method):
     def observe(indices, j):
         if reads[indices,j].any() or len(np.unique(indices)) != len(indices):
             raise ArithmeticError("duplicate optical reads")
-        reads[indices,j] = reads[indices].sum(1)+1
+        reads[indices,j] = np.count_nonzero(reads[indices], axis=1)+1
         return b[indices,j]
 
     result = acquire(a, table, observe, method, precompiled=scores)
