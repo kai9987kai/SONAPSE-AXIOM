@@ -1,0 +1,10 @@
+{
+  "protocol":"axiom-terminal-annotation-v1",
+  "support_offset":370921,
+  "seeds":[211,223,227,229,233,239,241,251,257,263,269,271,277,281,283,293,307,311,313,317],
+  "alphabets":[[0,1,2,3],[6,7,8,9]],
+  "budgets":[16,32,64,128],
+  "kernel":{"gamma":0.5,"ridge":0.1},
+  "export":{"budget":64,"seed":211,"precision":"int8"},
+  "primary":{"budget":64,"treatment":"adaptive","control":"one_per_answer"}
+}
