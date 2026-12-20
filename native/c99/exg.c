@@ -1,15 +1,10 @@
 /* EXG1. A learned advance, hold and reset table with an integer exposure check. */
 #include "exg.h"
 #include <string.h>
-#ifdef _WIN32
-#define API __declspec(dllexport)
-#else
-#define API
-#endif
 
 /* ratio[0:2] gives unnormalised numerator and denominator. Return 2 for
    well-formed but excessive risk, 1 for a format error, 0 for accepted. */
-API int exg_valid(const uint8_t *rule,size_t size,uint32_t *ratio) {
+EXG_API int exg_valid(const uint8_t *rule,size_t size,uint32_t *ratio) {
     if (!rule || size!=EXG_SIZE || memcmp(rule,"EXG1",4)) return 1;
     uint32_t up[5]={0},stay[5]={0};
     for (int i=0;i<4;++i) {
@@ -58,7 +53,7 @@ int exg_step(const struct Ex1Tables *t,struct AxfScratch *s,const uint8_t *raw,
 
 /* All input arrays are contiguous. The host validates paired file digests.
    Rows have 208 floats, 256 pixels, one mask and eight output bytes. */
-API int exg_batch(const uint8_t *raw,size_t size,const uint8_t *rule,size_t rule_size,
+EXG_API int exg_batch(const uint8_t *raw,size_t size,const uint8_t *rule,size_t rule_size,
                   const uint8_t *mask,const float *features,const uint8_t *images,
                   int count,int length,uint8_t *out) {
     struct Ex1Tables t;
@@ -78,7 +73,7 @@ API int exg_batch(const uint8_t *raw,size_t size,const uint8_t *rule,size_t rule
 
 /* Full transition check over 251 possible starting states, ranks 2..24,
    loss of singleton, and a change of assignment. No score inputs required. */
-API int exg_check_transitions(const uint8_t *rule,size_t size,uint8_t *out) {
+EXG_API int exg_check_transitions(const uint8_t *rule,size_t size,uint8_t *out) {
     if (exg_valid(rule,size,NULL) || !out) return 1;
     for (unsigned i=0;i<EX1_CODES;++i) {
         unsigned old=base(i);
