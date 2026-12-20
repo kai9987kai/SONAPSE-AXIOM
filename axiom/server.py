@@ -260,6 +260,12 @@ class Handler(BaseHTTPRequestHandler):
                 params = parse_qs(query, strict_parsing=True, keep_blank_values=True, max_num_fields=1)
                 key = params["alphabet"][0]
                 self._send(model_asset(key), "application/octet-stream", filename=f"AXIOM-COURIER-{key}.axw")
+            elif path == "/api/courier/axf":
+                from urllib.parse import parse_qs
+                from axiom.fixed_ui import model_asset
+                params = parse_qs(query, strict_parsing=True, keep_blank_values=True, max_num_fields=1)
+                key = params["alphabet"][0]
+                self._send(model_asset(key), "application/octet-stream", filename=f"AXIOM-FACES-{key}.axf")
             elif path == "/api/studio/model":
                 from urllib.parse import parse_qs
                 from axiom.studio import model_asset

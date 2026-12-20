@@ -40,3 +40,23 @@ def test_intervention_changes_decision_without_rewriting_memory():
 def test_invalid_inputs(cfg):
     with pytest.raises(ValueError):
         ui.trial(cfg)
+
+
+@pytest.mark.parametrize("alphabet,schedule,case", [
+    ("0123", "drift", 25), ("0123", "independent", 5120), ("6789", "drift", 3), ("6789", "independent", 55)])
+def test_exact_trace(alphabet, schedule, case):
+    cfg = {"method": "fixed", "corpus": "crossed", "alphabet": alphabet, "case": case, "schedule": schedule}
+    trial = ui.trial(cfg)
+    result = trial["integer"]
+    assert result["word"] == trial["methods"]["fixed"]["archive_word"]
+    assert result["after"] == int(trial["decision"]["state_hex"], 16)
+    assert result["strict"] == (int(result["candidate_mass"]) > int(result["upper"]))
+    assert isinstance(result["upper"], str) and int(result["rival_mass"]) <= int(result["upper"])
+    if case == 25:
+        assert result["strict"] and not trial["methods"]["fixed"]["correct"]
+    if case == 5120:
+        assert not result["strict"] and result["candidate_mass"] == result["rival_mass"]
+    blocked = ui.trial({**cfg, "block": 5})
+    assert blocked["integer"]["after"] == result["after"]
+    assert blocked["decision"]["matrix"][1][1] == 0
+    assert ui.trial({**cfg, "reset": True})["integer"]["before"] == 250

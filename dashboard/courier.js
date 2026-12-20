@@ -116,12 +116,19 @@ by("prevStep").onclick=()=>seek(+by("tick").value-1);
 by("step").onclick=()=>seek(+by("tick").value+1);
 by("tick").oninput=()=>seek(+by("tick").value);
 by("reveal").onchange=()=>{if(data) drawBoard(+by("tick").value);};
+function readings() {
+  if (data.config.method!=="fixed") return data.sensors;
+  const top=counts=>counts.indexOf(Math.max(...counts));
+  const p=data.integer;
+  return {...data.sensors, camera:p.camera_counts.map(top),
+          voice:p.voice_counts.map((row,i)=>data.sensors.voice[i]===-1?-1:top(row))};
+}
 function itinerary() {
   const d=data.decision, outcome=data.methods[data.config.method];
   by("verdict").textContent=outcome.success?"Delivered":!outcome.reached?"Timed out":"Wrong order";
   by("verdict").className="chip "+(outcome.success?"right":"wrong");
   by("itinerary").replaceChildren();
-  for (const [name,row] of [["Heard",data.sensors.voice],["Predicted",d.stations],["Requested",data.truth]]) {
+  for (const [name,row] of [["Heard",readings().voice],["Predicted",d.stations],["Requested",data.truth]]) {
     const line=element("div",null,name==="Predicted"?"prediction":"");
     line.append(element("span",name));
     row.forEach((v,i)=>{
@@ -149,7 +156,7 @@ function picture(image,index,digit) {
   return host;
 }
 function connections() {
-  const root=by("connections"), d=data.decision, s=data.sensors;
+  const root=by("connections"), d=data.decision, s=readings();
   const m=data.config.method;
   by("state").textContent=data.methods[m].state_bytes+" B state";
   const hard=["ordinal","mask"].includes(m);
@@ -250,17 +257,77 @@ function audit() {
   }
   by("hash").textContent="AXW1 · SHA-256 "+s.model_sha256;
 }
+function proof() {
+  const p=data.integer, active=data.config.method==="fixed";
+  by("routeProof").hidden=!p;
+  if (!p) return;
+  if (!names.fixed) {
+    names.fixed="AXF1 integer";
+    sizes.fixed=1;
+    by("method").add(new Option("AXF1 integer · 1 B","fixed"));
+  }
+  by("proofStatus").textContent=p.strict?"Strict winner":"Full search";
+  by("proofStatus").className="chip "+(p.strict?"right":"");
+  const why=p.strict?"The proposed route beats an upper bound on every other score. The native decoder can accept it immediately.":
+    "The bound leaves more than one possibility. The native decoder compares all 256 scores and takes the first maximum.";
+  const result=p.candidate_mass===p.rival_mass?" The proposal ties its strongest rival.":"";
+  by("proofExplanation").textContent="AXF1 proposes "+stops(p.orders.candidate)+". "+why+
+    result+" It selects "+stops(p.orders.selected)+".";
+  by("proofState").textContent="State "+p.before+" → "+p.after+" · "+p.wire_count+
+    (p.wire_count===1?" wiring retained":" wirings retained")+". The score verifies the search only. Sensor and delivery errors remain possible.";
+  by("useFixed").hidden=active;
+  const max=Math.max(Number(p.upper),Number(p.candidate_mass));
+  const bars=by("proofBars");
+  bars.replaceChildren();
+  for (const [label,value,kind] of [
+      ["Proposal · "+stops(p.orders.candidate),p.candidate_mass,"proposal"],
+      ["Upper bound for rivals",p.upper,"bound"],
+      ["Best rival · "+stops(p.orders.rival),p.rival_mass,"rival"]]) {
+    const line=element("div",null,"proof-line "+kind);
+    const head=element("div",null,"row");
+    head.append(element("span",label),element("code",BigInt(value).toLocaleString("en-US")));
+    const meter=element("meter",null);
+    meter.value=Number(value)/max;
+    meter.setAttribute("aria-label",label+" · score "+value);
+    line.append(head,meter);
+    bars.append(line);
+  }
+  by("proofNote").textContent="Live comparison with seed 211. The inspector checks every itinerary independently. "+
+    "The next state represents permutation indices "+p.active.join(", ")+". Scores use integer counts after the sensor layers."+
+    (data.config.block>=0?" This intervention removes wirings from the current decision only.":"");
+  by("proofHash").textContent="AXF1 · SHA-256 "+p.sha256;
+  by("axf").href="/api/courier/axf?alphabet="+data.config.alphabet;
+}
+by("useFixed").onclick=async()=>{
+  by("method").value="fixed";
+  await refresh();
+  by("board").scrollIntoView({block:"center"});
+};
+async function example(tie) {
+  block=-1;
+  by("alphabet").value="0123";
+  by("corpus").value="crossed";
+  by("schedule").value=tie?"independent":"drift";
+  by("map").value="local";
+  by("reset").checked=false;
+  by("method").value="fixed";
+  by("case").value=tie?5120:25;
+  await refresh();
+  by("itinerary").scrollIntoView({block:"center"});
+}
+by("wrongWinner").onclick=()=>example(false);
+by("tiedWinner").onclick=()=>example(true);
 function show() {
   by("boardLabel").textContent="Simulation · "+data.world.side+" × "+data.world.side;
   by("tick").max=data.history.length;
   by("model").href="/api/courier/model?alphabet="+data.config.alphabet;
-  by("timing").textContent="Live · "+data.inference_ms.toFixed(1)+" ms for nine methods and decoder check · excludes motion and file reads";
+  by("timing").textContent="Live · "+data.inference_ms.toFixed(1)+" ms for "+Object.keys(data.methods).length+" methods and checks · excludes motion and file reads";
   if (data.corpora?.includes("crossed") && !by("corpus").querySelector('[value="crossed"]')) {
     by("corpus").add(new Option("40 streams", "crossed"));
   }
   by("trips").textContent=(data.cases || 512).toLocaleString("en-US");
   drawBoard(data.history.length);
-  itinerary(); connections(); comparison(); audit(); crossed();
+  proof(); itinerary(); connections(); comparison(); audit(); crossed();
   by("back").disabled=data.config.case<=1;
   by("next").disabled=data.config.case>=(data.cases || 512);
 }

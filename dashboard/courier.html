@@ -79,6 +79,27 @@
    </div>
    <button id="restoreAll">Reset changes</button>
   </section>
+  <section class="card" id="routeProof" hidden>
+   <div class="row"><h2>Can one route rule out the rest?</h2><span class="chip" id="proofStatus"></span></div>
+   <div class="proof-grid">
+    <div class="proof-copy">
+     <p id="proofExplanation"></p>
+     <p id="proofState"></p>
+     <button id="useFixed" class="dark">Show this route on the map</button>
+    </div>
+    <div id="proofBars" aria-label="Exact integer route scores"></div>
+   </div>
+   <div class="examples">
+    <span>Study examples · 0–3, resets changes</span>
+    <button id="wrongWinner">Strict winner, wrong order ↗</button>
+    <button id="tiedWinner">Tied routes ↗</button>
+   </div>
+   <details id="proofDetail">
+    <summary>Inspect the one-byte state and model</summary>
+    <p id="proofNote"></p><p id="proofHash"></p>
+    <a id="axf" href="/api/courier/axf?alphabet=0123" download>Download AXF1 ↓</a>
+   </details>
+  </section>
   <section class="card comparisons">
    <div class="row"><h2>Same trip, different memory</h2><span class="chip live">Live decisions · seed 211</span></div>
    <p>Choose a row to replay its route. The last column shows recorded delivery rates on <span id="trips">512</span> trips across 20 trained sensor pairs. Interventions affect only the live columns.</p>
@@ -87,7 +108,7 @@
   </section>
   <section class="card crossing" id="crossing" hidden>
    <div class="row"><h2>Does one byte help on different maps?</h2><span class="chip">Recorded study</span></div>
-   <p>Each tile shows the delivery gain in percentage points for the 251-group memory across one stream of 128 missions, averaged over 20 trained sensor pairs. Choose a tile to replay its first trip.</p>
+   <p>Each tile shows the delivery gain in percentage points for the floating 251-group memory across one stream of 128 missions, averaged over 20 trained sensor pairs. Choose a tile to replay its first trip.</p>
    <div class="cross-summary">
     <label>Compare one byte with<select id="opponent">
      <option value="confidence">One-byte confidence</option>

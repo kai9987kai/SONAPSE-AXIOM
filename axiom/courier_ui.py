@@ -6,6 +6,7 @@ from time import perf_counter_ns
 
 import numpy as np
 
+from axiom import fixed_ui
 from axiom.auditing import hash_file
 from axiom.connectome import wiring
 from axiom.connectome.courier import SHIFTS, WORDS, numerical, prepare, recurrence, word
@@ -21,7 +22,7 @@ from environments.courier import Courier, MAPS
 CORPORA = {"initial": "courier-v1", "followup": "posterior-v1", "crossed": "faces-v1a"}
 SCHEDULES = ("drift", "fixed", "independent", "forced")
 MODELS = ("ordinal", "frame", "mask", "confidence", "byte", "graph", "uniform_set", "union", "bayes")
-COST = dict(ordinal=3, frame=0, mask=3, confidence=1, byte=1, graph=2, uniform_set=3, union=3, bayes=192)
+COST = dict(ordinal=3, frame=0, mask=3, confidence=1, byte=1, graph=2, uniform_set=3, union=3, bayes=192, fixed=1)
 FIELDS = {"alphabet", "corpus", "case", "schedule", "method", "map", "reset", "block"}
 
 
@@ -163,7 +164,7 @@ def _context(key, source, schedule, case, reset):
             "voice": check["voice"], "camera": check["camera"], "images": g[-1].tolist(),
             "speech_scores": a[-1].tolist(), "camera_scores": b[-1].tolist(),
             "features": v[-2:].tolist(), "revealed": revealed}
-    return data, j, meta, signals, methods, start
+    return data, j, meta, signals, methods, start, (v, g, missing)
 
 
 def trial(cfg):
@@ -172,7 +173,7 @@ def trial(cfg):
     key = _choice(cfg, "alphabet", KEYS)
     source = _choice(cfg, "corpus", tuple(CORPORA))
     schedule = _choice(cfg, "schedule", SCHEDULES)
-    method = _choice(cfg, "method", MODELS)
+    method = _choice(cfg, "method", (*MODELS, "fixed"))
     mode = _choice(cfg, "map", MAPS)
     crossed = source == "crossed"
     if crossed and schedule not in ("drift", "independent"):
@@ -180,10 +181,12 @@ def trial(cfg):
     case = _integer(cfg, "case", 4, 1, 5120 if crossed else 512)-1
     block = _integer(cfg, "block", -1, -1, 15)
     reset = cfg.get("reset", False)
-    data, j, meta, signals, methods, start = _context(key, source, schedule, case, reset)
+    axf = fixed_ui.model_asset(key)
+    data, j, meta, signals, methods, start, visible = _context(key, source, schedule, case, reset)
     decisions = {m: _decide(signals, methods[m][0], block) for m in MODELS}
+    decisions["fixed"], proof = fixed_ui.predict(axf, *visible, block)
     elapsed = (perf_counter_ns()-start)/1e6
-    # Labels enter the evaluation only once all nine decisions have been made.
+    # Labels enter the evaluation only once all ten decisions have been made.
     report = _report(source)
     past = report["groups"][key]["schedules"][schedule]
     historical = past["results" if crossed else "summary"]
@@ -204,6 +207,10 @@ def trial(cfg):
             if data[ref][j, case].tobytes() != methods[m][1]:
                 raise ValueError("recomputed quantised state differs from archive")
         archived = None
+        statistic = historical[ref]["models" if crossed else "delivery"] if known else None
+        if crossed and m == "fixed":
+            archived, statistic = fixed_ui.recorded(key, schedule, case, proof, reset, block,
+                                                    counts[0] if mode == "local" else None)
         if known:
             index = report["methods"].index(ref)
             archived = int(data["words"][j, index, case])
@@ -213,13 +220,14 @@ def trial(cfg):
         outcomes[m] = {"word": y, "stations": itinerary, "state_bytes": COST[m], "archive_word": archived,
                        "reached": bool(counts[0]), "ticks": counts[1], "correct": y == truth,
                        "success": y == truth and bool(counts[0]), "fallback": value["fallback"],
-                       "historical": historical[ref]["models" if crossed else "delivery"] if known else None}
+                       "historical": statistic}
     chosen = decisions[method]
+    state = bytes([proof["after"]]) if method == "fixed" else methods[method][1]
     lag = int(data["lag"][j, case])
     return {"config": {"case": case+1, "alphabet": key, "schedule": schedule, "method": method,
                        "corpus": source, "reset": reset, "map": mode, "block": block},
             "sensors": meta, "world": env.describe(), "history": trace, "methods": outcomes,
-            "decision": {**chosen, "state_hex": methods[method][1].hex()},
+            "decision": {**chosen, "state_hex": state.hex()}, "integer": proof,
             "truth": WORDS[truth].tolist(), "lag": None if lag == 255 else lag,
             "reference_link": wiring.PERMUTATIONS[int(data["links"][j, case])].tolist(),
             "inference_ms": elapsed, "protocol": report["config"]["protocol"],
@@ -227,6 +235,7 @@ def trial(cfg):
                         ("confidence", "frame", "bayes", "ordinal", "graph", "set")} if crossed else None,
             "cases": 5120 if crossed else 512, "corpora": list(CORPORA),
             "scope": "Simulated pairings. Live prefix inference uses zero-padded sensor matrices with "
-                     "only visible samples at their original indices. It includes all controllers and the AXW1 "
-                     "cross-check, excludes file reads and movement. Archive means use 20 seeds, "
+                     "only visible samples at their original indices. AXF1 uses only the visible rows and "
+                     "sequential arithmetic. Timing includes all controllers and decoder checks, excludes "
+                     "file reads and movement. Archive means use 20 seeds, "
                      "all missions in this study, original memory, unblocked links and local map."}

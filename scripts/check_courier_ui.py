@@ -39,7 +39,7 @@ def run(url, browser, screenshots):
 
         home = update(lambda: page.goto(base+"/courier"))
         assert home["methods"]["ordinal"]["success"] and not home["methods"]["frame"]["success"]
-        assert len(home["methods"]) == 9
+        assert len(home["methods"]) == 10
         expect(page.locator("#connections button")).to_have_count(16)
         expect(page.locator("#connections canvas")).to_have_count(4)
         widths = (1440, 1200, 1050, 980, 930, 820, 768, 761, 720, 601, 540, 500, 430, 393, 360, 320)
@@ -52,6 +52,15 @@ def run(url, browser, screenshots):
         page.set_viewport_size({"width": 1330, "height": 920})
         assert json.loads(download("#export")) == home
         assert sha256(download("#model")).hexdigest() == home["sensors"]["model_sha256"]
+        assert home["integer"]["strict"] and int(home["integer"]["candidate_mass"]) > 2**53
+        expect(page.locator("#proofBars meter")).to_have_count(3)
+        expect(page.locator("#proofBars")).to_contain_text(format(int(home["integer"]["candidate_mass"]), ","))
+        page.click("#proofDetail summary")
+        assert sha256(download("#axf")).hexdigest() == home["integer"]["sha256"]
+        route = update(lambda: page.click("#useFixed"))
+        assert route["config"]["method"] == "fixed" and route["integer"] == home["integer"]
+        assert int(route["decision"]["state_hex"], 16) == route["integer"]["after"]
+        update(lambda: page.select_option("#method", "ordinal"))
         page.click("#play")
         expect(page.locator("#counter")).to_have_text(re.compile(r"^[1-9] / "))
         page.click("#play")
@@ -107,9 +116,23 @@ def run(url, browser, screenshots):
         page.fill("#case", "5120")
         result = update(lambda: page.locator("#case").press("Enter"))
         assert result["sensors"]["frames"] == 128 and result["world"]["side"] == 15
+        route = update(lambda: page.locator('[data-method="fixed"]').click())
+        assert route["methods"]["fixed"]["archive_word"] == route["integer"]["word"]
+        assert route["methods"]["fixed"]["historical"]["n"] == 20
+        assert sha256(download("#axf")).hexdigest() == route["integer"]["sha256"]
+        blocked = update(lambda: page.locator("#connections button").nth(0).click())
+        assert blocked["integer"]["after"] == route["integer"]["after"]
+        assert blocked["decision"]["matrix"][0][0] == 0
+        update(lambda: page.click("#unblock"))
         if screenshots:
             page.set_viewport_size({"width": 1380, "height": 980})
             page.locator("#crossing").screenshot(path=screenshots/"courier-crossed.png")
+            page.locator("#routeProof").screenshot(path=screenshots/"courier-proof.png")
+        wrong = update(lambda: page.click("#wrongWinner"))
+        assert wrong["integer"]["strict"] and not wrong["methods"]["fixed"]["correct"]
+        tied = update(lambda: page.click("#tiedWinner"))
+        assert tied["integer"]["candidate_mass"] == tied["integer"]["rival_mass"]
+        assert not tied["integer"]["strict"]
         assert not errors, errors
         app.close()
         print("Courier verified", len(widths), "widths, three archives, interventions, playback, traces and both models")
