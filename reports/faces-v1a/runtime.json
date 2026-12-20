@@ -1,0 +1,199 @@
+{
+  "boundary": "One drift stream, seed 211. Includes filter, state coding and word decision. Ordinal includes the eight-byte cross-check. No sensor inference, planning, shared table construction, disk reads or command-line transport in timings.",
+  "seconds": 416.3445819999979,
+  "source": {
+    "logical_cpu": 8,
+    "machine": "AMD64",
+    "numpy": "2.4.3",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "revision": "8c864559001dfeb82b611e19ee04cd4c7df741bb",
+    "source_sha256": {
+      "axiom/connectome/courier.py": "210f5fe3fa79a08bd96822982c5afbec244b266dd7e66774d7a29381cc4aa485",
+      "axiom/connectome/wiring.py": "f7eec2045a33993dadebb3512743a947f4226981bd48e8e30b0d5aed9e38b555",
+      "axiom/memory/faces.py": "b2727c363809a49777c7cdf3b382f8af15c2cc796c0ca572d85e0f04872e2e6e",
+      "axiom/router/alignment.py": "e59a1a3e8527e53392042dae1b806c828aa035671f2d7e1bfbcfd9b97b560ee9",
+      "configs/binding.json": "431fee161e4d7198df0eb495ce71c6b840f66ba47b5fa6a890914ffd87320478",
+      "configs/faces.json": "4a1f4554af8bd52cbe7a7933e033f6832b1ed4d173f07e6ad0bd73983363c491",
+      "environments/__init__.py": "afe9df9a532985863e5a3df922a6679cbdd87a01825daefc1691e37bd69114f7",
+      "environments/courier.py": "7e7ed7af71efba56b4f7e2a5068a1e2ae7c6c0b4a695b1744ac668b250e77220",
+      "experiments/binding.py": "ab5fa74f3e6d8edd689e041f4eba776ae0e3af2a1436670dbbb02b2e7de5bdb3",
+      "experiments/courier.py": "d6353d8ee5b507fefc2f1718cc26e3de4206068f8395a5499d337cd8c00059ae",
+      "experiments/evidence.py": "ac8213fcaac80f7b31b214058f341d5ac6e6f6864a67c53cc2d1916c21ea5395",
+      "experiments/faces.py": "edafc4c5329dc12a8bebac166f30085db7a637151e0228964d95ab4e0869d0ec",
+      "research/FACES_PROTOCOL.md": "3cd4f7181c2229affb22d5a63850bd796f5a0574ffcb77c8f6665b4d50438484"
+    },
+    "system": "Windows-11-10.0.28120-SP0",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "timings": {
+    "0123": {
+      "bayes": {
+        "median_us": 25.30859375,
+        "us": [
+          25.07421875,
+          22.09375,
+          26.52421875,
+          25.39375,
+          25.30859375
+        ]
+      },
+      "byte": {
+        "median_us": 317.69921875,
+        "us": [
+          313.2546875,
+          311.72265625,
+          345.84453125,
+          376.01875,
+          317.69921875
+        ]
+      },
+      "confidence": {
+        "median_us": 215.84609375,
+        "us": [
+          274.96953125,
+          230.7734375,
+          215.84609375,
+          201.79140625,
+          214.88359375
+        ]
+      },
+      "frame": {
+        "median_us": 6.11015625,
+        "us": [
+          13.365625,
+          6.11015625,
+          7.52578125,
+          5.14375,
+          5.74921875
+        ]
+      },
+      "graph": {
+        "median_us": 422.2390625,
+        "us": [
+          450.984375,
+          524.32109375,
+          410.5515625,
+          364.47890625,
+          422.2390625
+        ]
+      },
+      "mode": {
+        "median_us": 122.8109375,
+        "us": [
+          122.8109375,
+          128.796875,
+          151.16796875,
+          110.7921875,
+          113.109375
+        ]
+      },
+      "ordinal": {
+        "median_us": 405.14375,
+        "us": [
+          405.14375,
+          442.88359375,
+          388.8453125,
+          408.6765625,
+          388.0625
+        ]
+      },
+      "set": {
+        "median_us": 282.13125,
+        "us": [
+          268.48046875,
+          256.603125,
+          352.22421875,
+          282.13125,
+          307.12578125
+        ]
+      }
+    },
+    "6789": {
+      "bayes": {
+        "median_us": 23.5796875,
+        "us": [
+          20.9609375,
+          27.6859375,
+          23.5796875,
+          37.11484375,
+          17.12421875
+        ]
+      },
+      "byte": {
+        "median_us": 275.49296875,
+        "us": [
+          243.9,
+          226.9828125,
+          418.05078125,
+          275.49296875,
+          291.64453125
+        ]
+      },
+      "confidence": {
+        "median_us": 163.24140625,
+        "us": [
+          128.2296875,
+          163.24140625,
+          189.98828125,
+          204.03203125,
+          119.7640625
+        ]
+      },
+      "frame": {
+        "median_us": 6.6984375,
+        "us": [
+          10.5140625,
+          8.2375,
+          6.6984375,
+          3.29609375,
+          3.11171875
+        ]
+      },
+      "graph": {
+        "median_us": 545.134375,
+        "us": [
+          310.6546875,
+          549.6515625,
+          680.73203125,
+          545.134375,
+          444.29140625
+        ]
+      },
+      "mode": {
+        "median_us": 85.75859375,
+        "us": [
+          74.78984375,
+          85.75859375,
+          81.61484375,
+          88.45859375,
+          104.559375
+        ]
+      },
+      "ordinal": {
+        "median_us": 405.7484375,
+        "us": [
+          405.7484375,
+          612.390625,
+          386.86328125,
+          549.6140625,
+          354.73359375
+        ]
+      },
+      "set": {
+        "median_us": 293.5015625,
+        "us": [
+          159.01484375,
+          314.50625,
+          273.421875,
+          293.5015625,
+          402.965625
+        ]
+      }
+    }
+  }
+}
