@@ -35,7 +35,7 @@ Each subprocess has a 5,400-second limit. Allow at least 150 MB free beyond the 
 ### What the hashes establish
 
 * The index checks 1,145 files against a committed snapshot. It does not cover its own bytes, local sessions or subsequent publication notes. Its presence alone cannot authenticate a download. Compare its digest to the pinned release. Eleven early JSON reports had LF endings committed and CRLF in the original working copy. The exact two byte sequences are pinned for those files only.
-* Twenty recorder entries reference earlier source content. Nineteen have matching revisions in Git. The hash for `axiom/server.py` in `reports/pilot/receipt.json` has no matching snapshot in the available history. The pilot's exact web source at recording time cannot be reconstructed. The current checkout still permits numerical replay and packed weight checks. Consult `historical_source_differences` for individual entries.
+* Twenty recorder entries reference earlier source content. Nineteen have matching revisions in Git. The original index reports one missing Git snapshot for `axiom/server.py` in `reports/pilot/receipt.json`. A later recovery located the exact 9,471 bytes from the original project edit, before subsequent modifications were committed. The [recovery record](docs/verification/source-resolution.json) and [nine archived source versions](docs/verification/historical-sources.zip) resolve all 20 entries without changing that index or the live server. Run `python docs/verification/check_history.py` to check the 122 indexed JSON records and all 589 source references offline. This verifies the contents of the recorded files. It does not reconstruct unrecorded environment state.
 * The original campaigns and their receipts remain frozen. A later entry point or a different source hash is a reason to inspect the recorded code, even when computations reproduce. Use `--check` for experiments with an existing folder. Never train into a historical results directory.
 
 The [study map](research/RESULTS.md) links the individual protocols and evidence. Open `/lab`, `/studio` and `/courier` on the same server for the new pages. The default dashboard stays at `/`.
@@ -49,6 +49,18 @@ python docs/verification/action_codes.py --check
 python docs/verification/action_value.py --check
 python docs/verification/check_action_ui.py --browser "C:/Program Files/Google/Chrome/Application/chrome.exe"
 ```
+
+### Build only from the Windows ZIP sources
+
+The [rebuild checker](docs/verification/rebuild.py) checks the three archive digests before unpacking the source code, model assets and examples into fresh temporary directories. The original commands stay inside their ZIPs. The script builds and runs each command with the sample inputs and compares predictions and resume states against the archived targets. Use only a trusted checkout and compiler.
+
+```powershell
+python docs/verification/rebuild.py --arch x64 --cc C:/msys64/ucrt64/bin/gcc.exe --record ../new-builds.json
+```
+
+On a Windows ARM64 machine with x64 support, use `--arch both` and install the Python `ziglang` package to include native ARM64 execution. The test host used GCC 15.2.0 (MSYS2 UCRT64) and ziglang 0.17.1. The POSIX `--arch host` recipe expects a compatible C99 compiler and OpenSSL development libraries. It was not validated on the Windows test host. The default temporary working-space floor is 500 MB.
+
+The [clean builds](docs/verification/rebuilt-commands.json) matched 36 sensor, 40 ordinal and 24 fixed-controller output rows on **each** architecture. Ten executables had the same bytes as the released files. Two smaller optical builds used the common stripping flags. These sample checks are distinct from the larger campaigns with the originally shipped commands.
 
 ## CPU campaign
 

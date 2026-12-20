@@ -1,0 +1,155 @@
+{
+  "archive_sha256": "e59ae1b173b4027a0801b8e086e88be4495b390ac131036c64aa45dd653cbb7b",
+  "checker_sha256": "7b49d84911ae80b35b98a109715f6165b4136a632bcd669c333696f10830bc3b",
+  "counts": {
+    "current": 569,
+    "historical_git": 19,
+    "receipts": 122,
+    "recovered": 1
+  },
+  "format": "axiom-historical-source-resolution-v1",
+  "index_sha256": "d85d6d52f57b3d8b8368c1fd942b298c4591fc2bc7d11c8827184ef4252a1394",
+  "scope": "Contents stored as <original_sha256>.txt. The original pilot server was recovered from the initial project edit before later edits were combined into a Git commit. It matches the original recorded SHA-256. No historical Git commit is claimed for that file. Other files match the listed revisions. This verifies recorded file contents only.",
+  "sources": [
+    {
+      "matching_revision": "a02548ef22be5f801d2e71b35e0085843e133fb8",
+      "original_sha256": "6c203d711dced7e98d16d15f9aef95a6c2a12848638238257ef404eaf28044d8",
+      "receipt": "reports/full/receipt.json",
+      "recorded_head": "a02548ef22be5f801d2e71b35e0085843e133fb8",
+      "source": "axiom/server.py"
+    },
+    {
+      "matching_revision": "a02548ef22be5f801d2e71b35e0085843e133fb8",
+      "original_sha256": "c6369d73236c33f73b587e07c7d84255079d86f58770634c2090047c3f12d9b9",
+      "receipt": "reports/full/receipt.json",
+      "recorded_head": "a02548ef22be5f801d2e71b35e0085843e133fb8",
+      "source": "axiom/__init__.py"
+    },
+    {
+      "matching_revision": "a02548ef22be5f801d2e71b35e0085843e133fb8",
+      "original_sha256": "0037efd6664cd38a5c83dc0afae5dfe855c4a1ac79caed74364b12f75d76a1f4",
+      "receipt": "reports/full/receipt.json",
+      "recorded_head": "a02548ef22be5f801d2e71b35e0085843e133fb8",
+      "source": "axiom/__main__.py"
+    },
+    {
+      "matching_revision": null,
+      "original_sha256": "dae0a466e88eb1295f02d17ac6e18a80a303c7a7857deafb0ee64145b5f6383c",
+      "receipt": "reports/pilot/receipt.json",
+      "recorded_head": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "source": "axiom/server.py"
+    },
+    {
+      "matching_revision": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "original_sha256": "c6369d73236c33f73b587e07c7d84255079d86f58770634c2090047c3f12d9b9",
+      "receipt": "reports/pilot/receipt.json",
+      "recorded_head": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "source": "axiom/__init__.py"
+    },
+    {
+      "matching_revision": "a02548ef22be5f801d2e71b35e0085843e133fb8",
+      "original_sha256": "0037efd6664cd38a5c83dc0afae5dfe855c4a1ac79caed74364b12f75d76a1f4",
+      "receipt": "reports/pilot/receipt.json",
+      "recorded_head": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "source": "axiom/__main__.py"
+    },
+    {
+      "matching_revision": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "original_sha256": "f9dbe0b1b951d8094b5812bcba98be4d6d9dfc6a1a7f6c793be26f97ee957e67",
+      "receipt": "reports/pilot/receipt.json",
+      "recorded_head": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "source": "axiom/auditing/__init__.py"
+    },
+    {
+      "matching_revision": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "original_sha256": "68c610e60ae37f1ef3b0c7803ce2a4abe4998d2a3f3b7110f5db328ecfccbfc3",
+      "receipt": "reports/pilot/receipt.json",
+      "recorded_head": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "source": "axiom/router/__init__.py"
+    },
+    {
+      "matching_revision": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "original_sha256": "8ee9c19befc4a5de157b7f4e43ac008f623ef50736a3669160775b4c9646f84b",
+      "receipt": "reports/pilot/receipt.json",
+      "recorded_head": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "source": "axiom/runtime/__init__.py"
+    },
+    {
+      "matching_revision": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "original_sha256": "577871363b69e2a3d262fe8e40c1dca99330aa621cddb74c41015071ddc809bd",
+      "receipt": "reports/pilot/receipt.json",
+      "recorded_head": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "source": "benchmarks/run.py"
+    },
+    {
+      "matching_revision": "e9e5cf1fe33ba6cc97d68d02cf3405cd63839b14",
+      "original_sha256": "dffc79c1603471990e48b6ee81ff2e0423e7055cb85b2e65bcf2434deda2766e",
+      "receipt": "reports/remap-v1/receipt.json",
+      "recorded_head": "e9e5cf1fe33ba6cc97d68d02cf3405cd63839b14",
+      "source": "experiments/remap.py"
+    },
+    {
+      "matching_revision": "a02548ef22be5f801d2e71b35e0085843e133fb8",
+      "original_sha256": "6c203d711dced7e98d16d15f9aef95a6c2a12848638238257ef404eaf28044d8",
+      "receipt": "reports/workbench-90013b34b6/receipt.json",
+      "recorded_head": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "source": "axiom/server.py"
+    },
+    {
+      "matching_revision": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "original_sha256": "c6369d73236c33f73b587e07c7d84255079d86f58770634c2090047c3f12d9b9",
+      "receipt": "reports/workbench-90013b34b6/receipt.json",
+      "recorded_head": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "source": "axiom/__init__.py"
+    },
+    {
+      "matching_revision": "a02548ef22be5f801d2e71b35e0085843e133fb8",
+      "original_sha256": "0037efd6664cd38a5c83dc0afae5dfe855c4a1ac79caed74364b12f75d76a1f4",
+      "receipt": "reports/workbench-90013b34b6/receipt.json",
+      "recorded_head": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "source": "axiom/__main__.py"
+    },
+    {
+      "matching_revision": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "original_sha256": "f9dbe0b1b951d8094b5812bcba98be4d6d9dfc6a1a7f6c793be26f97ee957e67",
+      "receipt": "reports/workbench-90013b34b6/receipt.json",
+      "recorded_head": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "source": "axiom/auditing/__init__.py"
+    },
+    {
+      "matching_revision": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "original_sha256": "8ee9c19befc4a5de157b7f4e43ac008f623ef50736a3669160775b4c9646f84b",
+      "receipt": "reports/workbench-90013b34b6/receipt.json",
+      "recorded_head": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "source": "axiom/runtime/__init__.py"
+    },
+    {
+      "matching_revision": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "original_sha256": "577871363b69e2a3d262fe8e40c1dca99330aa621cddb74c41015071ddc809bd",
+      "receipt": "reports/workbench-90013b34b6/receipt.json",
+      "recorded_head": "869c834b72e01dd239214800cdaeed5f9a73f243",
+      "source": "benchmarks/run.py"
+    },
+    {
+      "matching_revision": "ee318873367da98e7030f137432816b95094a90b",
+      "original_sha256": "6c203d711dced7e98d16d15f9aef95a6c2a12848638238257ef404eaf28044d8",
+      "receipt": "reports/workbench-c24781f4b4/receipt.json",
+      "recorded_head": "ee318873367da98e7030f137432816b95094a90b",
+      "source": "axiom/server.py"
+    },
+    {
+      "matching_revision": "ee318873367da98e7030f137432816b95094a90b",
+      "original_sha256": "c6369d73236c33f73b587e07c7d84255079d86f58770634c2090047c3f12d9b9",
+      "receipt": "reports/workbench-c24781f4b4/receipt.json",
+      "recorded_head": "ee318873367da98e7030f137432816b95094a90b",
+      "source": "axiom/__init__.py"
+    },
+    {
+      "matching_revision": "ee318873367da98e7030f137432816b95094a90b",
+      "original_sha256": "0037efd6664cd38a5c83dc0afae5dfe855c4a1ac79caed74364b12f75d76a1f4",
+      "receipt": "reports/workbench-c24781f4b4/receipt.json",
+      "recorded_head": "ee318873367da98e7030f137432816b95094a90b",
+      "source": "axiom/__main__.py"
+    }
+  ]
+}

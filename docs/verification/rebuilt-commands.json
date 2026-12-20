@@ -1,0 +1,400 @@
+{
+  "archives": {
+    "courier": "dfc3c11bfc87b6d7700da9066b5a9bf938f11b2b3d0ecb99e8dc4768789fd793",
+    "faces": "5d03a8d6be24d5bad06d9a7d7627253097fcd956829c0e2202b8586a740291e9",
+    "lab": "2963b3dcb690ab313ef041bd705c11ae935ee4cc3dd131be1b08a65a8599632a"
+  },
+  "cc": "gcc.exe (Rev8, Built by MSYS2 project) 15.2.0",
+  "platform": "Windows-11-10.0.28120-SP0",
+  "rebuilds": [
+    {
+      "bundle": "lab",
+      "cases": {
+        "0123-glyph": 4,
+        "0123-joint": 2,
+        "0123-orbit": 4,
+        "0123-pen": 4,
+        "0123-voice": 4,
+        "6789-glyph": 4,
+        "6789-joint": 2,
+        "6789-orbit": 4,
+        "6789-pen": 4,
+        "6789-voice": 4
+      },
+      "commands": {
+        "axiom-joint": {
+          "bytes": 29696,
+          "flags": [
+            "-std=c99",
+            "-O2",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-s",
+            "-Wl,--no-insert-timestamp"
+          ],
+          "libraries": [
+            "-lm",
+            "-lbcrypt"
+          ],
+          "same_bytes_as_release": true,
+          "sha256": "175e0c7c017e24d77ef7b1946cd9e6445e4273c094c0d856d7e8305432086343",
+          "sources": [
+            "src/joint_cli.c",
+            "src/glyph.c",
+            "src/voice.c",
+            "src/orbits.c"
+          ]
+        },
+        "axiom-lab": {
+          "bytes": 31232,
+          "flags": [
+            "-std=c99",
+            "-O2",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-s",
+            "-Wl,--no-insert-timestamp"
+          ],
+          "libraries": [
+            "-lm"
+          ],
+          "same_bytes_as_release": true,
+          "sha256": "c9391da10569943687432d89deb8839aa0d4d35ab365125deb118983b1ca1bf4",
+          "sources": [
+            "src/lab_cli.c",
+            "src/geometry.c",
+            "src/pen.c",
+            "src/annotation.c",
+            "src/glyph.c",
+            "src/questions.c",
+            "src/switch.c"
+          ]
+        },
+        "axiom-sensors": {
+          "bytes": 33280,
+          "flags": [
+            "-std=c99",
+            "-O2",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-s",
+            "-Wl,--no-insert-timestamp"
+          ],
+          "libraries": [
+            "-lm"
+          ],
+          "same_bytes_as_release": true,
+          "sha256": "55da2b56d50206f01ba05684b61933f5e1281e7fde6adf907ea1d464ec12a61d",
+          "sources": [
+            "src/sensors_cli.c",
+            "src/glyph.c",
+            "src/voice.c",
+            "src/orbits.c",
+            "src/parallel.c"
+          ]
+        },
+        "glyph": {
+          "bytes": 22016,
+          "flags": [
+            "-std=c99",
+            "-O2",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-s",
+            "-Wl,--no-insert-timestamp"
+          ],
+          "libraries": [
+            "-lm"
+          ],
+          "same_bytes_as_release": false,
+          "sha256": "09186aff1c60fce48c455b57a1502e1367e50bec45a19beebc107c6f92035c5a",
+          "sources": [
+            "src/glyph_cli.c",
+            "src/glyph.c"
+          ]
+        }
+      },
+      "machine": "x64",
+      "seconds": 11.929831599998579
+    },
+    {
+      "bundle": "lab",
+      "cases": {
+        "0123-glyph": 4,
+        "0123-joint": 2,
+        "0123-orbit": 4,
+        "0123-pen": 4,
+        "0123-voice": 4,
+        "6789-glyph": 4,
+        "6789-joint": 2,
+        "6789-orbit": 4,
+        "6789-pen": 4,
+        "6789-voice": 4
+      },
+      "commands": {
+        "axiom-joint": {
+          "bytes": 27648,
+          "flags": [
+            "-std=c99",
+            "-O2",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-s"
+          ],
+          "libraries": [
+            "-lm",
+            "-lbcrypt"
+          ],
+          "same_bytes_as_release": true,
+          "sha256": "194b73c305ee7fce2e7dae93521e183553073d7c0ad9fcd59c3a9739295f00ef",
+          "sources": [
+            "src/joint_cli.c",
+            "src/glyph.c",
+            "src/voice.c",
+            "src/orbits.c"
+          ]
+        },
+        "axiom-lab": {
+          "bytes": 34304,
+          "flags": [
+            "-std=c99",
+            "-O2",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-s"
+          ],
+          "libraries": [
+            "-lm"
+          ],
+          "same_bytes_as_release": true,
+          "sha256": "613a3dd51389a56343e66055849273e7dff88a7a2aa186d8e50024a977f3bfa8",
+          "sources": [
+            "src/lab_cli.c",
+            "src/geometry.c",
+            "src/pen.c",
+            "src/annotation.c",
+            "src/glyph.c",
+            "src/questions.c",
+            "src/switch.c"
+          ]
+        },
+        "axiom-sensors": {
+          "bytes": 38400,
+          "flags": [
+            "-std=c99",
+            "-O2",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-s"
+          ],
+          "libraries": [
+            "-lm"
+          ],
+          "same_bytes_as_release": true,
+          "sha256": "9be1d117a7cc13d22bb5a89cb0aee78e959771be5ff8387c5e32f3b348fd130b",
+          "sources": [
+            "src/sensors_cli.c",
+            "src/glyph.c",
+            "src/voice.c",
+            "src/orbits.c",
+            "src/parallel.c"
+          ]
+        },
+        "glyph": {
+          "bytes": 18432,
+          "flags": [
+            "-std=c99",
+            "-O2",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-s"
+          ],
+          "libraries": [
+            "-lm"
+          ],
+          "same_bytes_as_release": false,
+          "sha256": "35e33cea0c6c9b89b96e5144b684c427710bef0708c8f79d44434d4afd670581",
+          "sources": [
+            "src/glyph_cli.c",
+            "src/glyph.c"
+          ]
+        }
+      },
+      "machine": "arm64",
+      "seconds": 94.19839920000231
+    },
+    {
+      "bundle": "courier",
+      "cases": {
+        "0123-edges": 8,
+        "0123-resume": 4,
+        "0123-start": 8,
+        "6789-edges": 8,
+        "6789-resume": 4,
+        "6789-start": 8
+      },
+      "commands": {
+        "axiom-courier": {
+          "bytes": 30720,
+          "flags": [
+            "-std=c99",
+            "-O2",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-s",
+            "-Wl,--no-insert-timestamp"
+          ],
+          "libraries": [
+            "-lm",
+            "-lbcrypt"
+          ],
+          "same_bytes_as_release": true,
+          "sha256": "272864cc12c42ba733358dfd5125bb832f771904ea60246cf90581b10ce598a9",
+          "sources": [
+            "src/courier_cli.c",
+            "src/wiring.c",
+            "src/voice.c",
+            "src/glyph.c"
+          ]
+        }
+      },
+      "machine": "x64",
+      "seconds": 4.810833800002001
+    },
+    {
+      "bundle": "courier",
+      "cases": {
+        "0123-edges": 8,
+        "0123-resume": 4,
+        "0123-start": 8,
+        "6789-edges": 8,
+        "6789-resume": 4,
+        "6789-start": 8
+      },
+      "commands": {
+        "axiom-courier": {
+          "bytes": 29184,
+          "flags": [
+            "-std=c99",
+            "-O2",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-s"
+          ],
+          "libraries": [
+            "-lm",
+            "-lbcrypt"
+          ],
+          "same_bytes_as_release": true,
+          "sha256": "36e3e25e7d890a4f6cc1f46e2e94c7cbe0d65f0c3580549218e902ce0a04037c",
+          "sources": [
+            "src/courier_cli.c",
+            "src/wiring.c",
+            "src/voice.c",
+            "src/glyph.c"
+          ]
+        }
+      },
+      "machine": "arm64",
+      "seconds": 1.924909800000023
+    },
+    {
+      "bundle": "faces",
+      "cases": {
+        "0123-resume": 4,
+        "0123-start": 8,
+        "6789-resume": 4,
+        "6789-start": 8
+      },
+      "commands": {
+        "axiom-faces": {
+          "bytes": 30720,
+          "flags": [
+            "-std=c99",
+            "-O2",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-s",
+            "-Wl,--no-insert-timestamp"
+          ],
+          "libraries": [
+            "-lm",
+            "-lbcrypt"
+          ],
+          "same_bytes_as_release": true,
+          "sha256": "e4886051ab8156813510fa8b2bfe2211fe7e8157a93c55f0b86d42ef6432a9b0",
+          "sources": [
+            "src/fixed_cli.c",
+            "src/fixed.c",
+            "src/voice.c",
+            "src/glyph.c"
+          ]
+        }
+      },
+      "machine": "x64",
+      "seconds": 4.58000880000327
+    },
+    {
+      "bundle": "faces",
+      "cases": {
+        "0123-resume": 4,
+        "0123-start": 8,
+        "6789-resume": 4,
+        "6789-start": 8
+      },
+      "commands": {
+        "axiom-faces": {
+          "bytes": 27648,
+          "flags": [
+            "-std=c99",
+            "-O2",
+            "-ffp-contract=off",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-s"
+          ],
+          "libraries": [
+            "-lm",
+            "-lbcrypt"
+          ],
+          "same_bytes_as_release": true,
+          "sha256": "b835ae14d69353202405648bebc8a31cc857be295a5616a50e4db2cf900dbf4f",
+          "sources": [
+            "src/fixed_cli.c",
+            "src/fixed.c",
+            "src/voice.c",
+            "src/glyph.c"
+          ]
+        }
+      },
+      "machine": "arm64",
+      "seconds": 1.9889621999973315
+    }
+  ],
+  "scope": "Fresh builds from ZIP sources and golden sample checks. Original executables remain inside the archives. No full campaign replay here.",
+  "script_sha256": "6e0bd5abba28c5fea078d71d055be0d2618cb96269209c89120efa8bff8f6242",
+  "ziglang": "0.17.1"
+}
