@@ -1,0 +1,15 @@
+{
+  "protocol": "axiom-faces-v1",
+  "seed": 179467267,
+  "streams": 40,
+  "length": 128,
+  "sizes": [7, 11, 13, 15],
+  "schedule": ["drift", "independent"],
+  "hazard": 0.08,
+  "step_factor": 12,
+  "minimum_gain": 0.05,
+  "maximum_loss": 0.02,
+  "graph_margin": 0.005,
+  "smoothing": 0.01,
+  "timing_repeats": 5
+}
