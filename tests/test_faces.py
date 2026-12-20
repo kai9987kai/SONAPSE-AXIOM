@@ -60,3 +60,15 @@ def test_bad_codes():
         faces.encode(np.full((1, 24), np.nan), "byte")
     with pytest.raises(ValueError):
         faces.stream(np.ones((3, 4, 24)), "byte", initial=np.zeros((1, 1), dtype="u1"))
+
+
+def test_two_independent_working_blocks():
+    from experiments.faces import draw, one, read, CONFIG
+    cfg = dict(read(CONFIG), seed=11, streams=5)
+    labels = (np.arange(4),)*2
+    sensors = (.99*np.eye(4)+.0025,)*2
+    data = draw(cfg, labels, 0)
+    y = one(data, sensors, "drift", 128, True)
+    last = {k: v[..., 512:] if k in ("links", "lag") else v[512:] for k, v in data.items()}
+    z = one(last, sensors, "drift", 128, False)
+    assert np.array_equal(y["words"][:, 512:], z["words"])

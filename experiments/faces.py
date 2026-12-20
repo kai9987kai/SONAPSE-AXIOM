@@ -42,7 +42,10 @@ def one(data, scores, name, length, check_resume):
     values = (a @ b.transpose(0, 2, 1)).reshape(count, 16)[:, EDGES].prod(2)
     evidence = values.reshape(-1, length, 24)
     streams = len(evidence)
-    priors = {"frame": np.ones_like(values), "bayes": numerical(values, length)[0]}
+    if length > 512 or 512 % length:
+        raise ValueError("stream length must divide the working block")
+    priors = {"frame": np.ones_like(values),
+              "bayes": np.concatenate([numerical(values[s], length)[0] for s in parts(count)])}
     out = {"words": np.empty((len(METHODS), count), dtype="u1"),
            "fallbacks": np.empty((2, count), dtype=bool), "ordinal": np.empty((count, 3), dtype="u1")}
     for method in faces.BYTES:
@@ -57,8 +60,6 @@ def one(data, scores, name, length, check_resume):
             for original, result in zip((prior, states, fallback), replay, strict=True):
                 if not np.array_equal(original[:, half:], result):
                     raise ArithmeticError("midstream restoration mismatch")
-    if length > 512 or 512 % length:
-        raise ValueError("stream length must divide the working block")
     for s in parts(count):
         signals = prepare(a[s], b[s], erased[s])
         if not np.array_equal(signals.likelihood, values[s]):
